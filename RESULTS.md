@@ -144,9 +144,10 @@ Source repositories at the last live sync (`2026-11-28T21:48:05Z`): 1 of 29 matc
 - **Audit (2026-11-26).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Re-audit pending.** Audited at commit `0a69443`; the archive pin has since moved to `04746aa`.
 - **Limit.** The source is an arXiv v1 preprint posted 2026-10-12 and not peer reviewed; this proof is also unreviewed and no independent mathematician has compared the 143-line statement file with the source line by line.
-- **Limit.** Lean proves the three limits, not the O(ℓ⁻²) remainder that the source's Lemma 7.3 asserts.
+- **Limit.** The recorded 0a69443 rebuild proved the three limits. Its checked statements did not include the O(ℓ⁻²) remainder from Lemma 7.3.
 - **Limit.** The step from a_△ to the variance of the total-variation statistic (source Lemma 7.5 and Theorem 7.6) is not formalized.
 - **Limit.** The prior-work search (arXiv, Semantic Scholar citations, one web search, 2026-11-26) found only the source series; MathSciNet and zbMATH were not searched.
+- **Limit.** Release update, 2026-11-28. Version 2.7.1 additionally formalizes Banić and Elezović’s already-proved O(ℓ⁻²) remainder from Lemma 7.3. See target_lemma_7_3_O_inv_sq at https://github.com/0thernes/multinomial-tv-conjecture/blob/04746aaa84022b17e4430169cd8262a72a74e169/lean/Solution.lean#L192 and https://doi.org/10.5281/zenodo.24618574. R1 credits the conjectured constant separately. The historical rebuild and audit date above refer to 0a69443.
 - **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake exe cache get && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [multinomial-tv-conjecture](https://github.com/0thernes/multinomial-tv-conjecture) `v2.7.1` · archive entry `0TH-2026-006` · [paper](papers/0TH-2026-006_multinomial-tv-conjecture/Donahue_2026_Conjecture_7_7_Multinomial_TV.pdf)

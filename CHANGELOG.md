@@ -4,6 +4,8 @@ All notable archive registrations, cryptographic pin updates, and hardening rele
 
 ## [Unreleased]
 
+Aligned the spin-chain catalog title and Theorem 8 with its corrected DOI record. Clarified the nonlocal-magic operator and rank bounds and added a dated multinomial v2.7.1 update to R1. The PDFs and audited source pins retain their original bytes.
+
 Added the [theory portfolio](THEORY.md) with 22 current projects and four historical predecessors. Updated the R96 prior-work record and seven paper dossiers to distinguish earlier proofs, finite witnesses, proxy bounds and the remaining open cases.
 
 ### Updated

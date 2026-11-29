@@ -92,9 +92,10 @@
       },
       "limits": [
         "The source is an arXiv v1 preprint posted 2026-10-12 and not peer reviewed; this proof is also unreviewed and no independent mathematician has compared the 143-line statement file with the source line by line.",
-        "Lean proves the three limits, not the O(ℓ⁻²) remainder that the source's Lemma 7.3 asserts.",
+        "The recorded 0a69443 rebuild proved the three limits. Its checked statements did not include the O(ℓ⁻²) remainder from Lemma 7.3.",
         "The step from a_△ to the variance of the total-variation statistic (source Lemma 7.5 and Theorem 7.6) is not formalized.",
-        "The prior-work search (arXiv, Semantic Scholar citations, one web search, 2026-11-26) found only the source series; MathSciNet and zbMATH were not searched."
+        "The prior-work search (arXiv, Semantic Scholar citations, one web search, 2026-11-26) found only the source series; MathSciNet and zbMATH were not searched.",
+        "Release update, 2026-11-28. Version 2.7.1 additionally formalizes Banić and Elezović’s already-proved O(ℓ⁻²) remainder from Lemma 7.3. See target_lemma_7_3_O_inv_sq at https://github.com/0thernes/multinomial-tv-conjecture/blob/04746aaa84022b17e4430169cd8262a72a74e169/lean/Solution.lean#L192 and https://doi.org/10.5281/zenodo.24618574. R1 credits the conjectured constant separately. The historical rebuild and audit date above refer to 0a69443."
       ],
       "check": "cd lean && lake exe cache get && lake build && lake env lean VerifyAxioms.lean"
     },
