@@ -226,7 +226,8 @@ def main() -> int:
         <div class="kpi"><div class="kpi-num">{ledger_counts['ANSWERS_PUBLISHED_QUESTION']}</div><div class="kpi-lbl">Preprint Questions Answered</div></div>
         <div class="kpi"><div class="kpi-num">{total_build_lean:,}</div><div class="kpi-lbl">Tier II Lean 4 Decls</div></div>
       </div>
-      <nav class="pills" aria-label="Machine-readable endpoints">
+      <nav class="pills" aria-label="Archive guides and data">
+        <a class="pill" href="https://github.com/0thernes/0thernes-research-archive/blob/main/THEORY.md">Theory portfolio</a>
         <a class="pill" href="https://github.com/0thernes/0thernes-research-archive">GitHub Vault</a>
         <a class="pill" href="registry/PAPERS.json">PAPERS.json</a>
         <a class="pill" href="registry/BUILD_PAPERS.json">BUILD_PAPERS.json</a>

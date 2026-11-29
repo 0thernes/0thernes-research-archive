@@ -31,6 +31,7 @@ def main() -> int:
 > Canonical public master vault, live ecosystem mirror, and Mega-Atlas V2 cross-reference bridge for Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648). Tracks {total} public research entries ({len(papers)} Tier I preprints, {len(builds)} Tier II build papers & Lean 4 suites, {len(discs)} Tier III laws/discoveries/atlases) with byte-exact SHA-256 provenance and zero private repository leakage.
 
 ## Start Here
+- [Public theory portfolio, historical predecessors and mathematical components](THEORY.md)
 - [Results Ledger: one numbered list of what has been proven and what has not](RESULTS.md) · [JSON](registry/RESULTS_LEDGER.json)
 
 ## Key Registries & Machine-Readable Endpoints
@@ -57,6 +58,7 @@ def main() -> int:
 
     sections = [
         "README.md",
+        "THEORY.md",
         "RESULTS.md",
         "CLAIMS.md",
         "LIMITATIONS.md",

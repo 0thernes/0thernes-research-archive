@@ -5709,12 +5709,13 @@
         "date": "2026-11-27",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
-        "prior_work": "NONE_FOUND"
+        "prior_work": "OVERLAP_FOUND"
       },
       "limits": [
         "Complex root-of-unity orthogonality over C^q (verified without floating point across 198,820 pairs in C++20 Z[zeta_p]) and the generic phase-twist discharge of twistSep for Q_1⊗_D C_2 are proved in paper/main.tex outside Lean; untwisted Q_1⊗Q_2 requires no analytic twist.",
         "Extends Zhang and Cao (arXiv:2608.29201v2) beyond t <= 2 for prime-power and composite orders; their 17 sporadic 1-RQLS orders (starting at v = 10) remain open.",
-        "Statement audit performed during the v2.0.0 hardening session (internal audit, not independent external review)."
+        "Statement audit performed during the v2.0.0 hardening session (internal audit, not independent external review).",
+        "Ball and Simoens (July 2026, https://arxiv.org/abs/2607.12933, Corollary 7 and Example 15) already give the Fourier construction and classical mates. Comparing normalized entries yields distinct rays at prime order and gives the existential t >= 3 answer. At orders 11 and 13 the listed witnesses agree with this construction up to a row permutation. The November certificates, product lemmas and F_8 rigidity are reported separately."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake env lean SweepAllAxioms.lean"
     },
