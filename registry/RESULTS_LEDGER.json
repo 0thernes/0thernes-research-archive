@@ -92,9 +92,10 @@
       },
       "limits": [
         "The source is an arXiv v1 preprint posted 2026-10-12 and not peer reviewed; this proof is also unreviewed and no independent mathematician has compared the 143-line statement file with the source line by line.",
-        "Lean proves the three limits, not the O(ℓ⁻²) remainder that the source's Lemma 7.3 asserts.",
+        "The recorded 0a69443 rebuild proved the three limits. Its checked statements did not include the O(ℓ⁻²) remainder from Lemma 7.3.",
         "The step from a_△ to the variance of the total-variation statistic (source Lemma 7.5 and Theorem 7.6) is not formalized.",
-        "The prior-work search (arXiv, Semantic Scholar citations, one web search, 2026-11-26) found only the source series; MathSciNet and zbMATH were not searched."
+        "The prior-work search (arXiv, Semantic Scholar citations, one web search, 2026-11-26) found only the source series; MathSciNet and zbMATH were not searched.",
+        "Release update, 2026-11-28. Version 2.7.1 additionally formalizes Banić and Elezović’s already-proved O(ℓ⁻²) remainder from Lemma 7.3. See target_lemma_7_3_O_inv_sq at https://github.com/0thernes/multinomial-tv-conjecture/blob/04746aaa84022b17e4430169cd8262a72a74e169/lean/Solution.lean#L192 and https://doi.org/10.5281/zenodo.24618574. R1 credits the conjectured constant separately. The historical rebuild and audit date above refer to 0a69443."
       ],
       "check": "cd lean && lake exe cache get && lake build && lake env lean VerifyAxioms.lean"
     },
@@ -5709,12 +5710,13 @@
         "date": "2026-11-27",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
-        "prior_work": "NONE_FOUND"
+        "prior_work": "OVERLAP_FOUND"
       },
       "limits": [
         "Complex root-of-unity orthogonality over C^q (verified without floating point across 198,820 pairs in C++20 Z[zeta_p]) and the generic phase-twist discharge of twistSep for Q_1⊗_D C_2 are proved in paper/main.tex outside Lean; untwisted Q_1⊗Q_2 requires no analytic twist.",
         "Extends Zhang and Cao (arXiv:2608.29201v2) beyond t <= 2 for prime-power and composite orders; their 17 sporadic 1-RQLS orders (starting at v = 10) remain open.",
-        "Statement audit performed during the v2.0.0 hardening session (internal audit, not independent external review)."
+        "Statement audit performed during the v2.0.0 hardening session (internal audit, not independent external review).",
+        "Ball and Simoens (July 2026, https://arxiv.org/abs/2607.12933, Corollary 7 and Example 15) already give the Fourier construction and classical mates. Comparing normalized entries yields distinct rays at prime order and gives the existential t >= 3 answer. At orders 11 and 13 the listed witnesses agree with this construction up to a row permutation. The November certificates, product lemmas and F_8 rigidity are reported separately."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake env lean SweepAllAxioms.lean"
     },
