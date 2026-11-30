@@ -130,7 +130,7 @@ def test_consolidated_latest_entries_registered() -> None:
     }
     assert len(papers) == 30
     assert papers["0TH-2026-030"]["slug"] == "erdos-142-frontier-dossier"
-    assert papers["0TH-2026-030"]["version"] == "v1.2.0"
+    assert papers["0TH-2026-030"]["version"] == "v1.4.0"
     assert papers["0TH-2026-030"]["lean_verification"]["audited_theorems"] == 40
     assert papers["0TH-2026-029"]["slug"] == "barker-hadamard-frontier"
     assert papers["0TH-2026-006"]["version"] == "v2.7.1"
