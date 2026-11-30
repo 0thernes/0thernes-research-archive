@@ -524,8 +524,8 @@
       "tiers": [
         "Tier I"
       ],
-      "pinned_commit": "e09d95e36d72944d061c8ab7bb6789e060823fbf",
-      "archived_version": "v1.1.0",
+      "pinned_commit": "77ce03f6d182d4a4fa39148e961cc563518c000a",
+      "archived_version": "v1.2.0",
       "submodule_path": "repos/erdos-142-frontier-dossier",
       "registered_pages_url": null,
       "default_branch": "main",
