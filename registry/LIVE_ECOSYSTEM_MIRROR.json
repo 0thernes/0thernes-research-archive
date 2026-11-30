@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 29,
+    "tier1_papers": 30,
     "tier2_builds": 17,
     "tier3_discoveries": 12,
-    "total_entries": 58,
-    "unique_public_repositories": 51,
-    "pinned_submodules": 45,
+    "total_entries": 59,
+    "unique_public_repositories": 52,
+    "pinned_submodules": 46,
     "exact_pin_match": 3,
     "ahead_of_pin": 41,
     "historical_archived": 4,
@@ -513,6 +513,32 @@
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/dimension-omega-singularity/",
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-frontier-dossier",
+      "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "archive_ids": [
+        "0TH-2026-030"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "e09d95e36d72944d061c8ab7bb6789e060823fbf",
+      "archived_version": "v1.1.0",
+      "submodule_path": "repos/erdos-142-frontier-dossier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
