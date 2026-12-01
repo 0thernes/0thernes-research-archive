@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-01T04:45:38Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-01T23:57:37Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 52 (`4` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -55,7 +55,7 @@
 | [`ultrametrica`](https://github.com/0thernes/ultrametrica) | `0TH-BUILD-003` | Tier II | `d538a4e32e` | `d8ebe5eed9` | `v1.8.1` | [`success`](https://github.com/0thernes/ultrametrica/actions/runs/46106046804) | `AHEAD_OF_PIN` |
 | [`unsolved-black-hole-problems`](https://github.com/0thernes/unsolved-black-hole-problems) | `0TH-DISC-006` | Tier III | `0686cf9729` | `cfcfd8ebe3` | `main` | [`success`](https://github.com/0thernes/unsolved-black-hole-problems/actions/runs/46047529782) | `AHEAD_OF_PIN` |
 | [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `c2bdb31ade` | `zenodo-2026-11-28` | [`failure`](https://github.com/0thernes/unsolved-mathematics/actions/runs/46506635794) | `AHEAD_OF_PIN` |
-| [`unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) | `0TH-BUILD-007` | Tier II | `e488704150` | `69357cd4d8` | `v2.11.0` | [`failure`](https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/46566980239) | `AHEAD_OF_PIN` |
+| [`unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) | `0TH-BUILD-007` | Tier II | `e488704150` | `4dcbd9e7ab` | `v2.11.0` | [`failure`](https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/46719006715) | `AHEAD_OF_PIN` |
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `df67bcfd0b` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/46108951180) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `6feb22a688` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/46207365482) | `AHEAD_OF_PIN` |
 | [`xiaomi-17t-pro-lab`](https://github.com/0thernes/xiaomi-17t-pro-lab) | `0TH-BUILD-012` | Tier II | `f1da68b78e` | `01d5ead1bb` | `v3.1.0` | [`success`](https://github.com/0thernes/xiaomi-17t-pro-lab/actions/runs/46055029141) | `AHEAD_OF_PIN` |

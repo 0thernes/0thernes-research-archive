@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-01T04:45:38Z",
+  "synced_utc": "2026-12-01T23:57:37Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -274,8 +274,8 @@
       "description": "Research atlas for the open Erd\u0151s Problem #142 (asymptotics of r_k(N)). Not a solution: it consolidates known bounds and a findings register, with exact finite computations and machine-checked certificates; the few new results are finite or method-level. AI-assisted; not human peer-reviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-01T04:21:25Z",
-      "homepage": null,
+      "pushed_at": "2026-12-01T23:52:18Z",
+      "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
@@ -442,7 +442,7 @@
       "description": "Neuralese Diffusion: on-device (web/PWA, Android, iOS) interpretability lab for tiny diffusion models \u2014 image, music, video, 3D. Sibling of Neuralese.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-10-27T06:52:06Z",
+      "pushed_at": "2026-12-01T16:43:28Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -718,7 +718,7 @@
       "description": "2,000 deduplicated open problems (8 Pillars x 28 Superdomains x 8 Substrates x 7 Layers, 6,108 biconnected edges), 103 Lean 4.35.0 software-model theorems, daily 26-front / 62,790-target Left to Solve mirror (291 crosswalk), offline Hybrid RAG (100% MRR@5), 13-tool MCP, 14/14 mutants, 117 tests & 11-page AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-01T03:13:52Z",
+      "pushed_at": "2026-12-01T18:48:20Z",
       "homepage": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "latest_release": null,
       "archive_registered": true,
