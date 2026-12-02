@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-11-30T17:30:00Z"
+    "updated_utc": "2026-12-02T17:14:02Z"
   },
   "papers": [
     {
@@ -1457,22 +1457,22 @@
       "title": "Structural Boundaries, Dual-Certified Automaton Flows, Opposite Saturation Laws, and Polytope Blindness Around Erd\u0151s Problem #142",
       "domain": "Additive Combinatorics / Ramsey Theory / Formal Verification / Convex Optimization",
       "date_released": "2026-12-02",
-      "version": "v1.5.1",
+      "version": "v1.6.0",
       "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
       "author": "Alexander Stephen Donahue",
       "orcid": "0009-0006-8168-9648",
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "submodule_path": "repos/erdos-142-frontier-dossier",
-      "pinned_commit": "0bb1e6218cb63a66aa4ce91c8a6602aee2e530a4",
-      "release_url": "https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v1.5.1",
+      "pinned_commit": "34ea060c34ed6ba8ff284223d4d1eec72bbfbc8d",
+      "release_url": "https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v1.6.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-030_erdos-142-frontier-dossier/NEON4_ERDOS142_WHITE_PAPER.pdf",
-      "pdf_sha256": "bd299d762d7d3113bae3ebb5633312318463ee21e999593ebd19e0c2f70778f1",
+      "pdf_sha256": "8f56cafc988f7af0fd9f9221aa3d61700c1639425b66f18269bc3eb18e7cb9a4",
       "arxiv_bundle_url": null,
       "arxiv_bundle_sha256": null,
       "lean_verification": {
-        "framework": "Pure Lean 4.35.0 (zero Mathlib, 67/67 audited theorems certified across 5 independent Lean kernels in 6 runs: lean, leanchecker, leanchecker-paranoid, con-leche [3,820 decls], con-ron [3,820 decls], nanoda_bin [4,167 decls]; 40/67 zero Classical.choice; NegativeTamperTest exit 1)",
+        "framework": "Pure Lean 4.35.0 (zero Mathlib, 99/99 audited theorems across 17 modules, lake build --wfail + leanchecker exit 0, 48/99 zero Classical.choice, NegativeTamperTest exit 1; Waves 1-8 67/67 additionally certified across 5 independent Lean kernels in 6 runs)",
         "axiom_allowlist": [
           "propext",
           "Classical.choice",
@@ -1480,16 +1480,16 @@
         ],
         "entry_point": "lean/Neon4Erdos142.lean",
         "axiom_audit_file": "lean/VerifyAxioms.lean",
-        "audited_theorems": 67
+        "audited_theorems": 99
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/46848623975",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/46932281776",
       "preservation": {
-        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2715747/",
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2717862/",
         "wayback_machine": null,
         "doi": null
       },
-      "core_result": "Waves 1-8 & Tsotchke 27-Repo Bridge: 67/67 zero-Mathlib Lean 4.35.0 theorems (40/67 zero Classical.choice, 5-independent-kernel/6-run certified) closing T5.11 (exact PSD onset N=15: G(N) < 4N/7 for all N >= 15, 25/3 <= G(15) <= 433/51), T5.10 dual (SA_{R1}(7m) <= 4m), INF1 totalizer SAT soundness, higher-cutoff & Szekeres r_3(122) >= 32 witnesses, Class (E) Csajbok-Nagy Theta(sqrt N) formalization, k=4 saturation sandwich [ceil(sqrt N), N^{log_5 3}], SoS_2/SA_2^full barriers, Erdos142Patched refutation, and 12 Wave 4 deformed-variant theorems; 6-family Verified-LRAT SAT proof suite (78/78 CaDiCaL 2.1.2 UNSAT proofs + exact SAT witnesses verified by zero-dependency pure-Python lrat_checker.py plus 6/6 SB38 negative-control tamper rejections); exact k=3..6 bounded-difference ladders extending Raff-Zeilberger 2009: beta_3(19..26)=8/27, 14/65 <= beta_3(52) <= 11/48 < 3/13 (16,132,384 verified edges), exact beta_4(1..21) uncovering two hidden k=4 Roth escapes (27/56 period 56, 33/70 period 140), exact beta_5(7..24)=16/25 & 5/9 <= beta_5(25) <= 5/8, exact beta_6(5)=11/15 (hidden period-30 Roth escape 22/30, first_ap=6), exact beta_6(6)=5/7, 2/3 <= beta_6(7) <= 13/19, 2/3 <= beta_6(8) <= 17/25; pure-linear SA_R2 half-barrier break (< 0.480613 at N=19); gap-free double-verified exact top-tail log-concavity N=1..96 (failures exclusively at {58,59}, {63,64,65}, {74}; crediting OEIS A334187 for n<=70); G7 swap-graph/5-smooth/reversal/near-AP blindspots; compiled 1D/2D tsotchke/eshkol AD, native libquantumsim.dll + QGTL/MBL GOE chaos, and pure-C SpinNN RBM.",
-      "verification_boundary": "Erdos Problem #142 remains OPEN (0 grand conjectures retired). All 67 Lean 4.35.0 theorems are certified across 5 independent Lean kernels in 6 runs (0 sorry, 0 custom axioms, 40/67 zero Classical.choice, NegativeTamperTest exit 1); all 78 SAT UNSAT proofs are independently verified by pure-Python LRAT checking with 6/6 SB38 tamper rejections; all bounded-difference ladders, SA_R2 dual certificates (outward-rounded), gap-free N=1..96 log-concavity counts, I_3(1..52), s_3(1..65), s_4(1..44), positional games, 314 Wave 4 records, G7 blindspots, and Kronecker Behrend counts are zero-float exact integer/rational certificates; float64 Lee-Yang roots, DFT/Gowers norms, ED/QGTL/MBL/libquantumsim.dll, SpinNN RBM training, Eshkol AD, and R^2 fits are tagged numerical_approximation. All Neon-lane errata (LA-N1..LA-N5, E21, E28, E29/OI32, E32/OI30, GR123) closed in v1.5.0. Not peer reviewed; AI-assisted under human direction.",
+      "core_result": "Waves 1-9 & Tsotchke 27-Repo Bridge: 99/99 zero-Mathlib Lean 4.35.0 theorems (48/99 zero Classical.choice, leanchecker-verified) closing T5.17/E21 saturation asymptotics (SaturationAsymptotics.lean: sat3/sat4, s_3(N)^2 <= 4N), kernel-checked DIMACS+RUP+deletion LRAT soundness (LratSoundness.lean: 12 zero-Classical.choice thms, 6 live CaDiCaL replays, 4 kernel tamper rejections, end-to-end zero-TCB W(2;3) <= 9), P5.7 RothEscape (period-177 D=12 56/177 vs 6/19 margin 2/3363, cap_3(Z_13..Z_19) = 4,4,5,6, higher-k Roth escapes), T5.11 exact PSD onset N=15 (G(N) < 4N/7 for all N >= 15, 25/3 <= G(15) <= 433/51), T5.10 dual (SA_{R1}(7m) <= 4m), INF1 totalizer SAT soundness, Szekeres r_3(122) >= 32, Class (E) Csajbok-Nagy Theta(sqrt N), k=4 saturation sandwich, SoS_2/SA_2^full barriers, Erdos142Patched refutation, and 12 Wave 4 deformed-variant theorems; 6-family Verified-LRAT SAT proof suite expanded to 110/110 CaDiCaL 2.1.2 UNSAT proofs + exact SAT witnesses verified by pure-Python lrat_checker.py + 6/6 SB38 negative-control tamper rejections; exact k=3..6 bounded-difference ladders extending Raff-Zeilberger 2009; pure-linear SA_R2 half-barrier break (< 0.480613 at N=19); gap-free double-verified N=1..96 log-concavity; G7 blindspots; compiled 1D/2D tsotchke/eshkol AD, native libquantumsim.dll + QGTL/MBL GOE chaos, and pure-C SpinNN RBM.",
+      "verification_boundary": "Erdos Problem #142 remains OPEN (0 grand conjectures retired). All 99 Lean 4.35.0 theorems across 17 zero-Mathlib modules are verified by lake build --wfail and leanchecker (0 sorry, 0 native_decide, 0 custom axioms, 48/99 zero Classical.choice, NegativeTamperTest exit 1; Waves 1-8 67/67 additionally certified across 5 independent Lean kernels); all 110 SAT UNSAT proofs are independently verified by pure-Python LRAT checking with 6/6 SB38 tamper rejections; all bounded-difference ladders, SA_R2 dual certificates (outward-rounded), gap-free N=1..96 log-concavity counts, I_3(1..52), s_3(1..65), s_4(1..44), positional games, 314 Wave 4 records, G7 blindspots, and Kronecker Behrend counts are zero-float exact integer/rational certificates; float64 Lee-Yang roots, DFT/Gowers norms, ED/QGTL/MBL/libquantumsim.dll, SpinNN RBM training, Eshkol AD, and R^2 fits are tagged numerical_approximation. All Neon-lane errata closed. Not peer reviewed; AI-assisted under human direction.",
       "falsification_command": "cd repos/erdos-142-frontier-dossier && (cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake env leanchecker Neon4Erdos142) && python3 -B -m unittest discover -s sat -p \"test_*.py\" -v && python3 lab/verify_all_probes.py && python3 lab/verify_sa_round2_certs.py --require-below-half && sha256sum -c CHECKSUMS.sha256"
     }
   ],
