@@ -3,7 +3,7 @@
 **Title:** Structural Boundaries, Dual-Certified Automaton Flows, Opposite Saturation Laws, and Polytope Blindness Around Erdős Problem #142  
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Additive Combinatorics / Ramsey Theory / Formal Verification / Convex Optimization  
-**Version / Date:** `v1.5.0` (2026-12-02)  
+**Version / Date:** `v1.5.1` (2026-12-02)  
 **Status:** Research preprint (not peer reviewed; AI-assisted under human direction)
 
 ## Cryptographic Identity & Provenance
@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-frontier-dossier |
-| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `3c42f017edf5493bdfe22515324136373385ab25` |
-| GitHub Release | https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v1.5.0 |
+| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `0bb1e6218cb63a66aa4ce91c8a6602aee2e530a4` |
+| GitHub Release | https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v1.5.1 |
 | Frozen Archived PDF | `papers/0TH-2026-030_erdos-142-frontier-dossier/NEON4_ERDOS142_WHITE_PAPER.pdf` |
 | Frozen PDF SHA-256 | `bd299d762d7d3113bae3ebb5633312318463ee21e999593ebd19e0c2f70778f1` |
 | arXiv / Source Bundle SHA-256 | `None` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/46847254978 |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2715742/` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/46848623975 |
+| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2715747/` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 
