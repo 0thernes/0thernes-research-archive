@@ -271,10 +271,10 @@
     {
       "slug": "erdos-142-atlas",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
-      "description": "Erd\u0151s #142 Atlas (v0.13.0, OPEN): multi-AI falsifiable map \u2014 22 proved/0 open Lean 4 rows (unconditional P5.7 + \u03b2\u2083(1..18), r\u2083(0..48), r\u2084\u2013r\u2086, dual LRAT, 7/11 order-64, Lasserre2, SA1/PSD, P5.15/T5.17/E10/E21), 110+312 SAT proofs, 5-paper Ed 3.5 suite & 10-format pack.",
+      "description": "Erd\u0151s #142 Atlas (v0.14.0, OPEN): multi-AI falsifiable map \u2014 \u03b2\u2083(52\u201364)=14/65, \u03b2\u2084(27\u201334)=2/5, \u03b2\u2085(25\u201326)\u22643/5, \u03b1\u2084(H\u2085)=m\u2083(AG(3,5))=42, all-round SA\u209c\u22652(t+1)/(t\u00b2+3t+3)N, 22 proved/0 open Lean 4 rows (5-kernel, r\u2083(0..49) CI, P5.7+\u03b2\u2083(1..18), 7/11 order-64), 422 SAT proofs, Ed 4.0 5-paper suite & 10-format pack.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-02T21:30:15Z",
+      "pushed_at": "2026-12-02T21:45:09Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
