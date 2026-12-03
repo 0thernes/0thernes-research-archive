@@ -274,7 +274,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.15.0, open): 5-kernel Lean 4 + SAT/Rust/Go/Zig frontier \u2014 98 exact \u03b2_k(D) entries (k=3..6 to D=64,34,24,10), H_5=42, 8/11 order-64 + (Z/4)^n dichotomy, all-round SA_t barrier + E34, r_3(0..49) CI, Edition 4.1 papers & live multi-AI dossier.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T00:54:41Z",
+      "pushed_at": "2026-12-03T01:01:26Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
