@@ -136,3 +136,6 @@
 [submodule "repos/erdos-142-frontier-dossier"]
 	path = repos/erdos-142-frontier-dossier
 	url = https://github.com/0thernes/erdos-142-frontier-dossier.git
+[submodule "repos/pauli-doily-bridge"]
+	path = repos/pauli-doily-bridge
+	url = https://github.com/0thernes/pauli-doily-bridge.git
