@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T11:28:28Z",
+  "synced_utc": "2026-12-03T12:38:47Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -178,7 +178,7 @@
       "description": "Lean 4.35.0 formalization (0 Mathlib, 23 Palomar targets, 929/929 decls, 6 kernels) & 10-engine polyglot + CBMC + TLA+ verification of Clifford-Radon stabilizers, exact mod-3 CCZ dichotomy, Type-I TQD obstructions & quantum geometry",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:44:34Z",
+      "pushed_at": "2026-12-03T12:02:21Z",
       "homepage": "https://0thernes.github.io/clifford-radon-stabilizers/",
       "latest_release": null,
       "archive_registered": true,
@@ -271,10 +271,10 @@
     {
       "slug": "erdos-142-atlas",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
-      "description": "Erd\u0151s #142 Atlas (v0.19.9, open): 126 Lean 4 targets (201 libs, 5,619 thms, 0 sorries) & 6-lang SAT/LRAT \u2014 Q6=6/13 & Rook-SA, L3<L2 & L2>=N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 7/7 Gold monographs, formalization.yaml, 73/73 Build Standard & Ed 7.9.",
+      "description": "Erd\u0151s #142 Atlas (v0.20.0, open): 126 Lean 4 targets (201 libs, 5,619 thms, 450 audited axioms, 0 sorry) & 6-lang SAT/LRAT \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2\u2265N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard, Ed 8.0.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T11:26:41Z",
+      "pushed_at": "2026-12-03T12:00:03Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
@@ -550,7 +550,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (31 decls strictly in [propext, Quot.sound]) & 5-engine bit-exact verification (2d6e76ef4b00f0e0) of Pauli-doily contextuality, 35 eight-qubit solid splits, and live Moonlab WASM 1.2.1.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T11:21:42Z",
+      "pushed_at": "2026-12-03T11:40:00Z",
       "homepage": "https://0thernes.github.io/pauli-doily-bridge/",
       "latest_release": null,
       "archive_registered": true,
@@ -634,7 +634,7 @@
       "description": "Discrete Symplectic Phase-Space Rigidity (0TH-2026-020): Complete Cyclic Z_{2l} AME Dichotomy, Maximal-Cardinality t-RQLS, and ASTAB/AWP Magic Geometry \u2014 Pure Lean 4.35.0 (6-Kernel) + 7 Polyglot Engines",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T11:04:23Z",
+      "pushed_at": "2026-12-03T12:31:20Z",
       "homepage": "https://0thernes.github.io/quantum-phasespace-rigidity/",
       "latest_release": null,
       "archive_registered": true,
@@ -670,7 +670,7 @@
       "description": "Lean 4 and Mathlib formalization of early state exclusion in perfect-state-transfer spin chains: an independent seven-site proof, finite-chain witnesses and bounds, a staggered-field family, speed limits, and asymptotics of an explicit cluster-to-core ratio.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:18:00Z",
+      "pushed_at": "2026-12-03T12:34:17Z",
       "homepage": "https://0thernes.github.io/spectral-eclipse-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -821,6 +821,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
