@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-02T23:28:10Z",
+  "synced_utc": "2026-12-03T08:35:42Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -82,7 +82,7 @@
       "description": "C11 x86-64 artificial-life engine with 48 kernel-checked Lean 4.35.0 theorems about its own finite-field, bitvector and ledger models (not its machine code), an 18-gate falsification suite and a preprint. Resolves no open problem.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:14:32Z",
+      "pushed_at": "2026-12-03T03:09:25Z",
       "homepage": "https://0thernes.github.io/autophage/",
       "latest_release": null,
       "archive_registered": true,
@@ -106,7 +106,7 @@
       "description": "Zero-dependency bare-metal polyglot multi-colony AI engine (Zig 0.17.1, Rust 1.94.1, CRuby 3.4.9, C11, Blackwell sm_12.0 PTX) with pre-registered N=24 stats & 81 six-kernel Lean 4.35.0 proofs",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:07:22Z",
+      "pushed_at": "2026-12-03T03:16:17Z",
       "homepage": "https://0thernes.github.io/beast-civilization/",
       "latest_release": null,
       "archive_registered": true,
@@ -271,10 +271,10 @@
     {
       "slug": "erdos-142-atlas",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
-      "description": "Erd\u0151s #142 Atlas (v0.15.0, open): 5-kernel Lean 4 + SAT/Rust/Go/Zig frontier \u2014 98 exact \u03b2_k(D) entries (k=3..6 to D=64,34,24,10), H_5=42, 8/11 order-64 + (Z/4)^n dichotomy, all-round SA_t barrier + E34, r_3(0..49) CI, Edition 4.1 papers & live multi-AI dossier.",
+      "description": "Erd\u0151s #142 Atlas (v0.19.1, open): 126 Lean 4 targets (5,619 thms, 0 sorries) & 6-lang SAT/LRAT frontier \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2>=N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard & Ed 7.1.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T01:01:26Z",
+      "pushed_at": "2026-12-03T08:32:17Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
@@ -283,10 +283,10 @@
     {
       "slug": "erdos-142-frontier-dossier",
       "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
-      "description": "Erd\u0151s #142 Frontier Dossier (v1.8.0): 123-thm zero-Mathlib Lean 4.35.0 (23 modules: H_5=42, Z_4^n dichotomy, extraspecial 2-groups, Erd\u0151s\u2013Selfridge, LRAT, SoS_2), 110 Verified-LRAT SAT proofs, dual Rust/C++/Zig automata, N=1..104 log-concavity & White Paper",
+      "description": "Erd\u0151s #142 Frontier Dossier (v1.9.1, open): 132-thm zero-Mathlib Lean 4.35.0 (24 modules: K6RothEscape, H_5=42, Z_4^n, Erd\u0151s\u2013Selfridge, LRAT, SoS_2), 14 SA_R2 certs (N=40), 110 LRAT SAT, D=84/34 certs, N=104, 73/73 Build Standard & White Paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-02T22:54:49Z",
+      "pushed_at": "2026-12-03T07:04:40Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -533,6 +533,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "pauli-doily-bridge",
+      "repository": "https://github.com/0thernes/pauli-doily-bridge",
+      "description": "Machine-checked Lean 4.35.0 Pauli-doily contextuality, all 35 eight-qubit solid 4+4 factorizations, live Tsotchke Moonlab WASM 495-context replay, QGT spectroscopy, and zero-CDN browser observatory.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-03T03:33:55Z",
+      "homepage": "https://0thernes.github.io/pauli-doily-bridge/",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "planaria",
       "repository": "https://github.com/0thernes/planaria",
       "description": "Erasure-coded executable format (.hbin), Plang compiler, PVM-32 VM and WebGL2 studio, with 85 Lean 4.35.0 theorems about a model of its coding, placement, quorum and VM invariants (six kernel checks in CI); runtime recovery claims rest on tests.",
@@ -706,7 +718,7 @@
       "description": "Audited, ranked Atlas of 120 unsolved mathematical problems (+ daily 59,396-item mirror of all 25 Left to Solve programs), 8-domain 6-kernel Lean 4.35.0 formal core (66 thms / 102 decls), 531 API-verified citations (0 retracted), FAIR metadata & AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-30T08:10:08Z",
+      "pushed_at": "2026-12-03T03:30:19Z",
       "homepage": "https://0thernes.github.io/unsolved-mathematics/",
       "latest_release": null,
       "archive_registered": true,
@@ -718,7 +730,7 @@
       "description": "2,000 deduplicated open problems (8 Pillars x 28 Superdomains x 8 Substrates x 7 Layers, 6,108 biconnected edges), 103 Lean 4.35.0 software-model theorems, daily 26-front / 62,790-target Left to Solve mirror (291 crosswalk), offline Hybrid RAG (100% MRR@5), 13-tool MCP, 14/14 mutants, 117 tests & 11-page AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-01T18:48:20Z",
+      "pushed_at": "2026-12-03T03:38:49Z",
       "homepage": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -797,6 +809,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
