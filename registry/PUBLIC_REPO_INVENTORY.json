@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T13:30:07Z",
+  "synced_utc": "2026-12-03T14:32:24Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -406,7 +406,7 @@
       "description": "Exact minimum Kochen-Specker set sizes inside nine finite ray pools. Lean 4 proves 31 (49-ray pool B(3,2)) and 18 (40-ray pool in 4D); 31, 33 and 29 in seven other pools rest on SAT certificates. The general minimum problem stays open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:15:55Z",
+      "pushed_at": "2026-12-03T13:52:36Z",
       "homepage": "https://0thernes.github.io/kochen-specker-extremal-lab/",
       "latest_release": null,
       "archive_registered": true,
@@ -526,7 +526,7 @@
       "description": "Zero-Mathlib Lean 4 formalization of the Baker-Gill-Solovay oracle theorem, the counting step of natural proofs, and 12 classical supporting lemmas, with exact SAT/arithmetic experiments and a survey paper. Known results only; P vs NP is not addressed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:46:23Z",
+      "pushed_at": "2026-12-03T14:29:17Z",
       "homepage": "https://0thernes.github.io/p-vs-np-frontier-lab/",
       "latest_release": null,
       "archive_registered": true,
@@ -766,7 +766,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 6-kernel formalization & 9-language polyglot/quantum stack refuting Erew-Goldstein Conj. 1, proving Conj. 2 (high-mana), Alltop magic attainment & ruptures, Conj. 24, and settling d_min(Q(7,2))=8 (0TH-2026-021)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T13:27:11Z",
+      "pushed_at": "2026-12-03T13:33:33Z",
       "homepage": "https://0thernes.github.io/weyl-magic-stabilizer-frontier/",
       "latest_release": null,
       "archive_registered": true,
