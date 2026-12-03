@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-03T15:30:14Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-03T16:32:52Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 53 (`5` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -39,17 +39,17 @@
 | [`neuralese`](https://github.com/0thernes/neuralese) | `0TH-DISC-003` | Tier III | `2527d67355` | `2527d67355` | `v17.3.0` | — | `EXACT_PIN_MATCH` |
 | [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `0TH-DISC-004` | Tier III | `13e3b0e22e` | `13e3b0e22e` | `main` | [`success`](https://github.com/0thernes/neuralese-diffusion/actions/runs/40342126770) | `EXACT_PIN_MATCH` |
 | [`noetic-organism-omega`](https://github.com/0thernes/noetic-organism-omega) | `0TH-BUILD-010` | Tier II | `c4301d926f` | `dcf7704913` | `v2.1.0` | [`success`](https://github.com/0thernes/noetic-organism-omega/actions/runs/46045130003) | `AHEAD_OF_PIN` |
-| [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `0TH-2026-027` | Tier I | `9bf524a31a` | `1ab6724bd6` | `v2.0.0` | [`success`](https://github.com/0thernes/nonlocal-magic-spectral-frontier/actions/runs/47085323708) | `AHEAD_OF_PIN` |
+| [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `0TH-2026-027` | Tier I | `9bf524a31a` | `3c9ea5f997` | `v2.0.0` | [`success`](https://github.com/0thernes/nonlocal-magic-spectral-frontier/actions/runs/47140564800) | `AHEAD_OF_PIN` |
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `4acf0b9a34` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/47091258547) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
-| [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `14a23097fc` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47089387724) | `AHEAD_OF_PIN` |
+| [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `05c1e4a4a7` | `b35ba7eeca` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/46493579492) | `AHEAD_OF_PIN` |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `d0cb107e17` | `d0cb107e17` | `v1.1.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/47095183537) | `EXACT_PIN_MATCH` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `c829ab8115` | `e181497d18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47091272490) | `AHEAD_OF_PIN` |
 | [`quantum-latin-design-frontier`](https://github.com/0thernes/quantum-latin-design-frontier) | `0TH-2026-028` | Tier I | `c0ba7735c0` | `b5ce88cb2a` | `v1.1.0` | [`success`](https://github.com/0thernes/quantum-latin-design-frontier/actions/runs/47092470668) | `AHEAD_OF_PIN` |
 | [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `3cd4bf7aa3` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47089688605) | `AHEAD_OF_PIN` |
-| [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `1bfee9d232` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47092326576) | `AHEAD_OF_PIN` |
+| [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `0acb8dcc5a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47140557351) | `AHEAD_OF_PIN` |
 | [`schur-clifford-frontier`](https://github.com/0thernes/schur-clifford-frontier) | `0TH-2026-026` | Tier I | `09ea389f20` | `7c2ccbadad` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/schur-clifford-frontier/actions/runs/47091713731) | `AHEAD_OF_PIN` |
 | [`secmesh-pqsi`](https://github.com/0thernes/secmesh-pqsi) | `0TH-2026-011` | Tier I | `6c7f642146` | `c0f5c2ff18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/secmesh-pqsi/actions/runs/47091279775) | `AHEAD_OF_PIN` |
 | [`spectral-eclipse-frontier`](https://github.com/0thernes/spectral-eclipse-frontier) | `0TH-2026-024` | Tier I | `780519d24c` | `e6f6cab6e3` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/spectral-eclipse-frontier/actions/runs/47084656736) | `AHEAD_OF_PIN` |
@@ -60,7 +60,7 @@
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `97a44cda9d` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47090037392) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
 | [`xiaomi-17t-pro-lab`](https://github.com/0thernes/xiaomi-17t-pro-lab) | `0TH-BUILD-012` | Tier II | `f1da68b78e` | `01d5ead1bb` | `v3.1.0` | [`success`](https://github.com/0thernes/xiaomi-17t-pro-lab/actions/runs/46055029141) | `AHEAD_OF_PIN` |
-| [`zero-error-torus-frontier`](https://github.com/0thernes/zero-error-torus-frontier) | `0TH-2026-016` | Tier I | `af343aaa17` | `1cce8839d9` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/zero-error-torus-frontier/actions/runs/47090378107) | `AHEAD_OF_PIN` |
+| [`zero-error-torus-frontier`](https://github.com/0thernes/zero-error-torus-frontier) | `0TH-2026-016` | Tier I | `af343aaa17` | `0474bb0f09` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/zero-error-torus-frontier/actions/runs/47140550492) | `AHEAD_OF_PIN` |
 
 ---
 
