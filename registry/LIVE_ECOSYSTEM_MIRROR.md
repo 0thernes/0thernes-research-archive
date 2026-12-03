@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-03T16:32:52Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-03T17:29:06Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 53 (`5` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -40,7 +40,7 @@
 | [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `0TH-DISC-004` | Tier III | `13e3b0e22e` | `13e3b0e22e` | `main` | [`success`](https://github.com/0thernes/neuralese-diffusion/actions/runs/40342126770) | `EXACT_PIN_MATCH` |
 | [`noetic-organism-omega`](https://github.com/0thernes/noetic-organism-omega) | `0TH-BUILD-010` | Tier II | `c4301d926f` | `dcf7704913` | `v2.1.0` | [`success`](https://github.com/0thernes/noetic-organism-omega/actions/runs/46045130003) | `AHEAD_OF_PIN` |
 | [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `0TH-2026-027` | Tier I | `9bf524a31a` | `3c9ea5f997` | `v2.0.0` | [`success`](https://github.com/0thernes/nonlocal-magic-spectral-frontier/actions/runs/47140564800) | `AHEAD_OF_PIN` |
-| [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `4acf0b9a34` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/47091258547) | `AHEAD_OF_PIN` |
+| [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`in_progress`](https://github.com/0thernes/octonionica/actions/runs/47158986868) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `05c1e4a4a7` | `b35ba7eeca` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/46493579492) | `AHEAD_OF_PIN` |

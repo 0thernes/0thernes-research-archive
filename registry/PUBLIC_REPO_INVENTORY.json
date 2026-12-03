@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T16:32:52Z",
+  "synced_utc": "2026-12-03T17:29:06Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -94,7 +94,7 @@
       "description": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 six-kernel formalization of odd-length Barker classification, order-16 circulant Hadamard exclusion, and kernel-checked reduction to Ryser's Conjecture (google-deepmind/formal-conjectures bridge)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:23:39Z",
+      "pushed_at": "2026-12-03T16:37:42Z",
       "homepage": "https://0thernes.github.io/barker-hadamard-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -490,7 +490,7 @@
       "description": "Zero-Mathlib Lean 4 formalization over the integers of classical identities for octonions, S6, the Albert algebra, E8/Golay, Ramanujan tau, Fibonacci anyons and Markov triples, with Rust/Node/Python cross-checks. No new theorems are claimed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T15:38:19Z",
+      "pushed_at": "2026-12-03T17:08:44Z",
       "homepage": "https://0thernes.github.io/octonionica/",
       "latest_release": null,
       "archive_registered": true,
@@ -814,7 +814,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 proofs, six-kernel checked: lower bounds on the Shannon capacity of C25, C27, C29, C31 (C25 and C29 exceed the largest published values found; C27 and C31 do not), coset-quotient code families, and integer forms of Haemers and Lovasz bounds.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T15:34:56Z",
+      "pushed_at": "2026-12-03T17:08:57Z",
       "homepage": "https://0thernes.github.io/zero-error-torus-frontier/",
       "latest_release": null,
       "archive_registered": true,
