@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T14:32:24Z",
+  "synced_utc": "2026-12-03T15:30:14Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -490,7 +490,7 @@
       "description": "Zero-Mathlib Lean 4 formalization over the integers of classical identities for octonions, S6, the Albert algebra, E8/Golay, Ramanujan tau, Fibonacci anyons and Markov triples, with Rust/Node/Python cross-checks. No new theorems are claimed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:57:17Z",
+      "pushed_at": "2026-12-03T15:29:06Z",
       "homepage": "https://0thernes.github.io/octonionica/",
       "latest_release": null,
       "archive_registered": true,

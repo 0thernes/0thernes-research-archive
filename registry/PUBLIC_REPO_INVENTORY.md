@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-03T14:32:24Z` · **Public non-fork repositories:** `68` · **Registered:** `53` · **Unregistered candidates:** `15`
+**Synced (UTC):** `2026-12-03T15:30:14Z` · **Public non-fork repositories:** `68` · **Registered:** `53` · **Unregistered candidates:** `15`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -46,7 +46,7 @@
 | [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `REGISTERED` | `main` | `2026-12-01T16:43:28Z` | Neuralese Diffusion: on-device (web/PWA, Android, iOS) interpretability lab for tiny diffusion models — image, music, video, 3D. Sibling of Neuralese. |
 | [`noetic-organism-omega`](https://github.com/0thernes/noetic-organism-omega) | `REGISTERED` | `main` | `2026-11-27T17:52:01Z` | Cross-OS 0-bit deterministic C11 organism simulation (825-check harness) + 68 kernel-checked Lean 4.35.0 theorems (Ledger10/Ledger11, 8 adversarial refutations, 18 numeral identities, 4 receipt checks). C11 tested, not proved. No consciousness claim. |
 | [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `REGISTERED` | `main` | `2026-12-03T13:12:12Z` | Six-kernel Lean 4.35.0 formalization & 9-engine parity of all-N nonlocal magic bounds (c1 <= log2 3), Fano-7 duality, rank-2 majorization, and two-qudit cubic MUBs |
-| [`octonionica`](https://github.com/0thernes/octonionica) | `REGISTERED` | `main` | `2026-12-03T10:57:17Z` | Zero-Mathlib Lean 4 formalization over the integers of classical identities for octonions, S6, the Albert algebra, E8/Golay, Ramanujan tau, Fibonacci anyons and Markov triples, with Rust/Node/Python cross-checks. No new theorems are claimed. |
+| [`octonionica`](https://github.com/0thernes/octonionica) | `REGISTERED` | `main` | `2026-12-03T15:29:06Z` | Zero-Mathlib Lean 4 formalization over the integers of classical identities for octonions, S6, the Albert algebra, E8/Golay, Ramanujan tau, Fibonacci anyons and Markov triples, with Rust/Node/Python cross-checks. No new theorems are claimed. |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `REGISTERED` | `main` | `2026-11-27T19:11:14Z` | Unified 4-Tier Artificial Life Multi-Scale Observatory v6.8.0 supervising 8 local endpoints across 7 public repos: wire-spy tested D7RO isolation, raw-socket WS CSWSH guard, 1..1M controls, 14/14 Node + 6/6 Python tests, 9/9 planted mutants killed (0 local Lean files). |
 | [`oppen-agent`](https://github.com/0thernes/oppen-agent) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-11-27T18:21:06Z` | — |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `REGISTERED` | `main` | `2026-12-03T14:29:17Z` | Zero-Mathlib Lean 4 formalization of the Baker-Gill-Solovay oracle theorem, the counting step of natural proofs, and 12 classical supporting lemmas, with exact SAT/arithmetic experiments and a survey paper. Known results only; P vs NP is not addressed. |
