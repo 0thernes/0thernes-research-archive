@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T20:28:25Z",
+  "synced_utc": "2026-12-03T21:26:58Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -610,7 +610,7 @@
       "description": "Machine-verified closure of 101 QLS cardinality cases (arXiv:2607.19969v2), parity-free MCISQLS crystals & genus-0 Fubini-Study manifold (arXiv:2609.24653v1), and exact MCOQLS obstructions & witnesses (arXiv:2609.29070v1) \u2014 6-kernel Lean 4.35.0, Safe Rust DRAT, 9 polyglot/Tsotchke engines.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T11:05:14Z",
+      "pushed_at": "2026-12-03T20:50:31Z",
       "homepage": "https://0thernes.github.io/quantum-latin-design-frontier/blueprint/",
       "latest_release": null,
       "archive_registered": true,
@@ -622,7 +622,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization and 11-engine polyglot verification closing the QLS cardinality spectrum for all v >= 8 (87/87) and resolving MCISQLS(n) across all residues mod 4.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T19:52:54Z",
+      "pushed_at": "2026-12-03T20:43:54Z",
       "homepage": "https://0thernes.github.io/quantum-latin-spectrum-frontier/",
       "latest_release": null,
       "archive_registered": true,
