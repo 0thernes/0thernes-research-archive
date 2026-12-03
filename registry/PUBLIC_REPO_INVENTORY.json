@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-03T08:35:42Z",
+  "synced_utc": "2026-12-03T09:32:16Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -271,10 +271,10 @@
     {
       "slug": "erdos-142-atlas",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
-      "description": "Erd\u0151s #142 Atlas (v0.19.1, open): 126 Lean 4 targets (5,619 thms, 0 sorries) & 6-lang SAT/LRAT frontier \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2>=N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard & Ed 7.1.",
+      "description": "Erd\u0151s #142 Atlas (v0.19.5, open): 126 Lean 4 targets (5,619 thms, 0 sorries) & 6-lang SAT/LRAT frontier \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2>=N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard & Ed 7.5.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T08:32:17Z",
+      "pushed_at": "2026-12-03T09:10:12Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
@@ -718,7 +718,7 @@
       "description": "Audited, ranked Atlas of 120 unsolved mathematical problems (+ daily 59,396-item mirror of all 25 Left to Solve programs), 8-domain 6-kernel Lean 4.35.0 formal core (66 thms / 102 decls), 531 API-verified citations (0 retracted), FAIR metadata & AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T03:30:19Z",
+      "pushed_at": "2026-12-03T09:27:57Z",
       "homepage": "https://0thernes.github.io/unsolved-mathematics/",
       "latest_release": null,
       "archive_registered": true,
@@ -730,7 +730,7 @@
       "description": "2,000 deduplicated open problems (8 Pillars x 28 Superdomains x 8 Substrates x 7 Layers, 6,108 biconnected edges), 103 Lean 4.35.0 software-model theorems, daily 26-front / 62,790-target Left to Solve mirror (291 crosswalk), offline Hybrid RAG (100% MRR@5), 13-tool MCP, 14/14 mutants, 117 tests & 11-page AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T03:38:49Z",
+      "pushed_at": "2026-12-03T09:00:17Z",
       "homepage": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "latest_release": null,
       "archive_registered": true,
