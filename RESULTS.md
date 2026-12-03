@@ -1577,7 +1577,7 @@ Registered in the archive but not yet audited into this ledger:
 - `0TH-2026-028` [quantum-latin-design-frontier](https://github.com/0thernes/quantum-latin-design-frontier) `v1.0.0`
 - `0TH-2026-029` [barker-hadamard-frontier](https://github.com/0thernes/barker-hadamard-frontier) `v1.0.0`
 - `0TH-2026-030` [erdos-142-frontier-dossier](https://github.com/0thernes/erdos-142-frontier-dossier) `v2.1.0`
-- `0TH-2026-031` [pauli-doily-bridge](https://github.com/0thernes/pauli-doily-bridge) `v1.0.0`
+- `0TH-2026-031` [pauli-doily-bridge](https://github.com/0thernes/pauli-doily-bridge) `v1.1.0`
 
 ## Not claimed
 
