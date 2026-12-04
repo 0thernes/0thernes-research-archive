@@ -30,7 +30,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/pauli-doily-bridge/actions/runs/47095183537",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2721228/",
+    "software_heritage": "swh:1:snp:4459c3b6c6d287a027e46b53ae631d9e1aae8f75",
     "wayback_machine": null,
     "doi": null
   },

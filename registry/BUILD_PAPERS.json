@@ -420,7 +420,7 @@
       "verification_boundary": "Explicitly disclaims sentience or consciousness; documents operational simulation markers and code-to-literature provenance.",
       "falsification_command": "sha256sum repos/cosmogonic-quantum-mechalogodrom/docs/alife/cqm-alife-audit.pdf (expect 4da32c265babd974cfd66972763feeec1d52e5273af23da750ebb9736bb5705d)",
       "preservation": {
-        "software_heritage": null,
+        "software_heritage": "swh:1:snp:615001275b8fc454fe22005c50f46a076eb9d4e0",
         "wayback_machine": null,
         "doi": null
       }
@@ -470,7 +470,7 @@
       "verification_boundary": "ClassicalGR.lean (8 rfl identities, zero axioms) is not in the pinned commit 050455db; it exists only on the unmerged branch pr9, so nothing at the pin is machine-checked; it explicitly disclaims proving the full Einstein field equations. Kerr shadow asymmetry anchors are closed-form analytic_classical checks.",
       "falsification_command": "lean builds/0TH-BUILD-006_black-hole-simulation-lab/ClassicalGR.lean",
       "preservation": {
-        "software_heritage": null,
+        "software_heritage": "swh:1:snp:da5186dfd40c4251b03be399a2b6b9694d21d112",
         "wayback_machine": null,
         "doi": null
       }
@@ -1264,7 +1264,7 @@
       "verification_boundary": "All 72 exported Lean 4.35.0 declarations (11 files, 1,858 lines, zero Mathlib, autoImplicit = false, zero native_decide, zero sorry outside isolated Challenge.lean, strictly within [propext, Classical.choice, Quot.sound]) are kernel-checked by the Lean kernel (lake build, leanchecker --fresh); the 9 Challenge/Solution comparator targets and their dependency closure were also accepted by six kernel checks via mandatory bubblewrap lake comparator --paranoid, with live sorry-tamper rejection, on Ubuntu CI (#45823061012). Continuous IEEE-754 floating-point simulations (FMO/Cry4/Biodome/Creature), cross-OS Bun JSC reference runs, multi-cohort statistical tests (T1-T15), and JS verification ladder lie outside the Lean kernel boundary and are verified differentially and statistically across 3-OS CI. Explicitly solves 0/1,900 overarching open problems in unsolved-problems-mega-atlas and claims no consciousness, sentience, AGI, physical quantum biology, or external journal peer review.",
       "falsification_command": "cd repos/glitchling-jam && node tools/check.mjs && npm run verify:ladder && npm run examples && python3 scripts/verify_exact.py && python3 -m pytest tests/test_oracle.py -v && python3 scripts/check_readme_axioms.py && python3 scripts/audit_citations.py --verify-offline && python3 scripts/timestamp_checksums.py --verify-only && python3 scripts/test_lean_negative.py --with-comparator && (cd lean && lake clean && lake build GlitchlingProofs Challenge Solution && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh GlitchlingProofs && lake env leanchecker --fresh Solution && lake comparator --config comparator.json --paranoid)",
       "preservation": {
-        "software_heritage": null,
+        "software_heritage": "swh:1:snp:fe48078a66bf3406597d928a1e3cc607ee70ebcb",
         "wayback_machine": null,
         "doi": null
       }

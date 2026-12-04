@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `bbe79b38282a32f2372f01dc19e83f5e0f290d436328a76cafdab4c1f82738e2` |
 | arXiv / Source Bundle SHA-256 | `6e3c14155b3369578723261cbec2eb8303eead8689033746fb7c96c558277420` |
 | CI Verification Run | https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47295889261 |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2724413/` |
+| Software Heritage SWHID | `swh:1:snp:f681060ab52e963be9d4a5ce42e7a7e289b518e3` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

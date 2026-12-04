@@ -30,7 +30,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47295889261",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2724413/",
+    "software_heritage": "swh:1:snp:f681060ab52e963be9d4a5ce42e7a7e289b518e3",
     "wayback_machine": null,
     "doi": null
   },

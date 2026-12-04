@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "audit_date": "2026-11-27",
+  "audit_date": "2026-12-04",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "mega_atlas_repository": "https://github.com/0thernes/unsolved-problems-mega-atlas",
   "mega_atlas_version": "v2.11.0",
   "mega_atlas_total_problems": 2000,
   "grand_problems_retired": 0,
-  "public_repositories_audited": 78,
+  "public_repositories_audited": 62,
   "author": {
     "full_name": "Alexander Stephen Donahue",
     "orcid": "0009-0006-8168-9648",
@@ -14,16 +14,16 @@
   },
   "epistemic_summary": {
     "grand_mega_atlas_problems_retired": 0,
-    "published_open_subconjectures_proved_in_lean": 2,
+    "published_open_subconjectures_proved_in_lean": 3,
     "preprint_conjectures_proved_with_external_citation_caveat": 1,
-    "statement": "0 of the 2,000 catalogued problems in the Unsolved Problems Mega-Atlas are solved by this work. Two entries answer a question that another author stated as open in an arXiv preprint: Conjecture 7.7 of Banić and Elezović (arXiv:2610.17046v1) in 0TH-2026-006, and the limit question of Section 6 of Muller and Saniga (arXiv:2609.19862v1) in 0TH-2026-009 Track 2, where the identification of the formal objects with the preprint's hypergraphs rests partly on argument outside Lean. 0TH-2026-009 Track 1 also proves strict-law failure for one representative of each case of Jonah's Conjecture E from an unreviewed Zenodo preprint, with Theorem B4 cited from outside Lean. Neither these sources nor these proofs are peer reviewed. Each row's class follows the strongest kind among its results in RESULTS.md. Of the other 27 rows, 5 are new-theorem suites, 2 bounded or partial cases, 7 formalizations of known results (1 of them a barrier formalization) and 13 invariant suites of software models. Entries without a machine-checked result at their pinned commit have no row; RESULTS.md lists them with the reason.",
+    "statement": "0 of the 2,000 catalogued problems in the Unsolved Problems Mega-Atlas are solved by this work. Three entries resolve a question or published-count erratum from external literature in Lean 4.35.0: Conjecture 7.7 of Banić and Elezović (arXiv:2610.17046v1) in 0TH-2026-006, the limit question of Section 6 of Muller and Saniga (arXiv:2609.19862v1) and Jonah Conjecture E representatives in 0TH-2026-009, and the exhaustive 3^18 order-3 Pentagon classification erratum (198 vs 202 correcting Mazzotta 2020/2025, Comm. Math. 33(3)) in 0TH-2026-036. None of these preprints is yet peer reviewed. Each row's class follows its strongest audited result in RESULTS.md.",
     "rows_by_class": {
       "BARRIER_FORMALIZATION": 1,
       "FORMAL_INVARIANT_SUITE": 13,
       "KNOWN_RESULTS_FORMALIZED": 6,
-      "NEW_THEOREM_SUITE": 5,
+      "NEW_THEOREM_SUITE": 11,
       "PARTIAL_BOUNDED_CASE": 2,
-      "SOLVED_SUB_CONJECTURE": 2
+      "SOLVED_SUB_CONJECTURE": 3
     }
   },
   "entries": [
@@ -542,6 +542,110 @@
       "target_statement": "81 pure zero-Mathlib Lean 4.35.0 declarations (B01-B65, NV01-NV08, AT01-AT08: 55 axiom-free + 26 strictly within propext/Classical.choice/Quot.sound; 41 quantified/witness/refutation + 40 closed ground/constant statements) stating standalone encoding, KV-cache augment, userland root-policy rewrite, spend-cap, SSRF, checksum, non-vacuity, adversarial negation, and committed receipt-constant invariants; Lean definitions are standalone models not linked to the Zig/Rust/C11/PTX code.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 Palomar 6-Kernel Suite, 81 audited decls across 15 files (1,113 lines), bubblewrap lake check --paranoid & lake comparator --paranoid + live sorry-tamper comparator rejection (3-OS CI #46056427586, Pages Blueprint live, DigiCert RFC 3161 .tsr, SWH swh:1:snp:ebc7145f621be051e808c8adc34f17c20c830faf).",
       "honesty_boundary": "Discrete standalone bare-metal specification invariants and workstation-scale empirical benchmarks (N=24 Holm-Bonferroni 4/4 PASS) only; explicitly retires 0/1,900 overarching Mega-Atlas v2.8.0 (9e16554) open problems and disclaims sentience, consciousness, or formal journal peer review."
+    },
+    {
+      "archive_id": "0TH-2026-034",
+      "slug": "ybe-perfect-tensor-atlas",
+      "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
+      "version": "v1.2.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "QIT-001",
+        "ALG-001"
+      ],
+      "target_statement": "Universal dual-unitarity of finite non-degenerate YBE solutions, 42,437 strictly irreducible pure-RUP LRAT no-go theorems closing general 2-unitary YBE at d in {3,5,6} inside Lean's kernel, globally optimal 7-CNOT GL_4(F_2) synthesis of AME(4,4), unimodular SL_4(Z) infinite AME(4,n^2) family, and 100%-closed 25,600-theorem Cycle-Set Equational Atlas.",
+      "lean_verification": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 (69,226 theorems, 94 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "Self-contained formalization and computational verification (0/2,000 external grand Mega-Atlas problems retired; Moonlab/QGTL/Haar MC are numerical_approximation; not peer reviewed)."
+    },
+    {
+      "archive_id": "0TH-2026-035",
+      "slug": "ybe-shelf-cycloid-atlas",
+      "repository": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "ALG-001"
+      ],
+      "target_statement": "Constructive choice-free Rump bijection & finite non-degeneracy on Fin n separated from infinite Z, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial witness, Laver table uniqueness, zero-axiom Shelf+E677=>E255, and 99.27%-resolved (37,356/37,632) Shelf/Rack/Cycloid Equational Atlas.",
+      "lean_verification": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 (42,877 theorems, 36 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "276 of 37,632 three-universe atlas pairs remain explicitly open; claims 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-036",
+      "slug": "simplex-laver-frontier",
+      "repository": "https://github.com/0thernes/simplex-laver-frontier",
+      "version": "v1.0.0",
+      "resolution_class": "SOLVED_SUB_CONJECTURE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "ALG-001",
+        "QIT-001"
+      ],
+      "target_statement": "Published literature erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) order-3 set-theoretic Pentagon classification across all 3^18 = 387,420,489 maps from 202 to exact 198 non-isomorphic (1,115 labeled) solutions; Universal Sub-Haar Rack Entanglement Barrier e_p < (d-1)^2/(d^2+1) shattered by constructive infinite AME(4,4^m) YBE gates; 100%-resolved 158-law LD Atlas; Laver power-of-two rigidity & midpoint-trap reduction.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 (28,715 theorems, 53 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots + 6-language bare-metal reproduction).",
+      "honesty_boundary": "Resolves the finite order-3 Pentagon erratum and sub-Haar rack barrier unconditionally in Lean 4.35.0; parent Laver Period Conjecture remains OPEN in ZFC (biconditional reduction only); 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-037",
+      "slug": "yang-baxter-equational-frontier",
+      "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "ALG-001",
+        "QIT-001"
+      ],
+      "target_statement": "Characteristic-2 Rigidity for involutive block-linear 2-unitary SYBAs in GL_4(R) over any commutative ring R, unimodular SL_4(Z) AME(4,m^2) gates of exact braid order lcm(2,m), rank-2 flat-QGT birack 2-cocycle torus, and 20,258 individually named theorems across the 144x144 SYBA equational atlas.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 (25,847 theorems, 56 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "334 atlas pairs and general prime-power GL_4(F_q) census formula remain explicitly open; claims 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-038",
+      "slug": "fuglede-spectral-tiling-frontier",
+      "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-001",
+        "ANA-001"
+      ],
+      "target_statement": "Sharp functional Coven-Meyerowitz (T1)-without-(T2) pair at M*=144 (1..143 UNSAT via exact MILP), exact integer Farkas weak-tiling duality, cyclotomic BH(6,3) in Z_3^4 and BH(6,4) spectral non-tiles, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264-theorem exact Fuglede atlas across all 26 abelian groups of order <=18.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 (20,392 theorems, 26 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "M<=143 UNSAT relies on external exact MILP (separated from Lean); 1D continuous Fuglede and binary Coven-Meyerowitz remain open; 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-039",
+      "slug": "self-distributive-equational-frontier",
+      "repository": "https://github.com/0thernes/self-distributive-equational-frontier",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "ALG-001",
+        "LOG-001"
+      ],
+      "target_statement": "100%-resolved 410x410 = 168,100-pair chiral order-<=3 finite-shelf implication atlas (0 open, sharp minimal countermodel M_{48,9} at n=9), universal odd Bad Laver non-LD obstruction & 2-adic tail transfer f(m*2^k)>=2/m, zero-axiom QYBE/brace and LD+E677=>E255 bridges, and generalized finite Jezek 3-triviality collapse.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 (12,742 theorems, 45 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "Unrestricted finite E677=>E255 and 4 infinite E371 pairs remain explicitly open; Dehornoy (1998) infinite separation is cited externally; 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-040",
+      "slug": "chiral-group-tiling-frontier",
+      "repository": "https://github.com/0thernes/chiral-group-tiling-frontier",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "ALG-001",
+        "COMB-001"
+      ],
+      "target_statement": "Complete classification of all 24 non-abelian groups of order <=21 (9 ambidextrous, 15 chirally broken), complete Dihedral (n>=6) and Dicyclic (n>=6) chiral dichotomies, infinite odd-order Frobenius chirality, SL(2,3) unique-involution refutation, zero-axiom Q_8 x Z_2/Z_3 half-tile self-commuting laws, A_4 SO(3,Z) parity diode, Tao Z_3^5/Q_8/S_3 Peter-Weyl counterexamples, and Pauli_16 quantum chiral barrier.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 (10,916 theorems, 37 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
+      "honesty_boundary": "Conjecture 5.3 (3-element ambidexterity for arbitrary finite non-abelian groups) remains explicitly OPEN; 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
     }
   ]
 }

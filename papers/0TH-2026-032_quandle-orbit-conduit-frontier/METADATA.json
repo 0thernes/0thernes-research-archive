@@ -31,7 +31,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/actions/runs/47294899348",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2724408/",
+    "software_heritage": "swh:1:snp:9c72713e526ede3c2584e26c0a0564e5b6701171",
     "wayback_machine": null,
     "doi": null
   },

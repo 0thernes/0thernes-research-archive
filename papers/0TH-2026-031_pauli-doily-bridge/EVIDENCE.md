@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `158ab105e4f990bcef310d9167bdc06c1f6c6aba4412bb05112c56dbdb1b9de2` |
 | arXiv / Source Bundle SHA-256 | `8d14e18ddfce5aa855c6beafadb84a17b409a81d7d9d36dd3b41d250da66fd43` |
 | CI Verification Run | https://github.com/0thernes/pauli-doily-bridge/actions/runs/47095183537 |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2721228/` |
+| Software Heritage SWHID | `swh:1:snp:4459c3b6c6d287a027e46b53ae631d9e1aae8f75` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

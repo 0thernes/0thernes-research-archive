@@ -43,7 +43,7 @@
   "verification_boundary": "ClassicalGR.lean (8 rfl identities, zero axioms) is not in the pinned commit 050455db; it exists only on the unmerged branch pr9, so nothing at the pin is machine-checked; it explicitly disclaims proving the full Einstein field equations. Kerr shadow asymmetry anchors are closed-form analytic_classical checks.",
   "falsification_command": "lean builds/0TH-BUILD-006_black-hole-simulation-lab/ClassicalGR.lean",
   "preservation": {
-    "software_heritage": null,
+    "software_heritage": "swh:1:snp:da5186dfd40c4251b03be399a2b6b9694d21d112",
     "wayback_machine": null,
     "doi": null
   }

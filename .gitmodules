@@ -145,3 +145,24 @@
 [submodule "repos/quadirectional-topological-conduit"]
 	path = repos/quadirectional-topological-conduit
 	url = https://github.com/0thernes/quadirectional-topological-conduit.git
+[submodule "repos/ybe-perfect-tensor-atlas"]
+	path = repos/ybe-perfect-tensor-atlas
+	url = https://github.com/0thernes/ybe-perfect-tensor-atlas.git
+[submodule "repos/ybe-shelf-cycloid-atlas"]
+	path = repos/ybe-shelf-cycloid-atlas
+	url = https://github.com/0thernes/ybe-shelf-cycloid-atlas.git
+[submodule "repos/simplex-laver-frontier"]
+	path = repos/simplex-laver-frontier
+	url = https://github.com/0thernes/simplex-laver-frontier.git
+[submodule "repos/yang-baxter-equational-frontier"]
+	path = repos/yang-baxter-equational-frontier
+	url = https://github.com/0thernes/yang-baxter-equational-frontier.git
+[submodule "repos/fuglede-spectral-tiling-frontier"]
+	path = repos/fuglede-spectral-tiling-frontier
+	url = https://github.com/0thernes/fuglede-spectral-tiling-frontier.git
+[submodule "repos/self-distributive-equational-frontier"]
+	path = repos/self-distributive-equational-frontier
+	url = https://github.com/0thernes/self-distributive-equational-frontier.git
+[submodule "repos/chiral-group-tiling-frontier"]
+	path = repos/chiral-group-tiling-frontier
+	url = https://github.com/0thernes/chiral-group-tiling-frontier.git

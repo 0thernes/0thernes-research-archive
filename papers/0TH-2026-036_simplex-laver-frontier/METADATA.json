@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-036",
+  "slug": "simplex-laver-frontier",
+  "title": "The Self-Distributive and Higher-Simplex Frontier: A Machine-Checked Equational Atlas, Laver Power-of-Two Rigidity, Order-3 Pentagon Classification Erratum, and Universal Sub-Haar Rack Entanglement Barrier",
+  "domain": "Self-Distributive Algebra / Higher-Simplex Equations / Quantum Entanglement / Formal Verification",
+  "date_released": "2026-12-04",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/simplex-laver-frontier",
+  "submodule_path": "repos/simplex-laver-frontier",
+  "pinned_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+  "release_url": "https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf",
+  "pdf_sha256": "b71784e1929c11ef1543a670ff97d85d5b29a7bbdc4280227974cc9c854812f9",
+  "arxiv_bundle_url": "https://github.com/0thernes/simplex-laver-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+  "arxiv_bundle_sha256": "4766f7473b4dc83bde2f8651dfe8f47c7af04f8bcaeea855e7bf1d1908fa34f5",
+  "lean_verification": {
+    "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 53 module files, 28,715 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "lean/PalomarSolution.lean",
+    "axiom_audit_file": "lean/VerifyAxioms.lean",
+    "audited_theorems": 62
+  },
+  "ci_run_url": "https://github.com/0thernes/simplex-laver-frontier/actions",
+  "preservation": {
+    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726317/",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Establishes: (1) 100%-resolved 158-law Left-Distributive Equational Atlas (24,806 pairs, 0 open); (2) Laver tower uniqueness, Universal Power-of-Two Rigidity (finite cyclic-shift LD algebra exists iff m=2^n), and exact biconditional reduction LaverPeriodConjecture <-> H_InfinitelyManyMidpointTraps; (3) Published Literature Erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) \u00a71) across all 3^18 = 387,420,489 order-3 maps to exact 198 non-isomorphic (1,115 labeled) Pentagon solutions instead of 202; and (4) the Universal Sub-Haar Rack Entanglement Barrier e_p(U_{R_*}) < (d-1)^2/(d^2+1) for all d>=2, shattered constructively by an infinite AME(4,4^m) 2-unitary braided YBE family.",
+  "verification_boundary": "All 28,715 Lean 4.35.0 theorems are verified across 6 independent kernels; the parent Laver Period Conjecture remains OPEN in ZFC (only the biconditional reduction is proved); A_10..A_14 periods and d=4 OLS scan are certificate-checked across C11/Rust/Zig/ASM; Moonlab/QGTL/QRNG are numerical_approximation. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
+  "falsification_command": "cd repos/simplex-laver-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+}

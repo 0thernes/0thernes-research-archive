@@ -128,7 +128,14 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 33
+    assert len(papers) == 40
+    assert papers["0TH-2026-034"]["slug"] == "ybe-perfect-tensor-atlas"
+    assert papers["0TH-2026-035"]["slug"] == "ybe-shelf-cycloid-atlas"
+    assert papers["0TH-2026-036"]["slug"] == "simplex-laver-frontier"
+    assert papers["0TH-2026-037"]["slug"] == "yang-baxter-equational-frontier"
+    assert papers["0TH-2026-038"]["slug"] == "fuglede-spectral-tiling-frontier"
+    assert papers["0TH-2026-039"]["slug"] == "self-distributive-equational-frontier"
+    assert papers["0TH-2026-040"]["slug"] == "chiral-group-tiling-frontier"
     assert papers["0TH-2026-033"]["slug"] == "quadirectional-topological-conduit"
     assert papers["0TH-2026-033"]["version"] == "v1.0.0"
     assert papers["0TH-2026-033"]["lean_verification"]["audited_theorems"] == 54

@@ -1,0 +1,40 @@
+{
+  "id": "0TH-2026-034",
+  "slug": "ybe-perfect-tensor-atlas",
+  "title": "Yang-Baxter Perfect Tensors, Artin-Schreier and SL_4(Z) Braiding Rigidity, 42,437 Irreducible Pure-RUP No-Go Theorems, Global 7-CNOT Optimality, and a 25,600-Theorem Cycle-Set Equational Atlas",
+  "domain": "Quantum Information Theory / Yang-Baxter Algebra / Proof Complexity / Formal Verification",
+  "date_released": "2026-12-04",
+  "version": "v1.2.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
+  "submodule_path": "repos/ybe-perfect-tensor-atlas",
+  "pinned_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+  "release_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf",
+  "pdf_sha256": "2aaee012eaff929a9ba6c64c33add12c61a4a6572ff7af296ce5e17ffd5b6621",
+  "arxiv_bundle_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/download/v1.2.0/arxiv_submission.tar.gz",
+  "arxiv_bundle_sha256": "30e2c1035a1873147a439e6ae3088ca9bb2c8de7662f3ae72d31dd8be3e34f18",
+  "lean_verification": {
+    "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 94 module files, 69,226 verified theorems, 70 audited declarations strictly within [propext, Quot.sound], 0 Classical.choice, 0 sorry, 0 native_decide; 42,437 irreducible pure-RUP LRAT lambda-calculus theorems + 25,600 Cycle-Set Atlas theorems; accepted by 6/6 independent kernels [lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, nanoda_bin] + live negative tamper gates)",
+    "axiom_allowlist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_point": "lean/PalomarSolution.lean",
+    "axiom_audit_file": "lean/VerifyAxioms.lean",
+    "audited_theorems": 70
+  },
+  "ci_run_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/actions",
+  "preservation": {
+    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726315/",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Proves universal dual-unitarity of every finite non-degenerate set-theoretic YBE solution (T1), exact collision-energy bounds K(r) in [d^2, d^4] with boundary equivalences (T2), universal irretractability of bi-Latin YBE gates (T3), Artin-Schreier p|m linear obstructions (T4), unimodular SL_4(Z) infinite AME(4,n^2) perfect-tensor family (T5), strict 4-tier entanglement hierarchy (T6), 100%-closed 160x160 = 25,600-theorem Cycle-Set Equational Atlas (T7), 42,437 strictly irreducible pure-RUP LRAT lambda-calculus no-go theorems closing general 2-unitary YBE solutions at d=3,5,6 directly inside Lean's kernel with 0 external SAT trust (T9a-c), and globally optimal 7-CNOT zero-X-gate synthesis over all 20,160 matrices of GL_4(F_2) (T10a-b), corroborated across C11, x86-64 ASM, C++20, Safe Rust, Zig, Eshkol LLVM, and Moonlab WASM.",
+  "verification_boundary": "All 69,226 Lean 4.35.0 theorems (70 flagship audited decls strictly in [propext, Quot.sound], 0 Classical.choice, 0 sorry) are checked across 6 independent kernels; Moonlab WASM, QGTL differential geometry, Eshkol float64 AD, and 80,000-state Haar Monte Carlo are numerical_approximation outside Lean. Claims 0/2,000 external grand mega-atlas problems retired. Not peer reviewed; AI-assisted under human direction.",
+  "falsification_command": "cd repos/ybe-perfect-tensor-atlas && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+}

@@ -31,7 +31,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47089433468",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2721103/",
+    "software_heritage": "swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559",
     "wayback_machine": null,
     "doi": null
   },

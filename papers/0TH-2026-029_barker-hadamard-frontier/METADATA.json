@@ -36,7 +36,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/barker-hadamard-frontier/actions/runs/46106551162",
   "preservation": {
-    "software_heritage": null,
+    "software_heritage": "swh:1:snp:affd93207ccaea3d10348d8d3e2a6ca6ffae6914",
     "wayback_machine": null,
     "doi": "10.5281/zenodo.24618540"
   },

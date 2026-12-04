@@ -5801,6 +5801,326 @@
         "Statement audit performed during the v2.0.0 hardening session (internal audit, not independent external review)."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake env lean SweepAllAxioms.lean"
+    },
+    {
+      "n": 98,
+      "archive_id": "0TH-2026-034",
+      "key": "T9-T10",
+      "status": "ACTIVE",
+      "title": "42,437 irreducible pure-RUP LRAT YBE no-go theorems (d=3,5,6), unimodular SL_4(Z) AME(4,n^2) family, and global 7-CNOT GL_4(F_2) optimality",
+      "statement": "In zero-Mathlib, zero-Classical.choice Lean 4.35.0: every finite non-degenerate set-theoretic YBE solution is dual-unitary (T1); no general 2-unitary set-theoretic YBE solution exists at orders d in {3,5,6}, proved inside Lean via 42,437 irreducible pure-RUP LRAT theorems (T9a-c); M_Z in SL_4(Z) generates AME(4,n^2) YBE perfect tensors for all n>=1 (T5); and 7-CNOT synthesis of AME(4,4) is globally optimal over GL_4(F_2) (T10a-b).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (130,560 kernel decls), independent unreduced CaDiCaL DRAT receipts, 5 native languages (C11, x86-64 ASM, C++20, Zig 0.17.1, Safe Rust 1.94.1), Eshkol LLVM v1.3.6, and Moonlab WASM.",
+      "lean": [
+        {
+          "decl": "YbeAtlas.Palomar.prove_t1_universal_dual_unitarity",
+          "file": "lean/PalomarSolution.lean",
+          "line": 15
+        },
+        {
+          "decl": "YbeAtlas.Palomar.prove_t9a_no_twounitary_ybe_d3",
+          "file": "lean/PalomarSolution.lean",
+          "line": 194
+        },
+        {
+          "decl": "YbeAtlas.Palomar.prove_t10a_optimal_7cnot_synthesis_and_braid",
+          "file": "lean/PalomarSolution.lean",
+          "line": 206
+        },
+        {
+          "decl": "YbeAtlas.Palomar.prove_t10b_global_7cnot_optimality_gl4f2",
+          "file": "lean/PalomarSolution.lean",
+          "line": 230
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Claims 0/2,000 external grand mega-atlas problems retired; Moonlab WASM, QGTL, and Haar Monte Carlo are numerical_approximation outside Lean; not externally peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 99,
+      "archive_id": "0TH-2026-035",
+      "key": "T1-Atlas",
+      "status": "ACTIVE",
+      "title": "Constructive choice-free Rump bijection, derived-rack collapse, and 99.27%-resolved three-universe Shelf/Rack/Cycloid Equational Atlas",
+      "statement": "In zero-Mathlib, zero-Classical.choice Lean 4.35.0: Rump's finite non-degeneracy and cycle-set/involutive-YBE bijection hold constructively on Fin n while failing on infinite Z via x*y = y + max 0 (-x); Rack ∧ Cycloid forces 2-reductive ∧ medial ∧ left-permutation; Hall-Zassenhaus order-81 separates Steiner distributive quasigroups from mediality; and 37,356/37,632 (99.27%) ordered pairs across the Shelf/Rack/Cycloid equational atlas are machine-resolved with 1,871 cross-universe phase flips.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (42,877 theorems) plus bit-exact C11 vs x86-64 ASM, Safe Rust, C++23, Zig, and Eshkol LLVM cross-checks.",
+      "lean": [
+        {
+          "decl": "YBEAtlas.Challenge.rump_finite_nondegeneracy_contract",
+          "file": "lean/Solution.lean",
+          "line": 20
+        },
+        {
+          "decl": "YBEAtlas.Challenge.rump_infinite_separation_contract",
+          "file": "lean/Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "YBEAtlas.Challenge.laver_table_unique_all_n_contract",
+          "file": "lean/Solution.lean",
+          "line": 54
+        },
+        {
+          "decl": "YBEAtlas.Challenge.zassenhaus81_separation_contract",
+          "file": "lean/Solution.lean",
+          "line": 60
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "f874b90363de6eed337370e4a73fd627099cc795",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "276 of 37,632 three-universe atlas pairs remain explicitly open; Moonlab/QGTL and QRNG empirical null (p_Holm=0.634) lie outside Lean; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 100,
+      "archive_id": "0TH-2026-036",
+      "key": "C3b-C4",
+      "status": "ACTIVE",
+      "title": "Exhaustive order-3 Pentagon erratum (198 vs 202 correcting Mazzotta 2020/2025), Universal Sub-Haar Rack Entanglement Barrier, and infinite AME(4,4^m) YBE family",
+      "statement": "Across all 3^18 = 387,420,489 order-3 maps, there are exactly 198 non-isomorphic (1,115 labeled) set-theoretic Pentagon solutions, correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) from 202 to 198; every finite rack/quandle YBE gate obeys the strict sub-Haar entangling-power barrier e_p < (d-1)^2/(d^2+1) for all d>=2; and the Frobenius family yields involutive 2-unitary braided YBE AME(4,4^m) gates for every m>=1.",
+      "kind": "ANSWERS_PUBLISHED_QUESTION",
+      "evidence": "kernel-checked",
+      "evidence_note": "Kernel-checked in zero-Mathlib Lean 4.35.0 across 6 independent kernels and independently reproduced bit-for-bit in C11, x86-64 ASM, Safe Rust, Zig, and Eshkol LLVM.",
+      "lean": [
+        {
+          "decl": "SimplexLaver.PentagonOrder3.pentagon_order3_complete_of_certs",
+          "file": "lean/SimplexLaver/PentagonOrder3.lean",
+          "line": 683
+        },
+        {
+          "decl": "SimplexLaver.LaverTower.cyclic_shift_ld_iff_pow2",
+          "file": "lean/SimplexLaver/LaverTower.lean",
+          "line": 1005
+        },
+        {
+          "decl": "SimplexLaver.QuantumSimplex.universal_sub_haar_rack_barrier",
+          "file": "lean/SimplexLaver/QuantumSimplex.lean",
+          "line": 344
+        },
+        {
+          "decl": "SimplexLaver.QuantumSimplex.frobenius_f4m_braided_ybe",
+          "file": "lean/SimplexLaver/QuantumSimplex.lean",
+          "line": 598
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Parent Laver Period Conjecture remains OPEN in ZFC (reduction only); not yet externally peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean",
+      "asked_in": {
+        "citation": "M. Mazzotta, Set-theoretical solutions of the pentagon equation: a survey, Communications in Mathematics 33(3) (2025), Section 1 (and 2020 Appendix B)",
+        "url": "https://doi.org/10.46298/cm.13199",
+        "locator": "Section 1 / Appendix B (order-3 classification count)"
+      }
+    },
+    {
+      "n": 101,
+      "archive_id": "0TH-2026-037",
+      "key": "T12-T20",
+      "status": "ACTIVE",
+      "title": "Characteristic-2 Rigidity in GL_4(R), unimodular SL_4(Z) exact braid-order AME(4,m^2) gates, and rank-2 flat-QGT birack 2-cocycle torus",
+      "statement": "Over any commutative ring R, every involutive block-linear 2-unitary SYBA in GL_4(R) forces 1+1=0 (T12); M_ord6 in SL_4(Z) defines a 2-unitary SYBA over every commutative ring, yields an AME(4,m^2) gate of exact braid order lcm(2,m) mod m for all m>=2 (T13-T16), and carries a non-trivial rank-2 birack 2-cocycle torus at m=2 with flat quantum geometric tensor det g = 1/32 and Berry curvature Omega_12 = 0 (T19-T20).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (25,847 theorems), C++20 GL_4(F_q) census, Eshkol v1.3.6 AD (2.78e-17 error), and Moonlab WASM.",
+      "lean": [
+        {
+          "decl": "YBLatticeChallenge.challenge_T12_char2_rigidity_involutive_gl4",
+          "file": "lean/Solution.lean",
+          "line": 74
+        },
+        {
+          "decl": "YBLatticeChallenge.challenge_T15a_mOrd6_all_squares_twoUnitary",
+          "file": "lean/Solution.lean",
+          "line": 96
+        },
+        {
+          "decl": "YBLatticeChallenge.challenge_T15b_mOrd6_all_squares_exact_order",
+          "file": "lean/Solution.lean",
+          "line": 100
+        },
+        {
+          "decl": "YBLatticeChallenge.challenge_T20_mOrd6Mod2_flat_qgt_metric",
+          "file": "lean/Solution.lean",
+          "line": 134
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6f277471f1efdde8cf2b154d870991184be8c156",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "334 of 20,736 SYBA atlas pairs and general prime-power census N(q) remain open; Eshkol/Moonlab are numerical_approximation; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 102,
+      "archive_id": "0TH-2026-038",
+      "key": "C2-C6",
+      "status": "ACTIVE",
+      "title": "Functional Coven-Meyerowitz sharp (T1)-without-(T2) witness at M*=144, Butson Hadamard spectral non-tiles, and 20,264-theorem abelian Fuglede atlas",
+      "statement": "In zero-Mathlib Lean 4.35.0: Z_144 admits an explicit rational Galois-invariant positive-definite functional tiling pair (f,g) satisfying strict (T1) on both factors while violating (T2) simultaneously; Z_3^4 admits a BH(6,3) spectral non-tile with exact half-integral weak tiling; Z_4^4 x Z_2 admits a BH(6,4) spectral non-tile; minimal non-periodic Hajos factorizations occur at |G|=32 and Z_72; and Fuglede holds identically (7,008=7,008) across all 26 abelian groups of order <=18.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (20,392 theorems), C++23 exact rational Farkas LP, C11/x86-64 ASM spectral oracle, and Zig 0.17.0 tiling sweep.",
+      "lean": [
+        {
+          "decl": "FugledeSolution.solution_tile_divisibility",
+          "file": "lean/Solution.lean",
+          "line": 15
+        },
+        {
+          "decl": "FugledeSolution.solution_farkas_duality",
+          "file": "lean/Solution.lean",
+          "line": 18
+        },
+        {
+          "decl": "FugledeSolution.solution_functional_t2_m144",
+          "file": "lean/Solution.lean",
+          "line": 21
+        },
+        {
+          "decl": "FugledeSolution.solution_fuglede_st_Z3_4",
+          "file": "lean/Solution.lean",
+          "line": 31
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "85d16ac6e61a5eac02488896ea0e0832367707b4",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Minimality M<=143 relies on external exact MILP (not internally replayed in Lean); 1D continuous Fuglede and binary Coven-Meyerowitz remain open; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 103,
+      "archive_id": "0TH-2026-039",
+      "key": "C01-C09",
+      "status": "ACTIVE",
+      "title": "100%-resolved 410x410 finite-shelf equational implication atlas (168,100 pairs), universal odd Bad Laver non-LD theorem, and generalized finite Jezek collapse",
+      "statement": "In zero-Mathlib Lean 4.35.0: all 410x410 = 168,100 ordered pairs of chiral order-<=3 identities inside finite left-distributive shelves are resolved with 0 open pairs (69,069 true, 99,031 false, 104 classes, 36 irreducible shelves); every odd Bad Laver table S_n (n>=3) violates LD at (n-3,n-1,0) with 2-adic exact-LD tail transfer f(m*2^k)>=2/m; every finite shelf satisfying E316 or E367 collapses to 3-triviality; and every LD+E677 magma is idempotent and satisfies E255 (0 axioms).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (12,742 theorems), Safe Rust, Zig, C11, C++20, and x86-64 ASM.",
+      "lean": [
+        {
+          "decl": "SelfDistributive.CompleteAtlas.master_410x410_finite_complete",
+          "file": "lean/SelfDistributive/CompleteAtlas.lean",
+          "line": 772
+        },
+        {
+          "decl": "SelfDistributive.BadLaver.badLaver_odd_not_ld",
+          "file": "lean/SelfDistributive/BadLaver.lean",
+          "line": 219
+        },
+        {
+          "decl": "SelfDistributive.FiniteZeropotent.jezek_finite_e316_implies_3trivial",
+          "file": "lean/SelfDistributive/FiniteZeropotent.lean",
+          "line": 194
+        },
+        {
+          "decl": "SelfDistributive.Equation677.ld_e677_implies_e255",
+          "file": "lean/SelfDistributive/Equation677.lean",
+          "line": 83
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "3f9f40ca9de0bd2bfd1da1ea864b229591a452fb",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Unrestricted finite E677=>E255 and 4 infinite E371 pairs remain open; Dehornoy (1998) infinite separation is cited outside Lean; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 104,
+      "archive_id": "0TH-2026-040",
+      "key": "C02-C07",
+      "status": "ACTIVE",
+      "title": "Complete Dihedral (n>=6) and Dicyclic (n>=6) chiral tiling dichotomies, infinite odd-order Frobenius chirality, and A_4 SO(3,Z) parity diode",
+      "statement": "In zero-Mathlib Lean 4.35.0: dihedral groups D_n and dicyclic groups Dic_n are chirally broken iff n>=6; chirality lifts along arbitrary surjective homomorphisms; SL(2,3) refutes unique-involution ambidexterity; all odd-order Frobenius groups Z_p rtimes_r Z_q (p>=5, q>=3, r^q=1, r!=+/-1 mod p) admit closed-form chiral p-tiles; half-size left tiles in Q_8 x Z_2 and Q_8 x Z_3 self-commute (0 axioms); and A={0,1,3,5} in A_4 is blocked from right-tiling by a rank-1 SO(3,Z) parity diode.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified across 6 independent Lean 4.35.0 kernels (10,916 theorems), Safe Rust (#![forbid(unsafe_code)]), Python, Zig, C11, and C++20.",
+      "lean": [
+        {
+          "decl": "ChiralTiling.DihedralDichotomy.dihedral_chiral_for_all_n_ge_6",
+          "file": "lean/ChiralTiling/DihedralDichotomy.lean",
+          "line": 356
+        },
+        {
+          "decl": "ChiralTiling.DihedralDichotomy.dicyclic_chiral_for_all_n_ge_6",
+          "file": "lean/ChiralTiling/DihedralDichotomy.lean",
+          "line": 636
+        },
+        {
+          "decl": "ChiralTiling.FrobeniusInfinite.frobenius_chiral_infinite",
+          "file": "lean/ChiralTiling/FrobeniusInfinite.lean",
+          "line": 572
+        },
+        {
+          "decl": "ChiralTiling.FourierDiode.a4_rank1_parity_diode_chiral",
+          "file": "lean/ChiralTiling/FourierDiode.lean",
+          "line": 407
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "699214812591331af24e4a61e742debfd340ab8e",
+      "audit": {
+        "date": "2026-12-04",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Conjecture 5.3 (absence of chiral 3-tiles in arbitrary finite non-abelian groups) remains explicitly OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
     }
   ]
 }

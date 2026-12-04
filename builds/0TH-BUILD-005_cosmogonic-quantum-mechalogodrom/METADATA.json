@@ -32,7 +32,7 @@
   "verification_boundary": "Explicitly disclaims sentience or consciousness; documents operational simulation markers and code-to-literature provenance.",
   "falsification_command": "sha256sum repos/cosmogonic-quantum-mechalogodrom/docs/alife/cqm-alife-audit.pdf (expect 4da32c265babd974cfd66972763feeec1d52e5273af23da750ebb9736bb5705d)",
   "preservation": {
-    "software_heritage": null,
+    "software_heritage": "swh:1:snp:615001275b8fc454fe22005c50f46a076eb9d4e0",
     "wayback_machine": null,
     "doi": null
   }

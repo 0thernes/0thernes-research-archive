@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-037",
+  "slug": "yang-baxter-equational-frontier",
+  "title": "BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates, Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas",
+  "domain": "Yang-Baxter Algebra / Quantum Information Theory / Birack Cohomology / Formal Verification",
+  "date_released": "2026-12-04",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
+  "submodule_path": "repos/yang-baxter-equational-frontier",
+  "pinned_commit": "6f277471f1efdde8cf2b154d870991184be8c156",
+  "release_url": "https://github.com/0thernes/yang-baxter-equational-frontier/releases/tag/v1.0.0",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf",
+  "pdf_sha256": "dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe",
+  "arxiv_bundle_url": "https://github.com/0thernes/yang-baxter-equational-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+  "arxiv_bundle_sha256": "5abf1d402bc967615c6e716ff879e28c8f7590a828c6b4aae99d05057034c504",
+  "lean_verification": {
+    "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 56 module files, 25,847 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "lean/Solution.lean",
+    "axiom_audit_file": "lean/VerifyAxioms.lean",
+    "audited_theorems": 58
+  },
+  "ci_run_url": "https://github.com/0thernes/yang-baxter-equational-frontier/actions",
+  "preservation": {
+    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726320/",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Proves exact combinatorial characterizations of dual-unitary and 2-unitary SYBA gates, Characteristic-2 Rigidity (every involutive block-linear 2-unitary SYBA in GL_4(R) over any commutative ring R forces 1+1=0), unimodular SL_4(Z) universal ring families M_ord6 and M_fib yielding AME(4,m^2) gates of exact braid order lcm(2,m) for all m>=2, rank-2 birack 2-cocycle torus with flat QGT (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas (334 pairs open).",
+  "verification_boundary": "All 25,847 Lean 4.35.0 theorems are verified across 6 independent kernels; 334 atlas pairs and general prime-power GL_4(F_q) census formula N(q)=q(q-1)^4(q+1) remain explicitly open; CaDiCaL SAT, Eshkol AD, and Moonlab WASM lie outside Lean. Not peer reviewed.",
+  "falsification_command": "cd repos/yang-baxter-equational-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+}

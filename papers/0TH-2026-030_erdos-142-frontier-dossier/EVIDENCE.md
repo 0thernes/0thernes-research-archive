@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `29195e1076c7e9a3d66f8dd3ee67c59f606cdbd466d840f39ae9b4564b3b65de` |
 | arXiv / Source Bundle SHA-256 | `None` |
 | CI Verification Run | https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47089433468 |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2721103/` |
+| Software Heritage SWHID | `swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 33,
+    "tier1_papers": 40,
     "tier2_builds": 17,
     "tier3_discoveries": 12,
-    "total_entries": 62,
-    "unique_public_repositories": 55,
-    "pinned_submodules": 49,
+    "total_entries": 69,
+    "unique_public_repositories": 62,
+    "pinned_submodules": 56,
     "exact_pin_match": 6,
     "ahead_of_pin": 44,
     "historical_archived": 4,
@@ -358,6 +358,32 @@
       "error": null
     },
     {
+      "slug": "chiral-group-tiling-frontier",
+      "repository": "https://github.com/0thernes/chiral-group-tiling-frontier",
+      "archive_ids": [
+        "0TH-2026-040"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "699214812591331af24e4a61e742debfd340ab8e",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/chiral-group-tiling-frontier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "clifford-radon-stabilizers",
       "repository": "https://github.com/0thernes/clifford-radon-stabilizers",
       "archive_ids": [
@@ -539,6 +565,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "fuglede-spectral-tiling-frontier",
+      "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
+      "archive_ids": [
+        "0TH-2026-038"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "85d16ac6e61a5eac02488896ea0e0832367707b4",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/fuglede-spectral-tiling-frontier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
@@ -1225,6 +1277,58 @@
       "error": null
     },
     {
+      "slug": "self-distributive-equational-frontier",
+      "repository": "https://github.com/0thernes/self-distributive-equational-frontier",
+      "archive_ids": [
+        "0TH-2026-039"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "3f9f40ca9de0bd2bfd1da1ea864b229591a452fb",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/self-distributive-equational-frontier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "simplex-laver-frontier",
+      "repository": "https://github.com/0thernes/simplex-laver-frontier",
+      "archive_ids": [
+        "0TH-2026-036"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/simplex-laver-frontier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "spectral-eclipse-frontier",
       "repository": "https://github.com/0thernes/spectral-eclipse-frontier",
       "archive_ids": [
@@ -1432,6 +1536,84 @@
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/xiaomi-17t-pro-lab/",
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "yang-baxter-equational-frontier",
+      "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
+      "archive_ids": [
+        "0TH-2026-037"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "6f277471f1efdde8cf2b154d870991184be8c156",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/yang-baxter-equational-frontier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "ybe-perfect-tensor-atlas",
+      "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
+      "archive_ids": [
+        "0TH-2026-034"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+      "archived_version": "v1.2.0",
+      "submodule_path": "repos/ybe-perfect-tensor-atlas",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "ybe-shelf-cycloid-atlas",
+      "repository": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
+      "archive_ids": [
+        "0TH-2026-035"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "f874b90363de6eed337370e4a73fd627099cc795",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/ybe-shelf-cycloid-atlas",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

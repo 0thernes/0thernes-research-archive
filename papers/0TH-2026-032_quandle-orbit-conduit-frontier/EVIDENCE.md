@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `fe532bafd717a49bb82cae6de498d979e48ff019e162300fe763f4c356406499` |
 | arXiv / Source Bundle SHA-256 | `810b555ae2e05696c46201eb7239234130966015b3dd1bc552ef7695c0d1719b` |
 | CI Verification Run | https://github.com/0thernes/quandle-orbit-conduit-frontier/actions/runs/47294899348 |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2724408/` |
+| Software Heritage SWHID | `swh:1:snp:9c72713e526ede3c2584e26c0a0564e5b6701171` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

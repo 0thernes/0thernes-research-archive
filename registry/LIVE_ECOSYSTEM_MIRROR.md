@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-04T23:22:38Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 55 (`6` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 62 (`6` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -21,6 +21,7 @@
 | [`cayley-dickson-terrace-frontier`](https://github.com/0thernes/cayley-dickson-terrace-frontier) | `0TH-2026-019` | Tier I | `0ea58439e9` | `7e2a03df34` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/cayley-dickson-terrace-frontier/actions/runs/47286289830) | `AHEAD_OF_PIN` |
 | [`cellular-engine-omega`](https://github.com/0thernes/cellular-engine-omega) | `0TH-BUILD-008` | Tier II | `4b257af5f2` | `bf7391d104` | `v5.3.0` | [`success`](https://github.com/0thernes/cellular-engine-omega/actions/runs/46044870801) | `AHEAD_OF_PIN` |
 | [`cellulogonic-mecha`](https://github.com/0thernes/cellulogonic-mecha) | `0TH-BUILD-001` | Tier II | `d033ab025e` | `da99b117f8` | `v1.6.0` | [`success`](https://github.com/0thernes/cellulogonic-mecha/actions/runs/46044888462) | `AHEAD_OF_PIN` |
+| [`chiral-group-tiling-frontier`](https://github.com/0thernes/chiral-group-tiling-frontier) | `0TH-2026-040` | Tier I | `6992148125` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`clifford-radon-stabilizers`](https://github.com/0thernes/clifford-radon-stabilizers) | `0TH-2026-025` | Tier I | `6fde4054f2` | `be745d372d` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/clifford-radon-stabilizers/actions/runs/47089080545) | `AHEAD_OF_PIN` |
 | [`coded-pir-mlwe-complexity-lab`](https://github.com/0thernes/coded-pir-mlwe-complexity-lab) | `0TH-2026-012` | Tier I | `84d2f72165` | `8718730200` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/coded-pir-mlwe-complexity-lab/actions/runs/47165844303) | `AHEAD_OF_PIN` |
 | [`contextuality-evidence-lab`](https://github.com/0thernes/contextuality-evidence-lab) | `0TH-2026-005` | Tier I | `ef0682cd24` | `e3811f332c` | `v1.0.0` | [`success`](https://github.com/0thernes/contextuality-evidence-lab/actions/runs/42815130874) | `HISTORICAL_ARCHIVED` |
@@ -28,6 +29,7 @@
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `0TH-BUILD-005`, `0TH-DISC-001` | Tier II / Tier III | `b0dcf153b9` | `cbfcca867a` | `v0.23.0` | [`success`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom/actions/runs/46469610501) | `AHEAD_OF_PIN` |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `0TH-DISC-008` | Tier III | `c9a35f0a0b` | `d839bc1d18` | `main` | [`success`](https://github.com/0thernes/dimension-omega-singularity/actions/runs/46105975761) | `AHEAD_OF_PIN` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `f64f73798f` | `f64f73798f` | `v2.0.1` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47089433468) | `EXACT_PIN_MATCH` |
+| [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `0TH-2026-038` | Tier I | `85d16ac6e6` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`glitchling-jam`](https://github.com/0thernes/glitchling-jam) | `0TH-BUILD-015`, `0TH-DISC-007` | Tier II / Tier III | `92799daae8` | `7c6f540950` | `v2.3.0` | [`success`](https://github.com/0thernes/glitchling-jam/actions/runs/46105936341) | `AHEAD_OF_PIN` |
 | [`grimoire-algorithms-of-the-arcane`](https://github.com/0thernes/grimoire-algorithms-of-the-arcane) | `0TH-DISC-009` | Tier III | `edca7f8dc2` | `1c6b5cbab3` | `main` | — | `AHEAD_OF_PIN` |
 | [`hoggar-bound`](https://github.com/0thernes/hoggar-bound) | `0TH-2026-001` | Tier I | `c74135c429` | `4dd33138c3` | `v1.0.0` | — | `HISTORICAL_ARCHIVED` |
@@ -54,6 +56,8 @@
 | [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `c12d112bce` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077682) | `AHEAD_OF_PIN` |
 | [`schur-clifford-frontier`](https://github.com/0thernes/schur-clifford-frontier) | `0TH-2026-026` | Tier I | `09ea389f20` | `7c2ccbadad` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/schur-clifford-frontier/actions/runs/47091713731) | `AHEAD_OF_PIN` |
 | [`secmesh-pqsi`](https://github.com/0thernes/secmesh-pqsi) | `0TH-2026-011` | Tier I | `6c7f642146` | `c0f5c2ff18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/secmesh-pqsi/actions/runs/47091279775) | `AHEAD_OF_PIN` |
+| [`self-distributive-equational-frontier`](https://github.com/0thernes/self-distributive-equational-frontier) | `0TH-2026-039` | Tier I | `3f9f40ca9d` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`simplex-laver-frontier`](https://github.com/0thernes/simplex-laver-frontier) | `0TH-2026-036` | Tier I | `f057fc5b3d` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`spectral-eclipse-frontier`](https://github.com/0thernes/spectral-eclipse-frontier) | `0TH-2026-024` | Tier I | `780519d24c` | `e6f6cab6e3` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/spectral-eclipse-frontier/actions/runs/47084656736) | `AHEAD_OF_PIN` |
 | [`ultrametrica`](https://github.com/0thernes/ultrametrica) | `0TH-BUILD-003` | Tier II | `d538a4e32e` | `d8ebe5eed9` | `v1.8.1` | [`success`](https://github.com/0thernes/ultrametrica/actions/runs/46106046804) | `AHEAD_OF_PIN` |
 | [`unsolved-black-hole-problems`](https://github.com/0thernes/unsolved-black-hole-problems) | `0TH-DISC-006` | Tier III | `0686cf9729` | `cfcfd8ebe3` | `main` | [`success`](https://github.com/0thernes/unsolved-black-hole-problems/actions/runs/46047529782) | `AHEAD_OF_PIN` |
@@ -62,6 +66,9 @@
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `97a44cda9d` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47090037682) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
 | [`xiaomi-17t-pro-lab`](https://github.com/0thernes/xiaomi-17t-pro-lab) | `0TH-BUILD-012` | Tier II | `f1da68b78e` | `01d5ead1bb` | `v3.1.0` | [`success`](https://github.com/0thernes/xiaomi-17t-pro-lab/actions/runs/46055029141) | `AHEAD_OF_PIN` |
+| [`yang-baxter-equational-frontier`](https://github.com/0thernes/yang-baxter-equational-frontier) | `0TH-2026-037` | Tier I | `6f277471f1` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`ybe-perfect-tensor-atlas`](https://github.com/0thernes/ybe-perfect-tensor-atlas) | `0TH-2026-034` | Tier I | `02a0661e8b` | — | `v1.2.0` | — | `OFFLINE_PIN_ONLY` |
+| [`ybe-shelf-cycloid-atlas`](https://github.com/0thernes/ybe-shelf-cycloid-atlas) | `0TH-2026-035` | Tier I | `f874b90363` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`zero-error-torus-frontier`](https://github.com/0thernes/zero-error-torus-frontier) | `0TH-2026-016` | Tier I | `af343aaa17` | `0474bb0f09` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/zero-error-torus-frontier/actions/runs/47140550492) | `AHEAD_OF_PIN` |
 
 ---

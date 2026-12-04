@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `3e4906ae957cd7f236ac7e3273fd5399c8ebd3d7a039f1ce3d47f3cfc69c58eb` |
 | arXiv / Source Bundle SHA-256 | `d8396de13b50e4c0a3291071afa1d2af9353e821a2693ad721018f7ade5139bb` |
 | CI Verification Run | https://github.com/0thernes/barker-hadamard-frontier/actions/runs/46106551162 |
-| Software Heritage SWHID | `Pending manual Save Code Now` |
+| Software Heritage SWHID | `swh:1:snp:affd93207ccaea3d10348d8d3e2a6ca6ffae6914` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618540 |
 

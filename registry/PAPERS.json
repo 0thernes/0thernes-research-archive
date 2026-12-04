@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-04T08:19:42Z"
+    "updated_utc": "2026-12-04T23:39:30Z"
   },
   "papers": [
     {
@@ -1443,7 +1443,7 @@
       },
       "ci_run_url": "https://github.com/0thernes/barker-hadamard-frontier/actions/runs/46106551162",
       "preservation": {
-        "software_heritage": null,
+        "software_heritage": "swh:1:snp:affd93207ccaea3d10348d8d3e2a6ca6ffae6914",
         "wayback_machine": null,
         "doi": "10.5281/zenodo.24618540"
       },
@@ -1484,7 +1484,7 @@
       },
       "ci_run_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47089433468",
       "preservation": {
-        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2721103/",
+        "software_heritage": "swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559",
         "wayback_machine": null,
         "doi": null
       },
@@ -1524,7 +1524,7 @@
       },
       "ci_run_url": "https://github.com/0thernes/pauli-doily-bridge/actions/runs/47095183537",
       "preservation": {
-        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2721228/",
+        "software_heritage": "swh:1:snp:4459c3b6c6d287a027e46b53ae631d9e1aae8f75",
         "wayback_machine": null,
         "doi": null
       },
@@ -1565,7 +1565,7 @@
       },
       "ci_run_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/actions/runs/47294899348",
       "preservation": {
-        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2724408/",
+        "software_heritage": "swh:1:snp:9c72713e526ede3c2584e26c0a0564e5b6701171",
         "wayback_machine": null,
         "doi": null
       },
@@ -1605,13 +1605,298 @@
       },
       "ci_run_url": "https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47295889261",
       "preservation": {
-        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2724413/",
+        "software_heritage": "swh:1:snp:f681060ab52e963be9d4a5ce42e7a7e289b518e3",
         "wayback_machine": null,
         "doi": null
       },
       "core_result": "Resolves open multistep tropical parent-state dominance for equal-circle packing (555tery/quandle-orbit-series Issue #113: constructive all-k same-radius dominance proof + minimal n=2 tropical Lean refutation + safe-Rust Euclidean counterexample at b=3.80 -> b'=0.20), proves Polya's 1954 square-waveguide bound (Lean Lambda<=300, Rust Lambda<=10,000), non-circular 3:2 PMD splitting (+68.07% vs 0.00% disk/square), exact Z[i] BBH quadrupole Clifford algebra, corner hinge eigenstates, and 4x4 non-reciprocal zero-backscattering circulator S_quad (93.88 dB isolation @ N=8, +57.76 dB vs 1/N^2, K=200 chiral-disorder sweep, 1,997.89x QGTL critical metric peak at r=1, native Eshkol autodiff dDelta/dr=-2*sqrt(2)), universal rack kink automorphism and kink-orbit fibre subrack closure vs naive-fibre counterexample (Issues #5 & #13), zero inter-orbit leakage under arbitrary braid words w in B_m, BCNW Q5.7 depth sharpness 2=1+1, Soloviev derived-rack separation from mpl=infinity, Zig exhaustive order-4 rack census (331,776 tables -> 114 racks) & O(n^2) pruning decay (64.50% -> 0.00%), Tsotchke Moonlab WASM 6-qubit 20-step orbit shielding (100.0000% retained vs 77.19% circular crosstalk) & 2.000-bit entanglement, synthetic-dimension 512-channel conduit blueprints (unfabricated design_spec), Lovasz C5 superadditivity & BSST boosts, and pre-registered paired QRNG-vs-PRNG null confirmation (p_Holm=1.000, Deviation D1 logged). Verified across 6/6 Lean kernels (88 thms, 0 Classical.choice), 8 native/quantum engines (C11==x86-64 ASM 0 mismatches + Clang UBSan), 15/15 pytest, 21/21 live Crossref DOIs, 15-page 0-warning AMS-LaTeX PDF, DigiCert RFC 3161 .tsr + 3-calendar Bitcoin .ots, GitHub Pages, SLSA attestation (run 47295893694), SWH 2724413, and 100.0% (74/74) Build Standard v1.2.0 compliance.",
       "verification_boundary": "All 88 Lean 4.35.0 theorems (54 audited in dist/AXIOMS.txt: 10 zero-axiom, 44 in [propext, Quot.sound], 0 Classical.choice, 0 sorry) are kernel-checked across 6/6 independent kernels; general non-tiling Polya conjecture and Euclidean R_21 global optimality remain OPEN (0/1,900 external mega-atlas grand problems claimed retired); C++23 BBH/Helmholtz/BSST, vendored MIT Moonlab WASM v1.2.1 (CPU statevector, no QPU), vendored MIT QGTL, Eshkol autodiff, and QRNG null benchmark are float64 numerical_approximation outside Lean; Si3N4/TFLN prism and 6 GHz cryo BBH bus blueprints are analytical/simulation-backed unfabricated design_spec. Not peer reviewed; AI-assisted under human direction.",
       "falsification_command": "cd repos/quadirectional-topological-conduit && (cd lean && lake build && lake env lean Challenge.lean && lake env lean VerifyAxioms.lean) && uv run python scripts/check_readme_axioms.py && uv run python scripts/verify_hashes.py && uv run python scripts/stamp_timestamps.py --verify --negative-test && uv run --with pytest --with pyyaml --with jsonschema pytest -v"
+    },
+    {
+      "id": "0TH-2026-034",
+      "slug": "ybe-perfect-tensor-atlas",
+      "title": "Yang-Baxter Perfect Tensors, Artin-Schreier and SL_4(Z) Braiding Rigidity, 42,437 Irreducible Pure-RUP No-Go Theorems, Global 7-CNOT Optimality, and a 25,600-Theorem Cycle-Set Equational Atlas",
+      "domain": "Quantum Information Theory / Yang-Baxter Algebra / Proof Complexity / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.2.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
+      "submodule_path": "repos/ybe-perfect-tensor-atlas",
+      "pinned_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+      "release_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf",
+      "pdf_sha256": "2aaee012eaff929a9ba6c64c33add12c61a4a6572ff7af296ce5e17ffd5b6621",
+      "arxiv_bundle_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/download/v1.2.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "30e2c1035a1873147a439e6ae3088ca9bb2c8de7662f3ae72d31dd8be3e34f18",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 94 module files, 69,226 verified theorems, 70 audited declarations strictly within [propext, Quot.sound], 0 Classical.choice, 0 sorry, 0 native_decide; 42,437 irreducible pure-RUP LRAT lambda-calculus theorems + 25,600 Cycle-Set Atlas theorems; accepted by 6/6 independent kernels [lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, nanoda_bin] + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 70
+      },
+      "ci_run_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726315/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves universal dual-unitarity of every finite non-degenerate set-theoretic YBE solution (T1), exact collision-energy bounds K(r) in [d^2, d^4] with boundary equivalences (T2), universal irretractability of bi-Latin YBE gates (T3), Artin-Schreier p|m linear obstructions (T4), unimodular SL_4(Z) infinite AME(4,n^2) perfect-tensor family (T5), strict 4-tier entanglement hierarchy (T6), 100%-closed 160x160 = 25,600-theorem Cycle-Set Equational Atlas (T7), 42,437 strictly irreducible pure-RUP LRAT lambda-calculus no-go theorems closing general 2-unitary YBE solutions at d=3,5,6 directly inside Lean's kernel with 0 external SAT trust (T9a-c), and globally optimal 7-CNOT zero-X-gate synthesis over all 20,160 matrices of GL_4(F_2) (T10a-b), corroborated across C11, x86-64 ASM, C++20, Safe Rust, Zig, Eshkol LLVM, and Moonlab WASM.",
+      "verification_boundary": "All 69,226 Lean 4.35.0 theorems (70 flagship audited decls strictly in [propext, Quot.sound], 0 Classical.choice, 0 sorry) are checked across 6 independent kernels; Moonlab WASM, QGTL differential geometry, Eshkol float64 AD, and 80,000-state Haar Monte Carlo are numerical_approximation outside Lean. Claims 0/2,000 external grand mega-atlas problems retired. Not peer reviewed; AI-assisted under human direction.",
+      "falsification_command": "cd repos/ybe-perfect-tensor-atlas && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-035",
+      "slug": "ybe-shelf-cycloid-atlas",
+      "title": "The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas",
+      "domain": "Yang-Baxter Algebra / Self-Distributive Algebra / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
+      "submodule_path": "repos/ybe-shelf-cycloid-atlas",
+      "pinned_commit": "f874b90363de6eed337370e4a73fd627099cc795",
+      "release_url": "https://github.com/0thernes/ybe-shelf-cycloid-atlas/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-035_ybe-shelf-cycloid-atlas/Donahue_2026_ybe_shelf_cycloid_atlas.pdf",
+      "pdf_sha256": "1d06fcf5875701a67a03bf7f0eca31c3775e9d33dba5a91e06fbbf3bd4aa17fa",
+      "arxiv_bundle_url": "https://github.com/0thernes/ybe-shelf-cycloid-atlas/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "d1b6ab1b8c310e1b1f4be024a6632eeedbb63dd7f282274bc6278abf47f981ba",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 36 module files, 42,877 verified theorems, 100% zero Classical.choice strictly within [propext, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/Solution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 64
+      },
+      "ci_run_url": "https://github.com/0thernes/ybe-shelf-cycloid-atlas/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726316/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves constructive choice-free Rump bijection and finite non-degeneracy on Fin n separated from infinite Z counterexample, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial witness, Laver table uniqueness for all N>=2, zero-axiom Shelf + E677 => E255, YBE 2-cocycle cohomology (H^2_YB != 0), and a 99.27%-resolved (37,356/37,632) three-universe Shelf/Rack/Cycloid Equational Implication Atlas with 1,871 cross-universe phase flips (276 pairs explicitly open).",
+      "verification_boundary": "All 42,877 Lean 4.35.0 theorems (0 Classical.choice, 0 sorry) are checked across 6 independent kernels; 276 atlas pairs remain explicitly open; Moonlab/QGTL and QRNG null benchmark (p_Holm=0.634) are numerical/empirical outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
+      "falsification_command": "cd repos/ybe-shelf-cycloid-atlas && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-036",
+      "slug": "simplex-laver-frontier",
+      "title": "The Self-Distributive and Higher-Simplex Frontier: A Machine-Checked Equational Atlas, Laver Power-of-Two Rigidity, Order-3 Pentagon Classification Erratum, and Universal Sub-Haar Rack Entanglement Barrier",
+      "domain": "Self-Distributive Algebra / Higher-Simplex Equations / Quantum Entanglement / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/simplex-laver-frontier",
+      "submodule_path": "repos/simplex-laver-frontier",
+      "pinned_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+      "release_url": "https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf",
+      "pdf_sha256": "b71784e1929c11ef1543a670ff97d85d5b29a7bbdc4280227974cc9c854812f9",
+      "arxiv_bundle_url": "https://github.com/0thernes/simplex-laver-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "4766f7473b4dc83bde2f8651dfe8f47c7af04f8bcaeea855e7bf1d1908fa34f5",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 53 module files, 28,715 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 62
+      },
+      "ci_run_url": "https://github.com/0thernes/simplex-laver-frontier/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726317/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Establishes: (1) 100%-resolved 158-law Left-Distributive Equational Atlas (24,806 pairs, 0 open); (2) Laver tower uniqueness, Universal Power-of-Two Rigidity (finite cyclic-shift LD algebra exists iff m=2^n), and exact biconditional reduction LaverPeriodConjecture <-> H_InfinitelyManyMidpointTraps; (3) Published Literature Erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) \u00a71) across all 3^18 = 387,420,489 order-3 maps to exact 198 non-isomorphic (1,115 labeled) Pentagon solutions instead of 202; and (4) the Universal Sub-Haar Rack Entanglement Barrier e_p(U_{R_*}) < (d-1)^2/(d^2+1) for all d>=2, shattered constructively by an infinite AME(4,4^m) 2-unitary braided YBE family.",
+      "verification_boundary": "All 28,715 Lean 4.35.0 theorems are verified across 6 independent kernels; the parent Laver Period Conjecture remains OPEN in ZFC (only the biconditional reduction is proved); A_10..A_14 periods and d=4 OLS scan are certificate-checked across C11/Rust/Zig/ASM; Moonlab/QGTL/QRNG are numerical_approximation. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
+      "falsification_command": "cd repos/simplex-laver-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-037",
+      "slug": "yang-baxter-equational-frontier",
+      "title": "BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates, Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas",
+      "domain": "Yang-Baxter Algebra / Quantum Information Theory / Birack Cohomology / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
+      "submodule_path": "repos/yang-baxter-equational-frontier",
+      "pinned_commit": "6f277471f1efdde8cf2b154d870991184be8c156",
+      "release_url": "https://github.com/0thernes/yang-baxter-equational-frontier/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf",
+      "pdf_sha256": "dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe",
+      "arxiv_bundle_url": "https://github.com/0thernes/yang-baxter-equational-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "5abf1d402bc967615c6e716ff879e28c8f7590a828c6b4aae99d05057034c504",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 56 module files, 25,847 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/Solution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 58
+      },
+      "ci_run_url": "https://github.com/0thernes/yang-baxter-equational-frontier/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726320/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves exact combinatorial characterizations of dual-unitary and 2-unitary SYBA gates, Characteristic-2 Rigidity (every involutive block-linear 2-unitary SYBA in GL_4(R) over any commutative ring R forces 1+1=0), unimodular SL_4(Z) universal ring families M_ord6 and M_fib yielding AME(4,m^2) gates of exact braid order lcm(2,m) for all m>=2, rank-2 birack 2-cocycle torus with flat QGT (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas (334 pairs open).",
+      "verification_boundary": "All 25,847 Lean 4.35.0 theorems are verified across 6 independent kernels; 334 atlas pairs and general prime-power GL_4(F_q) census formula N(q)=q(q-1)^4(q+1) remain explicitly open; CaDiCaL SAT, Eshkol AD, and Moonlab WASM lie outside Lean. Not peer reviewed.",
+      "falsification_command": "cd repos/yang-baxter-equational-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-038",
+      "slug": "fuglede-spectral-tiling-frontier",
+      "title": "The Spectral-Tiling Obstruction Frontier: Sharp Finite-Group Thresholds, Functional Coven-Meyerowitz Rigidity at M*=144, Exact Farkas Duality, and a 20,264-Theorem Abelian Tiling Atlas",
+      "domain": "Harmonic Analysis / Combinatorics / Additive Number Theory / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
+      "submodule_path": "repos/fuglede-spectral-tiling-frontier",
+      "pinned_commit": "85d16ac6e61a5eac02488896ea0e0832367707b4",
+      "release_url": "https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf",
+      "pdf_sha256": "138591c92cf2d165315666e033daed3047411eccd7c51f26da1073dff481e1d9",
+      "arxiv_bundle_url": "https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "d61573b55219d2a9df353719bec37c600459b751cad1c35da19bc872d0dd4f4d",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 26 module files, 20,392 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/Solution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 52
+      },
+      "ci_run_url": "https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726322/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves translational tiling divisibility, exact integer Farkas weak-tiling duality, an explicit rational positive-definite Galois-invariant functional tiling pair (f,g) on Z_144 satisfying strict (T1) on both factors while violating (T2) simultaneously (external exact MILP UNSAT for 1<=M<=143), cyclotomic Butson Hadamard spectral non-tiles BH(6,3) in Z_3^4 (with exact half-integral Lev-Matolcsi weak-tiling complement) and BH(6,4) in Z_4^4 x Z_2, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264 atomic theorems verifying exact Fuglede equivalence (7,008 = 7,008) across all 26 finite abelian groups of order 2<=|G|<=18.",
+      "verification_boundary": "All 20,392 Lean 4.35.0 theorems are checked across 6 independent kernels; M<=143 UNSAT (MILP) and Z_3^3/Z_4^3/Z_4^4 UNSAT (SAT) are explicitly separated as external solvers; Eshkol AD, Moonlab/QGTL, and QRNG null benchmark (p_Holm=1.000) lie outside Lean. Continuous 1D Fuglede remains OPEN. Not peer reviewed.",
+      "falsification_command": "cd repos/fuglede-spectral-tiling-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-039",
+      "slug": "self-distributive-equational-frontier",
+      "title": "The Chiral Self-Distributive Equational Universe: Exhaustive 410x410 Finite-Shelf Atlas, 2-Adic Bad Laver Bounds, Yang-Baxter Bridges, and Finite-vs-Infinite Separation",
+      "domain": "Universal Algebra / Self-Distributive Systems / Yang-Baxter Algebra / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/self-distributive-equational-frontier",
+      "submodule_path": "repos/self-distributive-equational-frontier",
+      "pinned_commit": "3f9f40ca9de0bd2bfd1da1ea864b229591a452fb",
+      "release_url": "https://github.com/0thernes/self-distributive-equational-frontier/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf",
+      "pdf_sha256": "1c87b61e394f0ac3e2a2f594afba9126f08826e4e610fe585b5090551e9c676f",
+      "arxiv_bundle_url": "https://github.com/0thernes/self-distributive-equational-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "df9dded529877e40721e830c9c934e12cf1173aa2b2ca4696182483869c85900",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 45 module files, 12,742 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 56
+      },
+      "ci_run_url": "https://github.com/0thernes/self-distributive-equational-frontier/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726323/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Resolves 100% of the 410x410 = 168,100-pair chiral order-<=3 finite-shelf equational implication atlas (69,069 true, 99,031 false, 0 open, 104 equivalence classes, sharp minimal countermodel M_{48,9} at n=9), proves universal odd Bad Laver non-LD obstruction at (n-3,n-1,0) and 2-adic exact-LD tail transfer f(m*2^k) >= 2/m, zero-axiom Shelf/Rack/Quandle <-> QYBE and Guarnieri-Vendramin skew-left-brace bridges, generalized finite Jezek 3-triviality collapse, and zero-axiom LD + E677 => E255 + finite reduction.",
+      "verification_boundary": "All 12,742 Lean 4.35.0 theorems are checked across 6 independent kernels; Dehornoy (1998) infinite separation is cited externally; unrestricted finite E677 => E255 and 4 infinite E371 pairs remain explicitly open; Moonlab/QGTL/QRNG are classical CPU demonstrations outside Lean. Not peer reviewed.",
+      "falsification_command": "cd repos/self-distributive-equational-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
+    },
+    {
+      "id": "0TH-2026-040",
+      "slug": "chiral-group-tiling-frontier",
+      "title": "The Chiral Non-Abelian Tiling and Peter-Weyl Fuglede Frontier",
+      "domain": "Group Theory / Non-Abelian Harmonic Analysis / Combinatorics / Formal Verification",
+      "date_released": "2026-12-04",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/chiral-group-tiling-frontier",
+      "submodule_path": "repos/chiral-group-tiling-frontier",
+      "pinned_commit": "699214812591331af24e4a61e742debfd340ab8e",
+      "release_url": "https://github.com/0thernes/chiral-group-tiling-frontier/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-040_chiral-group-tiling-frontier/Donahue_2026_Chiral_Group_Tiling_Frontier.pdf",
+      "pdf_sha256": "aa5152f19e41012e3d6623b21914d1866114714eeb442975dc86572fb2eb407a",
+      "arxiv_bundle_url": "https://github.com/0thernes/chiral-group-tiling-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "48d880e378ac1b8f85e392710d1a720c50fd1ca030f6897e95cf9eec299ce2c2",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 37 module files, 10,916 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 52
+      },
+      "ci_run_url": "https://github.com/0thernes/chiral-group-tiling-frontier/actions",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726325/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Classifies all 24 non-abelian finite groups of order <=21 into exactly 9 ambidextrous and 15 chirally broken groups (169,638 subsets checked), proves complete Dihedral and Dicyclic dichotomies (D_n and Dic_n chirally broken iff n>=6), infinite odd-order Frobenius chirality on Z_p rtimes_r Z_q, unique-involution refutation in SL(2,3), zero-axiom odd-power conjugation half-tile self-commuting laws for Q_8 x Z_2 and Q_8 x Z_3, the A_4 rank-1 SO(3,Z) parity diode, exact Z[omega] verification of Tao's Z_3^5 / Q_8 / S_3 Peter-Weyl counterexamples, and the Pauli_16 quantum chiral orthogonality barrier.",
+      "verification_boundary": "All 10,916 Lean 4.35.0 theorems are checked across 6 independent kernels; Conjecture 5.3 (3-element ambidexterity across all finite non-abelian groups) remains explicitly OPEN; Moonlab/QGTL/QRNG demos lie outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
+      "falsification_command": "cd repos/chiral-group-tiling-frontier && (cd lean && lake build && lake env lean VerifyAxioms.lean) && pytest -v"
     }
   ],
   "updated_utc": "2026-12-04T08:19:42Z"
