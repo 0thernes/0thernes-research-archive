@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-03T21:26:58Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-04T01:12:04Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 53 (`5` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -49,7 +49,7 @@
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `c829ab8115` | `e181497d18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47091272490) | `AHEAD_OF_PIN` |
 | [`quantum-latin-design-frontier`](https://github.com/0thernes/quantum-latin-design-frontier) | `0TH-2026-028` | Tier I | `c0ba7735c0` | `b5ce88cb2a` | `v1.1.0` | [`success`](https://github.com/0thernes/quantum-latin-design-frontier/actions/runs/47092470668) | `AHEAD_OF_PIN` |
 | [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `3cd4bf7aa3` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47089688605) | `AHEAD_OF_PIN` |
-| [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `c12d112bce` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077682) | `AHEAD_OF_PIN` |
+| [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `c12d112bce` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077876) | `AHEAD_OF_PIN` |
 | [`schur-clifford-frontier`](https://github.com/0thernes/schur-clifford-frontier) | `0TH-2026-026` | Tier I | `09ea389f20` | `7c2ccbadad` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/schur-clifford-frontier/actions/runs/47091713731) | `AHEAD_OF_PIN` |
 | [`secmesh-pqsi`](https://github.com/0thernes/secmesh-pqsi) | `0TH-2026-011` | Tier I | `6c7f642146` | `c0f5c2ff18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/secmesh-pqsi/actions/runs/47091279775) | `AHEAD_OF_PIN` |
 | [`spectral-eclipse-frontier`](https://github.com/0thernes/spectral-eclipse-frontier) | `0TH-2026-024` | Tier I | `780519d24c` | `e6f6cab6e3` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/spectral-eclipse-frontier/actions/runs/47084656736) | `AHEAD_OF_PIN` |
