@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-04T15:23:45Z",
+  "synced_utc": "2026-12-04T23:22:38Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -538,7 +538,7 @@
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:42:57Z",
+      "pushed_at": "2026-12-04T23:18:48Z",
       "homepage": "https://0thernes.github.io/pauli-contextuality-lab/",
       "latest_release": null,
       "archive_registered": true,
