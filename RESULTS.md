@@ -1579,6 +1579,7 @@ Registered in the archive but not yet audited into this ledger:
 - `0TH-2026-030` [erdos-142-frontier-dossier](https://github.com/0thernes/erdos-142-frontier-dossier) `v2.1.0`
 - `0TH-2026-031` [pauli-doily-bridge](https://github.com/0thernes/pauli-doily-bridge) `v1.1.0`
 - `0TH-2026-032` [quandle-orbit-conduit-frontier](https://github.com/0thernes/quandle-orbit-conduit-frontier) `v1.0.0`
+- `0TH-2026-033` [quadirectional-topological-conduit](https://github.com/0thernes/quadirectional-topological-conduit) `v1.0.0`
 
 ## Not claimed
 

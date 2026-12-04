@@ -142,3 +142,6 @@
 [submodule "repos/quandle-orbit-conduit-frontier"]
 	path = repos/quandle-orbit-conduit-frontier
 	url = https://github.com/0thernes/quandle-orbit-conduit-frontier.git
+[submodule "repos/quadirectional-topological-conduit"]
+	path = repos/quadirectional-topological-conduit
+	url = https://github.com/0thernes/quadirectional-topological-conduit.git
