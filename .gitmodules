@@ -139,3 +139,6 @@
 [submodule "repos/pauli-doily-bridge"]
 	path = repos/pauli-doily-bridge
 	url = https://github.com/0thernes/pauli-doily-bridge.git
+[submodule "repos/quandle-orbit-conduit-frontier"]
+	path = repos/quandle-orbit-conduit-frontier
+	url = https://github.com/0thernes/quandle-orbit-conduit-frontier.git

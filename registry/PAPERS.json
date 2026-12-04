@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-03T03:35:34Z"
+    "updated_utc": "2026-12-04T08:10:29Z"
   },
   "papers": [
     {
@@ -1531,6 +1531,47 @@
       "core_result": "Closed all 4 Pauli-doily bridge challenges (QCB-001..QCB-004) in zero-Mathlib, zero-Classical.choice six-kernel Lean 4.35.0 (31/31 audited declarations strictly in [propext, Quot.sound]): exact Gaussian-integer multi-qubit Pauli algebra; pure-kernel 10-grid 4-uniform cover proof of d=3 and 16x40=640 optima on W(3,2)=GQ(2,2); complete 35-cut classification of the eight-qubit totally isotropic real PG(3,2) solid on Q+(15,2) (Omega_L=Omega_R, rank census {0:1, 2:18, 4:16}, 8-edge slot-pair parity law, product-sign factorization, and all 32 projected 4-qubit linear doilies with d=3, 640 optima, and negative-line histogram {3:3, 5:16, 7:13}); and exact DIMACS, Born wrong-parity-zero, QGT Cauchy-Schwarz, and Bell-test bounds. Cross-verified to bit-identical FNV-1a digest 2d6e76ef4b00f0e0 across Safe Rust (3-OS), ISO C11 (ASan/UBSan + 100k fuzz + libFuzzer), Python/NumPy dense projectors + Hypothesis, independent naive brute-force oracle, 6/6 genuine Python source mutants killed, and live Clifford-diagonalized execution in pinned Tsotchke Moonlab WASM 1.2.1 (33 doilies = 495 signed contexts x 8 states = 3,960 circuits = 31,680 joint Born probabilities, max diff 1.11e-15, exact 0 wrong-parity mass). Sealed with DigiCert RFC 3161 .tsr, 3-calendar Bitcoin .ots, SLSA attestation, and 100.0% Build Standard v1.2.0 compliance (14-page 0-warning AMS-LaTeX PDF).",
       "verification_boundary": "All 31 Lean 4.35.0 theorems (19 core + umbrella + 4 non-vacuity + 7 adversarial) are purely kernel-checked strictly in [propext, Quot.sound] with zero Classical.choice and zero external SAT/bitvector solvers; executable cross-checks run on classical CPU hardware using pinned Moonlab WASM 1.2.1 (cd3b2347) and QGTL C kernels (no physical quantum processor or hardware advantage claimed); empirical copper nitrate nQFI=2.299+/-0.491 uses the SHA-256-pinned processed dataset of Scheie et al. (arXiv:2409.15249). Not externally peer reviewed; AI-assisted under human direction.",
       "falsification_command": "cd repos/pauli-doily-bridge && (cd lean && lake build && lake build PalomarChallenge && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh PalomarSolution && lake env leanchecker-paranoid --fresh PalomarSolution) && (cd rust && cargo test --release) && (cd c && make test && make sanitize) && python3 reference/naive_oracle.py && python3 scripts/generate_fixture_v2.py && node scripts/replay_moonlab_wasm.mjs && pytest -v tests/test_bridge.py && python3 scripts/mutate.py && python3 scripts/stamp_timestamps.py --verify --negative-test"
+    },
+    {
+      "id": "0TH-2026-032",
+      "slug": "quandle-orbit-conduit-frontier",
+      "title": "Unbounded Reductivity in Quasi-Trivial Quandles, Orbit-Series Tree Recognizability, and the QOSC-4 Non-Circular Quadirectional Conduit Architecture",
+      "domain": "Knot Theory / Quandle Algebra / Formal Verification / Quantum-Topological Waveguides",
+      "date_released": "2026-12-03",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/quandle-orbit-conduit-frontier",
+      "submodule_path": "repos/quandle-orbit-conduit-frontier",
+      "pinned_commit": "60e2135fa0c9074486d839fd8d5c3f196309de3c",
+      "release_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/releases/tag/v1.0.0",
+      "pages_url": "https://0thernes.github.io/quandle-orbit-conduit-frontier/",
+      "pdf_archive_path": "papers/0TH-2026-032_quandle-orbit-conduit-frontier/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf",
+      "pdf_sha256": "fe532bafd717a49bb82cae6de498d979e48ff019e162300fe763f4c356406499",
+      "arxiv_bundle_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "810b555ae2e05696c46201eb7239234130966015b3dd1bc552ef7695c0d1719b",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 139 theorems, 45/45 VerifyAxioms strictly in [propext, Classical.choice, Quot.sound], Tracks 2B/3/4 Classical.choice-free)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 139
+      },
+      "ci_run_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/actions/runs/47294899348",
+      "preservation": {
+        "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2724408/",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Negative resolution of BCNW (2021) Q5.25 Part 2 for all d>=2 via Q_d in Conj(UT_d(F_2)); complete resolution of LNY (2026) Conjecture 1 for all trees of height<=2 plus minimal height-3 twins Q6A/Q6B and honest reduction for height>=3; exact YBE/2-cocycle/quadirectional/geometry bounds in 6/6 Lean 4.35.0 kernels, 9 languages, OEIS A181769 n=1..7 census, watertight STL CAD, and 3x1000 hardening.",
+      "verification_boundary": "All 139 Lean 4.35.0 theorems kernel-checked across 6/6 kernels (Tracks 2B/3/4 choice-free); general height>=3 LNY Conjecture 1 and BCNW Q5.25 Part 1 remain open; Helmholtz PDE, Moonlab WASM, QGTL, QRNG, and preregistered benchmark are classical numerical simulations. Not peer reviewed; AI-assisted under human direction.",
+      "falsification_command": "cd repos/quandle-orbit-conduit-frontier && just verify && just harden && just audit"
     }
   ],
   "updated_utc": "2026-11-28T03:47:14Z"
