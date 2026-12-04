@@ -144,10 +144,10 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-029"]["slug"] == "barker-hadamard-frontier"
     assert papers["0TH-2026-006"]["version"] == "v2.7.1"
     assert papers["0TH-2026-006"]["lean_verification"]["audited_theorems"] == 896
-    assert papers["0TH-2026-009"]["version"] == "v3.4.0"
-    assert papers["0TH-2026-009"]["lean_verification"]["audited_theorems"] == 2798
-    assert papers["0TH-2026-009"]["lean_verification"]["comparator_targets"] == 30
-    assert papers["0TH-2026-009"]["lean_verification"]["explicit_print_axioms"] == 255
+    assert papers["0TH-2026-009"]["version"] == "v3.5.0"
+    assert papers["0TH-2026-009"]["lean_verification"]["audited_theorems"] == 3019
+    assert papers["0TH-2026-009"]["lean_verification"]["comparator_targets"] == 32
+    assert papers["0TH-2026-009"]["lean_verification"]["explicit_print_axioms"] == 273
     assert papers["0TH-2026-004"]["version"] == "v2.3.0"
     assert papers["0TH-2026-011"]["version"] == "v2.5.0"
     assert papers["0TH-2026-012"]["version"] == "v5.4.0"

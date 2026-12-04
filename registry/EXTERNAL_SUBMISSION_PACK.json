@@ -124,10 +124,10 @@
       "id": "0TH-2026-009",
       "slug": "pauli-contextuality-lab",
       "repository": "https://github.com/0thernes/pauli-contextuality-lab",
-      "pinned_commit": "05c1e4a4a7999f3d8bac5f1e756cce94e5b9e110",
-      "version": "v3.4.0",
-      "swhid": "swh:1:snp:cf9ae7bd108e9556e79d4c0c81c8de92632b91c1",
-      "doi": null
+      "pinned_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "version": "v3.5.0",
+      "swhid": "swh:1:snp:a1780795e1098958ca7c7a216e877e89fe9bfd79",
+      "doi": "10.5281/zenodo.24618608"
     },
     {
       "id": "0TH-2026-010",
