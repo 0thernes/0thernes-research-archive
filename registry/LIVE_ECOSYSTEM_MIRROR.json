@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-04T10:23:21Z",
+  "synced_utc": "2026-12-04T15:23:45Z",
   "sync_mode": "live-github-api",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
@@ -1164,9 +1164,9 @@
       "live_head_commit": "c12d112bce9e049ae0ddebcb70cd364241a62f61",
       "latest_release_tag": "zenodo-2026-11-28",
       "pushed_at": "2026-12-04T07:31:53Z",
-      "ci_run_id": 47196077876,
+      "ci_run_id": 47196077682,
       "ci_conclusion": "success",
-      "ci_html_url": "https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077876",
+      "ci_html_url": "https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077682",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/quantum-phasespace-rigidity/",
       "sync_status": "AHEAD_OF_PIN",
