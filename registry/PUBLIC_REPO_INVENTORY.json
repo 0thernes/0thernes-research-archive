@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-04T08:13:46Z",
+  "synced_utc": "2026-12-04T09:25:13Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -613,8 +613,8 @@
       "pushed_at": "2026-12-04T08:19:37Z",
       "homepage": "https://0thernes.github.io/quadirectional-topological-conduit/",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "quandle-orbit-conduit-frontier",
@@ -670,7 +670,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 proofs & 6-engine exact verification resolving four Clifford-ceiling open problems and reducing the 32,768 four-qubit Galois cocycles to 21 AGL(4,2)-orbits.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-04T07:59:24Z",
+      "pushed_at": "2026-12-04T08:28:27Z",
       "homepage": "https://0thernes.github.io/schur-clifford-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -778,7 +778,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (22 theorem groups T1a-T5d) & nine-engine polyglot verifier for Weyl-Heisenberg magic obstructions, n=4 bent-hyperplane rupture, Super-MUB torsion anomalies, and char-3 Alltop constructions (0TH-2026-022).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T10:50:22Z",
+      "pushed_at": "2026-12-04T08:34:31Z",
       "homepage": "https://0thernes.github.io/weyl-magic-obstruction-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -845,6 +845,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }

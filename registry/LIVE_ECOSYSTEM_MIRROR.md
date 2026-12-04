@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-04T08:13:46Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 55 (`6` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-04T09:25:13Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 55 (`6` exact pin match, `45` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -47,7 +47,7 @@
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `d0cb107e17` | `d0cb107e17` | `v1.1.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/47095183537) | `EXACT_PIN_MATCH` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `c829ab8115` | `e181497d18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47091272490) | `AHEAD_OF_PIN` |
-| [`quadirectional-topological-conduit`](https://github.com/0thernes/quadirectional-topological-conduit) | `0TH-2026-033` | Tier I | `426bbc8163` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`quadirectional-topological-conduit`](https://github.com/0thernes/quadirectional-topological-conduit) | `0TH-2026-033` | Tier I | `426bbc8163` | `fcc8698a91` | `v1.0.0` | [`success`](https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47296554549) | `AHEAD_OF_PIN` |
 | [`quandle-orbit-conduit-frontier`](https://github.com/0thernes/quandle-orbit-conduit-frontier) | `0TH-2026-032` | Tier I | `60e2135fa0` | `60e2135fa0` | `v1.0.0` | [`success`](https://github.com/0thernes/quandle-orbit-conduit-frontier/actions/runs/47294899348) | `EXACT_PIN_MATCH` |
 | [`quantum-latin-design-frontier`](https://github.com/0thernes/quantum-latin-design-frontier) | `0TH-2026-028` | Tier I | `c0ba7735c0` | `b5ce88cb2a` | `v1.1.0` | [`success`](https://github.com/0thernes/quantum-latin-design-frontier/actions/runs/47092470668) | `AHEAD_OF_PIN` |
 | [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `c8379972e0` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47286294181) | `AHEAD_OF_PIN` |
