@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-04T06:32:45Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-04T07:25:20Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 53 (`5` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -14,11 +14,11 @@
 | [`Asmodensius`](https://github.com/0thernes/Asmodensius) | `0TH-DISC-002` | Tier III | `c72a4ec9a0` | `c72a4ec9a0` | `main` | [`success`](https://github.com/0thernes/Asmodensius/actions/runs/44051073860) | `EXACT_PIN_MATCH` |
 | [`asmodensius-native`](https://github.com/0thernes/asmodensius-native) | `0TH-BUILD-011` | Tier II | `67bedd4abb` | `3397bf9289` | `v1.1.0` | [`success`](https://github.com/0thernes/asmodensius-native/actions/runs/46046843059) | `AHEAD_OF_PIN` |
 | [`autophage`](https://github.com/0thernes/autophage) | `0TH-BUILD-009` | Tier II | `1956c2cc54` | `0cc9a0cadf` | `v1.4.0` | [`success`](https://github.com/0thernes/autophage/actions/runs/47025449379) | `AHEAD_OF_PIN` |
-| [`barker-hadamard-frontier`](https://github.com/0thernes/barker-hadamard-frontier) | `0TH-2026-029` | Tier I | `28f7666947` | `d5d3310b5c` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/barker-hadamard-frontier/actions/runs/47085600720) | `AHEAD_OF_PIN` |
+| [`barker-hadamard-frontier`](https://github.com/0thernes/barker-hadamard-frontier) | `0TH-2026-029` | Tier I | `28f7666947` | `4687b1576e` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/barker-hadamard-frontier/actions/runs/47286285644) | `AHEAD_OF_PIN` |
 | [`beast-civilization`](https://github.com/0thernes/beast-civilization) | `0TH-BUILD-017` | Tier II | `ccb67a8f60` | `52a239c18c` | `v1.0.0` | [`success`](https://github.com/0thernes/beast-civilization/actions/runs/47026350806) | `AHEAD_OF_PIN` |
 | [`black-hole-simulation-lab`](https://github.com/0thernes/black-hole-simulation-lab) | `0TH-BUILD-006` | Tier II | `050455db86` | `5e49e2ceaf` | `main+research-branch` | [`success`](https://github.com/0thernes/black-hole-simulation-lab/actions/runs/46047521068) | `AHEAD_OF_PIN` |
 | [`catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) | `0TH-2026-010` | Tier I | `4bfeabb05a` | `3b7b6e693b` | `v1.1.0` | [`success`](https://github.com/0thernes/catalytic-register-frontiers/actions/runs/46108828708) | `AHEAD_OF_PIN` |
-| [`cayley-dickson-terrace-frontier`](https://github.com/0thernes/cayley-dickson-terrace-frontier) | `0TH-2026-019` | Tier I | `0ea58439e9` | `a0f7605c2b` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/cayley-dickson-terrace-frontier/actions/runs/47086131747) | `AHEAD_OF_PIN` |
+| [`cayley-dickson-terrace-frontier`](https://github.com/0thernes/cayley-dickson-terrace-frontier) | `0TH-2026-019` | Tier I | `0ea58439e9` | `7e2a03df34` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/cayley-dickson-terrace-frontier/actions/runs/47286289830) | `AHEAD_OF_PIN` |
 | [`cellular-engine-omega`](https://github.com/0thernes/cellular-engine-omega) | `0TH-BUILD-008` | Tier II | `4b257af5f2` | `bf7391d104` | `v5.3.0` | [`success`](https://github.com/0thernes/cellular-engine-omega/actions/runs/46044870801) | `AHEAD_OF_PIN` |
 | [`cellulogonic-mecha`](https://github.com/0thernes/cellulogonic-mecha) | `0TH-BUILD-001` | Tier II | `d033ab025e` | `da99b117f8` | `v1.6.0` | [`success`](https://github.com/0thernes/cellulogonic-mecha/actions/runs/46044888462) | `AHEAD_OF_PIN` |
 | [`clifford-radon-stabilizers`](https://github.com/0thernes/clifford-radon-stabilizers) | `0TH-2026-025` | Tier I | `6fde4054f2` | `be745d372d` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/clifford-radon-stabilizers/actions/runs/47089080545) | `AHEAD_OF_PIN` |
@@ -48,7 +48,7 @@
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `c829ab8115` | `e181497d18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47091272490) | `AHEAD_OF_PIN` |
 | [`quantum-latin-design-frontier`](https://github.com/0thernes/quantum-latin-design-frontier) | `0TH-2026-028` | Tier I | `c0ba7735c0` | `b5ce88cb2a` | `v1.1.0` | [`success`](https://github.com/0thernes/quantum-latin-design-frontier/actions/runs/47092470668) | `AHEAD_OF_PIN` |
-| [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `3cd4bf7aa3` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47089688605) | `AHEAD_OF_PIN` |
+| [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `c8379972e0` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47286294181) | `AHEAD_OF_PIN` |
 | [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `c12d112bce` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077876) | `AHEAD_OF_PIN` |
 | [`schur-clifford-frontier`](https://github.com/0thernes/schur-clifford-frontier) | `0TH-2026-026` | Tier I | `09ea389f20` | `7c2ccbadad` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/schur-clifford-frontier/actions/runs/47091713731) | `AHEAD_OF_PIN` |
 | [`secmesh-pqsi`](https://github.com/0thernes/secmesh-pqsi) | `0TH-2026-011` | Tier I | `6c7f642146` | `c0f5c2ff18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/secmesh-pqsi/actions/runs/47091279775) | `AHEAD_OF_PIN` |
