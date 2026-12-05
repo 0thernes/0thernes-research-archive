@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/ybe-shelf-cycloid-atlas |
-| Pinned Git Submodule | `repos/ybe-shelf-cycloid-atlas` @ `f874b90363de6eed337370e4a73fd627099cc795` |
+| Pinned Git Submodule | `repos/ybe-shelf-cycloid-atlas` @ `b54d466cb848832fb5a5cc28a4f070aec2ad87fd` |
 | GitHub Release | https://github.com/0thernes/ybe-shelf-cycloid-atlas/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-035_ybe-shelf-cycloid-atlas/Donahue_2026_ybe_shelf_cycloid_atlas.pdf` |
 | Frozen PDF SHA-256 | `1d06fcf5875701a67a03bf7f0eca31c3775e9d33dba5a91e06fbbf3bd4aa17fa` |

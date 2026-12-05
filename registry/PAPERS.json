@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-05T01:53:21Z"
+    "updated_utc": "2026-12-05T02:27:53Z"
   },
   "papers": [
     {
@@ -1626,7 +1626,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
       "submodule_path": "repos/ybe-perfect-tensor-atlas",
-      "pinned_commit": "2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc",
+      "pinned_commit": "e96584e742063982be4bf3365c8c233df4c76796",
       "release_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf",
@@ -1666,7 +1666,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
       "submodule_path": "repos/ybe-shelf-cycloid-atlas",
-      "pinned_commit": "f874b90363de6eed337370e4a73fd627099cc795",
+      "pinned_commit": "b54d466cb848832fb5a5cc28a4f070aec2ad87fd",
       "release_url": "https://github.com/0thernes/ybe-shelf-cycloid-atlas/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-035_ybe-shelf-cycloid-atlas/Donahue_2026_ybe_shelf_cycloid_atlas.pdf",
@@ -1706,7 +1706,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/simplex-laver-frontier",
       "submodule_path": "repos/simplex-laver-frontier",
-      "pinned_commit": "ca635df19666a32ed06d060afdc1784acb7c7c82",
+      "pinned_commit": "ea7219e00d22880ee1f07eaa14909958bbf2ab92",
       "release_url": "https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf",
@@ -1747,7 +1747,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
       "submodule_path": "repos/yang-baxter-equational-frontier",
-      "pinned_commit": "60fc0b37f3cd2bed1e33278db12f960b770667f1",
+      "pinned_commit": "595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f",
       "release_url": "https://github.com/0thernes/yang-baxter-equational-frontier/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf",
@@ -1788,7 +1788,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
       "submodule_path": "repos/fuglede-spectral-tiling-frontier",
-      "pinned_commit": "8d01ca0576e0d72ed0a4c67558531789b856571e",
+      "pinned_commit": "0787ec55ecf1d6d41604a4c5a80e7609ee74b580",
       "release_url": "https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf",
@@ -1829,7 +1829,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/self-distributive-equational-frontier",
       "submodule_path": "repos/self-distributive-equational-frontier",
-      "pinned_commit": "d25c16b1ce8b55f379f899b6e6eca3b1f90130fd",
+      "pinned_commit": "fd8cdc3372a19ff50397004d0913aa4807c71b21",
       "release_url": "https://github.com/0thernes/self-distributive-equational-frontier/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf",

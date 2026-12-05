@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/simplex-laver-frontier |
-| Pinned Git Submodule | `repos/simplex-laver-frontier` @ `ca635df19666a32ed06d060afdc1784acb7c7c82` |
+| Pinned Git Submodule | `repos/simplex-laver-frontier` @ `ea7219e00d22880ee1f07eaa14909958bbf2ab92` |
 | GitHub Release | https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf` |
 | Frozen PDF SHA-256 | `b71784e1929c11ef1543a670ff97d85d5b29a7bbdc4280227974cc9c854812f9` |

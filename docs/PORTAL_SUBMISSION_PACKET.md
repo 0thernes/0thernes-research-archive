@@ -76,3 +76,17 @@ All **13** repositories below passed `scripts/validate_palomar_v04.py` (`0` erro
 | `self-distributive-equational-frontier` | `v1.0.1` | [`10.5281/zenodo.24851238`](https://doi.org/10.5281/zenodo.24851238) | `10.5281/zenodo.24851237` |
 | `chiral-group-tiling-frontier` | `v1.0.1` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) | `10.5281/zenodo.24851239` |
 | `erdos-142-frontier-dossier` | `v2.1.2` | [`10.5281/zenodo.24851292`](https://doi.org/10.5281/zenodo.24851292) | `10.5281/zenodo.24851291` |
+
+## Live Palomar v0.4 Submission Status (2026-12-05)
+
+- **Submitted & Mechanically Verifying:** `chiral-group-tiling-frontier` (`64bb397a1089c43d73f45ec3e4c3f8fa4727347a`) — Palomar ID **`pl53d62ibcxh`**, run `47467189708`, confirmation URL `https://submit.palomar-registry.org/s#06dbe464e2911616f45ad7a5d738ca32aec0b198bfa95a5de1ab558ba72550d2`.
+- **Already Registered on Palomar:** `apollonian-sandpile-markov` (`PALOMAR-2026-12-03-000057`).
+- **Active In-Progress Reviews Ready on Dashboard:** `quantum-latin-spectrum-frontier` (`ug48aipfee33`), `barker-hadamard-frontier` (`98dtzp9we1gp`), `schur-clifford-frontier` (`qpedez0ml4ol`), `monodromia` (`l0x01bk3dg3z`), `clifford-radon-stabilizers` (`243cfxqcdv4a`, `rlalgdal87g5`).
+- **6 Newly Repaired Frontier Commits Ready for Zero-Error Palomar Submission (after 7:18 PM PST GitHub browser API rate-limit reset):**
+  - `ybe-perfect-tensor-atlas`: `e96584e742063982be4bf3365c8c233df4c76796`
+  - `ybe-shelf-cycloid-atlas`: `b54d466cb848832fb5a5cc28a4f070aec2ad87fd`
+  - `simplex-laver-frontier`: `ea7219e00d22880ee1f07eaa14909958bbf2ab92`
+  - `yang-baxter-equational-frontier`: `595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f`
+  - `fuglede-spectral-tiling-frontier`: `0787ec55ecf1d6d41604a4c5a80e7609ee74b580`
+  - `self-distributive-equational-frontier`: `fd8cdc3372a19ff50397004d0913aa4807c71b21`
+- **ORCID Works Import (`0009-0006-8168-9648`):** Completed `2026-12-05T02:12Z` — `65/65` BibTeX entries (including all 8 newly minted Zenodo DOIs) submitted via HTTP `200` and merged cleanly into `110` public ORCID works.

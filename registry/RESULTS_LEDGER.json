@@ -5840,7 +5840,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc",
+      "audited_commit": "e96584e742063982be4bf3365c8c233df4c76796",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -5885,7 +5885,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "f874b90363de6eed337370e4a73fd627099cc795",
+      "audited_commit": "b54d466cb848832fb5a5cc28a4f070aec2ad87fd",
       "audit": {
         "date": "2026-12-04",
         "rebuild": "PASS",
@@ -5930,7 +5930,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "ca635df19666a32ed06d060afdc1784acb7c7c82",
+      "audited_commit": "ea7219e00d22880ee1f07eaa14909958bbf2ab92",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -5980,7 +5980,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "60fc0b37f3cd2bed1e33278db12f960b770667f1",
+      "audited_commit": "595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6025,7 +6025,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "8d01ca0576e0d72ed0a4c67558531789b856571e",
+      "audited_commit": "0787ec55ecf1d6d41604a4c5a80e7609ee74b580",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6070,7 +6070,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "d25c16b1ce8b55f379f899b6e6eca3b1f90130fd",
+      "audited_commit": "fd8cdc3372a19ff50397004d0913aa4807c71b21",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6740,7 +6740,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc",
+      "audited_commit": "e96584e742063982be4bf3365c8c233df4c76796",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6830,7 +6830,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "d25c16b1ce8b55f379f899b6e6eca3b1f90130fd",
+      "audited_commit": "fd8cdc3372a19ff50397004d0913aa4807c71b21",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",

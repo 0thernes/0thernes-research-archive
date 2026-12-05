@@ -1,7 +1,7 @@
 # Master Paper Registry — Tier I: Standalone Research Preprints
 
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA)  
-**ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648) · **GitHub:** https://github.com/0thernes · **Updated:** `2026-12-05T01:53:21Z`
+**ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648) · **GitHub:** https://github.com/0thernes · **Updated:** `2026-12-05T02:27:53Z`
 
 | ID | Date | Version | Domain | Title | Frozen PDF SHA-256 (prefix) | Repo / Evidence |
 |---|---|---|---|---|---|---|
@@ -381,7 +381,7 @@
 ## 0TH-2026-034 — Yang-Baxter Perfect Tensors, Artin-Schreier and SL_4(Z) Braiding Rigidity, 42,437 Irreducible Pure-RUP No-Go Theorems, Global 7-CNOT Optimality, and a 25,600-Theorem Cycle-Set Equational Atlas
 
 - **Domain:** Quantum Information Theory / Yang-Baxter Algebra / Proof Complexity / Formal Verification · **Release:** [`v1.2.0`](https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0) (2026-12-04)
-- **Pinned Commit:** `2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc` (`repos/ybe-perfect-tensor-atlas`)
+- **Pinned Commit:** `e96584e742063982be4bf3365c8c233df4c76796` (`repos/ybe-perfect-tensor-atlas`)
 - **Frozen PDF:** [`papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf`](../papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf) (SHA-256: `2aaee012eaff929a9ba6c64c33add12c61a4a6572ff7af296ce5e17ffd5b6621`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 94 module files, 69,226 verified theorems, 70 audited declarations strictly within [propext, Quot.sound], 0 Classical.choice, 0 sorry, 0 native_decide; 42,437 irreducible pure-RUP LRAT lambda-calculus theorems + 25,600 Cycle-Set Atlas theorems; accepted by 6/6 independent kernels [lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, nanoda_bin] + live negative tamper gates) · Allowlist: `propext, Quot.sound`
 - **Summary:** Proves universal dual-unitarity of every finite non-degenerate set-theoretic YBE solution (T1), exact collision-energy bounds K(r) in [d^2, d^4] with boundary equivalences (T2), universal irretractability of bi-Latin YBE gates (T3), Artin-Schreier p|m linear obstructions (T4), unimodular SL_4(Z) infinite AME(4,n^2) perfect-tensor family (T5), strict 4-tier entanglement hierarchy (T6), 100%-closed 160x160 = 25,600-theorem Cycle-Set Equational Atlas (T7), 42,437 strictly irreducible pure-RUP LRAT lambda-calculus no-go theorems closing general 2-unitary YBE solutions at d=3,5,6 directly inside Lean's kernel with 0 external SAT trust (T9a-c), and globally optimal 7-CNOT zero-X-gate synthesis over all 20,160 matrices of GL_4(F_2) (T10a-b), corroborated across C11, x86-64 ASM, C++20, Safe Rust, Zig, Eshkol LLVM, and Moonlab WASM.
@@ -391,7 +391,7 @@
 ## 0TH-2026-035 — The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas
 
 - **Domain:** Yang-Baxter Algebra / Self-Distributive Algebra / Formal Verification · **Release:** [`v1.0.0`](https://github.com/0thernes/ybe-shelf-cycloid-atlas/releases/tag/v1.0.0) (2026-12-04)
-- **Pinned Commit:** `f874b90363de6eed337370e4a73fd627099cc795` (`repos/ybe-shelf-cycloid-atlas`)
+- **Pinned Commit:** `b54d466cb848832fb5a5cc28a4f070aec2ad87fd` (`repos/ybe-shelf-cycloid-atlas`)
 - **Frozen PDF:** [`papers/0TH-2026-035_ybe-shelf-cycloid-atlas/Donahue_2026_ybe_shelf_cycloid_atlas.pdf`](../papers/0TH-2026-035_ybe-shelf-cycloid-atlas/Donahue_2026_ybe_shelf_cycloid_atlas.pdf) (SHA-256: `1d06fcf5875701a67a03bf7f0eca31c3775e9d33dba5a91e06fbbf3bd4aa17fa`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 36 module files, 42,877 verified theorems, 100% zero Classical.choice strictly within [propext, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates) · Allowlist: `propext, Quot.sound`
 - **Summary:** Proves constructive choice-free Rump bijection and finite non-degeneracy on Fin n separated from infinite Z counterexample, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial witness, Laver table uniqueness for all N>=2, zero-axiom Shelf + E677 => E255, YBE 2-cocycle cohomology (H^2_YB != 0), and a 99.27%-resolved (37,356/37,632) three-universe Shelf/Rack/Cycloid Equational Implication Atlas with 1,871 cross-universe phase flips (276 pairs explicitly open).
@@ -401,7 +401,7 @@
 ## 0TH-2026-036 — The Self-Distributive and Higher-Simplex Frontier: A Machine-Checked Equational Atlas, Laver Power-of-Two Rigidity, Order-3 Pentagon Classification Erratum, and Universal Sub-Haar Rack Entanglement Barrier
 
 - **Domain:** Self-Distributive Algebra / Higher-Simplex Equations / Quantum Entanglement / Formal Verification · **Release:** [`v1.0.0`](https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0) (2026-12-04)
-- **Pinned Commit:** `ca635df19666a32ed06d060afdc1784acb7c7c82` (`repos/simplex-laver-frontier`)
+- **Pinned Commit:** `ea7219e00d22880ee1f07eaa14909958bbf2ab92` (`repos/simplex-laver-frontier`)
 - **Frozen PDF:** [`papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf`](../papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf) (SHA-256: `b71784e1929c11ef1543a670ff97d85d5b29a7bbdc4280227974cc9c854812f9`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 53 module files, 28,715 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates) · Allowlist: `propext, Classical.choice, Quot.sound`
 - **Summary:** Establishes: (1) 100%-resolved 158-law Left-Distributive Equational Atlas (24,806 pairs, 0 open); (2) Laver tower uniqueness, Universal Power-of-Two Rigidity (finite cyclic-shift LD algebra exists iff m=2^n), and exact biconditional reduction LaverPeriodConjecture <-> H_InfinitelyManyMidpointTraps; (3) Published Literature Erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) across all 3^18 = 387,420,489 order-3 maps to exact 198 non-isomorphic (1,115 labeled) Pentagon solutions instead of 202; and (4) the Universal Sub-Haar Rack Entanglement Barrier e_p(U_{R_*}) < (d-1)^2/(d^2+1) for all d>=2, shattered constructively by an infinite AME(4,4^m) 2-unitary braided YBE family.
@@ -411,7 +411,7 @@
 ## 0TH-2026-037 — BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates, Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas
 
 - **Domain:** Yang-Baxter Algebra / Quantum Information Theory / Birack Cohomology / Formal Verification · **Release:** [`v1.0.0`](https://github.com/0thernes/yang-baxter-equational-frontier/releases/tag/v1.0.0) (2026-12-04)
-- **Pinned Commit:** `60fc0b37f3cd2bed1e33278db12f960b770667f1` (`repos/yang-baxter-equational-frontier`)
+- **Pinned Commit:** `595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f` (`repos/yang-baxter-equational-frontier`)
 - **Frozen PDF:** [`papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf`](../papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf) (SHA-256: `dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 56 module files, 25,847 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates) · Allowlist: `propext, Classical.choice, Quot.sound`
 - **Summary:** Proves exact combinatorial characterizations of dual-unitary and 2-unitary SYBA gates, Characteristic-2 Rigidity (every involutive block-linear 2-unitary SYBA in GL_4(R) over any commutative ring R forces 1+1=0), unimodular SL_4(Z) universal ring families M_ord6 and M_fib yielding AME(4,m^2) gates of exact braid order lcm(2,m) for all m>=2, rank-2 birack 2-cocycle torus with flat QGT (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas (334 pairs open).
@@ -421,7 +421,7 @@
 ## 0TH-2026-038 — The Spectral-Tiling Obstruction Frontier: Sharp Finite-Group Thresholds, Functional Coven-Meyerowitz Rigidity at M*=144, Exact Farkas Duality, and a 20,264-Theorem Abelian Tiling Atlas
 
 - **Domain:** Harmonic Analysis / Combinatorics / Additive Number Theory / Formal Verification · **Release:** [`v1.0.0`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/tag/v1.0.0) (2026-12-04)
-- **Pinned Commit:** `8d01ca0576e0d72ed0a4c67558531789b856571e` (`repos/fuglede-spectral-tiling-frontier`)
+- **Pinned Commit:** `0787ec55ecf1d6d41604a4c5a80e7609ee74b580` (`repos/fuglede-spectral-tiling-frontier`)
 - **Frozen PDF:** [`papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf`](../papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf) (SHA-256: `138591c92cf2d165315666e033daed3047411eccd7c51f26da1073dff481e1d9`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 26 module files, 20,392 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates) · Allowlist: `propext, Classical.choice, Quot.sound`
 - **Summary:** Proves translational tiling divisibility, exact integer Farkas weak-tiling duality, an explicit rational positive-definite Galois-invariant functional tiling pair (f,g) on Z_144 satisfying strict (T1) on both factors while violating (T2) simultaneously (external exact MILP UNSAT for 1<=M<=143), cyclotomic Butson Hadamard spectral non-tiles BH(6,3) in Z_3^4 (with exact half-integral Lev-Matolcsi weak-tiling complement) and BH(6,4) in Z_4^4 x Z_2, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264 atomic theorems verifying exact Fuglede equivalence (7,008 = 7,008) across all 26 finite abelian groups of order 2<=|G|<=18.
@@ -431,7 +431,7 @@
 ## 0TH-2026-039 — The Chiral Self-Distributive Equational Universe: Exhaustive 410x410 Finite-Shelf Atlas, 2-Adic Bad Laver Bounds, Yang-Baxter Bridges, and Finite-vs-Infinite Separation
 
 - **Domain:** Universal Algebra / Self-Distributive Systems / Yang-Baxter Algebra / Formal Verification · **Release:** [`v1.0.0`](https://github.com/0thernes/self-distributive-equational-frontier/releases/tag/v1.0.0) (2026-12-04)
-- **Pinned Commit:** `d25c16b1ce8b55f379f899b6e6eca3b1f90130fd` (`repos/self-distributive-equational-frontier`)
+- **Pinned Commit:** `fd8cdc3372a19ff50397004d0913aa4807c71b21` (`repos/self-distributive-equational-frontier`)
 - **Frozen PDF:** [`papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf`](../papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf) (SHA-256: `1c87b61e394f0ac3e2a2f594afba9126f08826e4e610fe585b5090551e9c676f`)
 - **Lean 4 Audit:** Pure Lean 4.35.0 six-kernel Palomar formalization (zero Mathlib, 45 module files, 12,742 verified theorems strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 native_decide; accepted by 6/6 independent kernels + live negative tamper gates) · Allowlist: `propext, Classical.choice, Quot.sound`
 - **Summary:** Resolves 100% of the 410x410 = 168,100-pair chiral order-<=3 finite-shelf equational implication atlas (69,069 true, 99,031 false, 0 open, 104 equivalence classes, sharp minimal countermodel M_{48,9} at n=9), proves universal odd Bad Laver non-LD obstruction at (n-3,n-1,0) and 2-adic exact-LD tail transfer f(m*2^k) >= 2/m, zero-axiom Shelf/Rack/Quandle <-> QYBE and Guarnieri-Vendramin skew-left-brace bridges, generalized finite Jezek 3-triviality collapse, and zero-axiom LD + E677 => E255 + finite reduction.
