@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/self-distributive-equational-frontier |
-| Pinned Git Submodule | `repos/self-distributive-equational-frontier` @ `3f9f40ca9de0bd2bfd1da1ea864b229591a452fb` |
+| Pinned Git Submodule | `repos/self-distributive-equational-frontier` @ `94229008f40b1ded0bbebe3560d5d0f152696afd` |
 | GitHub Release | https://github.com/0thernes/self-distributive-equational-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf` |
 | Frozen PDF SHA-256 | `1c87b61e394f0ac3e2a2f594afba9126f08826e4e610fe585b5090551e9c676f` |
 | arXiv / Source Bundle SHA-256 | `df9dded529877e40721e830c9c934e12cf1173aa2b2ca4696182483869c85900` |
 | CI Verification Run | https://github.com/0thernes/self-distributive-equational-frontier/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726323/` |
+| Software Heritage SWHID | `swh:1:snp:6c8c33d4a5cb78152e6e7d2f4b5ef102a9067ac6` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

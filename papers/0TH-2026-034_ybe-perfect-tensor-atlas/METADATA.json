@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
   "submodule_path": "repos/ybe-perfect-tensor-atlas",
-  "pinned_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+  "pinned_commit": "3eb238da75edebe5b19de282f71aae264e31fd19",
   "release_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf",
@@ -26,11 +26,11 @@
     ],
     "entry_point": "lean/PalomarSolution.lean",
     "axiom_audit_file": "lean/VerifyAxioms.lean",
-    "audited_theorems": 70
+    "audited_theorems": 74
   },
   "ci_run_url": "https://github.com/0thernes/ybe-perfect-tensor-atlas/actions",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726315/",
+    "software_heritage": "swh:1:snp:70ea46bd8a005ad815fa8382a275040632dd97e7",
     "wayback_machine": null,
     "doi": null
   },

@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `1d06fcf5875701a67a03bf7f0eca31c3775e9d33dba5a91e06fbbf3bd4aa17fa` |
 | arXiv / Source Bundle SHA-256 | `d1b6ab1b8c310e1b1f4be024a6632eeedbb63dd7f282274bc6278abf47f981ba` |
 | CI Verification Run | https://github.com/0thernes/ybe-shelf-cycloid-atlas/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726316/` |
+| Software Heritage SWHID | `swh:1:snp:cb1c0b0db449795474298db634b07505eb434d0d` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

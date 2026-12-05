@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `138591c92cf2d165315666e033daed3047411eccd7c51f26da1073dff481e1d9` |
 | arXiv / Source Bundle SHA-256 | `d61573b55219d2a9df353719bec37c600459b751cad1c35da19bc872d0dd4f4d` |
 | CI Verification Run | https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726322/` |
+| Software Heritage SWHID | `swh:1:snp:27d88cee16c2c69cf20cb5b7049ffec815efe610` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

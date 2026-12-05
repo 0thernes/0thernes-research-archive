@@ -30,7 +30,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/ybe-shelf-cycloid-atlas/actions",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726316/",
+    "software_heritage": "swh:1:snp:cb1c0b0db449795474298db634b07505eb434d0d",
     "wayback_machine": null,
     "doi": null
   },

@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/chiral-group-tiling-frontier |
-| Pinned Git Submodule | `repos/chiral-group-tiling-frontier` @ `699214812591331af24e4a61e742debfd340ab8e` |
+| Pinned Git Submodule | `repos/chiral-group-tiling-frontier` @ `dbb19c017b7bef1b20143654ae20667ece80928b` |
 | GitHub Release | https://github.com/0thernes/chiral-group-tiling-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-040_chiral-group-tiling-frontier/Donahue_2026_Chiral_Group_Tiling_Frontier.pdf` |
 | Frozen PDF SHA-256 | `aa5152f19e41012e3d6623b21914d1866114714eeb442975dc86572fb2eb407a` |
 | arXiv / Source Bundle SHA-256 | `48d880e378ac1b8f85e392710d1a720c50fd1ca030f6897e95cf9eec299ce2c2` |
 | CI Verification Run | https://github.com/0thernes/chiral-group-tiling-frontier/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726325/` |
+| Software Heritage SWHID | `swh:1:snp:64a9e2f62792b9354c263af773f2e0569f09dee6` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

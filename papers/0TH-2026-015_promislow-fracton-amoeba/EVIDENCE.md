@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/promislow-fracton-amoeba |
-| Pinned Git Submodule | `repos/promislow-fracton-amoeba` @ `c829ab811568a13e2283db2175f684e35b17c816` |
+| Pinned Git Submodule | `repos/promislow-fracton-amoeba` @ `c6a3c9807ab4474418f0909f502e14981a6075ae` |
 | GitHub Release | https://github.com/0thernes/promislow-fracton-amoeba/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf` |
 | Frozen PDF SHA-256 | `bfdd96f71beb6fc132e89e939233e12f09c8775bf789ef3d3ce7140f94b41c78` |

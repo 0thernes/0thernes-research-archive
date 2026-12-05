@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/simplex-laver-frontier",
   "submodule_path": "repos/simplex-laver-frontier",
-  "pinned_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+  "pinned_commit": "08c337477307294a1bf900c14153e44f336d0a9a",
   "release_url": "https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf",
@@ -31,7 +31,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/simplex-laver-frontier/actions",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726317/",
+    "software_heritage": "swh:1:snp:6731f3a7eb0436347039b7b297d3f6c5112d86ef",
     "wayback_machine": null,
     "doi": null
   },

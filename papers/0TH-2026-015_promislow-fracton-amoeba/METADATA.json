@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/promislow-fracton-amoeba",
   "submodule_path": "repos/promislow-fracton-amoeba",
-  "pinned_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+  "pinned_commit": "c6a3c9807ab4474418f0909f502e14981a6075ae",
   "release_url": "https://github.com/0thernes/promislow-fracton-amoeba/releases/tag/v1.0.0",
   "pages_url": "https://0thernes.github.io/promislow-fracton-amoeba/studio/",
   "pdf_archive_path": "papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf",
@@ -34,7 +34,7 @@
       "lean/PromislowFracton/NonVacuity.lean",
       "lean/PromislowFracton/AdversarialTests.lean"
     ],
-    "audited_theorems": 20
+    "audited_theorems": 28
   },
   "ci_run_url": "https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/45751946493",
   "preservation": {

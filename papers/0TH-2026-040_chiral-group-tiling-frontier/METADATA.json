@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/chiral-group-tiling-frontier",
   "submodule_path": "repos/chiral-group-tiling-frontier",
-  "pinned_commit": "699214812591331af24e4a61e742debfd340ab8e",
+  "pinned_commit": "dbb19c017b7bef1b20143654ae20667ece80928b",
   "release_url": "https://github.com/0thernes/chiral-group-tiling-frontier/releases/tag/v1.0.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-040_chiral-group-tiling-frontier/Donahue_2026_Chiral_Group_Tiling_Frontier.pdf",
@@ -31,7 +31,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/chiral-group-tiling-frontier/actions",
   "preservation": {
-    "software_heritage": "https://archive.softwareheritage.org/api/1/origin/save/2726325/",
+    "software_heritage": "swh:1:snp:64a9e2f62792b9354c263af773f2e0569f09dee6",
     "wayback_machine": null,
     "doi": null
   },

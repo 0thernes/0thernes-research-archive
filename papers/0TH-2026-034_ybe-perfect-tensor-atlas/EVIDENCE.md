@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/ybe-perfect-tensor-atlas |
-| Pinned Git Submodule | `repos/ybe-perfect-tensor-atlas` @ `02a0661e8bb77767b458ccb4aa20c24dade14dce` |
+| Pinned Git Submodule | `repos/ybe-perfect-tensor-atlas` @ `3eb238da75edebe5b19de282f71aae264e31fd19` |
 | GitHub Release | https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0 |
 | Frozen Archived PDF | `papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf` |
 | Frozen PDF SHA-256 | `2aaee012eaff929a9ba6c64c33add12c61a4a6572ff7af296ce5e17ffd5b6621` |
 | arXiv / Source Bundle SHA-256 | `30e2c1035a1873147a439e6ae3088ca9bb2c8de7662f3ae72d31dd8be3e34f18` |
 | CI Verification Run | https://github.com/0thernes/ybe-perfect-tensor-atlas/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726315/` |
+| Software Heritage SWHID | `swh:1:snp:70ea46bd8a005ad815fa8382a275040632dd97e7` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

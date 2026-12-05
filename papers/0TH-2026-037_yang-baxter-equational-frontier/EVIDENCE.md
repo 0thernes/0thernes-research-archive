@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe` |
 | arXiv / Source Bundle SHA-256 | `5abf1d402bc967615c6e716ff879e28c8f7590a828c6b4aae99d05057034c504` |
 | CI Verification Run | https://github.com/0thernes/yang-baxter-equational-frontier/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726320/` |
+| Software Heritage SWHID | `swh:1:snp:aa61d64a75bc7a6fa740a3722c19377fb34bbaca` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

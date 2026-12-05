@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/simplex-laver-frontier |
-| Pinned Git Submodule | `repos/simplex-laver-frontier` @ `f057fc5b3d52356b8070df6ed52ae6a37e8444ad` |
+| Pinned Git Submodule | `repos/simplex-laver-frontier` @ `08c337477307294a1bf900c14153e44f336d0a9a` |
 | GitHub Release | https://github.com/0thernes/simplex-laver-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf` |
 | Frozen PDF SHA-256 | `b71784e1929c11ef1543a670ff97d85d5b29a7bbdc4280227974cc9c854812f9` |
 | arXiv / Source Bundle SHA-256 | `4766f7473b4dc83bde2f8651dfe8f47c7af04f8bcaeea855e7bf1d1908fa34f5` |
 | CI Verification Run | https://github.com/0thernes/simplex-laver-frontier/actions |
-| Software Heritage SWHID | `https://archive.softwareheritage.org/api/1/origin/save/2726317/` |
+| Software Heritage SWHID | `swh:1:snp:6731f3a7eb0436347039b7b297d3f6c5112d86ef` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 
