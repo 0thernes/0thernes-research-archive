@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-05T05:23:19Z",
+  "synced_utc": "2026-12-05T06:30:36Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -303,6 +303,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-ten-frontiers",
+      "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
+      "description": "Zero-Mathlib Lean 4.35.0 formalization of 222 theorems (13 Palomar challenge declarations) across ten external additive combinatorics frontiers surrounding Erdos Problem #142.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T06:00:14Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "forge-compiler",
@@ -658,7 +670,7 @@
       "description": "Machine-verified closure of 101 QLS cardinality cases (arXiv:2607.19969v2), parity-free MCISQLS crystals & genus-0 Fubini-Study manifold (arXiv:2609.24653v1), and exact MCOQLS obstructions & witnesses (arXiv:2609.29070v1) \u2014 6-kernel Lean 4.35.0, Safe Rust DRAT, 9 polyglot/Tsotchke engines.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-05T05:07:15Z",
+      "pushed_at": "2026-12-05T05:37:44Z",
       "homepage": "https://0thernes.github.io/quantum-latin-design-frontier/blueprint/",
       "latest_release": null,
       "archive_registered": true,
@@ -826,7 +838,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (22 theorem groups T1a-T5d) & nine-engine polyglot verifier for Weyl-Heisenberg magic obstructions, n=4 bent-hyperplane rupture, Super-MUB torsion anomalies, and char-3 Alltop constructions (0TH-2026-022).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-05T04:37:13Z",
+      "pushed_at": "2026-12-05T05:42:52Z",
       "homepage": "https://0thernes.github.io/weyl-magic-obstruction-frontier/",
       "latest_release": null,
       "archive_registered": true,
