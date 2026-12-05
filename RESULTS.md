@@ -209,7 +209,6 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`SimplexLaver.PentagonOrder3.pentagon_order3_complete_of_certs`](https://github.com/0thernes/simplex-laver-frontier/blob/ca635df19666a32ed06d060afdc1784acb7c7c82/lean/SimplexLaver/PentagonOrder3.lean#L683), [`SimplexLaver.LaverTower.cyclic_shift_ld_iff_pow2`](https://github.com/0thernes/simplex-laver-frontier/blob/ca635df19666a32ed06d060afdc1784acb7c7c82/lean/SimplexLaver/LaverTower.lean#L1005), [`SimplexLaver.QuantumSimplex.universal_sub_haar_rack_barrier`](https://github.com/0thernes/simplex-laver-frontier/blob/ca635df19666a32ed06d060afdc1784acb7c7c82/lean/SimplexLaver/QuantumSimplex.lean#L344), [`SimplexLaver.QuantumSimplex.frobenius_f4m_braided_ybe`](https://github.com/0thernes/simplex-laver-frontier/blob/ca635df19666a32ed06d060afdc1784acb7c7c82/lean/SimplexLaver/QuantumSimplex.lean#L598); axioms: propext, Classical.choice, Quot.sound. Kernel-checked in zero-Mathlib Lean 4.35.0 across 6 independent kernels and independently reproduced bit-for-bit in C11, x86-64 ASM, Safe Rust, Zig, and Eshkol LLVM.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Parent Laver Period Conjecture remains OPEN in ZFC (reduction only); not yet externally peer reviewed.
-- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [simplex-laver-frontier](https://github.com/0thernes/simplex-laver-frontier) `v1.0.0` · archive entry `0TH-2026-036` · [paper](papers/0TH-2026-036_simplex-laver-frontier/Donahue_2026_simplex_laver_frontier.pdf)
 
@@ -416,7 +415,6 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`YbeAtlas.Palomar.prove_t1_universal_dual_unitarity`](https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc/lean/PalomarSolution.lean#L15), [`YbeAtlas.Palomar.prove_t9a_no_twounitary_ybe_d3`](https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc/lean/PalomarSolution.lean#L194), [`YbeAtlas.Palomar.prove_t10a_optimal_7cnot_synthesis_and_braid`](https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc/lean/PalomarSolution.lean#L206), [`YbeAtlas.Palomar.prove_t10b_global_7cnot_optimality_gl4f2`](https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc/lean/PalomarSolution.lean#L230); axioms: propext, Quot.sound. Verified across 6 independent Lean 4.35.0 kernels (130,560 kernel decls), independent unreduced CaDiCaL DRAT receipts, 5 native languages (C11, x86-64 ASM, C++20, Zig 0.17.1, Safe Rust 1.94.1), Eshkol LLVM v1.3.6, and Moonlab WASM.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Claims 0/2,000 external grand mega-atlas problems retired; Moonlab WASM, QGTL, and Haar Monte Carlo are numerical_approximation outside Lean; not externally peer reviewed.
-- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [ybe-perfect-tensor-atlas](https://github.com/0thernes/ybe-perfect-tensor-atlas) `v1.2.0` · archive entry `0TH-2026-034` · [paper](papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf)
 
@@ -437,6 +435,7 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`YBLatticeChallenge.challenge_T12_char2_rigidity_involutive_gl4`](https://github.com/0thernes/yang-baxter-equational-frontier/blob/60fc0b37f3cd2bed1e33278db12f960b770667f1/lean/Solution.lean#L74), [`YBLatticeChallenge.challenge_T15a_mOrd6_all_squares_twoUnitary`](https://github.com/0thernes/yang-baxter-equational-frontier/blob/60fc0b37f3cd2bed1e33278db12f960b770667f1/lean/Solution.lean#L96), [`YBLatticeChallenge.challenge_T15b_mOrd6_all_squares_exact_order`](https://github.com/0thernes/yang-baxter-equational-frontier/blob/60fc0b37f3cd2bed1e33278db12f960b770667f1/lean/Solution.lean#L100), [`YBLatticeChallenge.challenge_T20_mOrd6Mod2_flat_qgt_metric`](https://github.com/0thernes/yang-baxter-equational-frontier/blob/60fc0b37f3cd2bed1e33278db12f960b770667f1/lean/Solution.lean#L134); axioms: propext, Classical.choice, Quot.sound. Verified across 6 independent Lean 4.35.0 kernels (25,847 theorems), C++20 GL_4(F_q) census, Eshkol v1.3.6 AD (2.78e-17 error), and Moonlab WASM.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** 334 of 20,736 SYBA atlas pairs and general prime-power census N(q) remain open; Eshkol/Moonlab are numerical_approximation; not peer reviewed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [yang-baxter-equational-frontier](https://github.com/0thernes/yang-baxter-equational-frontier) `v1.0.0` · archive entry `0TH-2026-037` · [paper](papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf)
 
@@ -447,6 +446,7 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`FugledeSolution.solution_tile_divisibility`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/blob/8d01ca0576e0d72ed0a4c67558531789b856571e/lean/Solution.lean#L15), [`FugledeSolution.solution_farkas_duality`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/blob/8d01ca0576e0d72ed0a4c67558531789b856571e/lean/Solution.lean#L18), [`FugledeSolution.solution_functional_t2_m144`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/blob/8d01ca0576e0d72ed0a4c67558531789b856571e/lean/Solution.lean#L21), [`FugledeSolution.solution_fuglede_st_Z3_4`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/blob/8d01ca0576e0d72ed0a4c67558531789b856571e/lean/Solution.lean#L31); axioms: propext, Classical.choice, Quot.sound. Verified across 6 independent Lean 4.35.0 kernels (20,392 theorems), C++23 exact rational Farkas LP, C11/x86-64 ASM spectral oracle, and Zig 0.17.0 tiling sweep.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Minimality M<=143 relies on external exact MILP (not internally replayed in Lean); 1D continuous Fuglede and binary Coven-Meyerowitz remain open; not peer reviewed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [fuglede-spectral-tiling-frontier](https://github.com/0thernes/fuglede-spectral-tiling-frontier) `v1.0.0` · archive entry `0TH-2026-038` · [paper](papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf)
 
@@ -457,6 +457,7 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`SelfDistributive.CompleteAtlas.master_410x410_finite_complete`](https://github.com/0thernes/self-distributive-equational-frontier/blob/d25c16b1ce8b55f379f899b6e6eca3b1f90130fd/lean/SelfDistributive/CompleteAtlas.lean#L772), [`SelfDistributive.BadLaver.badLaver_odd_not_ld`](https://github.com/0thernes/self-distributive-equational-frontier/blob/d25c16b1ce8b55f379f899b6e6eca3b1f90130fd/lean/SelfDistributive/BadLaver.lean#L219), [`SelfDistributive.FiniteZeropotent.jezek_finite_e316_implies_3trivial`](https://github.com/0thernes/self-distributive-equational-frontier/blob/d25c16b1ce8b55f379f899b6e6eca3b1f90130fd/lean/SelfDistributive/FiniteZeropotent.lean#L194), [`SelfDistributive.Equation677.ld_e677_implies_e255`](https://github.com/0thernes/self-distributive-equational-frontier/blob/d25c16b1ce8b55f379f899b6e6eca3b1f90130fd/lean/SelfDistributive/Equation677.lean#L83); axioms: propext, Classical.choice, Quot.sound. Verified across 6 independent Lean 4.35.0 kernels (12,742 theorems), Safe Rust, Zig, C11, C++20, and x86-64 ASM.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Unrestricted finite E677=>E255 and 4 infinite E371 pairs remain open; Dehornoy (1998) infinite separation is cited outside Lean; not peer reviewed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [self-distributive-equational-frontier](https://github.com/0thernes/self-distributive-equational-frontier) `v1.0.0` · archive entry `0TH-2026-039` · [paper](papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf)
 
@@ -467,6 +468,7 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Evidence.** Lean kernel; declarations [`ChiralTiling.DihedralDichotomy.dihedral_chiral_for_all_n_ge_6`](https://github.com/0thernes/chiral-group-tiling-frontier/blob/64bb397a1089c43d73f45ec3e4c3f8fa4727347a/lean/ChiralTiling/DihedralDichotomy.lean#L356), [`ChiralTiling.DihedralDichotomy.dicyclic_chiral_for_all_n_ge_6`](https://github.com/0thernes/chiral-group-tiling-frontier/blob/64bb397a1089c43d73f45ec3e4c3f8fa4727347a/lean/ChiralTiling/DihedralDichotomy.lean#L636), [`ChiralTiling.FrobeniusInfinite.frobenius_chiral_infinite`](https://github.com/0thernes/chiral-group-tiling-frontier/blob/64bb397a1089c43d73f45ec3e4c3f8fa4727347a/lean/ChiralTiling/FrobeniusInfinite.lean#L572), [`ChiralTiling.FourierDiode.a4_rank1_parity_diode_chiral`](https://github.com/0thernes/chiral-group-tiling-frontier/blob/64bb397a1089c43d73f45ec3e4c3f8fa4727347a/lean/ChiralTiling/FourierDiode.lean#L407); axioms: propext, Classical.choice, Quot.sound. Verified across 6 independent Lean 4.35.0 kernels (10,916 theorems), Safe Rust (#![forbid(unsafe_code)]), Python, Zig, C11, and C++20.
 - **Audit (2026-12-05).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Conjecture 5.3 (absence of chiral 3-tiles in arbitrary finite non-abelian groups) remains explicitly OPEN; not peer reviewed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [chiral-group-tiling-frontier](https://github.com/0thernes/chiral-group-tiling-frontier) `v1.0.0` · archive entry `0TH-2026-040` · [paper](papers/0TH-2026-040_chiral-group-tiling-frontier/Donahue_2026_Chiral_Group_Tiling_Frontier.pdf)
 
@@ -707,7 +709,6 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Limit.** blochAtSign is a separate definition with no lemma linking it to the Bloch evaluation map.
 - **Limit.** Tabei, arXiv:2608.00103 (2026-07-30, preprint), proves that no unit of ℤ[P] supported in B(4) has nontrivial reduction mod 2, which implies the non-unit conclusion for all these lifts.
 - **Limit.** Whether ℤ[P] has any non-trivial unit remains open (Gardam, arXiv:2312.05240, found none).
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -721,7 +722,6 @@ Source repositories at the last live sync (`2026-12-05T00:41:09Z`): 9 of 49 matc
 - **Limit.** Points over extension fields F_{p^k} are not covered.
 - **Limit.** No code dimension k_p(L) is defined in Lean.
 - **Limit.** No literature search was done for these computations, and no source is cited that poses the all-primes question as open.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -1293,7 +1293,6 @@ None recorded.
 - **Limit.** The isomorphism between the normal-form model and the presented group is not formalized.
 - **Limit.** No lemma links the injective coefficient map psiFormal to the evaluation map, and over ℤ the evaluation map alone is not injective.
 - **Limit.** The 4×4 representation is standard (Passman, arXiv:2108.06570) and is not cited by the repository.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -1307,7 +1306,6 @@ None recorded.
 - **Limit.** The theorem named for the Hensel tower contains no Hensel statement; the generic identity is never applied to Gardam's unit.
 - **Limit.** No theorem links the determinant routine to the Bloch evaluation map.
 - **Limit.** Surjunctivity is already known for the sofic group P; the cellular automaton is the standard one attached to a unit.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -1321,7 +1319,6 @@ None recorded.
 - **Limit.** The hypotheses fail over ℤ, ℚ and F_p with p ≡ ±2 mod 5 (the quadratics have discriminant 5), so those cases need an extension field.
 - **Limit.** Characteristic 2 is covered only by one line over F₄.
 - **Limit.** The qubit no-strings property is Haah's (arXiv:1101.1962), and Kim (arXiv:1202.0052) gives no-string conditions for qudit cubic codes; the repository compares with neither.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -1334,7 +1331,6 @@ None recorded.
 - **Limit.** The identity also holds for u = 1, so commutation does not depend on Gardam's unit.
 - **Limit.** The paper's k(M_L) = 4·k_Haah(L) is not in Lean.
 - **Limit.** Related prior constructions exist (Tian–Samperton–Wang arXiv:1812.02101; Lin–Pryadko arXiv:2306.16400); 'first' is unsupported.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
@@ -1347,7 +1343,6 @@ None recorded.
 - **Limit.** The minimum is not strict: the constant function satisfies all hypotheses.
 - **Limit.** No Ronkin function or real-valued function is formalized.
 - **Limit.** No braid group B₄ is defined, and that the two permutations are monodromies is numerical.
-- **Upstream.** The source repository has commits newer than the archived pin (latest release `zenodo-2026-11-28`). They are not covered by this audit.
 - **Check it.** `cd lean && lake build && lake env lean VerifyAxioms.lean`
 - **Source.** [promislow-fracton-amoeba](https://github.com/0thernes/promislow-fracton-amoeba) `v1.0.0` · archive entry `0TH-2026-015` · [paper](papers/0TH-2026-015_promislow-fracton-amoeba/Donahue_2026_promislow_fracton_amoeba.pdf)
 
