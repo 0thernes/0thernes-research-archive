@@ -2167,7 +2167,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2179,7 +2179,8 @@
         "No Lean theorem identifies the hard-coded seed lines with HS(L(K3,3)) or HS(Petersen), and the pentagram signs have no Pauli-matrix check in Lean (squares are checked for k = 2 only).",
         "The source is an unreviewed arXiv v1 preprint and states this as an open question in its discussion, not as a conjecture; the prior-work search (arXiv, Semantic Scholar, Zenodo, web; 2026-11-26) was bounded."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 45,
@@ -2219,7 +2220,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2232,7 +2233,8 @@
         "The source is an unreviewed, AI-assisted and AI-refereed Zenodo preprint; its conjecture, definitions and Theorem B4 were read in this audit through a PDF text-extraction tool.",
         "No later resolution was found in a bounded Zenodo and web search (2026-11-26)."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 46,
@@ -2268,7 +2270,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2281,7 +2283,8 @@
         "The m = 2 member has degree 2016; the separately claimed finite degrees 75, 480 and 729344 are in modules not compiled at the pinned commit.",
         "The prior-work search was bounded; an independent Zenodo deposit made after the pinned commit (doi:10.5281/zenodo.24567331) reports related floor results and should be compared."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 47,
@@ -2312,7 +2315,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2323,7 +2326,8 @@
         "A single finite instance (N = 4, two fixed sign patterns); no statement for other N or other pairs.",
         "Jonah's preprint asks only for a cospectral C3 pair with different completion spectra; these optima are a self-posed additional statement."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 48,
@@ -2364,7 +2368,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2377,7 +2381,8 @@
         "The perfect-square condition is an elementary consequence of β₆ being an integer.",
         "Contexts are only commuting 3-point lines {u, v, u+v}; an independent Lean formalization of a similar floor was deposited on Zenodo after the pinned commit (doi:10.5281/zenodo.24567331)."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 49,
@@ -2417,7 +2422,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2429,7 +2434,8 @@
         "Jonah's unreviewed, computer-assisted note of 20 October 2026 (doi:10.5281/zenodo.23510634) already claimed the exact values 1575 and 6975 and the negative answer; README and CLAIMS.md do not say so.",
         "The repository's own notes state these bounds should not be presented as new resolutions."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 50,
@@ -2470,7 +2476,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2483,7 +2489,8 @@
         "The 97.24% versus 0.89% miscalibration figures are exact-rational Python computations; Lean proves only a false-positive probability above 4.3% for a 36-round tree.",
         "The statements concern a deterministic null model; measurement compatibility of a physical device is not addressed."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 51,
@@ -2518,7 +2525,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
+      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -2530,7 +2537,8 @@
         "d(W(3,2)) is not determined exactly in Lean (only 2 ≤ d ≤ 3), although arXiv:2610.26465, Sec. 1, reports the value 3 as known.",
         "Literature status: Li, Gupta and Ganesh (arXiv:2610.26465, Sec. 1) list W(5,2) (63) and its quadrics (21 and 9) as known exact values. They cite de Boutray et al. (J. Phys. A 55 (2022) 475301, arXiv:2105.13798) and Muller et al. (Math. Struct. Comp. Sci. 34 (2024) 322–343, arXiv:2305.10225); those sources were not re-read here. Q⁺(3,2) is the Peres–Mermin square."
       ],
-      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean"
+      "check": "cd lean && lake exe cache get && lake build HoggarBound ContextualityTensor Evidence Solution VerifyAll && lake env lean VerifyAll.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 52,
@@ -6605,7 +6613,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "d0cb107e177cf0abe4f24f4512ba1234f9a0a001",
+      "audited_commit": "39ebf1e081e592752a7e91c8f2d984ce3efc4d28",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6615,7 +6623,8 @@
       "limits": [
         "Applies to finite multi-qubit Pauli/symplectic geometries formalized in Lean; physical hardware noise is outside formal scope; not peer reviewed."
       ],
-      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean",
+      "audit_date": "2026-12-04"
     },
     {
       "n": 116,
