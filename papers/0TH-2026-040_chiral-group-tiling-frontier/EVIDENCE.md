@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/chiral-group-tiling-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:64a9e2f62792b9354c263af773f2e0569f09dee6` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851240 |
 
 ## Core Result
 

@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:27d88cee16c2c69cf20cb5b7049ffec815efe610` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851236 |
 
 ## Core Result
 

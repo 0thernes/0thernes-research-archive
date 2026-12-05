@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/simplex-laver-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:6731f3a7eb0436347039b7b297d3f6c5112d86ef` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851228 |
 
 ## Core Result
 

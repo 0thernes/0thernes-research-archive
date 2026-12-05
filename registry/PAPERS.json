@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-05T01:23:57Z"
+    "updated_utc": "2026-12-05T01:53:21Z"
   },
   "papers": [
     {
@@ -1464,7 +1464,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "submodule_path": "repos/erdos-142-frontier-dossier",
-      "pinned_commit": "d7affdf3fe84ba9175026113e85fc3768c97f32a",
+      "pinned_commit": "000051c7c03c74712412f69bf9639939962a1747",
       "release_url": "https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v2.1.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-030_erdos-142-frontier-dossier/NEON4_ERDOS142_WHITE_PAPER.pdf",
@@ -1486,7 +1486,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851292"
       },
       "core_result": "Waves 1-11 Unified Seal & Tsotchke 27-Repo Bridge: 132/132 zero-Mathlib Lean 4.35.0 theorems across 24 modules (51/132 zero Classical.choice, 0 forbidden axioms, lake build --wfail + leanchecker exit 0) adding self-contained unconditional higher-k Roth escape (K6RothEscape.lean: exact beta_6(1..6), all-period cyclic ceiling 5/7, exact margin 2/105 at k=6,D=5, plus k=6,D=7 period-50 step-8 escape 17/25), closing alpha_4(H_5)=m_3(AG(3,5))=42 (HeisenbergH5.lean, Q13), universal exponent-4 abelian bound 2|S|<=|G|+|G[2]| closing alpha_4(Z_4^3)=36 in zero search (Exponent4GroupBound.lean), infinite-dimensional sharp Z_4^n dichotomy with equality iff n in {1,2,3} and strict drop for all n>=4 (Z4RankObstruction.lean: alpha_4(Z_4^4)<=135), order-64 abelian staircase & Z_2-doubling (Order64Abelian.lean), universal extraspecial 2-group half-density escape & order-16 non-abelian k=3/k=4 sign-flip (Extraspecial3APEscape.lean), general k-AP Erdos-Selfridge potential theorem strictly in [propext, Quot.sound] (ErdosSelfridgeKAP.lean), T5.17/E21 saturation asymptotics (SaturationAsymptotics.lean), kernel-checked DIMACS+RUP+deletion LRAT soundness with 6 live CaDiCaL replays & zero-TCB W(2;3)<=9 (LratSoundness.lean), P5.7 RothEscape + cap_3(Z_13..Z_19) + higher-k escapes (RothEscape.lean), T5.11 exact PSD onset N=15 & T5.10 dual (PsdSeparation.lean), INF1 totalizer soundness, Csajbok-Nagy Theta(sqrt N) formalization, k=4 saturation sandwich, SoS_2/SA_2^full barriers, Erdos142Patched refutation, and 12 Wave 4 deformed-variant theorems; 110/110 6-family Verified-LRAT SAT suite + 6/6 SB38 tamper controls; tri-verified compressed binary D-flow certificates through D=84 & k=4,D=27..34 (verify_dflow_cert.rs live in CI); 14/14 zero-float SA_R2 certificates through N=40 (<= 94,340,413/200,000,000 = 0.471702065); bit-for-bit opposite-traversal Zig ReleaseSafe + OpenMP gap-free N=1..100 top-tail log-concavity + 4th failure at N=104 (ratio 0.937430); compiled Eshkol Elsholtz-Roth 2026 AD, native 16-qubit libquantumsim.dll (k=3..6 QGTL), pre-registered 480-trial Intel RDSEED + Moonlab vs. PRNG null study (NULL_HELD_NO_ENTROPY_ADVANTAGE), pure-C SpinNN RBM, and Tectonic-clean v2.1.0 zero-overfull compiled AMS-LaTeX monograph PDF (proof mechanisms, Statement-Fidelity table & 19-entry bibliography), 0-issue automated Math Prose/Notation/Table-Pipe CI linter, companion atlas v0.19.6 Edition 7.6 sync (Order-64 Commutator Rigidity Staircase, universal Avoider-Enforcer, exact Q6=6/13 & s_4(1-46)), Playbook v1.3 Statement-Fidelity/Literature/Legal logs, 60/60 Build Standard audit, 4/4 cross-platform Ubuntu+Windows CI green, and SWH snapshot swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559.",
       "verification_boundary": "Erdos Problem #142 remains OPEN (0 grand conjectures retired). All 132 Lean 4.35.0 theorems across 24 zero-Mathlib modules are verified by lake build --wfail and leanchecker (0 sorry, 0 native_decide, 0 custom axioms, 51/132 zero Classical.choice, NegativeTamperTest exit 1; Waves 1-8 67/67 and Waves 10-11 chained modules additionally certified across 5 independent Lean kernels); all 110 SAT UNSAT proofs are independently verified by pure-Python LRAT checking with 6/6 SB38 tamper rejections; all compressed binary D-flow certificates (D=52..84, k=4 D=27..34), 14/14 SA_R2 dual certificates (N=16..19 & N=26..40), gap-free N=1..100 + bit-for-bit double-verified N=104 log-concavity counts, I_3(1..52), s_3(1..65), s_4(1..44), positional games, 314 Wave 4 records, G7 blindspots, 120-site Z_4^4 witness, and Kronecker Behrend counts are zero-float exact integer/rational certificates; float64 Lee-Yang roots, DFT/Gowers norms, ED/QGTL/MBL/libquantumsim.dll, 480-trial RDSEED nonparametric RCT, SpinNN RBM training, Eshkol AD, and R^2 fits are tagged numerical_approximation. All Neon-lane errata including E34 and LratSoundness axiom prose closed. Not peer reviewed; AI-assisted under human direction.",
@@ -1647,7 +1647,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:70ea46bd8a005ad815fa8382a275040632dd97e7",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851222"
       },
       "core_result": "Proves universal dual-unitarity of every finite non-degenerate set-theoretic YBE solution (T1), exact collision-energy bounds K(r) in [d^2, d^4] with boundary equivalences (T2), universal irretractability of bi-Latin YBE gates (T3), Artin-Schreier p|m linear obstructions (T4), unimodular SL_4(Z) infinite AME(4,n^2) perfect-tensor family (T5), strict 4-tier entanglement hierarchy (T6), 100%-closed 160x160 = 25,600-theorem Cycle-Set Equational Atlas (T7), 42,437 strictly irreducible pure-RUP LRAT lambda-calculus no-go theorems closing general 2-unitary YBE solutions at d=3,5,6 directly inside Lean's kernel with 0 external SAT trust (T9a-c), and globally optimal 7-CNOT zero-X-gate synthesis over all 20,160 matrices of GL_4(F_2) (T10a-b), corroborated across C11, x86-64 ASM, C++20, Safe Rust, Zig, Eshkol LLVM, and Moonlab WASM.",
       "verification_boundary": "All 69,226 Lean 4.35.0 theorems (70 flagship audited decls strictly in [propext, Quot.sound], 0 Classical.choice, 0 sorry) are checked across 6 independent kernels; Moonlab WASM, QGTL differential geometry, Eshkol float64 AD, and 80,000-state Haar Monte Carlo are numerical_approximation outside Lean. Claims 0/2,000 external grand mega-atlas problems retired. Not peer reviewed; AI-assisted under human direction.",
@@ -1687,7 +1687,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:cb1c0b0db449795474298db634b07505eb434d0d",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851226"
       },
       "core_result": "Proves constructive choice-free Rump bijection and finite non-degeneracy on Fin n separated from infinite Z counterexample, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial witness, Laver table uniqueness for all N>=2, zero-axiom Shelf + E677 => E255, YBE 2-cocycle cohomology (H^2_YB != 0), and a 99.27%-resolved (37,356/37,632) three-universe Shelf/Rack/Cycloid Equational Implication Atlas with 1,871 cross-universe phase flips (276 pairs explicitly open).",
       "verification_boundary": "All 42,877 Lean 4.35.0 theorems (0 Classical.choice, 0 sorry) are checked across 6 independent kernels; 276 atlas pairs remain explicitly open; Moonlab/QGTL and QRNG null benchmark (p_Holm=0.634) are numerical/empirical outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
@@ -1728,7 +1728,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:6731f3a7eb0436347039b7b297d3f6c5112d86ef",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851228"
       },
       "core_result": "Establishes: (1) 100%-resolved 158-law Left-Distributive Equational Atlas (24,806 pairs, 0 open); (2) Laver tower uniqueness, Universal Power-of-Two Rigidity (finite cyclic-shift LD algebra exists iff m=2^n), and exact biconditional reduction LaverPeriodConjecture <-> H_InfinitelyManyMidpointTraps; (3) Published Literature Erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) \u00a71) across all 3^18 = 387,420,489 order-3 maps to exact 198 non-isomorphic (1,115 labeled) Pentagon solutions instead of 202; and (4) the Universal Sub-Haar Rack Entanglement Barrier e_p(U_{R_*}) < (d-1)^2/(d^2+1) for all d>=2, shattered constructively by an infinite AME(4,4^m) 2-unitary braided YBE family.",
       "verification_boundary": "All 28,715 Lean 4.35.0 theorems are verified across 6 independent kernels; the parent Laver Period Conjecture remains OPEN in ZFC (only the biconditional reduction is proved); A_10..A_14 periods and d=4 OLS scan are certificate-checked across C11/Rust/Zig/ASM; Moonlab/QGTL/QRNG are numerical_approximation. Claims 0/2,000 external grand problems retired. Not peer reviewed.",
@@ -1769,7 +1769,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:aa61d64a75bc7a6fa740a3722c19377fb34bbaca",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851232"
       },
       "core_result": "Proves exact combinatorial characterizations of dual-unitary and 2-unitary SYBA gates, Characteristic-2 Rigidity (every involutive block-linear 2-unitary SYBA in GL_4(R) over any commutative ring R forces 1+1=0), unimodular SL_4(Z) universal ring families M_ord6 and M_fib yielding AME(4,m^2) gates of exact braid order lcm(2,m) for all m>=2, rank-2 birack 2-cocycle torus with flat QGT (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas (334 pairs open).",
       "verification_boundary": "All 25,847 Lean 4.35.0 theorems are verified across 6 independent kernels; 334 atlas pairs and general prime-power GL_4(F_q) census formula N(q)=q(q-1)^4(q+1) remain explicitly open; CaDiCaL SAT, Eshkol AD, and Moonlab WASM lie outside Lean. Not peer reviewed.",
@@ -1810,7 +1810,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:27d88cee16c2c69cf20cb5b7049ffec815efe610",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851236"
       },
       "core_result": "Proves translational tiling divisibility, exact integer Farkas weak-tiling duality, an explicit rational positive-definite Galois-invariant functional tiling pair (f,g) on Z_144 satisfying strict (T1) on both factors while violating (T2) simultaneously (external exact MILP UNSAT for 1<=M<=143), cyclotomic Butson Hadamard spectral non-tiles BH(6,3) in Z_3^4 (with exact half-integral Lev-Matolcsi weak-tiling complement) and BH(6,4) in Z_4^4 x Z_2, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264 atomic theorems verifying exact Fuglede equivalence (7,008 = 7,008) across all 26 finite abelian groups of order 2<=|G|<=18.",
       "verification_boundary": "All 20,392 Lean 4.35.0 theorems are checked across 6 independent kernels; M<=143 UNSAT (MILP) and Z_3^3/Z_4^3/Z_4^4 UNSAT (SAT) are explicitly separated as external solvers; Eshkol AD, Moonlab/QGTL, and QRNG null benchmark (p_Holm=1.000) lie outside Lean. Continuous 1D Fuglede remains OPEN. Not peer reviewed.",
@@ -1851,7 +1851,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:6c8c33d4a5cb78152e6e7d2f4b5ef102a9067ac6",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851238"
       },
       "core_result": "Resolves 100% of the 410x410 = 168,100-pair chiral order-<=3 finite-shelf equational implication atlas (69,069 true, 99,031 false, 0 open, 104 equivalence classes, sharp minimal countermodel M_{48,9} at n=9), proves universal odd Bad Laver non-LD obstruction at (n-3,n-1,0) and 2-adic exact-LD tail transfer f(m*2^k) >= 2/m, zero-axiom Shelf/Rack/Quandle <-> QYBE and Guarnieri-Vendramin skew-left-brace bridges, generalized finite Jezek 3-triviality collapse, and zero-axiom LD + E677 => E255 + finite reduction.",
       "verification_boundary": "All 12,742 Lean 4.35.0 theorems are checked across 6 independent kernels; Dehornoy (1998) infinite separation is cited externally; unrestricted finite E677 => E255 and 4 infinite E371 pairs remain explicitly open; Moonlab/QGTL/QRNG are classical CPU demonstrations outside Lean. Not peer reviewed.",
@@ -1892,7 +1892,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:64a9e2f62792b9354c263af773f2e0569f09dee6",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.24851240"
       },
       "core_result": "Classifies all 24 non-abelian finite groups of order <=21 into exactly 9 ambidextrous and 15 chirally broken groups (169,638 subsets checked), proves complete Dihedral and Dicyclic dichotomies (D_n and Dic_n chirally broken iff n>=6), infinite odd-order Frobenius chirality on Z_p rtimes_r Z_q, unique-involution refutation in SL(2,3), zero-axiom odd-power conjugation half-tile self-commuting laws for Q_8 x Z_2 and Q_8 x Z_3, the A_4 rank-1 SO(3,Z) parity diode, exact Z[omega] verification of Tao's Z_3^5 / Q_8 / S_3 Peter-Weyl counterexamples, and the Pauli_16 quantum chiral orthogonality barrier.",
       "verification_boundary": "All 10,916 Lean 4.35.0 theorems are checked across 6 independent kernels; Conjecture 5.3 (3-element ambidexterity across all finite non-abelian groups) remains explicitly OPEN; Moonlab/QGTL/QRNG demos lie outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",

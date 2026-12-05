@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:27d88cee16c2c69cf20cb5b7049ffec815efe610",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851236"
   },
   "core_result": "Proves translational tiling divisibility, exact integer Farkas weak-tiling duality, an explicit rational positive-definite Galois-invariant functional tiling pair (f,g) on Z_144 satisfying strict (T1) on both factors while violating (T2) simultaneously (external exact MILP UNSAT for 1<=M<=143), cyclotomic Butson Hadamard spectral non-tiles BH(6,3) in Z_3^4 (with exact half-integral Lev-Matolcsi weak-tiling complement) and BH(6,4) in Z_4^4 x Z_2, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264 atomic theorems verifying exact Fuglede equivalence (7,008 = 7,008) across all 26 finite abelian groups of order 2<=|G|<=18.",
   "verification_boundary": "All 20,392 Lean 4.35.0 theorems are checked across 6 independent kernels; M<=143 UNSAT (MILP) and Z_3^3/Z_4^3/Z_4^4 UNSAT (SAT) are explicitly separated as external solvers; Eshkol AD, Moonlab/QGTL, and QRNG null benchmark (p_Holm=1.000) lie outside Lean. Continuous 1D Fuglede remains OPEN. Not peer reviewed.",

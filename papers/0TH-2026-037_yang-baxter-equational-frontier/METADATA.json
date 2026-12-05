@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:aa61d64a75bc7a6fa740a3722c19377fb34bbaca",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851232"
   },
   "core_result": "Proves exact combinatorial characterizations of dual-unitary and 2-unitary SYBA gates, Characteristic-2 Rigidity (every involutive block-linear 2-unitary SYBA in GL_4(R) over any commutative ring R forces 1+1=0), unimodular SL_4(Z) universal ring families M_ord6 and M_fib yielding AME(4,m^2) gates of exact braid order lcm(2,m) for all m>=2, rank-2 birack 2-cocycle torus with flat QGT (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas (334 pairs open).",
   "verification_boundary": "All 25,847 Lean 4.35.0 theorems are verified across 6 independent kernels; 334 atlas pairs and general prime-power GL_4(F_q) census formula N(q)=q(q-1)^4(q+1) remain explicitly open; CaDiCaL SAT, Eshkol AD, and Moonlab WASM lie outside Lean. Not peer reviewed.",

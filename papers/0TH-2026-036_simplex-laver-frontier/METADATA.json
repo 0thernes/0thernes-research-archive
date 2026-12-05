@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:6731f3a7eb0436347039b7b297d3f6c5112d86ef",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851228"
   },
   "core_result": "Establishes: (1) 100%-resolved 158-law Left-Distributive Equational Atlas (24,806 pairs, 0 open); (2) Laver tower uniqueness, Universal Power-of-Two Rigidity (finite cyclic-shift LD algebra exists iff m=2^n), and exact biconditional reduction LaverPeriodConjecture <-> H_InfinitelyManyMidpointTraps; (3) Published Literature Erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) \u00a71) across all 3^18 = 387,420,489 order-3 maps to exact 198 non-isomorphic (1,115 labeled) Pentagon solutions instead of 202; and (4) the Universal Sub-Haar Rack Entanglement Barrier e_p(U_{R_*}) < (d-1)^2/(d^2+1) for all d>=2, shattered constructively by an infinite AME(4,4^m) 2-unitary braided YBE family.",
   "verification_boundary": "All 28,715 Lean 4.35.0 theorems are verified across 6 independent kernels; the parent Laver Period Conjecture remains OPEN in ZFC (only the biconditional reduction is proved); A_10..A_14 periods and d=4 OLS scan are certificate-checked across C11/Rust/Zig/ASM; Moonlab/QGTL/QRNG are numerical_approximation. Claims 0/2,000 external grand problems retired. Not peer reviewed.",

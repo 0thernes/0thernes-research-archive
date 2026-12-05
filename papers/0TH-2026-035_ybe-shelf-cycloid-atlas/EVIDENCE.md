@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/ybe-shelf-cycloid-atlas/actions |
 | Software Heritage SWHID | `swh:1:snp:cb1c0b0db449795474298db634b07505eb434d0d` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851226 |
 
 ## Core Result
 

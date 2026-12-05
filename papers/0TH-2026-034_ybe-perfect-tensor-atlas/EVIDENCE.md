@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/ybe-perfect-tensor-atlas/actions |
 | Software Heritage SWHID | `swh:1:snp:70ea46bd8a005ad815fa8382a275040632dd97e7` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851222 |
 
 ## Core Result
 

@@ -32,7 +32,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:cb1c0b0db449795474298db634b07505eb434d0d",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851226"
   },
   "core_result": "Proves constructive choice-free Rump bijection and finite non-degeneracy on Fin n separated from infinite Z counterexample, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial witness, Laver table uniqueness for all N>=2, zero-axiom Shelf + E677 => E255, YBE 2-cocycle cohomology (H^2_YB != 0), and a 99.27%-resolved (37,356/37,632) three-universe Shelf/Rack/Cycloid Equational Implication Atlas with 1,871 cross-universe phase flips (276 pairs explicitly open).",
   "verification_boundary": "All 42,877 Lean 4.35.0 theorems (0 Classical.choice, 0 sorry) are checked across 6 independent kernels; 276 atlas pairs remain explicitly open; Moonlab/QGTL and QRNG null benchmark (p_Holm=0.634) are numerical/empirical outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",

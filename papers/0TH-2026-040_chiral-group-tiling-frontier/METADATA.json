@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:64a9e2f62792b9354c263af773f2e0569f09dee6",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851240"
   },
   "core_result": "Classifies all 24 non-abelian finite groups of order <=21 into exactly 9 ambidextrous and 15 chirally broken groups (169,638 subsets checked), proves complete Dihedral and Dicyclic dichotomies (D_n and Dic_n chirally broken iff n>=6), infinite odd-order Frobenius chirality on Z_p rtimes_r Z_q, unique-involution refutation in SL(2,3), zero-axiom odd-power conjugation half-tile self-commuting laws for Q_8 x Z_2 and Q_8 x Z_3, the A_4 rank-1 SO(3,Z) parity diode, exact Z[omega] verification of Tao's Z_3^5 / Q_8 / S_3 Peter-Weyl counterexamples, and the Pauli_16 quantum chiral orthogonality barrier.",
   "verification_boundary": "All 10,916 Lean 4.35.0 theorems are checked across 6 independent kernels; Conjecture 5.3 (3-element ambidexterity across all finite non-abelian groups) remains explicitly OPEN; Moonlab/QGTL/QRNG demos lie outside Lean. Claims 0/2,000 external grand problems retired. Not peer reviewed.",

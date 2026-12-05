@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:6c8c33d4a5cb78152e6e7d2f4b5ef102a9067ac6",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851238"
   },
   "core_result": "Resolves 100% of the 410x410 = 168,100-pair chiral order-<=3 finite-shelf equational implication atlas (69,069 true, 99,031 false, 0 open, 104 equivalence classes, sharp minimal countermodel M_{48,9} at n=9), proves universal odd Bad Laver non-LD obstruction at (n-3,n-1,0) and 2-adic exact-LD tail transfer f(m*2^k) >= 2/m, zero-axiom Shelf/Rack/Quandle <-> QYBE and Guarnieri-Vendramin skew-left-brace bridges, generalized finite Jezek 3-triviality collapse, and zero-axiom LD + E677 => E255 + finite reduction.",
   "verification_boundary": "All 12,742 Lean 4.35.0 theorems are checked across 6 independent kernels; Dehornoy (1998) infinite separation is cited externally; unrestricted finite E677 => E255 and 4 infinite E371 pairs remain explicitly open; Moonlab/QGTL/QRNG are classical CPU demonstrations outside Lean. Not peer reviewed.",

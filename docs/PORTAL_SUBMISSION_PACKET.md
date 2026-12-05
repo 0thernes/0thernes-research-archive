@@ -62,3 +62,17 @@ All **13** repositories below passed `scripts/validate_palomar_v04.py` (`0` erro
   2. `mo-513417` (Gardam support-21 minimality in `𝔽₂[P]`): `promislow-fracton-amoeba/lean/PromislowFracton/SupportMinimalityBridge.lean` (odd support parity, `𝔽₂[t,t⁻¹]` unique-monomial unit rigidity, char-2 `det₄` multiplicativity, exhaustive 16-coset support-3 impossibility, unconditional `|supp| ≥ 5` lower bound, Gardam support-21 witness, reduction to `{5..19}`).
   3. `mo-321773` (Bad Laver first-row periods): `self-distributive-equational-frontier/lean/SelfDistributive/MO321773Bridge.lean` (exact `OMA.S_mo_321773` equivalence, universal 2-adic period divisibility transfer `p_q ∣ p_{mq}`, certified `N=0..3` ladders up to `p=12`).
 - **Factual Prior-Work Record (`arxiv-2610.17046`):** Filed cleanly as [`lefttosolve2/open-math-agents#194711`](https://github.com/lefttosolve2/open-math-agents/issues/194711) citing commit `df6cab4b2b6c` (`2026-11-20`) and Zenodo DOI `10.5281/zenodo.24618574` (`2026-11-28`), predating PR `#164101` (`2026-12-02`) by 11 days.
+
+
+## Minted Zenodo DOIs (2026-12-05 — 8/8 Live)
+
+| Repository | Release | Permanent Version DOI | Concept DOI |
+|---|---|---|---|
+| `ybe-perfect-tensor-atlas` | `v1.2.1` | [`10.5281/zenodo.24851222`](https://doi.org/10.5281/zenodo.24851222) | `10.5281/zenodo.24851221` |
+| `ybe-shelf-cycloid-atlas` | `v1.0.1` | [`10.5281/zenodo.24851226`](https://doi.org/10.5281/zenodo.24851226) | `10.5281/zenodo.24851225` |
+| `simplex-laver-frontier` | `v1.0.1` | [`10.5281/zenodo.24851228`](https://doi.org/10.5281/zenodo.24851228) | `10.5281/zenodo.24851227` |
+| `yang-baxter-equational-frontier` | `v1.0.1` | [`10.5281/zenodo.24851232`](https://doi.org/10.5281/zenodo.24851232) | `10.5281/zenodo.24851231` |
+| `fuglede-spectral-tiling-frontier` | `v1.0.1` | [`10.5281/zenodo.24851236`](https://doi.org/10.5281/zenodo.24851236) | `10.5281/zenodo.24851235` |
+| `self-distributive-equational-frontier` | `v1.0.1` | [`10.5281/zenodo.24851238`](https://doi.org/10.5281/zenodo.24851238) | `10.5281/zenodo.24851237` |
+| `chiral-group-tiling-frontier` | `v1.0.1` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) | `10.5281/zenodo.24851239` |
+| `erdos-142-frontier-dossier` | `v2.1.2` | [`10.5281/zenodo.24851292`](https://doi.org/10.5281/zenodo.24851292) | `10.5281/zenodo.24851291` |

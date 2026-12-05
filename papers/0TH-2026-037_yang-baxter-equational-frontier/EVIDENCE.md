@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/yang-baxter-equational-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:aa61d64a75bc7a6fa740a3722c19377fb34bbaca` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851232 |
 
 ## Core Result
 

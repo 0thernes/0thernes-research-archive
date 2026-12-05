@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/self-distributive-equational-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:6c8c33d4a5cb78152e6e7d2f4b5ef102a9067ac6` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851238 |
 
 ## Core Result
 

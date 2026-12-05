@@ -6560,7 +6560,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "d7affdf3fe84ba9175026113e85fc3768c97f32a",
+      "audited_commit": "000051c7c03c74712412f69bf9639939962a1747",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",

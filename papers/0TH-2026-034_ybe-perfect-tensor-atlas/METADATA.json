@@ -32,7 +32,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:70ea46bd8a005ad815fa8382a275040632dd97e7",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.24851222"
   },
   "core_result": "Proves universal dual-unitarity of every finite non-degenerate set-theoretic YBE solution (T1), exact collision-energy bounds K(r) in [d^2, d^4] with boundary equivalences (T2), universal irretractability of bi-Latin YBE gates (T3), Artin-Schreier p|m linear obstructions (T4), unimodular SL_4(Z) infinite AME(4,n^2) perfect-tensor family (T5), strict 4-tier entanglement hierarchy (T6), 100%-closed 160x160 = 25,600-theorem Cycle-Set Equational Atlas (T7), 42,437 strictly irreducible pure-RUP LRAT lambda-calculus no-go theorems closing general 2-unitary YBE solutions at d=3,5,6 directly inside Lean's kernel with 0 external SAT trust (T9a-c), and globally optimal 7-CNOT zero-X-gate synthesis over all 20,160 matrices of GL_4(F_2) (T10a-b), corroborated across C11, x86-64 ASM, C++20, Safe Rust, Zig, Eshkol LLVM, and Moonlab WASM.",
   "verification_boundary": "All 69,226 Lean 4.35.0 theorems (70 flagship audited decls strictly in [propext, Quot.sound], 0 Classical.choice, 0 sorry) are checked across 6 independent kernels; Moonlab WASM, QGTL differential geometry, Eshkol float64 AD, and 80,000-state Haar Monte Carlo are numerical_approximation outside Lean. Claims 0/2,000 external grand mega-atlas problems retired. Not peer reviewed; AI-assisted under human direction.",

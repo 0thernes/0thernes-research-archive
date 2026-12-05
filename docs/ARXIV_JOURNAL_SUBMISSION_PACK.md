@@ -103,3 +103,17 @@ Include verbatim in the submission form / Acknowledgments section of every venue
    - Review draft `r-5515904420637431779` to Prof. Neven Elezović (`neven.elezovic@fer.hr`) & Dr. Nikola Banić (`nbanic@gmail.com`) (DOI `10.5281/zenodo.24618574` is already live!) and click **Send**.
 3. **Upload Flagships #1–#5 to arXiv (<https://arxiv.org/submit>):** Upload each verified `dist/arxiv_submission.tar.gz` directly, paste the matching abstract and MSC2020 codes above (obtain category endorsement if prompted for first-time `math.PR` / `quant-ph` / `math.QA` / `math.CA` / `math.GR` deposit).
 4. **Submit to Peer-Reviewed Journals:** Submit Flagship #2 (`0TH-2026-034`) to *Quantum* directly from its arXiv ID, Flagship #1 (`0TH-2026-006`) to *Experimental Mathematics*, Flagship #3 (`0TH-2026-036`) to *Journal of Symbolic Computation*, Flagship #4 (`0TH-2026-038`) to *Discrete Mathematics*, and Flagship #5 (`0TH-2026-040`) to *Journal of Algebraic Combinatorics*.
+
+
+## Newly Minted Permanent Zenodo DOIs (2026-12-05)
+
+| Repository | Version DOI | Concept DOI |
+|---|---|---|
+| `ybe-perfect-tensor-atlas` | [`10.5281/zenodo.24851222`](https://doi.org/10.5281/zenodo.24851222) | `10.5281/zenodo.24851221` |
+| `ybe-shelf-cycloid-atlas` | [`10.5281/zenodo.24851226`](https://doi.org/10.5281/zenodo.24851226) | `10.5281/zenodo.24851225` |
+| `simplex-laver-frontier` | [`10.5281/zenodo.24851228`](https://doi.org/10.5281/zenodo.24851228) | `10.5281/zenodo.24851227` |
+| `yang-baxter-equational-frontier` | [`10.5281/zenodo.24851232`](https://doi.org/10.5281/zenodo.24851232) | `10.5281/zenodo.24851231` |
+| `fuglede-spectral-tiling-frontier` | [`10.5281/zenodo.24851236`](https://doi.org/10.5281/zenodo.24851236) | `10.5281/zenodo.24851235` |
+| `self-distributive-equational-frontier` | [`10.5281/zenodo.24851238`](https://doi.org/10.5281/zenodo.24851238) | `10.5281/zenodo.24851237` |
+| `chiral-group-tiling-frontier` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) | `10.5281/zenodo.24851239` |
+| `erdos-142-frontier-dossier` | [`10.5281/zenodo.24851292`](https://doi.org/10.5281/zenodo.24851292) | `10.5281/zenodo.24851291` |

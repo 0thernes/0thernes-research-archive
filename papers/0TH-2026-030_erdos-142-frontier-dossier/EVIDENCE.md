@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-frontier-dossier |
-| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `d7affdf3fe84ba9175026113e85fc3768c97f32a` |
+| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `000051c7c03c74712412f69bf9639939962a1747` |
 | GitHub Release | https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v2.1.0 |
 | Frozen Archived PDF | `papers/0TH-2026-030_erdos-142-frontier-dossier/NEON4_ERDOS142_WHITE_PAPER.pdf` |
 | Frozen PDF SHA-256 | `29195e1076c7e9a3d66f8dd3ee67c59f606cdbd466d840f39ae9b4564b3b65de` |
@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47089433468 |
 | Software Heritage SWHID | `swh:1:snp:c4b464500d97039af81f9232dc04078f4b1f3559` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.24851292 |
 
 ## Core Result
 
