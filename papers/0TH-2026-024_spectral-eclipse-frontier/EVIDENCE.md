@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Quantum Information Theory / Spectral Theory / Mathematical Physics / Formal Verification  
 **Version / Date:** `v1.1.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, hard Batteries linter, live tamper comparator gate & 3-OS CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, hard Batteries linter, live tamper comparator gate & 3-OS CI verified; LIVE Palomar Registry PALOMAR-2026-12-03-000079)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:37fd5b55ad30a2e1cedc2949415bfacf4d5d1efc` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618573 |
+| Palomar Registry | [`PALOMAR-2026-12-03-000079`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000079&version=1) |
 
 ## Core Result
 

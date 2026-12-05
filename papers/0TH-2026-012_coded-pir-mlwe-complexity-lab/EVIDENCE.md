@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Information Theory / Post-Quantum Cryptography / Computational Complexity  
 **Version / Date:** `v5.4.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, live negative tamper gate & cross-platform CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, live negative tamper gate & cross-platform CI verified; LIVE Palomar Registry PALOMAR-2026-12-04-000034)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:badfe4328be66ecd30b2e745b31e7dd232fe3aa9` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618614 |
+| Palomar Registry | [`PALOMAR-2026-12-04-000034`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000034&version=1) |
 
 ## Core Result
 

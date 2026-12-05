@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Mathematical Statistics / Probability Theory  
 **Version / Date:** `v2.7.1` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; Lean 4.35.0, zero @[nolint], theorem+definition axiom audit, leanchecker NonVacuity replay, six comparator checker runs + live negative sorry-tamper rejection, X.509 RFC 3161 & 3-OS CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; Lean 4.35.0, zero @[nolint], theorem+definition axiom audit, leanchecker NonVacuity replay, six comparator checker runs + live negative sorry-tamper rejection, X.509 RFC 3161 & 3-OS CI verified; LIVE Palomar Registry PALOMAR-2026-12-03-000002)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:7374ae324967c1eb8c5a11f16bdf58763e6db39a` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618574 |
+| Palomar Registry | [`PALOMAR-2026-12-03-000002`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000002&version=1) |
 
 ## Core Result
 

@@ -77,16 +77,28 @@ All **13** repositories below passed `scripts/validate_palomar_v04.py` (`0` erro
 | `chiral-group-tiling-frontier` | `v1.0.1` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) | `10.5281/zenodo.24851239` |
 | `erdos-142-frontier-dossier` | `v2.1.2` | [`10.5281/zenodo.24851292`](https://doi.org/10.5281/zenodo.24851292) | `10.5281/zenodo.24851291` |
 
-## Live Palomar v0.4 Submission Status (2026-12-05)
+## Live Palomar Registry Entries (2026-12-05 — 15/15 LIVE, 212 Comparator-Verified Theorems)
 
-- **Submitted & Mechanically Verifying:** `chiral-group-tiling-frontier` (`64bb397a1089c43d73f45ec3e4c3f8fa4727347a`) — Palomar ID **`pl53d62ibcxh`**, run `47467189708`, confirmation URL `https://submit.palomar-registry.org/s#06dbe464e2911616f45ad7a5d738ca32aec0b198bfa95a5de1ab558ba72550d2`.
-- **Already Registered on Palomar:** `apollonian-sandpile-markov` (`PALOMAR-2026-12-03-000057`).
-- **Active In-Progress Reviews Ready on Dashboard:** `quantum-latin-spectrum-frontier` (`ug48aipfee33`), `barker-hadamard-frontier` (`98dtzp9we1gp`), `schur-clifford-frontier` (`qpedez0ml4ol`), `monodromia` (`l0x01bk3dg3z`), `clifford-radon-stabilizers` (`243cfxqcdv4a`, `rlalgdal87g5`).
-- **6 Newly Repaired Frontier Commits Ready for Zero-Error Palomar Submission (after 7:18 PM PST GitHub browser API rate-limit reset):**
-  - `ybe-perfect-tensor-atlas`: `e96584e742063982be4bf3365c8c233df4c76796`
-  - `ybe-shelf-cycloid-atlas`: `b54d466cb848832fb5a5cc28a4f070aec2ad87fd`
-  - `simplex-laver-frontier`: `ea7219e00d22880ee1f07eaa14909958bbf2ab92`
-  - `yang-baxter-equational-frontier`: `595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f`
-  - `fuglede-spectral-tiling-frontier`: `0787ec55ecf1d6d41604a4c5a80e7609ee74b580`
-  - `self-distributive-equational-frontier`: `fd8cdc3372a19ff50397004d0913aa4807c71b21`
+All **15** standalone zero-Mathlib Lean 4 repositories below have passed Palomar's isolated mechanical verification, Verso rendering, and editorial review, and are registered live on `palomar-registry.org`:
+
+| # | Archive ID | Repository | Live Palomar Registry Entry | Version | Verified Theorems |
+|---:|---|---|---|---:|---:|
+| 1 | `0TH-2026-010` | [catalytic-register-frontiers](https://github.com/0thernes/catalytic-register-frontiers) | [`PALOMAR-2026-11-26-000004`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000004&version=2) | `v2` | 17 |
+| 2 | `0TH-2026-006` | [multinomial-tv-conjecture](https://github.com/0thernes/multinomial-tv-conjecture) | [`PALOMAR-2026-12-03-000002`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000002&version=1) | `v1` | 10 |
+| 3 | `0TH-2026-018` | [apollonian-sandpile-markov](https://github.com/0thernes/apollonian-sandpile-markov) | [`PALOMAR-2026-12-03-000057`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000057&version=1) | `v1` | 17 |
+| 4 | `0TH-2026-025` | [clifford-radon-stabilizers](https://github.com/0thernes/clifford-radon-stabilizers) | [`PALOMAR-2026-12-03-000078`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000078&version=1) | `v1` | 23 |
+| 5 | `0TH-2026-024` | [spectral-eclipse-frontier](https://github.com/0thernes/spectral-eclipse-frontier) | [`PALOMAR-2026-12-03-000079`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000079&version=1) | `v1` | 9 |
+| 6 | `0TH-2026-004` | [kochen-specker-extremal-lab](https://github.com/0thernes/kochen-specker-extremal-lab) | [`PALOMAR-2026-12-03-000097`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000097&version=1) | `v1` | 7 |
+| 7 | `0TH-2026-016` | [zero-error-torus-frontier](https://github.com/0thernes/zero-error-torus-frontier) | [`PALOMAR-2026-12-04-000017`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000017&version=1) | `v1` | 18 |
+| 8 | `0TH-2026-013` | [p-vs-np-frontier-lab](https://github.com/0thernes/p-vs-np-frontier-lab) | [`PALOMAR-2026-12-04-000018`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000018&version=1) | `v1` | 1 |
+| 9 | `0TH-2026-017` | [octonionica](https://github.com/0thernes/octonionica) | [`PALOMAR-2026-12-04-000033`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000033&version=1) | `v1` | 8 |
+| 10 | `0TH-2026-012` | [coded-pir-mlwe-complexity-lab](https://github.com/0thernes/coded-pir-mlwe-complexity-lab) | [`PALOMAR-2026-12-04-000034`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000034&version=1) | `v1` | 5 |
+| 11 | `0TH-2026-027` | [nonlocal-magic-spectral-frontier](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | [`PALOMAR-2026-12-05-000004`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000004&version=1) | `v1` | 7 |
+| 12 | `0TH-2026-020` | [quantum-phasespace-rigidity](https://github.com/0thernes/quantum-phasespace-rigidity) | [`PALOMAR-2026-12-05-000005`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000005&version=1) | `v1` | 11 |
+| 13 | `0TH-2026-029` | [barker-hadamard-frontier](https://github.com/0thernes/barker-hadamard-frontier) | [`PALOMAR-2026-12-05-000006`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000006&version=1) | `v1` | 19 |
+| 14 | `0TH-2026-019` | [cayley-dickson-terrace-frontier](https://github.com/0thernes/cayley-dickson-terrace-frontier) | [`PALOMAR-2026-12-05-000007`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000007&version=1) | `v1` | 29 |
+| 15 | `0TH-2026-023` | [quantum-latin-spectrum-frontier](https://github.com/0thernes/quantum-latin-spectrum-frontier) | [`PALOMAR-2026-12-05-000008`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000008&version=1) | `v1` | 31 |
+
+- **Wave 5 Editorial Remediations in Progress (mechanically verified & rendered < 8 MiB):** `schur-clifford-frontier`, `quantum-latin-design-frontier`, and `weyl-magic-obstruction-frontier`.
+- **7 Newly Published Frontier Candidates (`0TH-2026-034`..`040`):** `ybe-perfect-tensor-atlas`, `ybe-shelf-cycloid-atlas`, `simplex-laver-frontier`, `yang-baxter-equational-frontier`, `fuglede-spectral-tiling-frontier`, `self-distributive-equational-frontier`, and `chiral-group-tiling-frontier`.
 - **ORCID Works Import (`0009-0006-8168-9648`):** Completed `2026-12-05T02:12Z` — `65/65` BibTeX entries (including all 8 newly minted Zenodo DOIs) submitted via HTTP `200` and merged cleanly into `110` public ORCID works.

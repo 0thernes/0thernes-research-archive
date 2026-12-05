@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Arithmetic Geometry / Number Theory / Statistical Mechanics / Algebraic Combinatorics / Formal Verification  
 **Version / Date:** `v3.0.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & cross-platform CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & cross-platform CI verified; LIVE Palomar Registry PALOMAR-2026-12-03-000057)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:392d116f12dbe6820df783848373d27bbf138c55` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618594 |
+| Palomar Registry | [`PALOMAR-2026-12-03-000057`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000057&version=1) |
 
 ## Core Result
 

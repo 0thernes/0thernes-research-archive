@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Computational Complexity / Proof Complexity / Formal Verification  
 **Version / Date:** `v1.2.0` (2026-11-26)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, negative elaboration test & cross-platform CI)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, negative elaboration test & cross-platform CI; LIVE Palomar Registry PALOMAR-2026-12-04-000018)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:bd0c8799846460f2c8d552e8a2f1317d37cd43e5` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618606 |
+| Palomar Registry | [`PALOMAR-2026-12-04-000018`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000018&version=1) |
 
 ## Core Result
 

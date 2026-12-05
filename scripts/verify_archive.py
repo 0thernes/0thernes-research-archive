@@ -106,6 +106,11 @@ def render_evidence_md(paper: dict[str, Any]) -> str:
         f"| Software Heritage SWHID | `{pres['software_heritage'] or 'Pending manual Save Code Now'}` |",
         f"| Wayback Machine Snapshot | {pres['wayback_machine'] or 'Not yet captured'} |",
         f"| External DOI | {pres['doi'] or 'None claimed'} |",
+        *(
+            [f"| Palomar Registry | [`{pres['palomar_id']}`]({pres['palomar_url']}) |"]
+            if pres.get("palomar_id") and pres.get("palomar_url")
+            else []
+        ),
         "",
         "## Core Result",
         "",
@@ -253,16 +258,19 @@ def render_papers_md(data: dict[str, Any]) -> str:
     ]
     for p in data["papers"]:
         pdir = Path(p["pdf_archive_path"]).parent.as_posix()
+        pres = p.get("preservation") or {}
+        pal_link = f" · [Palomar]({pres['palomar_url']})" if pres.get("palomar_url") else ""
         lines.append(
             f"| `{p['id']}` | {p['date_released']} | `{p['version']}` | {p['domain']} | "
             f"[{p['title']}](../{p['pdf_archive_path']}) | `{p['pdf_sha256'][:12]}…` | "
-            f"[Repo]({p['repository']}) · [Evidence](../{pdir}/EVIDENCE.md) |"
+            f"[Repo]({p['repository']}) · [Evidence](../{pdir}/EVIDENCE.md){pal_link} |"
         )
     lines.append("")
     lines.append("---")
     lines.append("")
     for p in data["papers"]:
         pdir = Path(p["pdf_archive_path"]).parent.as_posix()
+        pres = p.get("preservation") or {}
         lines.extend(
             [
                 f"## {p['id']} — {p['title']}",
@@ -270,6 +278,11 @@ def render_papers_md(data: dict[str, Any]) -> str:
                 f"- **Domain:** {p['domain']} · **Release:** [`{p['version']}`]({p['release_url']}) ({p['date_released']})",
                 f"- **Pinned Commit:** `{p['pinned_commit']}` (`{p['submodule_path']}`)",
                 f"- **Frozen PDF:** [`{p['pdf_archive_path']}`](../{p['pdf_archive_path']}) (SHA-256: `{p['pdf_sha256']}`)",
+                *(
+                    [f"- **Palomar Registry:** [`{pres['palomar_id']}`]({pres['palomar_url']})"]
+                    if pres.get("palomar_id") and pres.get("palomar_url")
+                    else []
+                ),
                 f"- **Lean 4 Audit:** {p['lean_verification']['framework']} · Allowlist: `{', '.join(p['lean_verification']['axiom_allowlist'])}`",
                 f"- **Summary:** {p['core_result']}",
                 f"- **Verification Boundary:** {p['verification_boundary']}",

@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Exceptional Algebra / Differential Geometry / Modular Forms / Topological Quantum Computation / Number Theory / Formal Verification  
 **Version / Date:** `v1.3.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 3-OS CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 3-OS CI verified; LIVE Palomar Registry PALOMAR-2026-12-04-000033)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:9ff0d3d02f71abe1108d23cc5ea17caf43a517af` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618596 |
+| Palomar Registry | [`PALOMAR-2026-12-04-000033`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000033&version=1) |
 
 ## Core Result
 

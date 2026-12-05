@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Quantum Information Theory / Combinatorial Design Theory / Formal Verification  
 **Version / Date:** `v2.1.0` (2026-11-28)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, CBMC, 101/101 zero-float symbolic & 3-OS CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0, CBMC, 101/101 zero-float symbolic & 3-OS CI verified; LIVE Palomar Registry PALOMAR-2026-12-05-000008)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:a13ad420f794605f15f7eb1f1c81cb82a38ca0c2` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618988 |
+| Palomar Registry | [`PALOMAR-2026-12-05-000008`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000008&version=1) |
 
 ## Core Result
 

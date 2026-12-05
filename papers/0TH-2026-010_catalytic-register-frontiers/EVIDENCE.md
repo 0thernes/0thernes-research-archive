@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:f960eeda6f145e54c0ac52538ace866a16e24085` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24517198 |
+| Palomar Registry | [`PALOMAR-2026-11-26-000004`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000004&version=2) |
 
 ## Core Result
 

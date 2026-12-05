@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Combinatorics / Number Theory / Coding Theory / Formal Verification  
 **Version / Date:** `v1.0.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 100% zero Classical.choice verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 100% zero Classical.choice verified; LIVE Palomar Registry PALOMAR-2026-12-05-000006)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:affd93207ccaea3d10348d8d3e2a6ca6ffae6914` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618540 |
+| Palomar Registry | [`PALOMAR-2026-12-05-000006`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000006&version=1) |
 
 ## Core Result
 

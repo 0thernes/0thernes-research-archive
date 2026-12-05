@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Quantum Foundations / Combinatorial Optimization  
 **Version / Date:** `v2.3.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 repository CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 repository CI verified; LIVE Palomar Registry PALOMAR-2026-12-03-000097)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:4c421f5d8b6cf9d06c224ed7bfafe88bc3392f4f` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618610 |
+| Palomar Registry | [`PALOMAR-2026-12-03-000097`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000097&version=1) |
 
 ## Core Result
 

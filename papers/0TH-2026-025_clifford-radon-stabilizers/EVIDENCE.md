@@ -4,7 +4,7 @@
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Quantum Information Theory / Topological Quantum Matter / Finite Geometry / Formal Verification  
 **Version / Date:** `v1.1.0` (2026-11-27)  
-**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 3-OS CI verified)
+**Status:** Research preprint (not peer reviewed; AI-assisted under human direction; 6-kernel Lean 4.35.0 & 3-OS CI verified; LIVE Palomar Registry PALOMAR-2026-12-03-000078)
 
 ## Cryptographic Identity & Provenance
 
@@ -20,6 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:d8ed231796b86384a1b8ff11c1fcf1d38cd93db2` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.24618578 |
+| Palomar Registry | [`PALOMAR-2026-12-03-000078`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000078&version=1) |
 
 ## Core Result
 
