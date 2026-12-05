@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-frontier-dossier |
-| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `f64f73798fcdeb3361c31493709cfbecc52298fd` |
+| Pinned Git Submodule | `repos/erdos-142-frontier-dossier` @ `d7affdf3fe84ba9175026113e85fc3768c97f32a` |
 | GitHub Release | https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/v2.1.0 |
 | Frozen Archived PDF | `papers/0TH-2026-030_erdos-142-frontier-dossier/NEON4_ERDOS142_WHITE_PAPER.pdf` |
 | Frozen PDF SHA-256 | `29195e1076c7e9a3d66f8dd3ee67c59f606cdbd466d840f39ae9b4564b3b65de` |

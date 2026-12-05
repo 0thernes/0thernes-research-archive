@@ -11,11 +11,11 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/multinomial-tv-conjecture |
-| Pinned Git Submodule | `repos/multinomial-tv-conjecture` @ `04746aaa84022b17e4430169cd8262a72a74e169` |
+| Pinned Git Submodule | `repos/multinomial-tv-conjecture` @ `e5c248d038e58f49859d27f7ae01bd05d65c4070` |
 | GitHub Release | https://github.com/0thernes/multinomial-tv-conjecture/releases/tag/v2.7.1 |
 | Frozen Archived PDF | `papers/0TH-2026-006_multinomial-tv-conjecture/Donahue_2026_Conjecture_7_7_Multinomial_TV.pdf` |
-| Frozen PDF SHA-256 | `8facff1465c45110c58fdbb418db32b83f9cd668d29d26baeb54ba7e0cc34577` |
-| arXiv / Source Bundle SHA-256 | `70b190b6ab1611184ed944adc57d47a933fbfe3407adbff2519fe7006262f185` |
+| Frozen PDF SHA-256 | `76baa463e73741f9c0061edd407ef6388f6de640b05552ac40385d1e8fad7c3a` |
+| arXiv / Source Bundle SHA-256 | `69b9a53de8c9c091711f614b70bea5b7703c593d865ed562aaf5ceb0fe3cf5ef` |
 | CI Verification Run | https://github.com/0thernes/multinomial-tv-conjecture/actions/runs/46048238909 |
 | Software Heritage SWHID | `swh:1:snp:7374ae324967c1eb8c5a11f16bdf58763e6db39a` |
 | Wayback Machine Snapshot | Not yet captured |

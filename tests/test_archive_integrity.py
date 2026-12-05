@@ -150,7 +150,7 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-030"]["lean_verification"]["audited_theorems"] == 132
     assert papers["0TH-2026-029"]["slug"] == "barker-hadamard-frontier"
     assert papers["0TH-2026-006"]["version"] == "v2.7.1"
-    assert papers["0TH-2026-006"]["lean_verification"]["audited_theorems"] == 896
+    assert papers["0TH-2026-006"]["lean_verification"]["audited_theorems"] == 903
     assert papers["0TH-2026-009"]["version"] == "v3.5.0"
     assert papers["0TH-2026-009"]["lean_verification"]["audited_theorems"] == 3019
     assert papers["0TH-2026-009"]["lean_verification"]["comparator_targets"] == 32
@@ -449,3 +449,19 @@ def test_prose_counts_guards_hardening_index_and_colon_format(tmp_path: Path) ->
     assert "docs/architecture.md:1" in joined and "Tier I" in joined
     assert "HARDENING_INDEX.md:1" in joined and "public research entries" in joined
     assert "HARDENING_INDEX.md:1" in joined and "pinned submodules" in joined
+
+
+def test_anti_lts_40pt_hardening_invariants() -> None:
+    """Rule R7 10-class / 40-point Anti-LTS hardening gate across registries, SWHIDs, axioms, and ledger."""
+    proc = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "anti_lts_40pt_audit.py"), "--check", "--json"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    payload = json.loads(proc.stdout)
+    assert payload["passed"] is True
+    assert payload["classes_passed"] == payload["classes_total"] == 10
+    assert payload["failures"] == []

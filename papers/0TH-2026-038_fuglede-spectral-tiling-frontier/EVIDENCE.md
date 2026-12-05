@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/fuglede-spectral-tiling-frontier |
-| Pinned Git Submodule | `repos/fuglede-spectral-tiling-frontier` @ `85d16ac6e61a5eac02488896ea0e0832367707b4` |
+| Pinned Git Submodule | `repos/fuglede-spectral-tiling-frontier` @ `8d01ca0576e0d72ed0a4c67558531789b856571e` |
 | GitHub Release | https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf` |
 | Frozen PDF SHA-256 | `138591c92cf2d165315666e033daed3047411eccd7c51f26da1073dff481e1d9` |

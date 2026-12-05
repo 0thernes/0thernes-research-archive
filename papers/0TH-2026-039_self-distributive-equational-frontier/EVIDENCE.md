@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/self-distributive-equational-frontier |
-| Pinned Git Submodule | `repos/self-distributive-equational-frontier` @ `94229008f40b1ded0bbebe3560d5d0f152696afd` |
+| Pinned Git Submodule | `repos/self-distributive-equational-frontier` @ `d25c16b1ce8b55f379f899b6e6eca3b1f90130fd` |
 | GitHub Release | https://github.com/0thernes/self-distributive-equational-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-039_self-distributive-equational-frontier/Donahue_2026_Self_Distributive_Equational_Frontier.pdf` |
 | Frozen PDF SHA-256 | `1c87b61e394f0ac3e2a2f594afba9126f08826e4e610fe585b5090551e9c676f` |

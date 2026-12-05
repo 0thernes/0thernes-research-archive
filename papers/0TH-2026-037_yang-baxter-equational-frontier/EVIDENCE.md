@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/yang-baxter-equational-frontier |
-| Pinned Git Submodule | `repos/yang-baxter-equational-frontier` @ `6f277471f1efdde8cf2b154d870991184be8c156` |
+| Pinned Git Submodule | `repos/yang-baxter-equational-frontier` @ `60fc0b37f3cd2bed1e33278db12f960b770667f1` |
 | GitHub Release | https://github.com/0thernes/yang-baxter-equational-frontier/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-037_yang-baxter-equational-frontier/Donahue_2026_yang_baxter_equational_frontier.pdf` |
 | Frozen PDF SHA-256 | `dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe` |

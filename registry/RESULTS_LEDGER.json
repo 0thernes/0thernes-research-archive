@@ -59,33 +59,38 @@
         {
           "decl": "MultinomialTV.ComparatorTarget.target_conjecture_7_7",
           "file": "lean/Solution.lean",
-          "line": 129
+          "line": 130
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_tendsto_hAdj_mod0",
           "file": "lean/Solution.lean",
-          "line": 81
+          "line": 82
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_tendsto_hAdj_mod1",
           "file": "lean/Solution.lean",
-          "line": 97
+          "line": 98
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_tendsto_hAdj_mod2",
           "file": "lean/Solution.lean",
-          "line": 113
+          "line": 114
         },
         {
           "decl": "MultinomialTV.conjecture_7_7",
           "file": "lean/MultinomialTVConjecture/Main.lean",
-          "line": 320
+          "line": 321
+        },
+        {
+          "decl": "MultinomialTV.LTSArxiv261017046Bridge.lts_arxiv_2610_17046_main",
+          "file": "lean/MultinomialTVConjecture/LTSArxiv261017046Bridge.lean",
+          "line": 97
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0a69443e1b663f0874b547481b7395fdd24732c4",
+      "audited_commit": "e5c248d038e58f49859d27f7ae01bd05d65c4070",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -362,18 +367,18 @@
         {
           "decl": "KS.Box3H2.minimum_ks_size_vectors",
           "file": "lean/KS/Box3H2.lean",
-          "line": 238
+          "line": 243
         },
         {
           "decl": "KS.ComparatorTarget.target_box3h2_minimum_31",
           "file": "lean/Solution.lean",
-          "line": 9
+          "line": 14
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "4c4dda9113f6d7af037d3ab0d7c4d9ca0191fa84",
+      "audited_commit": "d2ebab5ec0161504eccac1fbacca9e561ae0bc66",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "OVERLAP_FOUND"
@@ -400,9 +405,9 @@
       "asked_in": null,
       "lean": [],
       "axioms": "n/a (no Lean proof)",
-      "audited_commit": "4c4dda9113f6d7af037d3ab0d7c4d9ca0191fa84",
+      "audited_commit": "d2ebab5ec0161504eccac1fbacca9e561ae0bc66",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "NOT_AUDITED",
         "prior_work": "OVERLAP_FOUND"
@@ -434,9 +439,9 @@
       },
       "lean": [],
       "axioms": "n/a (no Lean proof)",
-      "audited_commit": "4c4dda9113f6d7af037d3ab0d7c4d9ca0191fa84",
+      "audited_commit": "d2ebab5ec0161504eccac1fbacca9e561ae0bc66",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "NOT_AUDITED",
         "prior_work": "OVERLAP_FOUND"
@@ -462,9 +467,9 @@
       "asked_in": null,
       "lean": [],
       "axioms": "n/a (no Lean proof)",
-      "audited_commit": "4c4dda9113f6d7af037d3ab0d7c4d9ca0191fa84",
+      "audited_commit": "d2ebab5ec0161504eccac1fbacca9e561ae0bc66",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "NOT_AUDITED",
         "prior_work": "OVERLAP_FOUND"
@@ -656,18 +661,18 @@
         {
           "decl": "KS.Box4H1.minimum_ks_size_vectors",
           "file": "lean/KS/Box4H1.lean",
-          "line": 335
+          "line": 340
         },
         {
           "decl": "KS.ComparatorTarget.target_box4h1_minimum_18",
           "file": "lean/Solution.lean",
-          "line": 14
+          "line": 19
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "4c4dda9113f6d7af037d3ab0d7c4d9ca0191fa84",
+      "audited_commit": "d2ebab5ec0161504eccac1fbacca9e561ae0bc66",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -697,28 +702,28 @@
         {
           "decl": "MultinomialTV.ComparatorTarget.target_gamma_closed_form",
           "file": "lean/Solution.lean",
-          "line": 143
+          "line": 144
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_gamma_cyclic_closed_form",
           "file": "lean/Solution.lean",
-          "line": 155
+          "line": 156
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_gamma3_closed_form",
           "file": "lean/Solution.lean",
-          "line": 166
+          "line": 167
         },
         {
           "decl": "MultinomialTV.ComparatorTarget.target_gamma4_closed_form",
           "file": "lean/Solution.lean",
-          "line": 178
+          "line": 179
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0a69443e1b663f0874b547481b7395fdd24732c4",
+      "audited_commit": "e5c248d038e58f49859d27f7ae01bd05d65c4070",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -2133,38 +2138,38 @@
         {
           "decl": "ContextualityTensor.global_actual_square_minimum",
           "file": "lean/ContextualityTensor/ActualModel.lean",
-          "line": 88
+          "line": 92
         },
         {
           "decl": "ContextualityTensor.global_actual_pentagram_minimum",
           "file": "lean/ContextualityTensor/ActualModel.lean",
-          "line": 103
+          "line": 107
         },
         {
           "decl": "ContextualityTensor.actual_square_epsilon_tends_to_one",
           "file": "lean/ContextualityTensor/ActualModel.lean",
-          "line": 140
+          "line": 146
         },
         {
           "decl": "ContextualityTensor.actual_pentagram_epsilon_tends_to_one",
           "file": "lean/ContextualityTensor/ActualModel.lean",
-          "line": 145
+          "line": 151
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_square_degree",
           "file": "lean/Solution.lean",
-          "line": 104
+          "line": 111
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_pentagram_degree",
           "file": "lean/Solution.lean",
-          "line": 113
+          "line": 120
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "NONE_FOUND"
@@ -2200,7 +2205,7 @@
         {
           "decl": "HoggarBound.AuditUpgrades.jonah_conjecture_e_all_nine_cases_spectra",
           "file": "lean/HoggarBound/AuditUpgrades.lean",
-          "line": 1060
+          "line": 1237
         },
         {
           "decl": "HoggarBound.ConjectureE.completionMat",
@@ -2210,13 +2215,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_jonah_conjecture_e_all_nine_cases",
           "file": "lean/Solution.lean",
-          "line": 76
+          "line": 83
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2259,13 +2264,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_infinite_nonclosed_saturated_family",
           "file": "lean/Solution.lean",
-          "line": 52
+          "line": 59
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -2303,13 +2308,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_c3_exact_binary_optima",
           "file": "lean/Solution.lean",
-          "line": 65
+          "line": 72
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NOT_SEARCHED"
@@ -2355,13 +2360,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_spectral_floor",
           "file": "lean/Solution.lean",
-          "line": 29
+          "line": 36
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2403,18 +2408,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_w72_ge_1455",
           "file": "lean/Solution.lean",
-          "line": 94
+          "line": 101
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_q9plus_ge_6444",
           "file": "lean/Solution.lean",
-          "line": 99
+          "line": 106
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2456,18 +2461,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_peres_mermin_sharp_minimum",
           "file": "lean/Solution.lean",
-          "line": 122
+          "line": 129
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_sequential_hitting_bound",
           "file": "lean/Solution.lean",
-          "line": 128
+          "line": 135
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2513,9 +2518,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "b0f8a180f441674c439840d5125e2c4dcac55a18",
+      "audited_commit": "a5c2a97d7223c88418eda8822cffb04eb8b21dd7",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2546,9 +2551,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "NONE_FOUND"
@@ -2885,13 +2890,13 @@
         {
           "decl": "PromislowFracton.strengthened_no_sign_lift_of_gardam_support",
           "file": "lean/PromislowFracton/GardamUnit.lean",
-          "line": 460
+          "line": 461
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2929,13 +2934,13 @@
         {
           "decl": "PromislowFracton.hasOddOrderRootFp",
           "file": "lean/PromislowFracton/HaahFractons.lean",
-          "line": 729
+          "line": 727
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "NOT_SEARCHED"
@@ -2967,9 +2972,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2999,9 +3004,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -3124,7 +3129,7 @@
         {
           "decl": "PromislowFracton.ElemP.torsion_free",
           "file": "lean/PromislowFracton/PromislowGroup.lean",
-          "line": 219
+          "line": 228
         },
         {
           "decl": "PromislowFracton.GroupRingElem.psiFormal_injective",
@@ -3133,9 +3138,9 @@
         }
       ],
       "axioms": "t1a: propext, Classical.choice, Quot.sound; t1b: propext, Quot.sound",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -3172,18 +3177,18 @@
         {
           "decl": "PromislowFracton.gardam_det_mod4_and_v4_law",
           "file": "lean/PromislowFracton/GardamUnit.lean",
-          "line": 206
+          "line": 207
         },
         {
           "decl": "PromislowFracton.gardam_linear_ca_bijective",
           "file": "lean/PromislowFracton/GardamUnit.lean",
-          "line": 866
+          "line": 867
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -3220,9 +3225,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -3260,13 +3265,13 @@
         {
           "decl": "PromislowFracton.gardam_twisted_and_intrinsic_hw_fracton_codes",
           "file": "lean/PromislowFracton/HaahFractons.lean",
-          "line": 832
+          "line": 830
         }
       ],
       "axioms": "t2a: none; t2e: propext",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -3312,9 +3317,9 @@
         }
       ],
       "axioms": "t3a: propext, Classical.choice, Quot.sound; t3c: propext",
-      "audited_commit": "c829ab811568a13e2283db2175f684e35b17c816",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -3865,9 +3870,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -3901,9 +3906,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -3946,9 +3951,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -3985,9 +3990,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -4018,9 +4023,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -4049,9 +4054,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "94ece6a8dce9c9a30c6a2ada2eb335cb0501f770",
+      "audited_commit": "bc6464b19737aed6255993a966fbeb0110aa099e",
       "audit": {
-        "date": "2026-11-26",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "KNOWN"
@@ -5835,9 +5840,9 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "02a0661e8bb77767b458ccb4aa20c24dade14dce",
+      "audited_commit": "2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -5925,9 +5930,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "f057fc5b3d52356b8070df6ed52ae6a37e8444ad",
+      "audited_commit": "ca635df19666a32ed06d060afdc1784acb7c7c82",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -5975,9 +5980,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "6f277471f1efdde8cf2b154d870991184be8c156",
+      "audited_commit": "60fc0b37f3cd2bed1e33278db12f960b770667f1",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6020,9 +6025,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "85d16ac6e61a5eac02488896ea0e0832367707b4",
+      "audited_commit": "8d01ca0576e0d72ed0a4c67558531789b856571e",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6065,9 +6070,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "3f9f40ca9de0bd2bfd1da1ea864b229591a452fb",
+      "audited_commit": "d25c16b1ce8b55f379f899b6e6eca3b1f90130fd",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6110,15 +6115,730 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "699214812591331af24e4a61e742debfd340ab8e",
+      "audited_commit": "64bb397a1089c43d73f45ec3e4c3f8fa4727347a",
       "audit": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
       },
       "limits": [
         "Conjecture 5.3 (absence of chiral 3-tiles in arbitrary finite non-abelian groups) remains explicitly OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 105,
+      "archive_id": "0TH-2026-021",
+      "key": "T1a-T4c",
+      "status": "ACTIVE",
+      "title": "SIC-Clifford stabilizer refutation, mana trace-norm spectral locking, all-prime Alltop magic attainment, and Singer qudit code distances",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel proofs refuting the SIC-Clifford stabilizer conjecture, proving trace-norm spectral locking of stabilizer mana, establishing all-prime Alltop magic attainment, and determining exact distances of projective-geometry Singer qudit codes.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "31 audited flagship declarations (15 Palomar targets + 8 NonVacuity + 8 AdversarialTests) plus exhaustive 471-constant AuditAllDecls sweep across 6 independent Lean kernels.",
+      "lean": [
+        {
+          "decl": "WeylMagicFrontier.Palomar.prove_t1a",
+          "file": "lean/Solution.lean",
+          "line": 23
+        },
+        {
+          "decl": "WeylMagicFrontier.Palomar.prove_t1b",
+          "file": "lean/Solution.lean",
+          "line": 26
+        },
+        {
+          "decl": "WeylMagicFrontier.Palomar.prove_t1c",
+          "file": "lean/Solution.lean",
+          "line": 34
+        },
+        {
+          "decl": "WeylMagicFrontier.Palomar.prove_t1d",
+          "file": "lean/Solution.lean",
+          "line": 37
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab70ad2e7c5c4c037e794b1e6944c12c98ff237d",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Scope is restricted to the stated finite-dimensional odd-prime/Singer families; general Zauner SIC existence in arbitrary dimension remains OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 106,
+      "archive_id": "0TH-2026-022",
+      "key": "T1a-T5d",
+      "status": "ACTIVE",
+      "title": "Weyl magic obstructions, arbitrary-bent n=4 Z_4 hyperplane rupture, and multi-kernel stabilizer geometry",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel formalization of 22 numbered Weyl magic obstruction theorem groups (T1a-T5d) plus the arbitrary-bent n=4 Z_4 hyperplane rupture kernel bridge.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "38 audited declarations (23 Palomar targets + arbitrary-bent bridge + 6 NonVacuity + 8 AdversarialTests) verified across 6 independent Lean kernels inside bubblewrap.",
+      "lean": [
+        {
+          "decl": "WeylMagic.Palomar.prove_t1a",
+          "file": "lean/Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "WeylMagic.Palomar.prove_t1b",
+          "file": "lean/Solution.lean",
+          "line": 22
+        },
+        {
+          "decl": "WeylMagic.Palomar.prove_t1c",
+          "file": "lean/Solution.lean",
+          "line": 25
+        },
+        {
+          "decl": "WeylMagic.Palomar.prove_t1d",
+          "file": "lean/Solution.lean",
+          "line": 28
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fbfd12365dfa963421a69f530cf0c97bc866663b",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to the specified finite Pauli/Weyl stabilizer families; unrestricted stabilizer-rank asymptotic conjectures remain OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 107,
+      "archive_id": "0TH-2026-023",
+      "key": "ISQLS-MCISQLS",
+      "status": "ACTIVE",
+      "title": "Quantum Latin Square cardinality spectrum closure (v >= 8) and Maximal Idempotent Symmetric QLS across mod-4 classes",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel proofs closing the Quantum Latin Square cardinality spectrum for all v >= 8, proving ISQLS(4) impossibility and Z_5-covariant ISQLS(5) classical rigidity, and certifying cyclic-cubic MCISQLS(13), biquadratic MCISQLS(16), and algebraic MCISQLS(23).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "48 audited declarations (31 Palomar targets + 9 NonVacuity + 8 AdversarialTests) across 6 independent Lean kernels inside bubblewrap.",
+      "lean": [
+        {
+          "decl": "Palomar.thm_isqls4_impossible",
+          "file": "lean/PalomarSolution.lean",
+          "line": 19
+        },
+        {
+          "decl": "Palomar.thm_z5_covariant_isqls5_classical",
+          "file": "lean/PalomarSolution.lean",
+          "line": 20
+        },
+        {
+          "decl": "Palomar.thm_bjorck_non_cyclotomic",
+          "file": "lean/PalomarSolution.lean",
+          "line": 21
+        },
+        {
+          "decl": "Palomar.thm_bjorck_alpha_pow_ne_one",
+          "file": "lean/PalomarSolution.lean",
+          "line": 22
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "08128d316d8dc82ed840c65ceb394e7d65dc39e5",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Unrestricted non-covariant ISQLS classification beyond the stated constructions remains OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 108,
+      "archive_id": "0TH-2026-024",
+      "key": "ESE-7site",
+      "status": "ACTIVE",
+      "title": "Early State Exclusion in perfect-state-transfer spin chains: seven-site criterion, finite-chain dichotomy, and cluster-ratio asymptotics",
+      "statement": "Lean 4.35.0 / Mathlib v4.35.0 6-kernel formalization of the seven-site Early State Exclusion (ESE) criterion, 4x4 chain dichotomy, finite even-chain ESE constructions, and cluster-ratio asymptotics.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "52 explicit #print axioms plus exhaustive Lean.collectAxioms sweep across 572 theorems, 12 isolated Palomar targets replayed across 6 independent kernels.",
+      "lean": [
+        {
+          "decl": "SpectralEclipse.schrodinger_solution_fidelity",
+          "file": "lean/SpectralEclipse/Defs.lean",
+          "line": 95
+        },
+        {
+          "decl": "SpectralEclipse.even_hasESE_of_min_ge_three",
+          "file": "lean/SpectralEclipse/Chains456.lean",
+          "line": 97
+        },
+        {
+          "decl": "SpectralEclipse.dichotomy_4x4",
+          "file": "lean/SpectralEclipse/Chains456.lean",
+          "line": 225
+        },
+        {
+          "decl": "SpectralEclipse.dichotomy_5x5",
+          "file": "lean/SpectralEclipse/Chains456.lean",
+          "line": 295
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "780519d24c05d8e0c4170fa45508d9e7cb62367f",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to the formalized 1D nearest-neighbor spin-chain Hamiltonians and stated graph classes; general graph PST classification remains OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 109,
+      "archive_id": "0TH-2026-025",
+      "key": "T1a-T6c",
+      "status": "ACTIVE",
+      "title": "Universal finite-field Clifford-Radon inversion, modulo-3 ancilla phase transitions, and canonical Type-I twisted quantum double obstructions",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel formalization establishing universal finite-field Radon inversion, modulo-3 ancilla phase transitions, and Type-I twisted quantum double Clifford obstructions across 22 headline theorems (T1a-T6c).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "37 named audited declarations (23 Palomar targets + 6 NonVacuity + 8 AdversarialTests) plus exhaustive 929/929 VerifyAllDecls sweep across 6 independent Lean kernels.",
+      "lean": [
+        {
+          "decl": "CliffordRadon.Palomar.prove_t1a",
+          "file": "lean/Solution.lean",
+          "line": 18
+        },
+        {
+          "decl": "CliffordRadon.Palomar.prove_t1b",
+          "file": "lean/Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "CliffordRadon.Palomar.prove_t1c",
+          "file": "lean/Solution.lean",
+          "line": 20
+        },
+        {
+          "decl": "CliffordRadon.Palomar.prove_t1d",
+          "file": "lean/Solution.lean",
+          "line": 21
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fde4054f2445da9c3f81c9d82930c9834470b5c",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Results cover the finite-field and Type-I twisted double families formalized in Lean; general non-abelian topological code fault-tolerance thresholds remain OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 110,
+      "archive_id": "0TH-2026-026",
+      "key": "T1a-T5d",
+      "status": "ACTIVE",
+      "title": "Universal HGP Schur saturation, prime-power Frobenius obstructions, two-local escape, and exact 21-orbit AGL(4,2) reduction",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel formalization proving universal hypergraph-product (HGP) Schur saturation, prime-power Frobenius obstructions, two-local Clifford-ceiling escape, and exact 21-orbit AGL(4,2) reduction.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "33 named audited declarations (20 Palomar targets + 7 NonVacuity + 6 AdversarialTests) plus exhaustive 742-declaration Lean.collectAxioms sweep across 6 independent Lean kernels.",
+      "lean": [
+        {
+          "decl": "SchurClifford.Palomar.t1a_hgp_block1_saturation",
+          "file": "lean/Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "SchurClifford.Palomar.t1b_hgp_full_saturation",
+          "file": "lean/Solution.lean",
+          "line": 22
+        },
+        {
+          "decl": "SchurClifford.Palomar.t1c_hgp_rep3_saturated",
+          "file": "lean/Solution.lean",
+          "line": 25
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "09ea389f20d95d2424524715d9d856517435fd26",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Orbit reduction and saturation theorems apply to the stated HGP and finite-field families; general LDPC non-Clifford gate synthesis remains OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 111,
+      "archive_id": "0TH-2026-027",
+      "key": "P1-P4",
+      "status": "ACTIVE",
+      "title": "Nonlocal stabilizer entropy all-N bounds, Fano-7 duality, rank-2 majorization, and cubic-trace Pareto frontiers",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel proofs establishing universal all-N nonlocal stabilizer entropy gap bounds (log2(7/3), log2(3), 2 bits), Fano-7 duality, rank-2 majorization, and cubic-trace Pareto frontiers.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "39 audited declarations across Solution.lean (18), PalomarSolution.lean (14), and NonVacuity.lean (7) replayed across 6 independent Lean kernels inside bubblewrap.",
+      "lean": [
+        {
+          "decl": "NonlocalMagic.Solution.t1_universal_gap_log2_three",
+          "file": "lean/Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "NonlocalMagic.Solution.t1a_universal_gap_two_bits",
+          "file": "lean/Solution.lean",
+          "line": 27
+        },
+        {
+          "decl": "NonlocalMagic.Solution.t1b_ag32_matroid_reduction",
+          "file": "lean/Solution.lean",
+          "line": 30
+        },
+        {
+          "decl": "NonlocalMagic.Solution.t1c_canonical_subfunction_bounds",
+          "file": "lean/Solution.lean",
+          "line": 33
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9bf524a31abc4f42c27b96198c3618157ffc3bfc",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Bounds govern the formalized stabilizer-Rényi and cubic-trace functionals; general multipartite magic monotones remain OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 112,
+      "archive_id": "0TH-2026-028",
+      "key": "QLS-Design",
+      "status": "ACTIVE",
+      "title": "Quantum Latin Square cardinality spectrum closure, parity-free MCISQLS crystals, genus-0 quantum geometric manifold, and exact MCOQLS obstructions",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel proofs certifying QLS cardinality spectrum closure (including QLS(7) and QLS(23) constructions), parity-free MCISQLS crystals, genus-0 geometric manifold invariants, and exact MCOQLS obstructions.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "25 audited declarations (15 Palomar targets + 7 constructive NonVacuity + 3 AdversarialTests) verified across 6 independent Lean kernels inside bubblewrap.",
+      "lean": [
+        {
+          "decl": "Solution.theorem_qls23_card_528",
+          "file": "lean/PalomarSolution.lean",
+          "line": 20
+        },
+        {
+          "decl": "Solution.theorem_qls7_card_41",
+          "file": "lean/PalomarSolution.lean",
+          "line": 21
+        },
+        {
+          "decl": "Solution.theorem_qls7_card_45",
+          "file": "lean/PalomarSolution.lean",
+          "line": 22
+        },
+        {
+          "decl": "Solution.theorem_d5_card_11",
+          "file": "lean/PalomarSolution.lean",
+          "line": 23
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c0ba7735c09a2d45aaa3c2dd295a6d294e43159d",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Orthogonal QLS (MCOQLS) existence in arbitrary composite orders outside the certified cases remains OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 113,
+      "archive_id": "0TH-2026-029",
+      "key": "Barker-Ryser",
+      "status": "ACTIVE",
+      "title": "Zero-Classical.choice odd-length Barker classification, order-16 circulant Hadamard exclusion, and kernel-checked reduction to Ryser's conjecture",
+      "statement": "Zero-Mathlib, 100% Classical.choice-free Lean 4.35.0 6-kernel formalization of the odd-length Barker classification, exact order-16 circulant Hadamard exclusion, and formal structural reduction toward Ryser's conjecture.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "40/40 audited declarations strictly within [propext, Quot.sound] across 210 theorems, 19 Palomar targets, 7 NonVacuity, and 14 AdversarialTests across 6 independent kernels.",
+      "lean": [
+        {
+          "decl": "BarkerFrontier.Palomar.prove_t1a",
+          "file": "lean/Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "BarkerFrontier.Palomar.prove_t1b",
+          "file": "lean/Solution.lean",
+          "line": 22
+        },
+        {
+          "decl": "BarkerFrontier.Palomar.prove_t1c",
+          "file": "lean/Solution.lean",
+          "line": 25
+        },
+        {
+          "decl": "BarkerFrontier.Palomar.prove_t1d",
+          "file": "lean/Solution.lean",
+          "line": 28
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "28f76669473eb86e43056d19465c3d1b35e23ce1",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Ryser's circulant Hadamard conjecture and unbounded even Barker nonexistence remain explicitly OPEN; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 114,
+      "archive_id": "0TH-2026-030",
+      "key": "Erdos142-Boundaries",
+      "status": "ACTIVE",
+      "title": "Structural boundaries around Erdős #142: Heisenberg H_5 = 42, Z_4^n infinite dichotomy, k=6 Roth escape, polytope/SoS_2 blindness, and LRAT soundness",
+      "statement": "Zero-Mathlib Lean 4.35.0 132-theorem formalization establishing exact 3-AP-free boundaries in finite groups (Heisenberg H_5 = 42, Z_4^n infinite dichotomy, extraspecial 2-groups), Erdős–Selfridge games, k=6 Roth escape, polytope/SoS_2 blindness, opposite saturation, and LRAT soundness with zero value-placeholder loopholes.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "132/132 audited theorems across 24 zero-Mathlib modules (51 Classical.choice-free), negative tamper gate exit 1, multi-kernel certified.",
+      "lean": [
+        {
+          "decl": "Neon4Erdos142.validSubset_split_subadditive",
+          "file": "lean/Neon4Erdos142/Core.lean",
+          "line": 136
+        },
+        {
+          "decl": "Neon4Erdos142.validSubset_lipschitz_one",
+          "file": "lean/Neon4Erdos142/Core.lean",
+          "line": 191
+        },
+        {
+          "decl": "Neon4Erdos142.carryFree_product_valid",
+          "file": "lean/Neon4Erdos142/Core.lean",
+          "line": 342
+        },
+        {
+          "decl": "Neon4Erdos142.saturation_quadratic_bound",
+          "file": "lean/Neon4Erdos142/Saturation.lean",
+          "line": 169
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "d7affdf3fe84ba9175026113e85fc3768c97f32a",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Unconditional asymptotic Erdős Problem #142 remains explicitly OPEN; zero value-placeholder definitions are used; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 115,
+      "archive_id": "0TH-2026-031",
+      "key": "Pauli-Doily",
+      "status": "ACTIVE",
+      "title": "Zero-Classical.choice Pauli-Doily contextuality, eight-qubit solid factorizations, and multi-engine quantum-simulator verification",
+      "statement": "Zero-Mathlib, 100% Classical.choice-free Lean 4.35.0 6-kernel formalization of Pauli-Doily W(3,2) contextuality obstructions, eight-qubit solid factorizations, and exact discrete-gate equivalence.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "31/31 audited declarations strictly within [propext, Quot.sound] across 20 Palomar Comparator targets replayed across 6 independent Lean kernels inside bubblewrap.",
+      "lean": [
+        {
+          "decl": "PauliDoilyBridge.Palomar.prove_t1a",
+          "file": "lean/Solution.lean",
+          "line": 22
+        },
+        {
+          "decl": "PauliDoilyBridge.Palomar.prove_t1b",
+          "file": "lean/Solution.lean",
+          "line": 23
+        },
+        {
+          "decl": "PauliDoilyBridge.Palomar.prove_t1c",
+          "file": "lean/Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "PauliDoilyBridge.Palomar.prove_t1d",
+          "file": "lean/Solution.lean",
+          "line": 25
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "d0cb107e177cf0abe4f24f4512ba1234f9a0a001",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to finite multi-qubit Pauli/symplectic geometries formalized in Lean; physical hardware noise is outside formal scope; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 116,
+      "archive_id": "0TH-2026-032",
+      "key": "QOSC-4",
+      "status": "ACTIVE",
+      "title": "Unbounded reductivity in quasi-trivial quandles (BCNW Question 5.25), orbit-series tree recognizability, and QOSC-4 quadirectional conduit bounds",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel formalization resolving unbounded reductivity in quasi-trivial quandles (Track 1), establishing tree-recognizability vs height-2/3 non-recognizability separations (Track 2), proving quadirectional YBE conduit invariants (Track 3), and formalizing non-circular conduit bounds & open height-3 reduction (Tracks 4–5).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "139 theorems and 45/45 VerifyAxioms declarations strictly within [propext, Classical.choice, Quot.sound] (Tracks 2B/3/4 Classical.choice-free) across 6 independent kernels.",
+      "lean": [
+        {
+          "decl": "Palomar.track1_bcnw_question525_unbounded",
+          "file": "lean/Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "Palomar.track2a_tmn_recognizable",
+          "file": "lean/Solution.lean",
+          "line": 26
+        },
+        {
+          "decl": "Palomar.track2b_height2_and_height3_nonrecognizable",
+          "file": "lean/Solution.lean",
+          "line": 30
+        },
+        {
+          "decl": "Palomar.track3_quadirectional_ybe_conduit",
+          "file": "lean/Solution.lean",
+          "line": 40
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "60e2135fa0c9074486d839fd8d5c3f196309de3c",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Track 5 height-3 unrestricted classification remains OPEN and is explicitly tagged as a kernel-checked reduction; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 117,
+      "archive_id": "0TH-2026-033",
+      "key": "Tropical-Conduit",
+      "status": "ACTIVE",
+      "title": "Zero-Classical.choice tropical parent-state dominance, cross-radius refutation, BBH quadrupole Clifford gap, and quandle-braided synthetic-dimension transport",
+      "statement": "Zero-Mathlib, 100% Classical.choice-free Lean 4.35.0 6-kernel formalization proving tropical feasibility iff nonpositive diagonal, same-radius multi-step dominance for all k, cross-radius dominance refutation, Pólya/non-circular PMD bounds, and BBH quadrupole Clifford spectral gaps.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "88 verified theorems and 54/54 VerifyAxioms declarations strictly within [propext, Quot.sound] (10 zero-axiom theorems) verified across 6 independent Lean kernels + live tamper test.",
+      "lean": [
+        {
+          "decl": "QuadConduit.Tropical.tropical_feasibility_iff_diag_nonpos",
+          "file": "lean/QuadConduit/TropicalDominance.lean",
+          "line": 220
+        },
+        {
+          "decl": "QuadConduit.Tropical.multistep_same_radius_dominance_all_k",
+          "file": "lean/QuadConduit/TropicalDominance.lean",
+          "line": 317
+        },
+        {
+          "decl": "QuadConduit.Tropical.cross_radius_dominance_refutation",
+          "file": "lean/QuadConduit/TropicalDominance.lean",
+          "line": 395
+        },
+        {
+          "decl": "QuadConduit.Challenge.bbh_clifford_and_gap_contract",
+          "file": "lean/Solution.lean",
+          "line": 74
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "426bbc8163b52af4887ea00dcc0c686fa2461a45",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Formalizes discrete algebraic and tropical transport models; experimental solid-state realizations remain outside formal kernel scope; not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 118,
+      "archive_id": "0TH-2026-034",
+      "key": "OQP35-Bridge",
+      "status": "ACTIVE",
+      "title": "Sovereign OpenQuantumProblem35.* bridge: exact circulant F_4-graph AME(8,4) & F_3-graph AME(11,3) no-go with AME(6,4) non-vacuity witness",
+      "statement": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 kernel exhaustion proving zero symmetric circulant F_4-graph states yield AME(8,4) (0/1,024) and zero symmetric circulant F_3-graph states yield AME(11,3) (0/729), paired with positive non-vacuity control circulant AME(6,4) witness [0,0,1,1,1,0].",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Built cleanly in 95/95 jobs and verified live across all 6 independent Lean 4.35.0 kernels on GitHub Actions run 47456069205 (strictly [propext, Quot.sound], ZERO Classical.choice).",
+      "lean": [
+        {
+          "decl": "YbeAtlas.OQP35Bridge.no_circulant_f4_graph_ame_8_4",
+          "file": "lean/YbeAtlas/OQP35Bridge.lean",
+          "line": 385
+        },
+        {
+          "decl": "YbeAtlas.OQP35Bridge.no_circulant_f3_graph_ame_11_3",
+          "file": "lean/YbeAtlas/OQP35Bridge.lean",
+          "line": 413
+        },
+        {
+          "decl": "YbeAtlas.OQP35Bridge.positive_control_circulant_f4_ame_6_4",
+          "file": "lean/YbeAtlas/OQP35Bridge.lean",
+          "line": 461
+        },
+        {
+          "decl": "YbeAtlas.OQP35Bridge.oqp35_ame84_requires_noncirculant_ansatz",
+          "file": "lean/YbeAtlas/OQP35Bridge.lean",
+          "line": 498
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Unrestricted existence/nonexistence of AME(8,4) and AME(11,3) outside the symmetric circulant finite-field graph-state ansatz remains explicitly OPEN (OQP 35); not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 119,
+      "archive_id": "0TH-2026-015",
+      "key": "MO513417-Bridge",
+      "status": "ACTIVE",
+      "title": "Sovereign mo-513417 bridge: Gardam support-21 minimality in F_2[P] unconditionally reduced to odd supports {5, 7, ..., 19}",
+      "statement": "Zero-Mathlib Lean 4.35.0 6-kernel proof showing every unit in F_2[P] has odd support (ruling out all even sizes 0, 2, ..., 20), constructing exact F_2[t,t^-1] unit characterization and char-2 4x4 Bloch determinant multiplicativity, unconditionally excluding support-3 units across all 16 V_4^2 coset patterns (yielding 5 <= |supp u| and odd), and certifying Gardam's 21-term unit as non-vacuous.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Verified live on GitHub Actions run 47455373874 across all 6 independent Lean 4.35.0 kernels and Palomar Comparator + Python/Rust differential tests.",
+      "lean": [
+        {
+          "decl": "PromislowFracton.SupportMinimalityBridge.unit_support_odd",
+          "file": "lean/PromislowFracton/SupportMinimalityBridge.lean",
+          "line": 131
+        },
+        {
+          "decl": "PromislowFracton.SupportMinimalityBridge.no_unit_support_3",
+          "file": "lean/PromislowFracton/SupportMinimalityBridge.lean",
+          "line": 2053
+        },
+        {
+          "decl": "PromislowFracton.SupportMinimalityBridge.no_nontrivial_unit_support_le_4",
+          "file": "lean/PromislowFracton/SupportMinimalityBridge.lean",
+          "line": 2118
+        },
+        {
+          "decl": "PromislowFracton.SupportMinimalityBridge.gardam_minimality_reduction",
+          "file": "lean/PromislowFracton/SupportMinimalityBridge.lean",
+          "line": 2215
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Whether a nontrivial unit in F_2[P] exists with odd support in {5, 7, 9, 11, 13, 15, 17, 19} remains explicitly OPEN (mo-513417); not peer reviewed."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 120,
+      "archive_id": "0TH-2026-039",
+      "key": "MO321773-Bridge",
+      "status": "ACTIVE",
+      "title": "Sovereign mo-321773 bridge: exact OMA Bad Laver equivalence, universal 2-adic period divisibility (2|p_{4m,1}, 4|p_{8m,1}), and BTree-certified period ladders",
+      "statement": "Zero-Mathlib Lean 4.35.0 proof establishing exact equivalence between verbatim OMA.S_mo_321773.op and SelfDistributive.BadLaver.badLaver, proving universal period divisibility transfer p_q | p_{mq} for every row-complete q (implying 2 | p_{4m,1} and 4 | p_{8m,1} for all m >= 1), and certifying exact Bad Laver period ladders across N = 0, 1, 2, 3 up to n = 71 (p = 12) via an O(log N) balanced binary-tree kernel verifier.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Built cleanly under lake build --wfail with zero warnings and zero maxRecDepth overrides (49/49 jobs, 41s) strictly within [propext, Classical.choice, Quot.sound].",
+      "lean": [
+        {
+          "decl": "SelfDistributive.MO321773Bridge.omaOp_eq_badLaver_succ",
+          "file": "lean/SelfDistributive/MO321773Bridge.lean",
+          "line": 127
+        },
+        {
+          "decl": "SelfDistributive.MO321773Bridge.badLaver_period_dvd_of_rowComplete",
+          "file": "lean/SelfDistributive/MO321773Bridge.lean",
+          "line": 261
+        },
+        {
+          "decl": "SelfDistributive.MO321773Bridge.mo321773_period_even_of_mult4",
+          "file": "lean/SelfDistributive/MO321773Bridge.lean",
+          "line": 450
+        },
+        {
+          "decl": "SelfDistributive.MO321773Bridge.mo321773_odd_and_dyadic_bounds",
+          "file": "lean/SelfDistributive/MO321773Bridge.lean",
+          "line": 482
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "d25c16b1ce8b55f379f899b6e6eca3b1f90130fd",
+      "audit": {
+        "date": "2026-12-05",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Unboundedness of odd Bad Laver first-row periods p_{2^N(2k+1),1} as k -> infinity remains explicitly OPEN (mo-321773); not peer reviewed."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
     }

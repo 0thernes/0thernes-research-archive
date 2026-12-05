@@ -23,7 +23,7 @@ The single public archive of the research of Alexander Stephen Donahue, an indep
 <!-- RESULTS_LEDGER:START -->
 ## Results at a glance
 
-**104 audited results.** 4 open questions from the literature answered · 20 new theorems · 11 bounded or partial cases · 55 known results formalized · 14 engineering invariant suites. None is peer reviewed. 0 of 2,000 catalogued open problems in the Unsolved Problems Mega-Atlas are solved by this work.
+**120 audited results.** 4 open questions from the literature answered · 31 new theorems · 16 bounded or partial cases · 55 known results formalized · 14 engineering invariant suites. None is peer reviewed. 0 of 2,000 catalogued open problems in the Unsolved Problems Mega-Atlas are solved by this work.
 
 Full numbered list with statements, evidence, limits and check commands: **[RESULTS.md](RESULTS.md)**.
 
@@ -56,6 +56,17 @@ Full numbered list with statements, evidence, limits and check commands: **[RESU
 - [R102](RESULTS.md#r102) Functional Coven-Meyerowitz sharp (T1)-without-(T2) witness at M*=144, Butson Hadamard spectral non-tiles, and 20,264-theorem abelian Fuglede atlas (`0TH-2026-038`)
 - [R103](RESULTS.md#r103) 100%-resolved 410x410 finite-shelf equational implication atlas (168,100 pairs), universal odd Bad Laver non-LD theorem, and generalized finite Jezek collapse (`0TH-2026-039`)
 - [R104](RESULTS.md#r104) Complete Dihedral (n>=6) and Dicyclic (n>=6) chiral tiling dichotomies, infinite odd-order Frobenius chirality, and A_4 SO(3,Z) parity diode (`0TH-2026-040`)
+- [R105](RESULTS.md#r105) SIC-Clifford stabilizer refutation, mana trace-norm spectral locking, all-prime Alltop magic attainment, and Singer qudit code distances (`0TH-2026-021`)
+- [R106](RESULTS.md#r106) Weyl magic obstructions, arbitrary-bent n=4 Z_4 hyperplane rupture, and multi-kernel stabilizer geometry (`0TH-2026-022`)
+- [R107](RESULTS.md#r107) Quantum Latin Square cardinality spectrum closure (v >= 8) and Maximal Idempotent Symmetric QLS across mod-4 classes (`0TH-2026-023`)
+- [R108](RESULTS.md#r108) Early State Exclusion in perfect-state-transfer spin chains: seven-site criterion, finite-chain dichotomy, and cluster-ratio asymptotics (`0TH-2026-024`)
+- [R109](RESULTS.md#r109) Universal finite-field Clifford-Radon inversion, modulo-3 ancilla phase transitions, and canonical Type-I twisted quantum double obstructions (`0TH-2026-025`)
+- [R110](RESULTS.md#r110) Universal HGP Schur saturation, prime-power Frobenius obstructions, two-local escape, and exact 21-orbit AGL(4,2) reduction (`0TH-2026-026`)
+- [R111](RESULTS.md#r111) Nonlocal stabilizer entropy all-N bounds, Fano-7 duality, rank-2 majorization, and cubic-trace Pareto frontiers (`0TH-2026-027`)
+- [R112](RESULTS.md#r112) Quantum Latin Square cardinality spectrum closure, parity-free MCISQLS crystals, genus-0 quantum geometric manifold, and exact MCOQLS obstructions (`0TH-2026-028`)
+- [R115](RESULTS.md#r115) Zero-Classical.choice Pauli-Doily contextuality, eight-qubit solid factorizations, and multi-engine quantum-simulator verification (`0TH-2026-031`)
+- [R116](RESULTS.md#r116) Unbounded reductivity in quasi-trivial quandles (BCNW Question 5.25), orbit-series tree recognizability, and QOSC-4 quadirectional conduit bounds (`0TH-2026-032`)
+- [R117](RESULTS.md#r117) Zero-Classical.choice tropical parent-state dominance, cross-radius refutation, BBH quadrupole Clifford gap, and quandle-braided synthetic-dimension transport (`0TH-2026-033`)
 
 **Bounded and partial cases**
 
@@ -70,6 +81,11 @@ Full numbered list with statements, evidence, limits and check commands: **[RESU
 - [R58](RESULTS.md#r58) Finite computations for signed Haah conics and odd-order CC1 points over F_p (`0TH-2026-015`)
 - [R59](RESULTS.md#r59) Mod-8 residue locking in one integral octahedral circle packing (`0TH-2026-018`)
 - [R61](RESULTS.md#r61) Finite certificates for sedenion, pathion r_max=14 (7+7 rigidity), and chingon split gap (`0TH-2026-019`)
+- [R113](RESULTS.md#r113) Zero-Classical.choice odd-length Barker classification, order-16 circulant Hadamard exclusion, and kernel-checked reduction to Ryser's conjecture (`0TH-2026-029`)
+- [R114](RESULTS.md#r114) Structural boundaries around Erdős #142: Heisenberg H_5 = 42, Z_4^n infinite dichotomy, k=6 Roth escape, polytope/SoS_2 blindness, and LRAT soundness (`0TH-2026-030`)
+- [R118](RESULTS.md#r118) Sovereign OpenQuantumProblem35.* bridge: exact circulant F_4-graph AME(8,4) & F_3-graph AME(11,3) no-go with AME(6,4) non-vacuity witness (`0TH-2026-034`)
+- [R119](RESULTS.md#r119) Sovereign mo-513417 bridge: Gardam support-21 minimality in F_2[P] unconditionally reduced to odd supports {5, 7, ..., 19} (`0TH-2026-015`)
+- [R120](RESULTS.md#r120) Sovereign mo-321773 bridge: exact OMA Bad Laver equivalence, universal 2-adic period divisibility (2|p_{4m,1}, 4|p_{8m,1}), and BTree-certified period ladders (`0TH-2026-039`)
 
 Also in the ledger: 55 known results formalized (section E); 14 engineering invariant suites (section F).
 
