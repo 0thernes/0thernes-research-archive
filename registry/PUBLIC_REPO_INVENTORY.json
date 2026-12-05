@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-04T23:22:38Z",
+  "synced_utc": "2026-12-05T00:41:09Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -173,6 +173,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "chiral-group-tiling-frontier",
+      "repository": "https://github.com/0thernes/chiral-group-tiling-frontier",
+      "description": "Zero-Mathlib Lean 4.35.0 (10,916 theorems, 6 kernels): Complete Dihedral (n>=6) & Dicyclic (n>=6) chiral tiling dichotomies, infinite odd-order Frobenius chirality, SL(2,3) unique-involution refutation, A_4 SO(3,Z) parity diode & discrete Peter-Weyl counterexamples.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T00:26:42Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "clifford-radon-stabilizers",
       "repository": "https://github.com/0thernes/clifford-radon-stabilizers",
       "description": "Lean 4.35.0 formalization (0 Mathlib, 23 Palomar targets, 929/929 decls, 6 kernels) & 10-engine polyglot + CBMC + TLA+ verification of Clifford-Radon stabilizers, exact mod-3 CCZ dichotomy, Type-I TQD obstructions & quantum geometry",
@@ -303,6 +315,18 @@
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "fuglede-spectral-tiling-frontier",
+      "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
+      "description": "Zero-Mathlib Lean 4.35.0 (20,392 theorems, 6 kernels): Sharp functional Coven-Meyerowitz (T1)-without-(T2) threshold at M*=144, Butson Hadamard spectral non-tiles BH(6,3)/BH(6,4), exact Farkas weak-tiling duality & 20,264-theorem Abelian Tiling Atlas.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T23:34:28Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "glidiebirdie",
@@ -586,7 +610,7 @@
       "description": "Zero-Mathlib Lean 4 formalization of known facts, elementary identities and finite computations about the Hantzsche-Wendt group ring, Gardam's unit, Haah's CC1 curve and S4, with Rust/Python computations. Several paper claims exceed the Lean statements; see CLAIMS.md and ERRATA.md.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T15:57:49Z",
+      "pushed_at": "2026-12-05T00:34:38Z",
       "homepage": "https://0thernes.github.io/promislow-fracton-amoeba/studio/",
       "latest_release": null,
       "archive_registered": true,
@@ -689,6 +713,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "self-distributive-equational-frontier",
+      "repository": "https://github.com/0thernes/self-distributive-equational-frontier",
+      "description": "Zero-Mathlib Lean 4.35.0 (12,742 theorems, 6 kernels): 100%-resolved 410x410 chiral finite-shelf implication atlas (168,100 pairs, 0 open), 2-adic Bad Laver tail bounds, zero-axiom QYBE/brace bridges & generalized finite Jezek collapse.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T00:21:40Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "simplex-laver-frontier",
+      "repository": "https://github.com/0thernes/simplex-laver-frontier",
+      "description": "Zero-Mathlib Lean 4.35.0 (28,715 theorems, 6 kernels): 100%-resolved 158-law LD Atlas, Laver power-of-two rigidity, Mazzotta (2020/2025) order-3 Pentagon erratum (198 vs 202 across 3^18 maps), Universal Sub-Haar Rack Barrier & infinite AME(4,4^m) YBE gates.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T00:34:41Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "spectral-eclipse-frontier",
       "repository": "https://github.com/0thernes/spectral-eclipse-frontier",
       "description": "Lean 4 and Mathlib formalization of early state exclusion in perfect-state-transfer spin chains: an independent seven-site proof, finite-chain witnesses and bounds, a staggered-field family, speed limits, and asymptotics of an explicit cluster-to-core ratio.",
@@ -778,7 +826,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (22 theorem groups T1a-T5d) & nine-engine polyglot verifier for Weyl-Heisenberg magic obstructions, n=4 bent-hyperplane rupture, Super-MUB torsion anomalies, and char-3 Alltop constructions (0TH-2026-022).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-04T09:38:18Z",
+      "pushed_at": "2026-12-05T00:33:59Z",
       "homepage": "https://0thernes.github.io/weyl-magic-obstruction-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -821,6 +869,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "yang-baxter-equational-frontier",
+      "repository": "https://github.com/0thernes/yang-baxter-equational-frontier",
+      "description": "Zero-Mathlib Lean 4.35.0 (25,847 theorems, 6 kernels): Characteristic-2 Rigidity in GL_4(R), unimodular SL_4(Z) AME(4,m^2) YBE gates, rank-2 birack 2-cocycle torus with flat QGT, and 20,258-theorem 144x144 SYBA Equational Atlas.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T23:34:00Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "yarvpilled",
       "repository": "https://github.com/0thernes/yarvpilled",
       "description": "A-Life world where every creature's brain is a live YARV bytecode method: zero models, pure CRuby, world loop in Ruby/C/Rust/x86-64 asm (bit-identical), with honest benchmarks and a selection-vs-drift control.",
@@ -831,6 +891,30 @@
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "ybe-perfect-tensor-atlas",
+      "repository": "https://github.com/0thernes/ybe-perfect-tensor-atlas",
+      "description": "Zero-Mathlib Lean 4.35.0 (69,226 theorems, 6 kernels, 0 Classical.choice): 42,437 irreducible pure-RUP LRAT YBE no-go theorems (d=3,5,6), globally optimal 7-CNOT GL_4(F_2) synthesis, SL_4(Z) AME(4,n^2) perfect tensors & 25,600-theorem Cycle-Set Atlas.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T00:40:25Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "ybe-shelf-cycloid-atlas",
+      "repository": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
+      "description": "Zero-Mathlib Lean 4.35.0 (42,877 theorems, 6 kernels, 0 Classical.choice): Constructive Rump bijection, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus 81 witness, YBE 2-cocycle cohomology & 99.27%-resolved 3-universe Shelf/Rack/Cycloid Atlas.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T23:33:03Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "zero-error-torus-frontier",
@@ -845,6 +929,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
