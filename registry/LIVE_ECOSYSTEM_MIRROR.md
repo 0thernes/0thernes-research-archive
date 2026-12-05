@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-05T03:24:49Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-05T04:24:11Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 62 (`16` exact pin match, `42` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -45,7 +45,7 @@
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/47158986487) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
-| [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `0dd4adafc3` | `0dd4adafc3` | `v3.5.1` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/47463980112) | `EXACT_PIN_MATCH` |
+| [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `0dd4adafc3` | `0dd4adafc3` | `v3.5.1` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/47463980146) | `EXACT_PIN_MATCH` |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `39ebf1e081` | `39ebf1e081` | `v1.2.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/47466866576) | `EXACT_PIN_MATCH` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `17dd42bda4` | `17dd42bda4` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47455373874) | `EXACT_PIN_MATCH` |
@@ -63,7 +63,7 @@
 | [`unsolved-black-hole-problems`](https://github.com/0thernes/unsolved-black-hole-problems) | `0TH-DISC-006` | Tier III | `0686cf9729` | `cfcfd8ebe3` | `main` | [`success`](https://github.com/0thernes/unsolved-black-hole-problems/actions/runs/46047529782) | `AHEAD_OF_PIN` |
 | [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `22e417b00d` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/unsolved-mathematics/actions/runs/47291207765) | `AHEAD_OF_PIN` |
 | [`unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) | `0TH-BUILD-007` | Tier II | `e488704150` | `a704df22ec` | `v2.11.0` | [`failure`](https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/47280292749) | `AHEAD_OF_PIN` |
-| [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `fd1f258b6c` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47455339747) | `AHEAD_OF_PIN` |
+| [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `ff8c0d6c4a` | `zenodo-2026-11-28` | [`in_progress`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47477913974) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
 | [`xiaomi-17t-pro-lab`](https://github.com/0thernes/xiaomi-17t-pro-lab) | `0TH-BUILD-012` | Tier II | `f1da68b78e` | `01d5ead1bb` | `v3.1.0` | [`success`](https://github.com/0thernes/xiaomi-17t-pro-lab/actions/runs/46055029141) | `AHEAD_OF_PIN` |
 | [`yang-baxter-equational-frontier`](https://github.com/0thernes/yang-baxter-equational-frontier) | `0TH-2026-037` | Tier I | `595e6aed76` | `595e6aed76` | `v1.0.1` | [`success`](https://github.com/0thernes/yang-baxter-equational-frontier/actions/runs/47467565213) | `EXACT_PIN_MATCH` |
