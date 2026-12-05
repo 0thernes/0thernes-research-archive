@@ -11,7 +11,7 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/ybe-perfect-tensor-atlas |
-| Pinned Git Submodule | `repos/ybe-perfect-tensor-atlas` @ `3eb238da75edebe5b19de282f71aae264e31fd19` |
+| Pinned Git Submodule | `repos/ybe-perfect-tensor-atlas` @ `2ff4c2e2d2236ebb0325e70f7b5040ff16fd29fc` |
 | GitHub Release | https://github.com/0thernes/ybe-perfect-tensor-atlas/releases/tag/v1.2.0 |
 | Frozen Archived PDF | `papers/0TH-2026-034_ybe-perfect-tensor-atlas/Donahue_2026_ybe_perfect_tensor_atlas.pdf` |
 | Frozen PDF SHA-256 | `2aaee012eaff929a9ba6c64c33add12c61a4a6572ff7af296ce5e17ffd5b6621` |
