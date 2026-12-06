@@ -286,7 +286,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.20.0, open): 126 Lean 4 targets (201 libs, 5,619 thms, 450 audited axioms, 0 sorry) & 6-lang SAT/LRAT \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2\u2265N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard, Ed 8.0.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-06T11:32:41Z",
+      "pushed_at": "2026-12-06T14:18:37Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
