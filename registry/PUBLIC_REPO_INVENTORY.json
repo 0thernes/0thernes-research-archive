@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-06T13:22:35Z",
+  "synced_utc": "2026-12-06T22:22:12Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -574,7 +574,7 @@
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-05T02:45:49Z",
+      "pushed_at": "2026-12-06T22:07:30Z",
       "homepage": "https://0thernes.github.io/pauli-contextuality-lab/",
       "latest_release": null,
       "archive_registered": true,
@@ -586,7 +586,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (31 decls strictly in [propext, Quot.sound]) & 5-engine bit-exact verification (2d6e76ef4b00f0e0) of Pauli-doily contextuality, 35 eight-qubit solid splits, and live Moonlab WASM 1.2.1.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-05T02:45:51Z",
+      "pushed_at": "2026-12-06T22:07:35Z",
       "homepage": "https://0thernes.github.io/pauli-doily-bridge/",
       "latest_release": null,
       "archive_registered": true,
