@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-06T12:26:56Z",
+  "synced_utc": "2026-12-06T13:22:35Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -706,7 +706,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 proofs & 6-engine exact verification resolving four Clifford-ceiling open problems and reducing the 32,768 four-qubit Galois cocycles to 21 AGL(4,2)-orbits.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-06T11:39:50Z",
+      "pushed_at": "2026-12-06T12:41:48Z",
       "homepage": "https://0thernes.github.io/schur-clifford-frontier/",
       "latest_release": null,
       "archive_registered": true,
