@@ -5848,7 +5848,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "e96584e742063982be4bf3365c8c233df4c76796",
+      "audited_commit": "87d1ea51e985c7986c125a5fef44f0185af5f505",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -5893,7 +5893,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "b54d466cb848832fb5a5cc28a4f070aec2ad87fd",
+      "audited_commit": "fbdfb0c1e6a0b8b9ce681871967fe1337e0b4849",
       "audit": {
         "date": "2026-12-04",
         "rebuild": "PASS",
@@ -5938,7 +5938,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "ea7219e00d22880ee1f07eaa14909958bbf2ab92",
+      "audited_commit": "1fd37317dbeaa53033acdec8bcc0d0efc5259405",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -5988,7 +5988,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "595e6aed764a0911cdd0a4bbf9db0fdc40e7f19f",
+      "audited_commit": "0611c98528b61e662e995c44023ff13d69cf0a3a",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6033,7 +6033,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0787ec55ecf1d6d41604a4c5a80e7609ee74b580",
+      "audited_commit": "fc5a886fcd73797ad9ec361029c5c223cb19529b",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6078,7 +6078,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "fd8cdc3372a19ff50397004d0913aa4807c71b21",
+      "audited_commit": "58c619184f2c7d9608c65f6dd5e2171ac0ffd712",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6123,7 +6123,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "64bb397a1089c43d73f45ec3e4c3f8fa4727347a",
+      "audited_commit": "673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6749,7 +6749,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "e96584e742063982be4bf3365c8c233df4c76796",
+      "audited_commit": "87d1ea51e985c7986c125a5fef44f0185af5f505",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6839,7 +6839,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "fd8cdc3372a19ff50397004d0913aa4807c71b21",
+      "audited_commit": "58c619184f2c7d9608c65f6dd5e2171ac0ffd712",
       "audit": {
         "date": "2026-12-05",
         "rebuild": "PASS",
@@ -6851,5 +6851,6 @@
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
     }
-  ]
+  ],
+  "updated_utc": "2026-12-06"
 }

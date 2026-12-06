@@ -102,3 +102,17 @@ All **15** standalone zero-Mathlib Lean 4 repositories below have passed Palomar
 - **Wave 5 Editorial Remediations in Progress (mechanically verified & rendered < 8 MiB):** `schur-clifford-frontier`, `quantum-latin-design-frontier`, and `weyl-magic-obstruction-frontier`.
 - **7 Newly Published Frontier Candidates (`0TH-2026-034`..`040`):** `ybe-perfect-tensor-atlas`, `ybe-shelf-cycloid-atlas`, `simplex-laver-frontier`, `yang-baxter-equational-frontier`, `fuglede-spectral-tiling-frontier`, `self-distributive-equational-frontier`, and `chiral-group-tiling-frontier`.
 - **ORCID Works Import (`0009-0006-8168-9648`):** Completed `2026-12-05T02:12Z` — `65/65` BibTeX entries (including all 8 newly minted Zenodo DOIs) submitted via HTTP `200` and merged cleanly into `110` public ORCID works.
+
+## 7 Newly Published Frontier Candidates — Palomar v0.4 Hardened SHAs (`2026-12-06`)
+
+All **7** newly published frontier repositories below passed full live Palomar v0.4 compliance hardening on `2026-12-06` (structured `project.authors`/`responsible_maintainers` with separate `orcid` field, full verbatim standard SPDX `Apache-2.0` `LICENSE`, synced `lean/formalization.yaml` & non-conflicting `sources` relationships, standardized `lean/comparator.json` `theorem_names` including `PalomarChallenge`/`PalomarSolution` on `fuglede-spectral-tiling-frontier`, `9/9` `validate_palomar_v04.py` PASS, `100%` local `pytest` & `MANIFEST.sha256` parity, fresh RFC 3161/OTS re-sealing on `ybe-perfect-tensor-atlas`). Ready to submit once Palomar's server-side `HTTP 429` 2-hour cooldown (triggered alongside `weyl-magic-obstruction-frontier` `bjdoz3ybjz6y`) clears:
+
+| Archive ID | Repository | Hardened 40-Char Commit SHA (`2026-12-06`) | Zenodo DOI |
+|---|---|---|---|
+| `0TH-2026-034` | [ybe-perfect-tensor-atlas](https://github.com/0thernes/ybe-perfect-tensor-atlas) | `87d1ea51e985c7986c125a5fef44f0185af5f505` | [`10.5281/zenodo.24851222`](https://doi.org/10.5281/zenodo.24851222) |
+| `0TH-2026-035` | [ybe-shelf-cycloid-atlas](https://github.com/0thernes/ybe-shelf-cycloid-atlas) | `fbdfb0c1e6a0b8b9ce681871967fe1337e0b4849` | [`10.5281/zenodo.24851226`](https://doi.org/10.5281/zenodo.24851226) |
+| `0TH-2026-036` | [simplex-laver-frontier](https://github.com/0thernes/simplex-laver-frontier) | `1fd37317dbeaa53033acdec8bcc0d0efc5259405` | [`10.5281/zenodo.24851228`](https://doi.org/10.5281/zenodo.24851228) |
+| `0TH-2026-037` | [yang-baxter-equational-frontier](https://github.com/0thernes/yang-baxter-equational-frontier) | `0611c98528b61e662e995c44023ff13d69cf0a3a` | [`10.5281/zenodo.24851232`](https://doi.org/10.5281/zenodo.24851232) |
+| `0TH-2026-038` | [fuglede-spectral-tiling-frontier](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `fc5a886fcd73797ad9ec361029c5c223cb19529b` | [`10.5281/zenodo.24851236`](https://doi.org/10.5281/zenodo.24851236) |
+| `0TH-2026-039` | [self-distributive-equational-frontier](https://github.com/0thernes/self-distributive-equational-frontier) | `58c619184f2c7d9608c65f6dd5e2171ac0ffd712` | [`10.5281/zenodo.24851238`](https://doi.org/10.5281/zenodo.24851238) |
+| `0TH-2026-040` | [chiral-group-tiling-frontier](https://github.com/0thernes/chiral-group-tiling-frontier) | `673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) |
