@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-06T08:24:37Z",
+  "synced_utc": "2026-12-06T11:22:48Z",
   "sync_mode": "live-github-api",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
@@ -1477,7 +1477,7 @@
       "archived": false,
       "live_head_commit": "6ce874aed37a965d6bfbdcf488a66058615eb6d9",
       "latest_release_tag": "zenodo-2026-11-28",
-      "pushed_at": "2026-12-05T05:42:52Z",
+      "pushed_at": "2026-12-06T11:17:09Z",
       "ci_run_id": 47479642502,
       "ci_conclusion": "success",
       "ci_html_url": "https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47479642502",
