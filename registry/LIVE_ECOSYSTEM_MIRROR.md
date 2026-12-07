@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-07T13:25:24Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 63 (`16` exact pin match, `43` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-07T14:25:36Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 63 (`17` exact pin match, `42` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -54,7 +54,7 @@
 | [`quantum-latin-design-frontier`](https://github.com/0thernes/quantum-latin-design-frontier) | `0TH-2026-028` | Tier I | `c0ba7735c0` | `1a18d49c88` | `v1.1.0` | [`success`](https://github.com/0thernes/quantum-latin-design-frontier/actions/runs/47478763999) | `AHEAD_OF_PIN` |
 | [`quantum-latin-spectrum-frontier`](https://github.com/0thernes/quantum-latin-spectrum-frontier) | `0TH-2026-023` | Tier I | `08128d316d` | `c8379972e0` | `v2.1.0` | [`success`](https://github.com/0thernes/quantum-latin-spectrum-frontier/actions/runs/47286294181) | `AHEAD_OF_PIN` |
 | [`quantum-phasespace-rigidity`](https://github.com/0thernes/quantum-phasespace-rigidity) | `0TH-2026-020` | Tier I | `83f32ba78e` | `c12d112bce` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/quantum-phasespace-rigidity/actions/runs/47196077682) | `AHEAD_OF_PIN` |
-| [`right2solve`](https://github.com/0thernes/right2solve) | `0TH-2026-041` | Tier I | `246da2712b` | `123fba98bb` | `v1.2.0` | [`in_progress`](https://github.com/0thernes/right2solve/actions/runs/47829927539) | `AHEAD_OF_PIN` |
+| [`right2solve`](https://github.com/0thernes/right2solve) | `0TH-2026-041` | Tier I | `123fba98bb` | `123fba98bb` | `v1.2.0` | [`success`](https://github.com/0thernes/right2solve/actions/runs/47829927539) | `EXACT_PIN_MATCH` |
 | [`schur-clifford-frontier`](https://github.com/0thernes/schur-clifford-frontier) | `0TH-2026-026` | Tier I | `09ea389f20` | `6f8e360148` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/schur-clifford-frontier/actions/runs/47645030046) | `AHEAD_OF_PIN` |
 | [`secmesh-pqsi`](https://github.com/0thernes/secmesh-pqsi) | `0TH-2026-011` | Tier I | `6c7f642146` | `c0f5c2ff18` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/secmesh-pqsi/actions/runs/47091279775) | `AHEAD_OF_PIN` |
 | [`self-distributive-equational-frontier`](https://github.com/0thernes/self-distributive-equational-frontier) | `0TH-2026-039` | Tier I | `58c619184f` | `58c619184f` | `v1.0.1` | [`success`](https://github.com/0thernes/self-distributive-equational-frontier/actions/runs/47643873126) | `EXACT_PIN_MATCH` |
