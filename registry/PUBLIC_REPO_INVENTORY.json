@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-06T23:22:29Z",
+  "synced_utc": "2026-12-07T06:42:53Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -286,7 +286,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.20.0, open): 126 Lean 4 targets (201 libs, 5,619 thms, 450 audited axioms, 0 sorry) & 6-lang SAT/LRAT \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2\u2265N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard, Ed 8.0.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-06T14:18:37Z",
+      "pushed_at": "2026-12-07T06:40:58Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
@@ -437,6 +437,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "HumanLean",
+      "repository": "https://github.com/0thernes/HumanLean",
+      "description": "Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-07T06:41:24Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "kochen-specker-extremal-lab",
       "repository": "https://github.com/0thernes/kochen-specker-extremal-lab",
       "description": "Exact minimum Kochen-Specker set sizes inside nine finite ray pools. Lean 4 proves 31 (49-ray pool B(3,2)) and 18 (40-ray pool in 4D); 31, 33 and 29 in seven other pools rest on SAT certificates. The general minimum problem stays open.",
@@ -574,7 +586,7 @@
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-06T22:40:41Z",
+      "pushed_at": "2026-12-07T06:39:51Z",
       "homepage": "https://0thernes.github.io/pauli-contextuality-lab/",
       "latest_release": null,
       "archive_registered": true,
