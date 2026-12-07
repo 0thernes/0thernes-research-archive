@@ -11,8 +11,8 @@
     "total_entries": 69,
     "unique_public_repositories": 62,
     "pinned_submodules": 56,
-    "exact_pin_match": 16,
-    "ahead_of_pin": 42,
+    "exact_pin_match": 14,
+    "ahead_of_pin": 44,
     "historical_archived": 4,
     "api_errors": 0
   },
@@ -1013,7 +1013,7 @@
       "ci_html_url": "https://github.com/0thernes/pauli-contextuality-lab/actions/runs/47711545617",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/pauli-contextuality-lab/",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "AHEAD_OF_PIN",
       "error": null
     },
     {
@@ -1039,7 +1039,7 @@
       "ci_html_url": "https://github.com/0thernes/pauli-doily-bridge/actions/runs/47708138730",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/pauli-doily-bridge/",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "AHEAD_OF_PIN",
       "error": null
     },
     {
