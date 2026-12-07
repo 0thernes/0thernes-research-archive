@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-07T14:25:36Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-07T16:24:50Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 63 (`17` exact pin match, `42` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -35,7 +35,7 @@
 | [`hoggar-bound`](https://github.com/0thernes/hoggar-bound) | `0TH-2026-001` | Tier I | `c74135c429` | `4dd33138c3` | `v1.0.0` | — | `HISTORICAL_ARCHIVED` |
 | [`hoggar-bound-lab`](https://github.com/0thernes/hoggar-bound-lab) | `0TH-2026-002`, `0TH-DISC-010` | Tier I / Tier III | `eb2d83ef72` | `3ef737d7f0` | `v1.8.0` | [`success`](https://github.com/0thernes/hoggar-bound-lab/actions/runs/45367463693) | `HISTORICAL_ARCHIVED` |
 | [`human-synapse-bouton-lab`](https://github.com/0thernes/human-synapse-bouton-lab) | `0TH-2026-007`, `0TH-2026-008` | Tier I | `06e0dcdd5f` | `579644d2a9` | `v1.3.0` | [`success`](https://github.com/0thernes/human-synapse-bouton-lab/actions/runs/47081313184) | `AHEAD_OF_PIN` |
-| [`kochen-specker-extremal-lab`](https://github.com/0thernes/kochen-specker-extremal-lab) | `0TH-2026-004` | Tier I | `d2ebab5ec0` | `adba78c4b1` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/kochen-specker-extremal-lab/actions/runs/47084307638) | `AHEAD_OF_PIN` |
+| [`kochen-specker-extremal-lab`](https://github.com/0thernes/kochen-specker-extremal-lab) | `0TH-2026-004` | Tier I | `d2ebab5ec0` | `adba78c4b1` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/kochen-specker-extremal-lab/actions/runs/47853477659) | `AHEAD_OF_PIN` |
 | [`monodromia`](https://github.com/0thernes/monodromia) | `0TH-2026-014` | Tier I | `153792bdae` | `3e6613856f` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/monodromia/actions/runs/47091264624) | `AHEAD_OF_PIN` |
 | [`multinomial-tv-conjecture`](https://github.com/0thernes/multinomial-tv-conjecture) | `0TH-2026-006` | Tier I | `e5c248d038` | `e5c248d038` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/multinomial-tv-conjecture/actions/runs/47460616662) | `EXACT_PIN_MATCH` |
 | [`neuralese`](https://github.com/0thernes/neuralese) | `0TH-DISC-003` | Tier III | `2527d67355` | `2527d67355` | `v17.3.0` | — | `EXACT_PIN_MATCH` |

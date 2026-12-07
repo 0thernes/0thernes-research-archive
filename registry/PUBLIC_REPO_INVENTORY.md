@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-07T14:25:36Z` · **Public non-fork repositories:** `82` · **Registered:** `63` · **Unregistered candidates:** `19`
+**Synced (UTC):** `2026-12-07T16:24:50Z` · **Public non-fork repositories:** `82` · **Registered:** `63` · **Unregistered candidates:** `19`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -42,7 +42,7 @@
 | [`hoggar-bound`](https://github.com/0thernes/hoggar-bound) | `REGISTERED` | `main` | `2026-11-24T09:41:35Z` | [ARCHIVED -> 0thernes/pauli-contextuality-lab] Legacy Nov 2026 prototype consolidated into the unified Pauli Contextuality Lab (v2.0.0). |
 | [`hoggar-bound-lab`](https://github.com/0thernes/hoggar-bound-lab) | `REGISTERED` | `main` | `2026-11-24T09:41:29Z` | [ARCHIVED -> 0thernes/pauli-contextuality-lab] Consolidated into the unified Pauli Contextuality Lab (v2.0.0, Apache-2.0/CC-BY-4.0). |
 | [`human-synapse-bouton-lab`](https://github.com/0thernes/human-synapse-bouton-lab) | `REGISTERED` | `main` | `2026-12-03T09:58:07Z` | Multi-language workbench for a human synaptic bouton model: Lean 4 checks of 24 elementary integer lemmas about its own formulas, a Rust Monte Carlo simulator with pre-registered hypotheses, a 50-digit Python oracle, and two white papers surveying open problems (none solved). |
-| [`HumanLean`](https://github.com/0thernes/HumanLean) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-07T14:17:17Z` | Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions. |
+| [`HumanLean`](https://github.com/0thernes/HumanLean) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-07T16:23:24Z` | Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions. |
 | [`kochen-specker-extremal-lab`](https://github.com/0thernes/kochen-specker-extremal-lab) | `REGISTERED` | `main` | `2026-12-03T13:52:36Z` | Exact minimum Kochen-Specker set sizes inside nine finite ray pools. Lean 4 proves 31 (49-ray pool B(3,2)) and 18 (40-ray pool in 4D); 31, 33 and 29 in seven other pools rest on SAT certificates. The general minimum problem stays open. |
 | [`lts-murakami-errata-frontier`](https://github.com/0thernes/lts-murakami-errata-frontier) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-07T12:34:41Z` | Commit-pinned forensic errata audit of Left to Solve (9db3561), 6-kernel zero-Mathlib Lean 4.35.0 formalization, 8-engine polyglot stack, and AMS-LaTeX monograph |
 | [`monodromia`](https://github.com/0thernes/monodromia) | `REGISTERED` | `main` | `2026-12-03T15:50:57Z` | Zero-Mathlib Lean 4 proofs of integer and Laurent-polynomial identities for six known non-Hermitian and knot models (Hatano-Nelson, Jordan-block EPs, lemniscate braids, PT dimer, dipole gate), with Rust/Python oracles. Topological and physical conclusions are argued on paper. |
