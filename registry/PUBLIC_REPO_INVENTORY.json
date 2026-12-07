@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-07T10:23:53Z",
+  "synced_utc": "2026-12-07T10:58:47Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -586,7 +586,7 @@
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T10:00:38Z",
+      "pushed_at": "2026-12-07T10:50:37Z",
       "homepage": "https://0thernes.github.io/pauli-contextuality-lab/",
       "latest_release": null,
       "archive_registered": true,
@@ -838,7 +838,7 @@
       "description": "Audited, ranked Atlas of 120 unsolved mathematical problems (+ daily 59,396-item mirror of all 25 Left to Solve programs), 8-domain 6-kernel Lean 4.35.0 formal core (66 thms / 102 decls), 531 API-verified citations (0 retracted), FAIR metadata & AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T10:18:48Z",
+      "pushed_at": "2026-12-07T10:30:05Z",
       "homepage": "https://0thernes.github.io/unsolved-mathematics/",
       "latest_release": null,
       "archive_registered": true,
