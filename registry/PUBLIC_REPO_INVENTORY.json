@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-07T06:47:59Z",
+  "synced_utc": "2026-12-07T07:27:52Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -442,7 +442,7 @@
       "description": "Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T06:45:38Z",
+      "pushed_at": "2026-12-07T06:49:09Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -953,6 +953,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
