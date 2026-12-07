@@ -1931,16 +1931,16 @@
       "slug": "right2solve",
       "title": "Right2Solve: Entity-Blind Multi-Kernel Formal Verification and Passive Forensic Audit of Automated Proof Mills",
       "domain": "Formal Verification / Metamathematics / Scientific Benchmarking / Web Security & SRE Forensics",
-      "date_released": "2026-12-06",
-      "version": "v1.0.0",
+      "date_released": "2026-12-07",
+      "version": "v1.2.0",
       "peer_review_status": "Independent scientific & forensic audit (not peer reviewed; AI-assisted under human direction)",
       "author": "Alexander Stephen Donahue",
       "orcid": "0009-0006-8168-9648",
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/right2solve",
       "submodule_path": "repos/right2solve",
-      "pinned_commit": "246da2712b5bcca1759c551d8f1ecf52f76d122e",
-      "release_url": "https://github.com/0thernes/right2solve/releases/tag/v1.0.0",
+      "pinned_commit": "123fba98bb8f9d449bc3c188a06ff07291c293ac",
+      "release_url": "https://github.com/0thernes/right2solve/releases/tag/v1.2.0",
       "pages_url": "https://right2solve.com",
       "pdf_archive_path": "papers/0TH-2026-041_right2solve/Donahue_2026_right2solve_forensic_audit.pdf",
       "pdf_sha256": "6d81e996973c7681e4ba29cea0bf86e39aa90e0d0d7574a8819d35e6847c732a",
@@ -1956,13 +1956,13 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 48
       },
-      "ci_run_url": "https://github.com/0thernes/right2solve/actions/runs/47776992000",
+      "ci_run_url": "https://github.com/0thernes/right2solve/actions/runs/47829927539",
       "preservation": {
         "software_heritage": "swh:1:snp:d41a2eed8a0511b16fc8ddd949030cfd3e53548a",
         "wayback_machine": null,
         "doi": null
       },
-      "core_result": "Constructs an entity-blind exact integer/rational composite benchmark (ORMEC_1000) audited identically across Lean 4.35.0, Python fractions.Fraction, and pure-integer TypeScript, proving >3x standard-weight dominance and strict dominance over all 154,751 integer simplex weight vectors with wC <= 50 (min margin 500) alongside constructive honest-loss reversals at wC = 51..100% (jleguina 71.900 > 3.700), exact conservation of the Dec 5 lefttosolve.com ledger (35,558 PRs; 954,140 pts; 87.19% non-confirmed-open; 23.05% flagged in open_review.json; 94.48% arXiv non-novel; 100% Wikipedia non-confirmed), a 52-finding single-class Rule R7 dual audit (32 math/formal + 20 passive cyber/SRE), and a Next.js 16 reference counter-architecture.",
+      "core_result": "Constructs an entity-blind exact integer/rational composite benchmark (ORMEC_1000) audited identically across Lean 4.35.0, Python fractions.Fraction, and pure-integer TypeScript, proving >3x standard-weight dominance and strict dominance over all 154,751 integer simplex weight vectors with wC <= 50 (min margin 500) alongside constructive honest-loss reversals at wC = 51..100% (jleguina 71.900 > 3.700), exact conservation of the Dec 5 lefttosolve.com ledger (35,558 PRs; 954,140 pts; 87.19% non-confirmed-open; 23.05% flagged in open_review.json; 94.48% arXiv non-novel; 100% Wikipedia non-confirmed), a 52-finding single-class Rule R7 dual audit (32 math/formal + 20 passive cyber/SRE), 31 live @0thernes non-PR GitHub Review/Infra Issues filed on lefttosolve2/open-math-agents (0 PRs) backed by 8 frozen companion monographs, and a Grade A+ Next.js 16 reference counter-architecture deployed live with interactive /errata and /api/errata routes.",
       "verification_boundary": "All 48 Lean 4.35.0 declarations are zero-Mathlib and zero-Classical.choice ([propext, Quot.sound]) and match exact Python Fraction and pure-integer TypeScript oracles across 15 entities and 154,751 simplex vectors. Web forensics are strictly passive public GET/HEAD captures (no active probing); 25/3/4 head-to-head benchmarks explicitly report 4 honest losses where lefttosolve.com leads (raw 9-day PR volume, 5,705 contributors, 11 confirmed Erdos variants, 38 vs 30 MO/MSE). Claims 0/2,000 external grand problems retired. Not peer reviewed.",
       "falsification_command": "cd repos/right2solve && python3 scripts/build_datasets.py --verify-only && python3 scripts/verify_scoring_oracle.py && (cd lean && lake build --wfail && lake env leanchecker --fresh Right2SolveScoring && lake env lean VerifyAxioms.lean) && python3 scripts/check_readme_axioms.py"
     }

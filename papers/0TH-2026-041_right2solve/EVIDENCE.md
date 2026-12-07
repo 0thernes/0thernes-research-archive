@@ -3,7 +3,7 @@
 **Title:** Right2Solve: Entity-Blind Multi-Kernel Formal Verification and Passive Forensic Audit of Automated Proof Mills  
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Formal Verification / Metamathematics / Scientific Benchmarking / Web Security & SRE Forensics  
-**Version / Date:** `v1.0.0` (2026-12-06)  
+**Version / Date:** `v1.2.0` (2026-12-07)  
 **Status:** Independent scientific & forensic audit (not peer reviewed; AI-assisted under human direction)
 
 ## Cryptographic Identity & Provenance
@@ -11,19 +11,19 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/right2solve |
-| Pinned Git Submodule | `repos/right2solve` @ `246da2712b5bcca1759c551d8f1ecf52f76d122e` |
-| GitHub Release | https://github.com/0thernes/right2solve/releases/tag/v1.0.0 |
+| Pinned Git Submodule | `repos/right2solve` @ `123fba98bb8f9d449bc3c188a06ff07291c293ac` |
+| GitHub Release | https://github.com/0thernes/right2solve/releases/tag/v1.2.0 |
 | Frozen Archived PDF | `papers/0TH-2026-041_right2solve/Donahue_2026_right2solve_forensic_audit.pdf` |
 | Frozen PDF SHA-256 | `6d81e996973c7681e4ba29cea0bf86e39aa90e0d0d7574a8819d35e6847c732a` |
 | arXiv / Source Bundle SHA-256 | `a258b1b6a117581e707a7f3c5355832dca0c28474c4f06c0598bf1f32af80c29` |
-| CI Verification Run | https://github.com/0thernes/right2solve/actions/runs/47776992000 |
+| CI Verification Run | https://github.com/0thernes/right2solve/actions/runs/47829927539 |
 | Software Heritage SWHID | `swh:1:snp:d41a2eed8a0511b16fc8ddd949030cfd3e53548a` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 
 ## Core Result
 
-Constructs an entity-blind exact integer/rational composite benchmark (ORMEC_1000) audited identically across Lean 4.35.0, Python fractions.Fraction, and pure-integer TypeScript, proving >3x standard-weight dominance and strict dominance over all 154,751 integer simplex weight vectors with wC <= 50 (min margin 500) alongside constructive honest-loss reversals at wC = 51..100% (jleguina 71.900 > 3.700), exact conservation of the Dec 5 lefttosolve.com ledger (35,558 PRs; 954,140 pts; 87.19% non-confirmed-open; 23.05% flagged in open_review.json; 94.48% arXiv non-novel; 100% Wikipedia non-confirmed), a 52-finding single-class Rule R7 dual audit (32 math/formal + 20 passive cyber/SRE), and a Next.js 16 reference counter-architecture.
+Constructs an entity-blind exact integer/rational composite benchmark (ORMEC_1000) audited identically across Lean 4.35.0, Python fractions.Fraction, and pure-integer TypeScript, proving >3x standard-weight dominance and strict dominance over all 154,751 integer simplex weight vectors with wC <= 50 (min margin 500) alongside constructive honest-loss reversals at wC = 51..100% (jleguina 71.900 > 3.700), exact conservation of the Dec 5 lefttosolve.com ledger (35,558 PRs; 954,140 pts; 87.19% non-confirmed-open; 23.05% flagged in open_review.json; 94.48% arXiv non-novel; 100% Wikipedia non-confirmed), a 52-finding single-class Rule R7 dual audit (32 math/formal + 20 passive cyber/SRE), 31 live @0thernes non-PR GitHub Review/Infra Issues filed on lefttosolve2/open-math-agents (0 PRs) backed by 8 frozen companion monographs, and a Grade A+ Next.js 16 reference counter-architecture deployed live with interactive /errata and /api/errata routes.
 
 ## Lean 4 Formal Verification & Axiom Allowlist
 
