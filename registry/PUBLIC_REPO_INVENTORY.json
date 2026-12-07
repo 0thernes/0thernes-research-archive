@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-07T20:23:23Z",
+  "synced_utc": "2026-12-07T21:22:58Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -286,7 +286,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.20.0, open): 126 Lean 4 targets (201 libs, 5,619 thms, 450 audited axioms, 0 sorry) & 6-lang SAT/LRAT \u2014 exact Q6=6/13 & Rook-SA, L3<L2 & L2\u2265N^{2/3}/2, Order-64 Staircase (H_4=32) & 11/11 abelian, 118 \u03b2_k(D) (D=84), AE oscillations, s_4(1..46) & s_5(43^t), 73/73 Build Standard, Ed 8.0.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T19:36:23Z",
+      "pushed_at": "2026-12-07T21:02:08Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": false,
@@ -466,7 +466,7 @@
       "description": "Commit-pinned forensic errata audit of Left to Solve (9db3561), 6-kernel zero-Mathlib Lean 4.35.0 formalization, 8-engine polyglot stack, and AMS-LaTeX monograph",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T12:34:41Z",
+      "pushed_at": "2026-12-07T20:44:48Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
