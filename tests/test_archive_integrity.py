@@ -133,7 +133,7 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-042"]["version"] == "v0.23.0"
     assert papers["0TH-2026-042"]["lean_verification"]["audited_theorems"] == 12328
     assert papers["0TH-2026-041"]["slug"] == "right2solve"
-    assert papers["0TH-2026-041"]["version"] == "v1.2.0"
+    assert papers["0TH-2026-041"]["version"] == "v1.3.0"
     assert papers["0TH-2026-041"]["lean_verification"]["audited_theorems"] == 48
     assert papers["0TH-2026-034"]["slug"] == "ybe-perfect-tensor-atlas"
     assert papers["0TH-2026-035"]["slug"] == "ybe-shelf-cycloid-atlas"

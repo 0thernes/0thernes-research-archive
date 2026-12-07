@@ -6969,7 +6969,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "123fba98bb8f9d449bc3c188a06ff07291c293ac",
+      "audited_commit": "de8bc9a5814cf9e616096cbae77e2803ab4bc7ad",
       "audit": {
         "date": "2026-12-07",
         "rebuild": "PASS",
