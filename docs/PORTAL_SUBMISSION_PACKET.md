@@ -1,6 +1,6 @@
 # External Scholarly Portal Submission Packet (`0thernes-research-archive`)
 
-- **Updated (UTC):** `2026-12-05`
+- **Updated (UTC):** `2026-12-07`
 - **Author:** Alexander Stephen Donahue (`Independent Researcher, Spokane, WA, USA`)
 - **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648) · **Email:** `0_0@0thernes.art`
 - **Policy Compliance:** No credentials, 2FA, CAPTCHAs, personal attestations, CLAs, or portal rate limits are bypassed.
@@ -77,9 +77,9 @@ All **13** repositories below passed `scripts/validate_palomar_v04.py` (`0` erro
 | `chiral-group-tiling-frontier` | `v1.0.1` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) | `10.5281/zenodo.24851239` |
 | `erdos-142-frontier-dossier` | `v2.1.2` | [`10.5281/zenodo.24851292`](https://doi.org/10.5281/zenodo.24851292) | `10.5281/zenodo.24851291` |
 
-## Live Palomar Registry Entries (2026-12-05 — 15/15 LIVE, 212 Comparator-Verified Theorems)
+## Live Palomar Registry Entries (2026-12-07 — 16/16 LIVE, 229 Comparator-Verified Theorems)
 
-All **15** standalone zero-Mathlib Lean 4 repositories below have passed Palomar's isolated mechanical verification, Verso rendering, and editorial review, and are registered live on `palomar-registry.org`:
+All **16** standalone zero-Mathlib Lean 4 repositories below have passed Palomar's isolated mechanical verification, Verso rendering, and editorial review, and are registered live on `palomar-registry.org`:
 
 | # | Archive ID | Repository | Live Palomar Registry Entry | Version | Verified Theorems |
 |---:|---|---|---|---:|---:|
@@ -98,6 +98,7 @@ All **15** standalone zero-Mathlib Lean 4 repositories below have passed Palomar
 | 13 | `0TH-2026-029` | [barker-hadamard-frontier](https://github.com/0thernes/barker-hadamard-frontier) | [`PALOMAR-2026-12-05-000006`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000006&version=1) | `v1` | 19 |
 | 14 | `0TH-2026-019` | [cayley-dickson-terrace-frontier](https://github.com/0thernes/cayley-dickson-terrace-frontier) | [`PALOMAR-2026-12-05-000007`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000007&version=1) | `v1` | 29 |
 | 15 | `0TH-2026-023` | [quantum-latin-spectrum-frontier](https://github.com/0thernes/quantum-latin-spectrum-frontier) | [`PALOMAR-2026-12-05-000008`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000008&version=1) | `v1` | 31 |
+| 16 | `0TH-2026-028` | [quantum-latin-design-frontier](https://github.com/0thernes/quantum-latin-design-frontier) | [`PALOMAR-2026-12-06-000037`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000037&version=1) | `v1` | 17 |
 
 - **Wave 5 Editorial Remediations in Progress (mechanically verified & rendered < 8 MiB):** `schur-clifford-frontier`, `quantum-latin-design-frontier`, and `weyl-magic-obstruction-frontier`.
 - **7 Newly Published Frontier Candidates (`0TH-2026-034`..`040`):** `ybe-perfect-tensor-atlas`, `ybe-shelf-cycloid-atlas`, `simplex-laver-frontier`, `yang-baxter-equational-frontier`, `fuglede-spectral-tiling-frontier`, `self-distributive-equational-frontier`, and `chiral-group-tiling-frontier`.
@@ -113,6 +114,6 @@ All **7** newly published frontier repositories below passed full live Palomar v
 | `0TH-2026-035` | [ybe-shelf-cycloid-atlas](https://github.com/0thernes/ybe-shelf-cycloid-atlas) | `fbdfb0c1e6a0b8b9ce681871967fe1337e0b4849` | [`10.5281/zenodo.24851226`](https://doi.org/10.5281/zenodo.24851226) |
 | `0TH-2026-036` | [simplex-laver-frontier](https://github.com/0thernes/simplex-laver-frontier) | `1fd37317dbeaa53033acdec8bcc0d0efc5259405` | [`10.5281/zenodo.24851228`](https://doi.org/10.5281/zenodo.24851228) |
 | `0TH-2026-037` | [yang-baxter-equational-frontier](https://github.com/0thernes/yang-baxter-equational-frontier) | `0611c98528b61e662e995c44023ff13d69cf0a3a` | [`10.5281/zenodo.24851232`](https://doi.org/10.5281/zenodo.24851232) |
-| `0TH-2026-038` | [fuglede-spectral-tiling-frontier](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `fc5a886fcd73797ad9ec361029c5c223cb19529b` | [`10.5281/zenodo.24851236`](https://doi.org/10.5281/zenodo.24851236) |
+| `0TH-2026-038` | [fuglede-spectral-tiling-frontier](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `36078ecb4c2707ea04b0736091eb09300eaf5b74` *(LIVE Palomar `ckgg0yfhxi4v` · Run `47784373032`)* | [`10.5281/zenodo.24851236`](https://doi.org/10.5281/zenodo.24851236) |
 | `0TH-2026-039` | [self-distributive-equational-frontier](https://github.com/0thernes/self-distributive-equational-frontier) | `58c619184f2c7d9608c65f6dd5e2171ac0ffd712` | [`10.5281/zenodo.24851238`](https://doi.org/10.5281/zenodo.24851238) |
 | `0TH-2026-040` | [chiral-group-tiling-frontier](https://github.com/0thernes/chiral-group-tiling-frontier) | `673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464` | [`10.5281/zenodo.24851240`](https://doi.org/10.5281/zenodo.24851240) |

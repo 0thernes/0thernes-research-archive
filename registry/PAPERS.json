@@ -1816,7 +1816,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
       "submodule_path": "repos/fuglede-spectral-tiling-frontier",
-      "pinned_commit": "fc5a886fcd73797ad9ec361029c5c223cb19529b",
+      "pinned_commit": "36078ecb4c2707ea04b0736091eb09300eaf5b74",
       "release_url": "https://github.com/0thernes/fuglede-spectral-tiling-frontier/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-038_fuglede-spectral-tiling-frontier/Donahue_2026_fuglede_spectral_tiling_frontier.pdf",
@@ -1967,5 +1967,5 @@
       "falsification_command": "cd repos/right2solve && python3 scripts/build_datasets.py --verify-only && python3 scripts/verify_scoring_oracle.py && (cd lean && lake build --wfail && lake env leanchecker --fresh Right2SolveScoring && lake env lean VerifyAxioms.lean) && python3 scripts/check_readme_axioms.py"
     }
   ],
-  "updated_utc": "2026-12-07T08:11:25Z"
+  "updated_utc": "2026-12-07"
 }
