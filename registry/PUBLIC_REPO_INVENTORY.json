@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-07T10:58:47Z",
+  "synced_utc": "2026-12-07T13:25:24Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -442,7 +442,7 @@
       "description": "Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T12:29:40Z",
+      "pushed_at": "2026-12-07T13:09:22Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -459,6 +459,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "lts-murakami-errata-frontier",
+      "repository": "https://github.com/0thernes/lts-murakami-errata-frontier",
+      "description": "Commit-pinned forensic errata audit of Left to Solve (9db3561), 6-kernel zero-Mathlib Lean 4.35.0 formalization, 8-engine polyglot stack, and AMS-LaTeX monograph",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-07T12:34:41Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "monodromia",
@@ -718,11 +730,23 @@
       "description": "Zero-Mathlib Lean 4.35.0 scoring verification, 52-finding Rule R7 mathematical & passive cyber/SRE forensic audit of lefttosolve.com, Next.js 16 platform, and 23-page AMS-LaTeX monograph.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-07T08:03:59Z",
+      "pushed_at": "2026-12-07T13:22:52Z",
       "homepage": "https://right2solve.com",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "right2solve-adversarial-chain",
+      "repository": "https://github.com/0thernes/right2solve-adversarial-chain",
+      "description": "Zero-Mathlib six-kernel Lean 4.35.0 refutations (70 theorems, 0 Classical.choice), 6 polyglot oracles, 3 quantum/PRNG controls, and live 2026-12-07 full-catalog Left to Solve errata monograph.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-07T13:17:45Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "schur-clifford-frontier",
