@@ -2158,18 +2158,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_square_degree",
           "file": "lean/Solution.lean",
-          "line": 111
+          "line": 112
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_pentagram_degree",
           "file": "lean/Solution.lean",
-          "line": 120
+          "line": 121
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "NONE_FOUND"
@@ -2216,13 +2216,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_jonah_conjecture_e_all_nine_cases",
           "file": "lean/Solution.lean",
-          "line": 83
+          "line": 84
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2266,13 +2266,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_infinite_nonclosed_saturated_family",
           "file": "lean/Solution.lean",
-          "line": 59
+          "line": 60
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -2311,13 +2311,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_c3_exact_binary_optima",
           "file": "lean/Solution.lean",
-          "line": 72
+          "line": 73
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NOT_SEARCHED"
@@ -2364,13 +2364,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_spectral_floor",
           "file": "lean/Solution.lean",
-          "line": 36
+          "line": 37
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2413,18 +2413,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_w72_ge_1455",
           "file": "lean/Solution.lean",
-          "line": 101
+          "line": 102
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_q9plus_ge_6444",
           "file": "lean/Solution.lean",
-          "line": 106
+          "line": 107
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2467,18 +2467,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_peres_mermin_sharp_minimum",
           "file": "lean/Solution.lean",
-          "line": 129
+          "line": 130
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_sequential_hitting_bound",
           "file": "lean/Solution.lean",
-          "line": 135
+          "line": 136
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2525,9 +2525,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "0dd4adafc3dd6fb880bdf80824ec42dfcf6a2eb6",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -6589,33 +6589,33 @@
       "statement": "Zero-Mathlib, 100% Classical.choice-free Lean 4.35.0 6-kernel formalization of Pauli-Doily W(3,2) contextuality obstructions, eight-qubit solid factorizations, and exact discrete-gate equivalence.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "31/31 audited declarations strictly within [propext, Quot.sound] across 20 Palomar Comparator targets replayed across 6 independent Lean kernels inside bubblewrap.",
+      "evidence_note": "49/49 audited declarations strictly within [propext, Quot.sound] across all six independent proof kernels (zero Classical.choice, zero Mathlib); bit-identical Rust, C11, Python, and Moonlab WASM parity.",
       "lean": [
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1a",
           "file": "lean/Solution.lean",
-          "line": 22
+          "line": 25
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1b",
           "file": "lean/Solution.lean",
-          "line": 23
+          "line": 26
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1c",
           "file": "lean/Solution.lean",
-          "line": 24
+          "line": 27
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1d",
           "file": "lean/Solution.lean",
-          "line": 25
+          "line": 28
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "39ebf1e081e592752a7e91c8f2d984ce3efc4d28",
+      "audited_commit": "dd2e061196356987b10633641063d1a147fc139a",
       "audit": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6850,7 +6850,91 @@
         "Unboundedness of odd Bad Laver first-row periods p_{2^N(2k+1),1} as k -> infinity remains explicitly OPEN (mo-321773); not peer reviewed."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 121,
+      "archive_id": "0TH-2026-009",
+      "key": "T1-Octad308",
+      "status": "ACTIVE",
+      "title": "Exact universal contextuality degree 308 for every off-quadric octad of eight four-qubit troilies",
+      "statement": "For every point p on the four-qubit hyperbolic quadric Q⁺(7,2) and every off-quadric octad of eight quadratic W(5,2) troilies whose union is Q⁺(7,2)\\{p} (134 observables, 1,540 commuting 3-point lines), every ±1 assignment violates at least 308 lines and an explicit assignment attains 308, closing the previously bracketed interval [303, 308].",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Pure-algebraic three-stage double-counting proof plus explicit O⁺(8,2) transvections verified across six independent Lean 4.35.0 kernels (zero sorry, zero native_decide).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "HoggarBound.OctadExact308.octad_troilies_exact_308",
+          "file": "lean/HoggarBound/OctadExact308.lean",
+          "line": 1299
+        },
+        {
+          "decl": "PauliContextualityLab.ComparatorTarget.target_octad_troilies_exact_308",
+          "file": "lean/Solution.lean",
+          "line": 315
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7a31f156745f257f784f0ef4ac6787ebfed6c43b",
+      "audit": {
+        "date": "2026-12-06",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to the off-quadric octad of eight troilies (Q⁺(7,2)\\{p}) only; the companion nine-ovoid-quadric union bracket [1,123, 1,358] remains open.",
+        "Formulated in response to M. Saniga's Nov–Dec 2026 correspondence; not externally peer reviewed."
+      ],
+      "check": "cd lean && lake build HoggarBound.OctadExact308 Solution && lake comparator --config comparator.json --paranoid"
+    },
+    {
+      "n": 122,
+      "archive_id": "0TH-2026-031",
+      "key": "QCB-006-007",
+      "status": "ACTIVE",
+      "title": "Universal all-N Pauli-doily cohomology, four-qubit {10, 12} lacunary gap, and all-n real-solid zero-cone theorem",
+      "statement": "For every N ≥ 2, every linear or quadratic N-qubit Pauli doily has contextuality degree 3, 640 optimal assignments, and 3 ≤ n⁻ ≤ 12; linear doilies have odd n⁻, exhaustive four-qubit counts (91,392 linear; 1,370,880 quadratic) omit n⁻ ∈ {10, 12} while five-qubit quadratic doilies realize both, and rank-4 cuts of all-n real solids have zero cones.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 proofs (strictly [propext, Quot.sound]) verified across six independent kernels and bit-identical Rust, C11, Python, and Moonlab WASM cross-checks.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliDoilyBridge.UniversalDoilies.t6b_all_n_linear_doily_rigidity_and_parity_lock",
+          "file": "lean/PauliDoilyBridge/UniversalDoilies.lean",
+          "line": 616
+        },
+        {
+          "decl": "PauliDoilyBridge.UniversalDoilies.t6d_three_and_four_qubit_exhaustive_census_and_lacunary_gap",
+          "file": "lean/PauliDoilyBridge/UniversalDoilies.lean",
+          "line": 1589
+        },
+        {
+          "decl": "PauliDoilyBridge.UniversalRealSolids.t7b_all_n_real_solid_rank4_zero_cones_and_doily_duality",
+          "file": "lean/PauliDoilyBridge/UniversalRealSolids.lean",
+          "line": 461
+        },
+        {
+          "decl": "PauliDoilyBridge.UniversalRealSolids.t7c_spread_clique_cover_optimality",
+          "file": "lean/PauliDoilyBridge/UniversalRealSolids.lean",
+          "line": 632
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "dd2e061196356987b10633641063d1a147fc139a",
+      "audit": {
+        "date": "2026-12-06",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "The four-qubit linear doily census (91,392) reproduces and formally verifies Muller, Saniga, Giorgetti, de Boutray, and Holweck (2022); the formal all-N cohomology proof, exhaustive 1,370,880 four-qubit quadratic census proving the {10, 12} gap, and all-n real-solid zero-cone theorem extend that line.",
+        "Algorithm 6.2 spread-optimal measurement benchmarks execute classically in Moonlab WASM and show higher Neyman variance than local QWC on the four-spin antiferromagnetic Heisenberg singlet due to negative bond-to-bond covariance."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json --paranoid"
     }
   ],
-  "updated_utc": "2026-12-06"
+  "updated_utc": "2026-12-07T06:45:00Z"
 }
