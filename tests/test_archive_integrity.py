@@ -128,7 +128,10 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 40
+    assert len(papers) == 41
+    assert papers["0TH-2026-041"]["slug"] == "right2solve"
+    assert papers["0TH-2026-041"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-041"]["lean_verification"]["audited_theorems"] == 48
     assert papers["0TH-2026-034"]["slug"] == "ybe-perfect-tensor-atlas"
     assert papers["0TH-2026-035"]["slug"] == "ybe-shelf-cycloid-atlas"
     assert papers["0TH-2026-036"]["slug"] == "simplex-laver-frontier"

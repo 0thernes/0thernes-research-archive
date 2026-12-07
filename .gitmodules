@@ -166,3 +166,6 @@
 [submodule "repos/chiral-group-tiling-frontier"]
 	path = repos/chiral-group-tiling-frontier
 	url = https://github.com/0thernes/chiral-group-tiling-frontier.git
+[submodule "repos/right2solve"]
+	path = repos/right2solve
+	url = https://github.com/0thernes/right2solve.git

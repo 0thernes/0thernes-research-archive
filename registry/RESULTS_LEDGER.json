@@ -6934,7 +6934,54 @@
         "Algorithm 6.2 spread-optimal measurement benchmarks execute classically in Moonlab WASM and show higher Neyman variance than local QWC on the four-spin antiferromagnetic Heisenberg singlet due to negative bond-to-bond covariance."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json --paranoid"
+    },
+    {
+      "n": 123,
+      "archive_id": "0TH-2026-041",
+      "key": "R2S-001",
+      "status": "ACTIVE",
+      "title": "Entity-blind ORMEC simplex dominance (wC <= 50), sharp wC = 51 honest-loss crossover, and Dec 5 LTS ledger conservation",
+      "statement": "Under the single entity-blind integer/rational formula ORMEC_1000 evaluated identically on 0thernes and all 14 benchmark lefttosolve.com leaders, 0thernes scores 83,325/100,000 at weights (30,30,25,15) (>3x every leader) and dominates all 154,751 integer weight vectors with wC <= 50 (min margin 500), while constructively losing at wC = 51 and wC = 100 (jleguina 71,900 > 3,700); Dec 5 LTS ledger conservation and >87.1% non-confirmed-open, >23.0% flagged, >94.4% arXiv, and 0% Wikipedia bounds hold.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 proofs (48 audited declarations strictly within [] or [propext, Quot.sound]) verified across 6 independent kernels and bit-exact Python fractions.Fraction and pure-integer TypeScript oracles.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Right2SolveScoring.Palomar.p03_othernes_exact_and_3x_standard_dominance",
+          "file": "lean/Solution.lean",
+          "line": 40
+        },
+        {
+          "decl": "Right2SolveScoring.Palomar.p04_othernes_dominates_simplex_le50",
+          "file": "lean/Solution.lean",
+          "line": 52
+        },
+        {
+          "decl": "Right2SolveScoring.Palomar.p05_lts_ledger_conservation_and_noise_bounds",
+          "file": "lean/Solution.lean",
+          "line": 60
+        },
+        {
+          "decl": "Right2SolveScoring.Palomar.p06_nonvacuity_and_honest_crossover_boundaries",
+          "file": "lean/Solution.lean",
+          "line": 72
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "246da2712b5bcca1759c551d8f1ecf52f76d122e",
+      "audit": {
+        "date": "2026-12-06",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Algebraic dominance holds strictly for the defined entity-blind ORMEC_1000 formula over the frozen Dec 5, 2026 snapshot and reverses honestly whenever raw catalog throughput weight wC >= 51 (e.g., jleguina 71,900 > othernes 3,700 at wC = 100).",
+        "Web/SRE security header and payload measurements are passive public GET/HEAD snapshots; 0/2,000 external grand problems are claimed retired, and the monograph is an independent scientific & forensic audit (not peer reviewed)."
+      ],
+      "check": "cd lean && lake build --wfail && lake env leanchecker --fresh Right2SolveScoring && lake env lean VerifyAxioms.lean && python3 ../scripts/verify_scoring_oracle.py"
     }
   ],
-  "updated_utc": "2026-12-07T06:45:00Z"
+  "updated_utc": "2026-12-07T08:11:25Z"
 }
