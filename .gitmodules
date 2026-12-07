@@ -169,3 +169,6 @@
 [submodule "repos/right2solve"]
 	path = repos/right2solve
 	url = https://github.com/0thernes/right2solve.git
+[submodule "repos/erdos-142-atlas"]
+	path = repos/erdos-142-atlas
+	url = https://github.com/0thernes/erdos-142-atlas.git
