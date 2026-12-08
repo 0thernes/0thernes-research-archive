@@ -1969,52 +1969,54 @@
     {
       "id": "0TH-2026-042",
       "slug": "erdos-142-atlas",
-      "title": "Erd\u0151s #142 Atlas (Edition 11.0): All-n Degree-6 SoS Cap-Set N^{3/4} Barrier, Exact Higher-k Sherali\u2013Adams Limits, and Unified Multi-Kernel Frontier Suite",
+      "title": "Erd\u0151s #142 Atlas (Edition 12.0): Live-CI Sharded Behrend Towers, Two-Sided Degree-6 SoS Cap-Set Sandwiches, and Universal Prime-Resonance Sherali\u2013Adams Laws",
       "domain": "Additive Combinatorics / Ramsey Theory / Convex Optimization / Formal Verification",
       "date_released": "2026-12-07",
-      "version": "v0.23.0",
+      "version": "v0.24.0",
       "peer_review_status": "Working research atlas & preprint suite (not peer reviewed; AI-assisted under human direction; Lean 4.35.0 & 3-OS CI verified)",
       "author": "Alexander Stephen Donahue",
       "orcid": "0009-0006-8168-9648",
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
       "submodule_path": "repos/erdos-142-atlas",
-      "pinned_commit": "1cfd1c5efd17fc690b7bfdb5cf184b69719ec48f",
-      "release_url": "https://github.com/0thernes/erdos-142-atlas/releases/tag/v0.23.0",
+      "pinned_commit": "2011171bf2f4a09557d31538500459999933569a",
+      "release_url": "https://github.com/0thernes/erdos-142-atlas/releases/tag/v0.24.0",
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "pdf_archive_path": "papers/0TH-2026-042_erdos-142-atlas/E142-P1-Main-White-Paper.pdf",
-      "pdf_sha256": "3b9b5d99a7347f72488642584b37ac4db827c9078329b4dfeabb2524376346fe",
+      "pdf_sha256": "332f145a6a505ec235c5446896ef558bafa54d9bce8215efd4259fd289413679",
       "arxiv_bundle_url": null,
       "arxiv_bundle_sha256": null,
       "lean_verification": {
-        "framework": "Pure Lean 4.35.0 (zero Mathlib in proved tier: 551 proved-tier files across 563 total Lean files, 12,328 proved theorems, 0 sorry, 0 custom axioms, 0 admit, 0 native_decide; 358 lean_lib targets, 197 defaultTargets / 238 topological modules built & 102 leanchecker-verified on GitHub Actions CI + 6-kernel Palomar packages + live negative tamper controls)",
+        "framework": "Pure Lean 4.35.0 (zero Mathlib in proved tier: 614 proved-tier files across 626 total Lean files, 13,371 proved theorems, 0 sorry, 0 custom axioms, 0 admit, 0 native_decide; 415 lean_lib targets, 263 defaultTargets including both sharded world-record Behrend reducible towers TiltedReducibleTower & MultiSpeciesReducibleTower compiled and leanchecker-verified live on 16 GiB GitHub Actions CI + 16 standalone Palomar packages + live negative tamper controls)",
         "axiom_allowlist": [
           "propext",
           "Classical.choice",
           "Quot.sound"
         ],
-        "entry_point": "lean/Lasserre3CapSetBarrier.lean",
-        "axiom_audit_file": "lean/VerifyV023Axioms.lean",
+        "entry_point": "lean/MultiSpeciesReducibleTower.lean",
+        "axiom_audit_file": "lean/VerifyV023UnifiedAxioms.lean",
         "additional_audit_files": [
+          "lean/VerifyV022UnifiedAxioms.lean",
+          "lean/VerifyV023Axioms.lean",
+          "lean/VerifyCapSetDeg6SandwichAxioms.lean",
+          "lean/VerifyV024RescuedAxioms.lean",
+          "lean/VerifyBehrendTransferAxioms.lean",
           "lean/VerifyFiniteAxioms.lean",
-          "lean/VerifyV023CriticalDualityAxioms.lean",
-          "lean/VerifyHierarchyBoundariesAxioms.lean",
-          "lean/VerifyV023UnifiedAxioms.lean",
           "lean/VerifyAxioms.lean",
           "neon4-dossier/lean/VerifyAxioms.lean"
         ],
-        "audited_theorems": 12328
+        "audited_theorems": 13371
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/47918224038",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48007948355",
       "preservation": {
-        "software_heritage": "swh:1:snp:264aab6cdd5c6fa554c6155451f038bf4f0532f4",
+        "software_heritage": "swh:1:snp:8d1324a9476477119461eb3e71549d8681b95e3b",
         "wayback_machine": null,
         "doi": null
       },
-      "core_result": "Edition 11.0 (v0.23.0) of the Erd\u0151s #142 Atlas integrates 768 findings, 282 bounds, a 5-paper white-paper suite (E142-P1..P5, 61/61 Git-blob appendix digests verified), a 10-format A24 academic pack (111-page PDF, 18/18 checks pass), 21 single-topic journal preprints (Papers 1-20 incl. 2a/2b), and 551 proved-tier zero-Mathlib Lean 4.35.0 files (12,328 proved theorems, 0 sorries, 0 custom axioms). Headline v0.23.0 theorems prove unconditionally for every n in N that Order-3 Lasserre / Degree-6 SoS satisfies L_3^+(Cap(F_3^n)) >= (1/698)*3^{3n/4} and for all n >= 28 satisfies L_3^+(Cap(F_3^n)) >= (1/13)*3^{3n/4} > 3^{2n/3} = N^{2/3} (base 3^{3/4} ~= 2.279507 exceeding ZeHua Lu's 2.2292^n while remaining strictly below Ellenberg-Gijswijt's 2.756^n), alongside exact all-k complete-hypergraph and prime-cyclic (p = k+2) Round-2 Sherali-Adams laws and exact limits lim SA_2(H_11(N))/N = 910/1021 and lim SA_2(H_14(N))/N = 2041/2224, cross-verified by 6 Lean kernels and 7-language native verifiers. Build Standard v1.2.0 73/73 (100.0%) and 100% green GitHub Actions CI across all workflows and jobs.",
-      "verification_boundary": "Erd\u0151s Problem #142 ($10,000 prize) remains strictly OPEN; no asymptotic formula or order of magnitude for r_k(N) is claimed. All 551 proved-tier Lean 4.35.0 files have 0 sorries, 0 admits, 0 native_decide, and 0 custom axioms (8 fenced open-draft files are strictly isolated by scripts/lean_sorry_fence_audit.py). High-memory optional lean_lib targets (TiltedReducibleTower 18.4 GiB, AvoiderEnforcerK4N16X0..7 12.35 GiB x 8, MultiSpeciesReducibleTower, GrokMaxCardEnumTable) remain registered lean_lib targets audited locally across 6 kernels while 197 defaultTargets (238 topological modules) build and leanchecker-pass on 16 GiB GitHub Actions runners. Exploratory Moonlab/QGTL/QRNG hardware-entropy experiments are strictly quarantined in lab/ and methodology Paper 6 with honest null RCTs and zero mentions in pure-math papers. Working preprints are not peer reviewed and carry no minted DOIs.",
-      "falsification_command": "cd repos/erdos-142-atlas && python3 -B scripts/lean_sorry_fence_audit.py && python3 -B scripts/verify_academic_pack.py . --require-zip --strict-current && python3 -B papers/suite/tools/verify_appendices.py --pdf && python3 -B scripts/make_manifest.py --check && (cd lean && lake build VerifyV023Axioms && lake env lean -DwarningAsError=true VerifyV023Axioms.lean && lake env leanchecker Lasserre3CapSetBarrier && lake env leanchecker SA2UniversalAndK11Exact)"
+      "core_result": "Edition 12.0 (v0.24.0) of the Erd\u0151s #142 Atlas integrates 777 findings, 290 bounds, a 5-paper white-paper suite (E142-P1..P5, 118 pp, 61/61 Git-blob appendix digests verified), a 10-format A24 academic pack (18/18 checks pass, ZIP 3.65 MiB), 22 single-topic journal preprints (Papers 1-21 incl. 2a/2b; 5 priority arXiv tarballs clean-room Tectonic verified with 0 warnings/0 overfulls), 16 standalone Palomar packages, and 614 proved-tier zero-Mathlib Lean 4.35.0 files (13,371 proved theorems, 0 sorries, 0 custom axioms, 1,316 audited root theorems across 27 Verify*Axioms files). Headline v0.24.0 advances: (1) sharded both world-record Behrend reducible towers (TiltedReducibleTower 11 shards; MultiSpeciesReducibleTower 23 shards, r_infty in [0.559472, 0.559714], C' < 2.15549 beating Elsholtz-Roth 2026) via zero-axiom checkPairs_slice_join from 18.4 GiB OOM down to < 2 GiB/shard so both compile and leanchecker-pass LIVE on 16 GiB GitHub Actions CI (with independent numerical optimization confirming 0.559472 achieves 99.9995% of the ~0.559475 multi-species affine/convex ceiling); (2) integrated DS21 Paper 21 (Lasserre3CapSetLinearBarrier 3^n/6, choice-free Lasserre3CapSetUpper compressing the Degree-6 cap-set sandwich 2.666x to [1/6, 47/200], exact F_3^3 floor separation 9 <= L_3^SF <= 91/10 < 10 < 52/5 <= L_2^+, universal infinite-window coprime-step SA_2 no-go for all k >= 5, and exact SA_2(H_17) = 3856/4129 extending unbroken exact SA_2 to 15 rungs k = 3..17); (3) verified & promoted 7 rescued zero-sorry modules (PG(n,3) L_3^+ >= 3^n/7, exact 5-tier cap-set SA tower with 4 zero-axiom phase jumps, odd-abelian monoidal L_2^{loc+} closure) plus the 6-module finite Behrend transfer chain. Build Standard v1.2.0 73/73 (100.0%) and 100% green CI (run 48007948355).",
+      "verification_boundary": "Erd\u0151s Problem #142 ($10,000 prize) remains strictly OPEN; no asymptotic formula or order of magnitude for r_k(N) is claimed. All 614 proved-tier Lean 4.35.0 files have 0 sorries, 0 admits, 0 native_decide, and 0 custom axioms (8 fenced open-draft files are strictly isolated by scripts/lean_sorry_fence_audit.py). Both sharded Behrend reducible towers (TiltedReducibleTower, MultiSpeciesReducibleTower), all DS21 Paper 21 modules, all 7 rescued modules, and all 6 Behrend transfer modules now build and leanchecker-pass LIVE inside 16 GiB GitHub Actions CI (263 defaultTargets, 415 lean_lib). Exploratory Moonlab/QGTL/QRNG hardware-entropy experiments remain strictly quarantined in lab/ and methodology Paper 6 with honest null RCTs and zero mentions in pure-math papers. Working preprints are unrefereed and carry no externally minted DOIs or arXiv IDs (docs/SUBMISSION_PACKAGE_V024.md & .zenodo.json prepare human deposit without fabricating identifiers).",
+      "falsification_command": "cd repos/erdos-142-atlas && python3 -B scripts/lean_sorry_fence_audit.py && python3 -B scripts/verify_academic_pack.py . --require-zip --strict-current && python3 -B papers/suite/tools/verify_appendices.py --pdf && python3 -B scripts/make_manifest.py --check && (cd lean && lake build TiltedReducibleTower MultiSpeciesReducibleTower VerifyCapSetDeg6SandwichAxioms VerifyV024RescuedAxioms && lake env leanchecker MultiSpeciesReducibleTower && lake env leanchecker Lasserre3CapSetLinearBarrier && lake env leanchecker CapSetSATowerExact && lake env leanchecker Lasserre2AbelianMonoidal)"
     }
   ],
-  "updated_utc": "2026-12-07T21:57:59Z"
+  "updated_utc": "2026-12-08T07:54:34Z"
 }
