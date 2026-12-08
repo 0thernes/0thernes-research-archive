@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-08T11:22:40Z",
+  "synced_utc": "2026-12-08T12:29:26Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -214,7 +214,7 @@
       "description": "Collatz Conjecture (3x+1): kernel-checked Lean 4 partial results, computations, red-team checklist and anomaly dossier. The conjecture remains OPEN.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T11:04:08Z",
+      "pushed_at": "2026-12-08T11:36:52Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -298,7 +298,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.24.2, Edition 12.0; #142 open, papers unrefereed): 266 default zero-Mathlib Lean 4.35.0 targets, SAT/LRAT certificates, 777 findings, 295 bounds. Behrend C'<2.15549 is conditional on an unformalized transfer. Multi-AI collaboration directed by Alexander S. Donahue (0thernes).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T11:11:18Z",
+      "pushed_at": "2026-12-08T12:28:01Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -874,7 +874,7 @@
       "description": "Audited, ranked Atlas of 120 unsolved mathematical problems (+ daily 59,396-item mirror of all 25 Left to Solve programs), 8-domain 6-kernel Lean 4.35.0 formal core (66 thms / 102 decls), 531 API-verified citations (0 retracted), FAIR metadata & AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T11:04:07Z",
+      "pushed_at": "2026-12-08T11:37:39Z",
       "homepage": "https://0thernes.github.io/unsolved-mathematics/",
       "latest_release": null,
       "archive_registered": true,
