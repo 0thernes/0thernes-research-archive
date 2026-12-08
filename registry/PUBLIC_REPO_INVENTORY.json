@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-08T02:27:46Z",
+  "synced_utc": "2026-12-08T03:26:02Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -442,7 +442,7 @@
       "description": "Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T02:25:25Z",
+      "pushed_at": "2026-12-08T03:09:56Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -730,7 +730,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 scoring verification, 52-finding Rule R7 mathematical & passive cyber/SRE forensic audit of lefttosolve.com, Next.js 16 platform, and 23-page AMS-LaTeX monograph.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T02:21:43Z",
+      "pushed_at": "2026-12-08T03:07:34Z",
       "homepage": "https://right2solve.com",
       "latest_release": null,
       "archive_registered": true,
@@ -742,7 +742,7 @@
       "description": "Zero-Mathlib six-kernel Lean 4.35.0 refutations (70 theorems, 0 Classical.choice), 6 polyglot oracles, 3 quantum/PRNG controls, and live 2026-12-07 full-catalog Left to Solve errata monograph.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T02:24:56Z",
+      "pushed_at": "2026-12-08T02:46:51Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
