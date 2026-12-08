@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-08T09:25:13Z",
+  "synced_utc": "2026-12-08T10:23:58Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -209,6 +209,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "collatz-conjecture",
+      "repository": "https://github.com/0thernes/collatz-conjecture",
+      "description": "Collatz Conjecture (3x+1): kernel-checked Lean 4 partial results, computations, red-team checklist and anomaly dossier. The conjecture remains OPEN.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-08T09:38:00Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "computer-evolution-lab",
       "repository": "https://github.com/0thernes/computer-evolution-lab",
       "description": "49 operational historical, modern and frontier computers in an interactive 3D museum: cycle-exact 6502, microprogrammable Burroughs B1700, 5-stage pipelined RV32IM, quantum, analog and more, with a sampled orchestral WebAudio score.",
@@ -286,7 +298,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.24.1, Edition 12.0; #142 open, papers unrefereed): 263 default zero-Mathlib Lean 4.35.0 targets, SAT/LRAT certificates, 777 findings, 295 bounds. Behrend C'<2.15549 is conditional on an unformalized transfer. Multi-AI collaboration directed by Alexander S. Donahue (0thernes).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T08:37:34Z",
+      "pushed_at": "2026-12-08T09:29:33Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
