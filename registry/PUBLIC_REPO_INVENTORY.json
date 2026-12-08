@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-08T05:23:59Z",
+  "synced_utc": "2026-12-08T06:33:24Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -874,7 +874,7 @@
       "description": "2,000 deduplicated open problems (8 Pillars x 28 Superdomains x 8 Substrates x 7 Layers, 6,108 biconnected edges), 103 Lean 4.35.0 software-model theorems, daily 26-front / 62,790-target Left to Solve mirror (291 crosswalk), offline Hybrid RAG (100% MRR@5), 13-tool MCP, 14/14 mutants, 117 tests & 11-page AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T01:38:39Z",
+      "pushed_at": "2026-12-08T06:26:53Z",
       "homepage": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "latest_release": null,
       "archive_registered": true,
