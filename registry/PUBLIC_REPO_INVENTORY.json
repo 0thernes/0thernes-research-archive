@@ -281,6 +281,30 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "dales-zelazko-exterior-tower",
+      "repository": "https://github.com/0thernes/dales-zelazko-exterior-tower",
+      "description": "An audit of the Dales\u2013\u017belazko counterexample, exact generator radii, and a positive finite-dimensionality theorem.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-08T22:21:20Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "dales-zelazko-spectral-lab",
+      "repository": "https://github.com/0thernes/dales-zelazko-spectral-lab",
+      "description": "Proofs and exact computations on the Dales\u2013\u017belazko exterior tower, finite matrix tests, and maximal left ideals",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-08T22:18:56Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "dimension-omega-singularity",
       "repository": "https://github.com/0thernes/dimension-omega-singularity",
       "description": "DIMENSION OMEGA: 6-DOF Non-Euclidean Quantum & Living Liquid Neural Manifold 3D World",
