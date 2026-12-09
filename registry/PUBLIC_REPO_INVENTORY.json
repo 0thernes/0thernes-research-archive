@@ -317,6 +317,18 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "dales-zelazko-teardown",
+      "repository": "https://github.com/0thernes/dales-zelazko-teardown",
+      "description": "Independent audit and kernel replay of a claimed counterexample to the Dales-Zelazko conjecture, with a formalized finiteness dichotomy that says exactly when the conjecture holds.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-09T12:57:35Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "dimension-omega-singularity",
       "repository": "https://github.com/0thernes/dimension-omega-singularity",
       "description": "DIMENSION OMEGA: 6-DOF Non-Euclidean Quantum & Living Liquid Neural Manifold 3D World",

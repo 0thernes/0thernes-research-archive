@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-09T11:27:22Z` · **Public non-fork repositories:** `86` · **Registered:** `64` · **Unregistered candidates:** `22`
+**Synced (UTC):** `2026-12-09T11:27:22Z` · **Public non-fork repositories:** `87` · **Registered:** `64` · **Unregistered candidates:** `23`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -32,6 +32,7 @@
 | [`dales-zelazko-exterior-tower`](https://github.com/0thernes/dales-zelazko-exterior-tower) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:00:34Z` | An audit of the Dales–Żelazko counterexample, exact generator radii, and a positive finite-dimensionality theorem. |
 | [`Dales-Zelazko-Persistent-Products`](https://github.com/0thernes/Dales-Zelazko-Persistent-Products) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:23:52Z` | Persistent products in Banach algebras: a positive finite-codimensional division theorem, all-block projection bounds for the submitted exterior tower, and the stationary slicing law with word-frequency bounds. |
 | [`dales-zelazko-spectral-lab`](https://github.com/0thernes/dales-zelazko-spectral-lab) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:01:12Z` | Proofs and exact computations on the Dales–Żelazko exterior tower, finite matrix tests, and maximal left ideals |
+| [`dales-zelazko-teardown`](https://github.com/0thernes/dales-zelazko-teardown) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T12:57:35Z` | Independent audit and kernel replay of a claimed counterexample to the Dales-Zelazko conjecture, with a formalized finiteness dichotomy that says exactly when the conjecture holds. |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `REGISTERED` | `main` | `2026-11-28T04:06:23Z` | DIMENSION OMEGA: 6-DOF Non-Euclidean Quantum & Living Liquid Neural Manifold 3D World |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `REGISTERED` | `main` | `2026-12-09T08:27:40Z` | Erdős #142 Atlas (v0.24.2, Edition 12.0; #142 open, papers unrefereed): 266 default zero-Mathlib Lean 4.35.0 targets, SAT/LRAT certificates, 777 findings, 295 bounds. Behrend C'<2.15549 is conditional on an unformalized transfer. Multi-AI collaboration directed by Alexander S. Donahue (0thernes). |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `REGISTERED` | `main` | `2026-12-05T01:51:23Z` | Erdős #142 Frontier Dossier (v2.1.0; #142 open, not peer reviewed): 132 audited zero-Mathlib Lean 4.35.0 theorems in 24 modules (K6RothEscape, H_5=42, Z_4^n, Erdős–Selfridge, LRAT, SoS_2), SA_R2 certs, LRAT SAT certificates, AMS-LaTeX monograph. Multi-AI collaboration directed by Alexander S. Donahue (0thernes). |
