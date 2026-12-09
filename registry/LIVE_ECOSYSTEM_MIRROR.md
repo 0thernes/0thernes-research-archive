@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-09T06:39:09Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-09T08:32:11Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 64 (`16` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -28,7 +28,7 @@
 | [`contextuality-tensor-lab`](https://github.com/0thernes/contextuality-tensor-lab) | `0TH-2026-003` | Tier I | `f7a1e6e74f` | `81f8d20c95` | `v0.1.0` | [`success`](https://github.com/0thernes/contextuality-tensor-lab/actions/runs/42752465789) | `HISTORICAL_ARCHIVED` |
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `0TH-BUILD-005`, `0TH-DISC-001` | Tier II / Tier III | `b0dcf153b9` | `cbfcca867a` | `v0.23.0` | [`success`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom/actions/runs/47876372696) | `AHEAD_OF_PIN` |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `0TH-DISC-008` | Tier III | `c9a35f0a0b` | `d839bc1d18` | `main` | [`success`](https://github.com/0thernes/dimension-omega-singularity/actions/runs/46105975761) | `AHEAD_OF_PIN` |
-| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042` | Tier I | `2011171bf2` | `9cb3ee91a9` | `v0.24.2` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/48060379722) | `AHEAD_OF_PIN` |
+| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042` | Tier I | `2011171bf2` | `2cc2340b13` | `v0.24.2` | [`in_progress`](https://github.com/0thernes/erdos-142-atlas/actions/runs/48261040955) | `AHEAD_OF_PIN` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `000051c7c0` | `v2.1.2` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/47463990701) | `EXACT_PIN_MATCH` |
 | [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `0TH-2026-038` | Tier I | `36078ecb4c` | `36078ecb4c` | `v1.0.1` | [`success`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions/runs/47783937903) | `EXACT_PIN_MATCH` |
 | [`glitchling-jam`](https://github.com/0thernes/glitchling-jam) | `0TH-BUILD-015`, `0TH-DISC-007` | Tier II / Tier III | `92799daae8` | `7c6f540950` | `v2.3.0` | [`success`](https://github.com/0thernes/glitchling-jam/actions/runs/46105936341) | `AHEAD_OF_PIN` |
@@ -63,7 +63,7 @@
 | [`spectral-eclipse-frontier`](https://github.com/0thernes/spectral-eclipse-frontier) | `0TH-2026-024` | Tier I | `780519d24c` | `e6f6cab6e3` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/spectral-eclipse-frontier/actions/runs/47084656736) | `AHEAD_OF_PIN` |
 | [`ultrametrica`](https://github.com/0thernes/ultrametrica) | `0TH-BUILD-003` | Tier II | `d538a4e32e` | `d8ebe5eed9` | `v1.8.1` | [`success`](https://github.com/0thernes/ultrametrica/actions/runs/46106046804) | `AHEAD_OF_PIN` |
 | [`unsolved-black-hole-problems`](https://github.com/0thernes/unsolved-black-hole-problems) | `0TH-DISC-006` | Tier III | `0686cf9729` | `cfcfd8ebe3` | `main` | [`success`](https://github.com/0thernes/unsolved-black-hole-problems/actions/runs/46047529782) | `AHEAD_OF_PIN` |
-| [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `83fb1493aa` | `v0.12.0` | [`success`](https://github.com/0thernes/unsolved-mathematics/actions/runs/48051589716) | `AHEAD_OF_PIN` |
+| [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `1f3669f35e` | `v0.12.0` | [`success`](https://github.com/0thernes/unsolved-mathematics/actions/runs/48254471258) | `AHEAD_OF_PIN` |
 | [`unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) | `0TH-BUILD-007` | Tier II | `e488704150` | `917ce19220` | `v2.11.0` | [`success`](https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/48243157876) | `AHEAD_OF_PIN` |
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `0f13715997` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47778484520) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
