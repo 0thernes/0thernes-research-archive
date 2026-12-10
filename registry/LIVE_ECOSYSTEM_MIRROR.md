@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-10T12:35:32Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-10T23:26:29Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 64 (`16` exact pin match, `44` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -40,7 +40,7 @@
 | [`monodromia`](https://github.com/0thernes/monodromia) | `0TH-2026-014` | Tier I | `153792bdae` | `3e6613856f` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/monodromia/actions/runs/47091264624) | `AHEAD_OF_PIN` |
 | [`multinomial-tv-conjecture`](https://github.com/0thernes/multinomial-tv-conjecture) | `0TH-2026-006` | Tier I | `e5c248d038` | `e5c248d038` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/multinomial-tv-conjecture/actions/runs/47460616662) | `EXACT_PIN_MATCH` |
 | [`neuralese`](https://github.com/0thernes/neuralese) | `0TH-DISC-003` | Tier III | `2527d67355` | `2527d67355` | `v17.3.0` | — | `EXACT_PIN_MATCH` |
-| [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `0TH-DISC-004` | Tier III | `13e3b0e22e` | `13e3b0e22e` | `main` | [`success`](https://github.com/0thernes/neuralese-diffusion/actions/runs/40342126770) | `EXACT_PIN_MATCH` |
+| [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `0TH-DISC-004` | Tier III | `13e3b0e22e` | `13e3b0e22e` | `main` | — | `EXACT_PIN_MATCH` |
 | [`noetic-organism-omega`](https://github.com/0thernes/noetic-organism-omega) | `0TH-BUILD-010` | Tier II | `c4301d926f` | `dcf7704913` | `v2.1.0` | [`success`](https://github.com/0thernes/noetic-organism-omega/actions/runs/46045130003) | `AHEAD_OF_PIN` |
 | [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `0TH-2026-027` | Tier I | `9bf524a31a` | `90941a1048` | `v2.0.0` | [`success`](https://github.com/0thernes/nonlocal-magic-spectral-frontier/actions/runs/47196060966) | `AHEAD_OF_PIN` |
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/47901733057) | `AHEAD_OF_PIN` |
