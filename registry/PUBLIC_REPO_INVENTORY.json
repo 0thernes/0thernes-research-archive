@@ -694,7 +694,7 @@
       "description": "Zero-dependency scientific computing engine + interactive workstation (vanilla JS, no build step): 28-module math kernel, a 48-calculator suite (257 ops), interactive 2D/3D graphing, a physics & quantum 3D/4D simulation lab, and a knowledge atlas. 1123 closed-form-anchored tests.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:05:37Z",
+      "pushed_at": "2026-12-10T13:45:26Z",
       "homepage": "https://0thernes.github.io/professional-calculator/",
       "latest_release": null,
       "archive_registered": false,
