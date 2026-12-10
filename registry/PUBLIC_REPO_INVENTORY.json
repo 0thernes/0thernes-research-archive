@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-10T08:33:19Z",
+  "synced_utc": "2026-12-10T12:35:32Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -562,7 +562,7 @@
       "description": "NEURALESE \u2014 3D in-browser weight hacking of TinyStories-8M. Edit a tiny LM's weights live and watch it go weird.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-25T18:48:05Z",
+      "pushed_at": "2026-12-10T12:14:20Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,

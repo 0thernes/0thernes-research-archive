@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-10T08:33:19Z` · **Public non-fork repositories:** `87` · **Registered:** `64` · **Unregistered candidates:** `23`
+**Synced (UTC):** `2026-12-10T12:35:32Z` · **Public non-fork repositories:** `87` · **Registered:** `64` · **Unregistered candidates:** `23`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -52,7 +52,7 @@
 | [`lts-murakami-errata-frontier`](https://github.com/0thernes/lts-murakami-errata-frontier) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-07T20:44:48Z` | Commit-pinned forensic errata audit of Left to Solve (9db3561), 6-kernel zero-Mathlib Lean 4.35.0 formalization, 8-engine polyglot stack, and AMS-LaTeX monograph |
 | [`monodromia`](https://github.com/0thernes/monodromia) | `REGISTERED` | `main` | `2026-12-03T15:50:57Z` | Zero-Mathlib Lean 4 proofs of integer and Laurent-polynomial identities for six known non-Hermitian and knot models (Hatano-Nelson, Jordan-block EPs, lemniscate braids, PT dimer, dipole gate), with Rust/Python oracles. Topological and physical conclusions are argued on paper. |
 | [`multinomial-tv-conjecture`](https://github.com/0thernes/multinomial-tv-conjecture) | `REGISTERED` | `main` | `2026-12-05T01:19:50Z` | Lean 4.35.0 proof of Conjecture 7.7 (a_triangle = 1/32 - 4*sqrt(3)/243) from the Banic-Elezovic arXiv preprint 2610.17046v1, with exact and 80-digit Python checks. Not peer reviewed; the variance corollaries rest on cited, unformalized theorems. |
-| [`neuralese`](https://github.com/0thernes/neuralese) | `REGISTERED` | `main` | `2026-11-25T18:48:05Z` | NEURALESE — 3D in-browser weight hacking of TinyStories-8M. Edit a tiny LM's weights live and watch it go weird. |
+| [`neuralese`](https://github.com/0thernes/neuralese) | `REGISTERED` | `main` | `2026-12-10T12:14:20Z` | NEURALESE — 3D in-browser weight hacking of TinyStories-8M. Edit a tiny LM's weights live and watch it go weird. |
 | [`neuralese-diffusion`](https://github.com/0thernes/neuralese-diffusion) | `REGISTERED` | `main` | `2026-12-01T16:43:28Z` | Neuralese Diffusion: on-device (web/PWA, Android, iOS) interpretability lab for tiny diffusion models — image, music, video, 3D. Sibling of Neuralese. |
 | [`noetic-organism-omega`](https://github.com/0thernes/noetic-organism-omega) | `REGISTERED` | `main` | `2026-11-27T17:52:01Z` | Cross-OS 0-bit deterministic C11 organism simulation (825-check harness) + 68 kernel-checked Lean 4.35.0 theorems (Ledger10/Ledger11, 8 adversarial refutations, 18 numeral identities, 4 receipt checks). C11 tested, not proved. No consciousness claim. |
 | [`nonlocal-magic-spectral-frontier`](https://github.com/0thernes/nonlocal-magic-spectral-frontier) | `REGISTERED` | `main` | `2026-12-04T07:11:04Z` | Six-kernel Lean 4.35.0 formalization & 9-engine parity of all-N nonlocal magic bounds (c1 <= log2 3), Fano-7 duality, rank-2 majorization, and two-qudit cubic MUBs |
