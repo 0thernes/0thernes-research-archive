@@ -281,6 +281,18 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "crystal-mountain-requiem",
+      "repository": "https://github.com/0thernes/crystal-mountain-requiem",
+      "description": "Explore a procedural crystal mountain with generative orchestral music. three.js, Tone.js, Fastify, SQLite.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-11T00:19:08Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "dales-zelazko-exterior-tower",
       "repository": "https://github.com/0thernes/dales-zelazko-exterior-tower",
       "description": "An audit of the Dales\u2013\u017belazko counterexample, exact generator radii, and a positive finite-dimensionality theorem.",
@@ -319,11 +331,11 @@
     {
       "slug": "dales-zelazko-teardown",
       "repository": "https://github.com/0thernes/dales-zelazko-teardown",
-      "description": "Independent audit and kernel replay of a claimed counterexample to the Dales-Zelazko conjecture, with a formalized finiteness dichotomy that says exactly when the conjecture holds.",
+      "description": "Audit and kernel replay of a claimed counterexample to the Dales\u2013\u017belazko conjecture, with a formalized finiteness dichotomy that says when the conjecture does hold (Lean 4, Mathlib).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-09T12:57:35Z",
-      "homepage": null,
+      "pushed_at": "2026-12-11T00:32:01Z",
+      "homepage": "https://doi.org/10.5281/zenodo.25012387",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
