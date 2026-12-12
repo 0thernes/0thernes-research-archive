@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-12T07:26:43Z",
+  "synced_utc": "2026-12-12T08:29:34Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -358,7 +358,7 @@
       "description": "Erd\u0151s #142 Atlas (v0.24.2, Edition 12.0; #142 open, papers unrefereed): 266 default zero-Mathlib Lean 4.35.0 targets, SAT/LRAT certificates, 777 findings, 295 bounds. Behrend C'<2.15549 is conditional on an unformalized transfer. Multi-AI collaboration directed by Alexander S. Donahue (0thernes).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-12T07:16:52Z",
+      "pushed_at": "2026-12-12T08:02:54Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
