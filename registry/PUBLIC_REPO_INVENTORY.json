@@ -379,11 +379,11 @@
     {
       "slug": "erdos-142-state-of-the-frontier",
       "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
-      "description": "Erd\u0151s #142 remains open. Compare interval bounds, explore the 70-point affine example and inspect 28 research decisions, proof replays and a reproducible white paper.",
+      "description": "Erd\u0151s #142 remains open. Explore 22 comparisons across five research questions, a 64-page report, 28 decisions, the verification lab and a 30-tier repository review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-12T13:09:24Z",
-      "homepage": null,
+      "pushed_at": "2026-12-12T14:23:53Z",
+      "homepage": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
