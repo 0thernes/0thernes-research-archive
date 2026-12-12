@@ -379,10 +379,10 @@
     {
       "slug": "erdos-142-state-of-the-frontier",
       "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
-      "description": "Erd\u0151s #142 remains open. Explore 22 comparisons across five research questions, a 64-page report, 28 decisions, the verification lab and a 30-tier repository review.",
+      "description": "Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-12T14:23:53Z",
+      "pushed_at": "2026-12-12T14:57:05Z",
       "homepage": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "latest_release": null,
       "archive_registered": false,
