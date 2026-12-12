@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-12T12:30:55Z` · **Public non-fork repositories:** `88` · **Registered:** `64` · **Unregistered candidates:** `24`
+**Synced (UTC):** `2026-12-12T13:24:25Z` · **Public non-fork repositories:** `89` · **Registered:** `64` · **Unregistered candidates:** `25`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -37,6 +37,7 @@
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `REGISTERED` | `main` | `2026-11-28T04:06:23Z` | DIMENSION OMEGA: 6-DOF Non-Euclidean Quantum & Living Liquid Neural Manifold 3D World |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `REGISTERED` | `main` | `2026-12-12T12:25:42Z` | Interactive research atlas for Erdős #142. Explore the open asymptotic problem for progression-free sets, a computer-assisted prime-length mixed van der Waerden result, the bound register, Lean proofs and finite certificates. By Alexander Stephen Donahue and collaborators. |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `REGISTERED` | `main` | `2026-12-12T12:25:49Z` | Proofs and verification data for Erdős #142. Prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic, Rust and SAT checks. The fixed-length asymptotic question remains open. By Alexander Stephen Donahue and collaborators. |
+| [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-12T13:09:24Z` | Erdős #142 remains open. Compare interval bounds, explore the 70-point affine example and inspect 28 research decisions, proof replays and a reproducible white paper. |
 | [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-12T06:06:58Z` | Zero-Mathlib Lean 4.35.0 formalizations (not new bounds) of 6 Palomar-contract theorems from 4 2026 preprints (Csajbók–Nagy, Karingula–Lovett, Elsholtz–Roth, Sabatini) plus 6 companion modules around Erdős #142, which stays open. Multi-AI collaboration directed by Alexander S. Donahue (0thernes). |
 | [`forge-compiler`](https://github.com/0thernes/forge-compiler) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-11-28T04:05:50Z` | Educational FORGE language compiler, semantic analyzer, and deterministic stack VM |
 | [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `REGISTERED` | `main` | `2026-12-07T08:49:24Z` | Zero-Mathlib Lean 4.35.0 (20,392 theorems, 6 kernels): Sharp functional Coven-Meyerowitz (T1)-without-(T2) threshold at M*=144, Butson Hadamard spectral non-tiles BH(6,3)/BH(6,4), exact Farkas weak-tiling duality & 20,264-theorem Abelian Tiling Atlas. |

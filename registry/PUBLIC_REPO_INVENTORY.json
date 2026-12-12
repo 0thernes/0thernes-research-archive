@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-12T12:30:55Z",
+  "synced_utc": "2026-12-12T13:24:25Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -375,6 +375,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-state-of-the-frontier",
+      "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "description": "Erd\u0151s #142 remains open. Compare interval bounds, explore the 70-point affine example and inspect 28 research decisions, proof replays and a reproducible white paper.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-12T13:09:24Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-ten-frontiers",
