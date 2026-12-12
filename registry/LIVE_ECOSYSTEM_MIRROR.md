@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-12T08:29:34Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-12T09:26:35Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 64 (`15` exact pin match, `45` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -28,8 +28,8 @@
 | [`contextuality-tensor-lab`](https://github.com/0thernes/contextuality-tensor-lab) | `0TH-2026-003` | Tier I | `f7a1e6e74f` | `81f8d20c95` | `v0.1.0` | [`success`](https://github.com/0thernes/contextuality-tensor-lab/actions/runs/42752465789) | `HISTORICAL_ARCHIVED` |
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `0TH-BUILD-005`, `0TH-DISC-001` | Tier II / Tier III | `b0dcf153b9` | `cbfcca867a` | `v0.23.0` | [`success`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom/actions/runs/47876372696) | `AHEAD_OF_PIN` |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `0TH-DISC-008` | Tier III | `c9a35f0a0b` | `d839bc1d18` | `main` | [`success`](https://github.com/0thernes/dimension-omega-singularity/actions/runs/46105975761) | `AHEAD_OF_PIN` |
-| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042` | Tier I | `2011171bf2` | `ab59e43cc3` | `v0.24.2` | [`failure`](https://github.com/0thernes/erdos-142-atlas/actions/runs/48950150124) | `AHEAD_OF_PIN` |
-| [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `5ef928d031` | `v2.1.2` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48946080544) | `AHEAD_OF_PIN` |
+| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042` | Tier I | `2011171bf2` | `1531f7c358` | `v0.24.2` | [`in_progress`](https://github.com/0thernes/erdos-142-atlas/actions/runs/48957416294) | `AHEAD_OF_PIN` |
+| [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `fa557e00c1` | `v2.1.2` | [`in_progress`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48957392035) | `AHEAD_OF_PIN` |
 | [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `0TH-2026-038` | Tier I | `36078ecb4c` | `36078ecb4c` | `v1.0.1` | [`success`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions/runs/47783937903) | `EXACT_PIN_MATCH` |
 | [`glitchling-jam`](https://github.com/0thernes/glitchling-jam) | `0TH-BUILD-015`, `0TH-DISC-007` | Tier II / Tier III | `92799daae8` | `7c6f540950` | `v2.3.0` | [`success`](https://github.com/0thernes/glitchling-jam/actions/runs/46105936341) | `AHEAD_OF_PIN` |
 | [`grimoire-algorithms-of-the-arcane`](https://github.com/0thernes/grimoire-algorithms-of-the-arcane) | `0TH-DISC-009` | Tier III | `edca7f8dc2` | `1c6b5cbab3` | `main` | — | `AHEAD_OF_PIN` |
