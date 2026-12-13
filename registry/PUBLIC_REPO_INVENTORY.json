@@ -413,6 +413,18 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "fraser-price-alife-report",
+      "repository": "https://github.com/0thernes/fraser-price-alife-report",
+      "description": "Reverse-engineering report on Fraser Price (@fraserpricee) Artificial Life architecture, method, stack, rankings, and ideas.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-13T15:11:00Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "fuglede-spectral-tiling-frontier",
       "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
       "description": "Zero-Mathlib Lean 4.35.0 (20,392 theorems, 6 kernels): Sharp functional Coven-Meyerowitz (T1)-without-(T2) threshold at M*=144, Butson Hadamard spectral non-tiles BH(6,3)/BH(6,4), exact Farkas weak-tiling duality & 20,264-theorem Abelian Tiling Atlas.",
