@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-13T11:24:03Z",
+  "synced_utc": "2026-12-13T16:26:33Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -370,7 +370,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic, Rust and SAT checks. The fixed-length asymptotic question remains open. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-12T12:25:49Z",
+      "pushed_at": "2026-12-13T16:14:20Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
