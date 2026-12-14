@@ -425,6 +425,30 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "ftl-lang",
+      "repository": "https://github.com/0thernes/ftl-lang",
+      "description": "FTL: a compiled language built to top the Levenshtein benchmark chart. Faster than light.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-14T16:29:51Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "ftl-substrate",
+      "repository": "https://github.com/0thernes/ftl-substrate",
+      "description": "FTL Substrate: a ground-up, non-binary-first computing stack for A-Life and AI. Number system, ISA, hardware core, and the FTL language on top.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-14T16:28:57Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "fuglede-spectral-tiling-frontier",
       "repository": "https://github.com/0thernes/fuglede-spectral-tiling-frontier",
       "description": "Zero-Mathlib Lean 4.35.0 (20,392 theorems, 6 kernels): Sharp functional Coven-Meyerowitz (T1)-without-(T2) threshold at M*=144, Butson Hadamard spectral non-tiles BH(6,3)/BH(6,4), exact Farkas weak-tiling duality & 20,264-theorem Abelian Tiling Atlas.",
@@ -538,7 +562,7 @@
       "description": "Human-AI claims with verifiable certificates: Lean 4 kernel-checked claim certifier, source authenticator, and argument graph with explicit falsifiability conditions.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-08T03:42:10Z",
+      "pushed_at": "2026-12-14T16:28:44Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
