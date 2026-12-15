@@ -1,8 +1,8 @@
 # Tier III — Public Laws, Pre-Registered Empirical Claims, Discoveries & Open-Problem Atlases
 
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA) · **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648)  
-**Totals:** 16 public registries · 121 SHA-256 frozen snapshots  
-**Updated:** `2026-12-15T07:10:00Z`
+**Totals:** 16 public registries · 124 SHA-256 frozen snapshots  
+**Updated:** `2026-12-15T13:35:00Z`
 
 > **Epistemic Discipline:** Tier III entries preserve binding architectural laws, SHA-256-locked pre-registrations, controlled empirical discoveries (including null/falsified results), finite computational certificates, and structured open-problem atlases. None of these are represented as Lean-proved general mathematical theorems.
 
@@ -23,7 +23,7 @@
 | `0TH-DISC-014` | 2026-12-15 | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Erdős Problem #142 (Dec 14–15, 2026): Fifteen Beyond-the-Frontier Standalone Lean 4 Breakthroughs | 37 | [Evidence](../discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/EVIDENCE.md) |
 | `0TH-DISC-015` | 2026-12-15 | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Erdős Problem #142 (Dec 15, 2026): Five Standalone Omni-Breakthrough Lean 4 & DRAT-Trim Packages | 14 | [Evidence](../discoveries/0TH-DISC-015_erdos-142-dec15-omni-breakthroughs/EVIDENCE.md) |
 | `0TH-DISC-016` | 2026-12-15 | `formal_lean4_and_computational_certificates` | [`erdos142-torus-reducibility-v3`](https://github.com/0thernes/erdos142-torus-reducibility-v3) | Erdős Problem #142 (Dec 15, 2026): Four Live-Published Palomar-Isolated Standalone Zero-Mathlib Lean 4.35.0 Repositories (4 Zenodo DOIs, 4 SWHIDs, Live Palomar Mechanical Verification Pass) | 10 | [Evidence](../discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/EVIDENCE.md) |
-| `0TH-DISC-017` | 2026-12-15 | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Erdős Problem #142 (Dec 15, 2026): Five Sealed Zero-Mathlib Lean 4.35.0 Pure-Kernel Suites (MOR Q7.1 Counting Bridge, Compact 11-Integer SA_3 50/131 > 8/21, Slice-Rank Torus Decay, Post-Szekeres Echo & Pellegrino Cap Bridge) | 15 | [Evidence](../discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/EVIDENCE.md) |
+| `0TH-DISC-017` | 2026-12-15 | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Erdős Problem #142 (Dec 15, 2026): Five Sealed Zero-Mathlib Lean 4.35.0 Pure-Kernel Suites (MOR Q7.1 Counting Bridge, Compact 11-Integer SA_3 50/131 > 8/21, Slice-Rank Torus Decay, Post-Szekeres Echo & Pellegrino Cap Bridge) | 18 | [Evidence](../discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/EVIDENCE.md) |
 
 ---
 

@@ -12,7 +12,7 @@
 | Source Repository | https://github.com/0thernes/erdos-142-atlas |
 | Branch / Ref | `main` @ `f0ab686703220067b584bcf24cba317545d3fd42` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/README.md` (from `README.md@2026-12-15`) |
-| Snapshot SHA-256 | `778e089b4ed53a271a0161bb4e7b2f13a8fb87200958be42d99a737531a1ee1a` |
+| Snapshot SHA-256 | `c77bd5977809f136369db0d459b498d697aa785545ea65773dab3b9021db1f1e` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_SliceRankTorusDecay.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/slice_rank_torus_decay`) |
 | Snapshot SHA-256 | `75ce201f51799ba5a0b971a671bfbb5b9d07def1665195ce3e5211714d70cf91` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_PostSzekeresEcho.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/post_szekeres_echo`) |
@@ -41,6 +41,12 @@
 | Snapshot SHA-256 | `7957b0d473f50a2b598dda632bd23a793e97c268186365001d0d21a78de38c3f` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/dec14_2026_breakthroughs_sha256sums.txt.tsr` (from `DigiCert RFC 3161 TSA (Dec 15 06:57:33 2026 GMT)`) |
 | Snapshot SHA-256 | `bd506d93611b3aee2129c40755b0c5934e9e8a4de0471b2046486ff699e534c6` |
+| Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/mor_q71_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-morq71-counting-bridge@d33834a958cf956dc881fe85316807f4dd3767b3:audit_artifacts/six_kernel_report.json`) |
+| Snapshot SHA-256 | `d201ef72636a3316a77db33ba9f5eac3425abbc59d5b0f4fdf087110407f8989` |
+| Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/sa3_50_131_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-sa3-50-over-131@a85cb7838c90139fe2256a9f333a8095751f22a8:audit_artifacts/six_kernel_report.json`) |
+| Snapshot SHA-256 | `1471b672f24527ea50730ba9b41cbb10982d3bc18130224aa6d546d18d0701ea` |
+| Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/swh_save_receipts_6repos_2026-12-15.json` (from `Software Heritage Save Code Now receipts (6/6 succeeded 2026-12-15T13:28Z)`) |
+| Snapshot SHA-256 | `569abb5ed9d6a054585ff70ffae157aabf4cea1bf2a9ca0d85c60e776ccfceca` |
 
 ## Summary
 

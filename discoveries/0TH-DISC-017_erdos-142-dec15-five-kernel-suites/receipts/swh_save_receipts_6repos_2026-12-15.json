@@ -1,0 +1,177 @@
+{
+  "timestamp_utc": "2026-12-15T13:22:27.443174+00:00",
+  "swh_save_requests": {
+    "erdos-142-atlas": {
+      "id": 2765474,
+      "origin_url": "https://github.com/0thernes/erdos-142-atlas",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:37.432818+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:28.125000+00:00",
+      "loading_task_id": 422973903,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:6888979c15d868d891be3146fb2e31b0b5af6cf4",
+      "next_run": "2026-12-15T13:22:37.395948Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/6888979c15d868d891be3146fb2e31b0b5af6cf4/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765474/"
+    },
+    "erdos-142-frontier-dossier": {
+      "id": 2765475,
+      "origin_url": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:39.529210+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:34.303000+00:00",
+      "loading_task_id": 422973905,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:08d29b53e32c18114f893676ccd86ad691e4c6ff",
+      "next_run": "2026-12-15T13:22:39.489321Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/08d29b53e32c18114f893676ccd86ad691e4c6ff/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765475/"
+    },
+    "erdos-142-state-of-the-frontier": {
+      "id": 2765476,
+      "origin_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:41.696028+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:37.579000+00:00",
+      "loading_task_id": 422973906,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:c0283522b4a7ea190347b027eda884a13dfc68b1",
+      "next_run": "2026-12-15T13:22:41.673168Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/c0283522b4a7ea190347b027eda884a13dfc68b1/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765476/"
+    },
+    "erdos-142-ten-frontiers": {
+      "id": 2765477,
+      "origin_url": "https://github.com/0thernes/erdos-142-ten-frontiers",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:44.625020+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:41.234000+00:00",
+      "loading_task_id": 422973907,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:2b4ec837e6bd46dd571bc8e13c14313603257950",
+      "next_run": "2026-12-15T13:22:44.598313Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/2b4ec837e6bd46dd571bc8e13c14313603257950/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765477/"
+    },
+    "0thernes-research-archive": {
+      "id": 2765478,
+      "origin_url": "https://github.com/0thernes/0thernes-research-archive",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:46.464689+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:43.026000+00:00",
+      "loading_task_id": 422973908,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:69cecd09c7fc11372773041b8c2b1d2e3b77846b",
+      "next_run": "2026-12-15T13:22:46.434776Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/69cecd09c7fc11372773041b8c2b1d2e3b77846b/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765478/"
+    },
+    "unsolved-problems-mega-atlas": {
+      "id": 2765479,
+      "origin_url": "https://github.com/0thernes/unsolved-problems-mega-atlas",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T13:22:48.200271+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T13:28:48.770000+00:00",
+      "loading_task_id": 422973909,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:487ce5ecfba629a449d3c9cc01d75f42cb0a3e91",
+      "next_run": "2026-12-15T13:22:48.169843Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-2k2bm"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/487ce5ecfba629a449d3c9cc01d75f42cb0a3e91/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765479/"
+    },
+    "erdos142-morq71-counting-bridge": {
+      "http_status": 429,
+      "error": "{\"exception\":\"Throttled\",\"reason\":\"Request was throttled. Expected available in 2955 seconds.\"}"
+    },
+    "erdos142-sa3-50-over-131": {
+      "http_status": 429,
+      "error": "{\"exception\":\"Throttled\",\"reason\":\"Request was throttled. Expected available in 2951 seconds.\"}"
+    }
+  },
+  "swh_latest_visits": {
+    "erdos-142-atlas": {
+      "date": "2026-12-15T13:28:28.125000+00:00",
+      "status": "full",
+      "snapshot": "6888979c15d868d891be3146fb2e31b0b5af6cf4",
+      "swhid": "swh:1:snp:6888979c15d868d891be3146fb2e31b0b5af6cf4"
+    },
+    "erdos-142-frontier-dossier": {
+      "date": "2026-12-15T13:28:34.303000+00:00",
+      "status": "full",
+      "snapshot": "08d29b53e32c18114f893676ccd86ad691e4c6ff",
+      "swhid": "swh:1:snp:08d29b53e32c18114f893676ccd86ad691e4c6ff"
+    },
+    "erdos-142-state-of-the-frontier": {
+      "date": "2026-12-15T13:28:37.579000+00:00",
+      "status": "full",
+      "snapshot": "c0283522b4a7ea190347b027eda884a13dfc68b1",
+      "swhid": "swh:1:snp:c0283522b4a7ea190347b027eda884a13dfc68b1"
+    },
+    "erdos-142-ten-frontiers": {
+      "date": "2026-12-15T13:28:41.234000+00:00",
+      "status": "full",
+      "snapshot": "2b4ec837e6bd46dd571bc8e13c14313603257950",
+      "swhid": "swh:1:snp:2b4ec837e6bd46dd571bc8e13c14313603257950"
+    },
+    "0thernes-research-archive": {
+      "date": "2026-12-15T13:28:43.026000+00:00",
+      "status": "full",
+      "snapshot": "69cecd09c7fc11372773041b8c2b1d2e3b77846b",
+      "swhid": "swh:1:snp:69cecd09c7fc11372773041b8c2b1d2e3b77846b"
+    },
+    "unsolved-problems-mega-atlas": {
+      "date": "2026-12-15T13:28:48.770000+00:00",
+      "status": "full",
+      "snapshot": "487ce5ecfba629a449d3c9cc01d75f42cb0a3e91",
+      "swhid": "swh:1:snp:487ce5ecfba629a449d3c9cc01d75f42cb0a3e91"
+    }
+  }
+}
