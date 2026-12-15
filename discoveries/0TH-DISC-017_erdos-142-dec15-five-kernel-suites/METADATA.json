@@ -18,8 +18,8 @@
     {
       "path": "discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/README.md",
       "source_path": "README.md@2026-12-15",
-      "bytes": 6853,
-      "sha256": "c77bd5977809f136369db0d459b498d697aa785545ea65773dab3b9021db1f1e"
+      "bytes": 7160,
+      "sha256": "dc4c5f73e54f37bdc8e3db19304cd3ed29d95f01690c67759e7cb84f14eac248"
     },
     {
       "path": "discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_SliceRankTorusDecay.pdf",
@@ -120,8 +120,8 @@
     {
       "path": "discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/swh_save_receipts_6repos_2026-12-15.json",
       "source_path": "Software Heritage Save Code Now receipts (6/6 succeeded 2026-12-15T13:28Z)",
-      "bytes": 7596,
-      "sha256": "569abb5ed9d6a054585ff70ffae157aabf4cea1bf2a9ca0d85c60e776ccfceca"
+      "bytes": 9591,
+      "sha256": "76eb029d3eb91e42cea28d4fd972da9a8c93084a92ecacb4d283777b3fab04e4"
     }
   ]
 }

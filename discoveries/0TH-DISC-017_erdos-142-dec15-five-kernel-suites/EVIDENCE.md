@@ -12,7 +12,7 @@
 | Source Repository | https://github.com/0thernes/erdos-142-atlas |
 | Branch / Ref | `main` @ `f0ab686703220067b584bcf24cba317545d3fd42` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/README.md` (from `README.md@2026-12-15`) |
-| Snapshot SHA-256 | `c77bd5977809f136369db0d459b498d697aa785545ea65773dab3b9021db1f1e` |
+| Snapshot SHA-256 | `dc4c5f73e54f37bdc8e3db19304cd3ed29d95f01690c67759e7cb84f14eac248` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_SliceRankTorusDecay.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/slice_rank_torus_decay`) |
 | Snapshot SHA-256 | `75ce201f51799ba5a0b971a671bfbb5b9d07def1665195ce3e5211714d70cf91` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_PostSzekeresEcho.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/post_szekeres_echo`) |
@@ -46,7 +46,7 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/sa3_50_131_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-sa3-50-over-131@a85cb7838c90139fe2256a9f333a8095751f22a8:audit_artifacts/six_kernel_report.json`) |
 | Snapshot SHA-256 | `1471b672f24527ea50730ba9b41cbb10982d3bc18130224aa6d546d18d0701ea` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/swh_save_receipts_6repos_2026-12-15.json` (from `Software Heritage Save Code Now receipts (6/6 succeeded 2026-12-15T13:28Z)`) |
-| Snapshot SHA-256 | `569abb5ed9d6a054585ff70ffae157aabf4cea1bf2a9ca0d85c60e776ccfceca` |
+| Snapshot SHA-256 | `76eb029d3eb91e42cea28d4fd972da9a8c93084a92ecacb4d283777b3fab04e4` |
 
 ## Summary
 

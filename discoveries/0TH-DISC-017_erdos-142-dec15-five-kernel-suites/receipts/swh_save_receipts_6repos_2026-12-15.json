@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-15T13:22:27.443174+00:00",
+  "timestamp_utc": "2026-12-15T15:41:41.088628+00:00",
   "swh_save_requests": {
     "erdos-142-atlas": {
       "id": 2765474,
@@ -128,12 +128,46 @@
       "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2765479/"
     },
     "erdos142-morq71-counting-bridge": {
-      "http_status": 429,
-      "error": "{\"exception\":\"Throttled\",\"reason\":\"Request was throttled. Expected available in 2955 seconds.\"}"
+      "id": 2766002,
+      "origin_url": "https://github.com/0thernes/erdos142-morq71-counting-bridge",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T15:41:51.158183+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T15:41:58.439000+00:00",
+      "loading_task_id": 422975636,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:a00a3dfa5823176769a917209cb20c967b14c84f",
+      "next_run": "2026-12-15T15:41:51.129543Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-bdd5989d8-wmsp6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/a00a3dfa5823176769a917209cb20c967b14c84f/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2766002/"
     },
     "erdos142-sa3-50-over-131": {
-      "http_status": 429,
-      "error": "{\"exception\":\"Throttled\",\"reason\":\"Request was throttled. Expected available in 2951 seconds.\"}"
+      "id": 2766003,
+      "origin_url": "https://github.com/0thernes/erdos142-sa3-50-over-131",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T15:41:52.156378+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T15:41:58.451000+00:00",
+      "loading_task_id": 422975637,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:8cfef199d8b62a9b489aa723df02272426dd8aaa",
+      "next_run": "2026-12-15T15:41:52.119782Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-n5b4t"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/8cfef199d8b62a9b489aa723df02272426dd8aaa/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2766003/"
     }
   },
   "swh_latest_visits": {
@@ -172,6 +206,18 @@
       "status": "full",
       "snapshot": "487ce5ecfba629a449d3c9cc01d75f42cb0a3e91",
       "swhid": "swh:1:snp:487ce5ecfba629a449d3c9cc01d75f42cb0a3e91"
+    },
+    "erdos142-morq71-counting-bridge": {
+      "date": "2026-12-15T15:41:58.439000+00:00",
+      "status": "full",
+      "snapshot": "a00a3dfa5823176769a917209cb20c967b14c84f",
+      "swhid": "swh:1:snp:a00a3dfa5823176769a917209cb20c967b14c84f"
+    },
+    "erdos142-sa3-50-over-131": {
+      "date": "2026-12-15T15:41:58.451000+00:00",
+      "status": "full",
+      "snapshot": "8cfef199d8b62a9b489aa723df02272426dd8aaa",
+      "swhid": "swh:1:snp:8cfef199d8b62a9b489aa723df02272426dd8aaa"
     }
   }
 }

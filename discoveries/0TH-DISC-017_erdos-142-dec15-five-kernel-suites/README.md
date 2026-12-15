@@ -40,3 +40,5 @@
 - `0thernes/erdos-142-ten-frontiers` (`v1.1.0` Release): `swh:1:snp:2b4ec837e6bd46dd571bc8e13c14313603257950`
 - `0thernes/0thernes-research-archive` (`v2026.12.15` Release): `swh:1:snp:69cecd09c7fc11372773041b8c2b1d2e3b77846b`
 - `0thernes/unsolved-problems-mega-atlas`: `swh:1:snp:487ce5ecfba629a449d3c9cc01d75f42cb0a3e91`
+- `0thernes/erdos142-morq71-counting-bridge` (`v1.0.0`, `d33834a9`): `swh:1:snp:a00a3dfa5823176769a917209cb20c967b14c84f` (`2026-12-15T15:41Z`, `succeeded`)
+- `0thernes/erdos142-sa3-50-over-131` (`v1.0.0`, `a85cb783`): `swh:1:snp:8cfef199d8b62a9b489aa723df02272426dd8aaa` (`2026-12-15T15:41Z`, `succeeded`)
