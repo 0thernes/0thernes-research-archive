@@ -1,0 +1,142 @@
+{
+  "verified_at_utc": "2026-12-15T13:46:00Z",
+  "zenodo_suite_deposit": {
+    "record_url": "https://zenodo.org/records/25240597",
+    "version_doi": "10.5281/zenodo.25240597",
+    "concept_doi": "10.5281/zenodo.25240596",
+    "creators": [
+      {
+        "name": "Donahue, Alexander Stephen",
+        "affiliation": "Independent Researcher, Spokane, Washington, USA",
+        "orcid": "0009-0006-8168-9648"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "Donahue_2026_Raghavan_Thm49_Erratum.pdf",
+        "size": 78926,
+        "checksum": "md5:028d2386a0ba8b0585195e1cdac612ea"
+      },
+      {
+        "key": "Donahue_2026_Erdos142_Foundations_and_Audits.pdf",
+        "size": 132775,
+        "checksum": "md5:881f2f38678516fbde189c12422d3529"
+      },
+      {
+        "key": "Donahue_2026_MultiTier_SignedTower.pdf",
+        "size": 111615,
+        "checksum": "md5:6bdcb48c478d24ad4a9831b1d9d124ec"
+      },
+      {
+        "key": "Donahue_2026_UniversalBaer_and_AG35Geometry.pdf",
+        "size": 110785,
+        "checksum": "md5:324febaef217eddba205a405d7bae5e9"
+      },
+      {
+        "key": "Donahue_2026_HigherK_PeriodExclusion.pdf",
+        "size": 135191,
+        "checksum": "md5:7862101f45fe85195108b1376da3a0a1"
+      },
+      {
+        "key": "Donahue_2026_Q9_LogConcavity_and_Games.pdf",
+        "size": 96869,
+        "checksum": "md5:8667885b14b5886fe8969dad9b1f48a0"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/0thernes/0thernes-research-archive",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+        "relation": "references",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ]
+  },
+  "zenodo_orphan_orcid_repairs": {
+    "25000208": [
+      {
+        "name": "Donahue, Alexander Stephen",
+        "affiliation": "Independent Researcher, Spokane, Washington, USA",
+        "orcid": "0009-0006-8168-9648"
+      }
+    ],
+    "25000355": [
+      {
+        "name": "Donahue, Alexander Stephen",
+        "affiliation": "Independent Researcher, Spokane, Washington, USA",
+        "orcid": "0009-0006-8168-9648"
+      }
+    ]
+  },
+  "orcid_public_profile": {
+    "orcid": "0009-0006-8168-9648",
+    "credit_name": "Alexander Stephen Donahue",
+    "other_names": [
+      "Alexander S. Donahue",
+      "0thernes"
+    ],
+    "researcher_urls": [
+      [
+        "GitHub (@0thernes)",
+        "https://github.com/0thernes"
+      ],
+      [
+        "0thernes Research Portal",
+        "https://0thernes.art"
+      ]
+    ]
+  },
+  "github_formal_conjectures_8740": {
+    "issue_url": "https://github.com/google-deepmind/formal-conjectures/issues/8740",
+    "comment_url": "https://github.com/google-deepmind/formal-conjectures/issues/8740#issuecomment-7736963714",
+    "verified_in_public_html": true
+  },
+  "github_quandle_issue_1": {
+    "issue_url": "https://github.com/0thernes/quandle-orbit-conduit-frontier/issues/1",
+    "state": "closed",
+    "updated_at": "2026-12-15T07:01:12Z",
+    "closing_commit": "da72f7e9"
+  },
+  "gmail_outreach_drafts_0_0_at_0thernes_art": [
+    {
+      "draft_id": "r-9183079118004270699",
+      "target": "Rushil Raghavan (arXiv:2603.27045v3 Thm 4.9 erratum)",
+      "attachment": "Donahue_2026_Raghavan_Thm49_Erratum.pdf"
+    },
+    {
+      "draft_id": "r6420379904048883392",
+      "target": "Zachary J. Lewis (6-tier signed tower & k=9..16)",
+      "attachment": "Donahue_2026_MultiTier_SignedTower.pdf"
+    },
+    {
+      "draft_id": "r-1787899218442095302",
+      "target": "L. Sabatini, J. Bronder, C. Elsholtz (UniversalBaer & AG35Geometry)",
+      "attachment": "Donahue_2026_UniversalBaer_and_AG35Geometry.pdf"
+    },
+    {
+      "draft_id": "r838845376979408334",
+      "target": "PALOMAR-2026-12-07-000031 / TheoremRadar authors",
+      "attachment": "Donahue_2026_HigherK_PeriodExclusion.pdf"
+    },
+    {
+      "draft_id": "r-3591714494896580344",
+      "target": "formal-conjectures / Lean Zulip / Erdos #142 maintainers",
+      "attachment": "Donahue_2026_Erdos142_Foundations_and_Audits.pdf"
+    }
+  ],
+  "remaining_user_login_gated": {
+    "gigalean": "https://gigalean.org/@0thernes (Claim Profile requires login)",
+    "orcid_works_login": "https://orcid.org/signin (session timed out; header/AKA/URLs already live)",
+    "google_scholar": "https://scholar.google.com/citations?view_op=new_profile (wizard open; confirm account email before creating)",
+    "arxiv": "https://arxiv.org/login?next_page=/user/ (6 clean tarballs ready in tarballs/)"
+  }
+}
