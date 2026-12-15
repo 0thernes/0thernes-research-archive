@@ -268,7 +268,7 @@ def test_consolidated_latest_entries_registered() -> None:
         d["id"]: d
         for d in json.loads((ROOT / "registry" / "LAWS_AND_DISCOVERIES.json").read_text(encoding="utf-8"))["discoveries"]
     }
-    assert len(discs) == 42
+    assert len(discs) == 51
     assert "0TH-DISC-011" in discs and discs["0TH-DISC-011"]["slug"] == "alife-singularity-omega-package"
     assert "0TH-DISC-012" in discs and discs["0TH-DISC-012"]["slug"] == "omega-triscale-observatory"
     assert "0TH-DISC-014" in discs and discs["0TH-DISC-014"]["slug"] == "erdos-142-dec14-15-lean4-breakthroughs"
@@ -277,6 +277,15 @@ def test_consolidated_latest_entries_registered() -> None:
     assert "0TH-DISC-017" in discs and discs["0TH-DISC-017"]["slug"] == "erdos-142-dec15-five-kernel-suites"
     assert "0TH-DISC-018" in discs and discs["0TH-DISC-018"]["slug"] == "erdos-142-dec15-behrend4c-and-odd-cycle-records"
     assert "0TH-DISC-019" in discs and discs["0TH-DISC-019"]["slug"] == "erdos-142-end-to-end-lean4-behrend-25053376"
+    assert "0TH-DISC-044" in discs and discs["0TH-DISC-044"]["slug"] == "erdos-142-uniform-prefix-k3-wall"
+    assert "0TH-DISC-045" in discs and discs["0TH-DISC-045"]["slug"] == "erdos-142-mb5-minimax-lean4"
+    assert "0TH-DISC-046" in discs and discs["0TH-DISC-046"]["slug"] == "erdos-142-dec15-lrat-dflow-q9-deepmind-closures"
+    assert "0TH-DISC-047" in discs and discs["0TH-DISC-047"]["slug"] == "erdos142-nonlinear-split-sa3"
+    assert "0TH-DISC-048" in discs and discs["0TH-DISC-048"]["slug"] == "erdos142-logconcavity-leeyang-sector"
+    assert "0TH-DISC-049" in discs and discs["0TH-DISC-049"]["slug"] == "erdos142-bounded-step-periodicity"
+    assert "0TH-DISC-050" in discs and discs["0TH-DISC-050"]["slug"] == "erdos142-slicerank-behrend-keleti"
+    assert "0TH-DISC-051" in discs and discs["0TH-DISC-051"]["slug"] == "erdos142-behrend4c-record-torus"
+    assert "0TH-DISC-052" in discs and discs["0TH-DISC-052"]["slug"] == "erdos142-superconst-sos-ag-blockers"
 
 
 def test_solved_and_atlas_bridge_epistemic_honesty() -> None:

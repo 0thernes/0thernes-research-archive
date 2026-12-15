@@ -6,7 +6,7 @@
     "orcid": "0009-0006-8168-9648",
     "affiliation": "Independent Researcher, Spokane, WA, USA"
   },
-  "updated_utc": "2026-12-15T16:51:26Z",
+  "updated_utc": "2026-12-15T17:13:56Z",
   "discoveries": [
     {
       "id": "0TH-DISC-001",
@@ -1769,6 +1769,411 @@
           "source_path": "https://github.com/0thernes/erdos142-z4-4-exact128-hadamard@eb82663522b196bd405c1bba567dc22cb70f5b89:README.md",
           "bytes": 3454,
           "sha256": "64aaaa2e6404fceb636a59f17ae8c2499d7824f279b1c4377c2c220cdb24496d"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-044",
+      "slug": "erdos-142-uniform-prefix-k3-wall",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-uniform-prefix-k3-wall): Choice-Free Zero-Mathlib Lean 4.35.0 Proof of the k=3 Uniform Prefix 1/4 Pure-Gap Wall and Mod-3 Pythagorean-Comma Obstruction (Palomar Mechanical Preflight PASS)",
+      "domain": "Additive Combinatorics / Arithmetic Progressions / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall",
+      "branch": "main",
+      "pinned_commit": "21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a",
+      "summary": "Constructive, choice-free zero-Mathlib Lean 4.35.0 proof ([propext, Quot.sound] only, zero Classical.choice, zero sorry, zero native_decide, leanchecker --fresh PASS) of the universal k=3 uniform prefix 1/4 pure-gap density wall, exact base-3 schedule tightness, mod-3 Pythagorean-comma obstruction, and base-4 crossing witness (Playbook #40 / SP-46). Passed official PalomarRegistry/PalomarSubmission full mechanical preflight (GitHub Actions run 49585227623: status=pass, trust_level=high, untrusted_sources=[], con-ron accepted, nanoda accepted) and mirrored into erdos-142-atlas and erdos-142-frontier-dossier. Erdos Problem #142 remains open.",
+      "verification_boundary": "Machine-checked zero-Mathlib Lean 4.35.0 proof verified by leanchecker --fresh and official Palomar mechanical preflight (con-ron + nanoda); not externally peer reviewed, AI assistance disclosed, and the unrestricted k=3 uniform prefix liminf question beyond pure-gap schedules as well as Erdos Problem #142 remain open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-044_erdos-142-uniform-prefix-k3-wall/README.md",
+          "source_path": "https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall@21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a:README.md",
+          "bytes": 2698,
+          "sha256": "c4c235034fa5eaf1e820a28c5dea57bd2ff06b0b13dd283f904d1e8e13e14828"
+        },
+        {
+          "path": "discoveries/0TH-DISC-044_erdos-142-uniform-prefix-k3-wall/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall@21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a:CHECKSUMS.sha256",
+          "bytes": 1177,
+          "sha256": "ae5725933708ad0a07cffae8de1db68be0ef726a420543bafada68f9b106c106"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-045",
+      "slug": "erdos-142-mb5-minimax-lean4",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-mb5-minimax-lean4): Complete Pure-Kernel Zero-Mathlib Lean 4.35.0 Proof of M_BF(5) <= 32 (79,394 DAG Nodes, 1,640,486 Breaker Replies, Zero C++ TCB)",
+      "domain": "Combinatorial Game Theory / Ramsey Theory / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4",
+      "branch": "main",
+      "pinned_commit": "68f6b8f12f60b61eb32edda578ab5b7743fd6463",
+      "summary": "Complete pure-kernel zero-Mathlib Lean 4.35.0 proof of M_BF(5) <= 32 (MB5MinimaxCert.mb5_32_maker_wins and Palomar-isolated MB5MinimaxCert.Palomar.target_mb5_32_maker_wins), verifying all 16 symmetry-reduced Breaker openings (79,394 DAG nodes, 1,640,486 Breaker replies across 112 5-AP lines on {0,...,31}) plus board-reversal symmetry x -> 31 - x with zero sorry, zero native_decide, strictly [propext, Classical.choice, Quot.sound], and lake env leanchecker --fresh MB5MinimaxCert EXIT 0. Eliminates the C++ minimax solver from the trusted computing base for the N=32 upper bound (paired with erdos-142-atlas/lab/mb5_boundary/ for N=31 lower defense giving M_BF(5) = 32). Erdos Problem #142 remains open.",
+      "verification_boundary": "The N=32 Maker winning strategy (M_BF(5) <= 32) is 100% Lean 4 kernel verified (leanchecker --fresh EXIT 0, zero native_decide); the matching N=31 Breaker defense lower bound remains verified by independent C++20/Rust checkers in erdos-142-atlas/lab/mb5_boundary/. Not externally peer reviewed, AI assistance disclosed, and Erdos Problem #142 remains open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-045_erdos-142-mb5-minimax-lean4/README.md",
+          "source_path": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4@68f6b8f12f60b61eb32edda578ab5b7743fd6463:README.md",
+          "bytes": 2561,
+          "sha256": "2c32b65b17183a855d058504037ac8b3cb643dc556c9146da5cd0306c5c6af9a"
+        },
+        {
+          "path": "discoveries/0TH-DISC-045_erdos-142-mb5-minimax-lean4/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4@68f6b8f12f60b61eb32edda578ab5b7743fd6463:CHECKSUMS.sha256",
+          "bytes": 2681,
+          "sha256": "21fb27b86e792d4011647e50a205c49cbcbfa80a3c9d314178c3647f102ae3d1"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-046",
+      "slug": "erdos-142-dec15-lrat-dflow-q9-deepmind-closures",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 December 15 Final Closures: 13,795-Instance AG(3,5)=70 LRAT (288.63 GB, 1.768B RUP), prime_thresholds p<=31 LRAT, Q9 N=101..103 Exact Gap Closure, D-Flow Exact beta_6(10)=17/26 & D=9..13, DeepMind formal-conjectures PR #10614, and 3 Official Palomar Preflight Passes",
+      "domain": "Additive Combinatorics / SAT Proof Certification / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-atlas",
+      "branch": "main",
+      "pinned_commit": "4fbe48261c0cda95e7c22597be295b9bec001a76",
+      "summary": "Archives six December 15, 2026 verified closures across erdos-142-atlas@4fbe4826, erdos-142-frontier-dossier@6a296d0, erdos-142-state-of-the-frontier@8fb845a, and upstream PRs: (1) Complete 13,795/13,795 CaDiCaL LRAT UNSAT certification of r_5(AG(3,5)) = 70 across all 5 placements of all 4 surviving |B|=54 profiles (288.63 GB / 268.81 GiB of LRAT streams, 1,767,981,030 pure-RUP steps, 0 RAT steps, 1,672,036,501 deletions, 0 failures, 4/4 controls PASS, pairs_sha256=71663629... matching OrbitCover5Data.reps6); (2) Independent C++20 LRAT UNSAT verification of prime_thresholds for all 9 primes p in {5,7,11,13,17,19,23,29,31} (1,408,029 LRAT lines, 1,095,555 pure-RUP steps, 4/4 controls PASS; crediting Deldor14/open-math-agents PR #1 for prior finite DRAT); (3) Q9 exact dual-algorithm (RTL == LTR) log-concavity counts closing the N=101..103 gap (zero remaining gaps in N=1..104); (4) High-RAM bounded-difference D-flow strike proving exact beta_6(10) = 17/26 (45,999,092 states, 51,115,562 edges) plus beta_6(9) <= 17/25, beta_6(11) <= 15/23, beta_6(12) <= 13/20, and beta_6(13) <= 13/20; (5) Live upstream PR google-deepmind/formal-conjectures#10614 (Real.ExpLogExpr Hardy-field AST + poly(log N) variants, cla/google green, --wfail & 48/48 tests PASS) alongside live teorth/optimizationproblems PRs #857 and #860 and 3/3 official PalomarRegistry/PalomarSubmission full mechanical preflight passes (runs 49585227623, 49586089307, 49588200886: trust_level=high, con-ron + nanoda accepted); and (6) Primary-source forensic cross-audit of ProjectForty2, Prove2Me, and Mazzotta (2020). Erdos Problem #142 remains open.",
+      "verification_boundary": "LRAT proof checking (lrat_check.cpp), dual-algorithm OpenMP log-concavity counting, and flat-table D-flow potential verification are standalone C++20 verifiers with explicit positive/negative controls outside the Lean kernel; Lean 4 theorems are checked by Lean 4.35.0/4.34.1 + leanchecker + Palomar con-ron/nanoda. Not externally peer reviewed, AI assistance disclosed, and Erdos Problem #142 remains open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-046_erdos-142-dec15-lrat-dflow-q9-deepmind-closures/AG35_70_LRAT_CERTIFICATES.txt",
+          "source_path": "https://github.com/0thernes/erdos-142-atlas@4fbe48261c0cda95e7c22597be295b9bec001a76:lab/h5_five/LRAT_CERTIFICATES_70.txt",
+          "bytes": 2660,
+          "sha256": "474532361ef9cc1db87ed659ee4ab8bb9a2fc065de239cd56f66f1b233c9f891"
+        },
+        {
+          "path": "discoveries/0TH-DISC-046_erdos-142-dec15-lrat-dflow-q9-deepmind-closures/PRIME_THRESHOLDS_LRAT_CERTIFICATES.txt",
+          "source_path": "https://github.com/0thernes/erdos-142-atlas@4fbe48261c0cda95e7c22597be295b9bec001a76:lab/prime_thresholds/LRAT_CERTIFICATES.txt",
+          "bytes": 2497,
+          "sha256": "fc822b9b45fa4d47d1d33077cabd1e6c3ef1564d6d92247e67907607f470a8c8"
+        },
+        {
+          "path": "discoveries/0TH-DISC-046_erdos-142-dec15-lrat-dflow-q9-deepmind-closures/tail_logconcavity_101_103_dual.csv",
+          "source_path": "https://github.com/0thernes/erdos-142-frontier-dossier@6a296d02120ffc5a753f67b33d9cdc61cfbfbdfd:tsotchke-bridge/results/tail_logconcavity_101_103_dual.csv",
+          "bytes": 427,
+          "sha256": "6c2967708458a967f29a7fbc38a127473892c4433eca82376e1c430ace8f7e73"
+        },
+        {
+          "path": "discoveries/0TH-DISC-046_erdos-142-dec15-lrat-dflow-q9-deepmind-closures/dflow_k6_k5_highram_2026-12-15.txt",
+          "source_path": "https://github.com/0thernes/erdos-142-frontier-dossier@6a296d02120ffc5a753f67b33d9cdc61cfbfbdfd:tsotchke-bridge/results/dflow_k6_k5_highram_2026-12-15.txt",
+          "bytes": 2690,
+          "sha256": "4a231876f6def9c186ee92685a6e467485ad9471735d712dd1d222a12eb21e5b"
+        },
+        {
+          "path": "discoveries/0TH-DISC-046_erdos-142-dec15-lrat-dflow-q9-deepmind-closures/PROJECTFORTY2_PROVE2ME_MAZZOTTA_FORENSIC_AUDIT_2026-12-15.md",
+          "source_path": "https://github.com/0thernes/erdos-142-atlas@4fbe48261c0cda95e7c22597be295b9bec001a76:docs/PROJECTFORTY2_PROVE2ME_MAZZOTTA_FORENSIC_AUDIT_2026-12-15.md",
+          "bytes": 11253,
+          "sha256": "f4ef816956184790dfe5e9e3de9d22090978166ca2e6e4f10993240b1741f07f"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-047",
+      "slug": "erdos142-nonlinear-split-sa3",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-nonlinear-split-sa3): Nonlinear Dyadic Split Potential (169/25 < 34/5 < 7), Universal Lower Bound 487729/72240, and Exact All-k SA_2 / 35-Row SA_3(H_3) Dual",
+      "domain": "Additive Combinatorics / Linear Programming / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-nonlinear-split-sa3",
+      "branch": "main",
+      "pinned_commit": "d864924a17b29e8133754d07e7e4ae8f9be12ccc",
+      "summary": "Nonlinear Dyadic Split Potential (169/25 < 34/5) & Exact SA_2/SA_3 Hierarchy (NonlinearSplitSA3, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #14 and #27). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/49597844455). DigiCert RFC 3161 TSA granted Dec 15 17:05:20 2026 GMT; pinned commit d864924a17b2 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-047_erdos142-nonlinear-split-sa3/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-nonlinear-split-sa3@d864924a17b29e8133754d07e7e4ae8f9be12ccc:README.md",
+          "bytes": 3569,
+          "sha256": "ef8efd7bdf071ee846a16a520c5b08cf58b9c4e7ca668a15d7fa681b7e1511ec"
+        },
+        {
+          "path": "discoveries/0TH-DISC-047_erdos142-nonlinear-split-sa3/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-nonlinear-split-sa3@d864924a17b29e8133754d07e7e4ae8f9be12ccc:VERIFICATION_RECEIPT.txt",
+          "bytes": 2532,
+          "sha256": "96b69153ffcc5074d2a0ad9048ee89692045ccd8006acef8fb466ea19db2d04b"
+        },
+        {
+          "path": "discoveries/0TH-DISC-047_erdos142-nonlinear-split-sa3/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-nonlinear-split-sa3@d864924a17b29e8133754d07e7e4ae8f9be12ccc:CHECKSUMS.sha256",
+          "bytes": 1291,
+          "sha256": "6b319830ed9891ae00a0c126f9679e5acf24420b7932651831e1b25677a2788b"
+        },
+        {
+          "path": "discoveries/0TH-DISC-047_erdos142-nonlinear-split-sa3/Donahue_2026_Nonlinear_Split_SA3.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-nonlinear-split-sa3/releases/download/v1.0.0/Donahue_2026_Nonlinear_Split_SA3.pdf",
+          "bytes": 125255,
+          "sha256": "95d3b2d21820304ffff85918a1d13660a4610e66eb70fc4e2ba41821c51ad866"
+        },
+        {
+          "path": "discoveries/0TH-DISC-047_erdos142-nonlinear-split-sa3/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-nonlinear-split-sa3/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6006,
+          "sha256": "5321648d58bda00e773d9d89d39d900bd021a94f9249548fa10a572b6676ce6a"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-048",
+      "slug": "erdos142-logconcavity-leeyang-sector",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-logconcavity-leeyang-sector): Universal Lee-Yang 2pi/3 Sector-Escape Theorem, Product-Healing & Spectator Laws, and Certified 17-Row Census through N=124",
+      "domain": "Additive Combinatorics / Complex Analysis / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector",
+      "branch": "main",
+      "pinned_commit": "f4caf60c7cc6dca96adf81d96a56c069ba1b2096",
+      "summary": "Lee-Yang 2pi/3 Sector Escape, Product Healing & Log-Concavity Census (LogConcavityLeeYang, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #23). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/49597921114). DigiCert RFC 3161 TSA granted Dec 15 17:05:41 2026 GMT; pinned commit f4caf60c7cc6 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-048_erdos142-logconcavity-leeyang-sector/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector@f4caf60c7cc6dca96adf81d96a56c069ba1b2096:README.md",
+          "bytes": 3602,
+          "sha256": "aae7e7c66ecda511a41f114697242940fe60d293153c124990afbe43bfeb80d8"
+        },
+        {
+          "path": "discoveries/0TH-DISC-048_erdos142-logconcavity-leeyang-sector/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector@f4caf60c7cc6dca96adf81d96a56c069ba1b2096:VERIFICATION_RECEIPT.txt",
+          "bytes": 2516,
+          "sha256": "a104c179e695f8802c399479991efb42546ad35e04522301ae97e5f2b5aa2c37"
+        },
+        {
+          "path": "discoveries/0TH-DISC-048_erdos142-logconcavity-leeyang-sector/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector@f4caf60c7cc6dca96adf81d96a56c069ba1b2096:CHECKSUMS.sha256",
+          "bytes": 1310,
+          "sha256": "e009016e4e24528637dd211dc3b22ecb9fa75b041361a72d4cca717fae0e8d75"
+        },
+        {
+          "path": "discoveries/0TH-DISC-048_erdos142-logconcavity-leeyang-sector/Donahue_2026_LogConcavity_LeeYang_Sector.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/releases/download/v1.0.0/Donahue_2026_LogConcavity_LeeYang_Sector.pdf",
+          "bytes": 125212,
+          "sha256": "3bbd9028538785105b761052b5fdce64f7955a9450ddef83676581ed0cb1900e"
+        },
+        {
+          "path": "discoveries/0TH-DISC-048_erdos142-logconcavity-leeyang-sector/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6006,
+          "sha256": "f6dce496b41c5d591899bd58ae0276912262789c0bff032dfaa6bbfc19d559ee"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-049",
+      "slug": "erdos142-bounded-step-periodicity",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-bounded-step-periodicity): Bit-Parallel Period-177 Roth Escape, Universal Prime Cantor Plateaus beta_p(p^2-1) >= (p-1)^2/p^2, and De Bruijn Karp Potentials",
+      "domain": "Additive Combinatorics / Symbolic Dynamics / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-bounded-step-periodicity",
+      "branch": "main",
+      "pinned_commit": "a7824e42503fadab0899106fe7961d1826493c50",
+      "summary": "Bounded-Step Period Explosions, Prime Cantor Plateaus & Karp Potentials (BoundedStepPeriodicity, 11 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #29). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-bounded-step-periodicity/actions/runs/49597994332). DigiCert RFC 3161 TSA granted Dec 15 17:06:02 2026 GMT; pinned commit a7824e42503f (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-049_erdos142-bounded-step-periodicity/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-bounded-step-periodicity@a7824e42503fadab0899106fe7961d1826493c50:README.md",
+          "bytes": 3233,
+          "sha256": "e96c7bb23cb5179d49c64e814076818ea7328792ca045bb34c05309d17733971"
+        },
+        {
+          "path": "discoveries/0TH-DISC-049_erdos142-bounded-step-periodicity/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-bounded-step-periodicity@a7824e42503fadab0899106fe7961d1826493c50:VERIFICATION_RECEIPT.txt",
+          "bytes": 2141,
+          "sha256": "3b963ec55f3c7d52a69036488691abae96503e4a580240f5479408969e59b418"
+        },
+        {
+          "path": "discoveries/0TH-DISC-049_erdos142-bounded-step-periodicity/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-bounded-step-periodicity@a7824e42503fadab0899106fe7961d1826493c50:CHECKSUMS.sha256",
+          "bytes": 1311,
+          "sha256": "4a0601a03e13cc9b4e818a1bcdb3d051e61fdcdf6d83ad389c72635c37d950a7"
+        },
+        {
+          "path": "discoveries/0TH-DISC-049_erdos142-bounded-step-periodicity/Donahue_2026_Bounded_Step_Periodicity.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-bounded-step-periodicity/releases/download/v1.0.0/Donahue_2026_Bounded_Step_Periodicity.pdf",
+          "bytes": 120279,
+          "sha256": "42e41424e00b833a19518339c31022647b383f54ca06b50bf6521f37cffc98e6"
+        },
+        {
+          "path": "discoveries/0TH-DISC-049_erdos142-bounded-step-periodicity/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-bounded-step-periodicity/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6006,
+          "sha256": "34dcc2f5ea3c22cd504f1bf00430cc7fcd87c79c83a24ad7b34d98f5b93dd948"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-050",
+      "slug": "erdos142-slicerank-behrend-keleti",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-slicerank-behrend-keleti): Universal Full Slice-Rank Blindness on Z/mZ over Arbitrary Fields, EG Onset, Keleti sqrt(S) Penalty, and Exact Spectral Inversion",
+      "domain": "Additive Combinatorics / Tensor Rank / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti",
+      "branch": "main",
+      "pinned_commit": "7139d8d236585b6cef01bcbb76200bdb14859771",
+      "summary": "Universal Cyclic Full Slice Rank, Behrend-Keleti Chasm & Spectral Flip (SliceRankBehrendChasm, 10 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #03, #06, #07, and #19). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-slicerank-behrend-keleti/actions/runs/49598060328). DigiCert RFC 3161 TSA granted Dec 15 17:06:21 2026 GMT; pinned commit 7139d8d23658 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-050_erdos142-slicerank-behrend-keleti/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti@7139d8d236585b6cef01bcbb76200bdb14859771:README.md",
+          "bytes": 3205,
+          "sha256": "546b0f5ef495398d565b263326090f590b80fc2b535c66c450df9afd12bb7988"
+        },
+        {
+          "path": "discoveries/0TH-DISC-050_erdos142-slicerank-behrend-keleti/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti@7139d8d236585b6cef01bcbb76200bdb14859771:VERIFICATION_RECEIPT.txt",
+          "bytes": 2102,
+          "sha256": "52e221f76cfe814a44ac76c2ae558c1407a2715c2110592473086a17a1b693cb"
+        },
+        {
+          "path": "discoveries/0TH-DISC-050_erdos142-slicerank-behrend-keleti/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti@7139d8d236585b6cef01bcbb76200bdb14859771:CHECKSUMS.sha256",
+          "bytes": 1318,
+          "sha256": "9c2f6524f5e42d98087a97ccb1a575204bc0bf4a7d4d75daa6b98ce0948f3e29"
+        },
+        {
+          "path": "discoveries/0TH-DISC-050_erdos142-slicerank-behrend-keleti/Donahue_2026_SliceRank_Behrend_Keleti.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti/releases/download/v1.0.0/Donahue_2026_SliceRank_Behrend_Keleti.pdf",
+          "bytes": 129620,
+          "sha256": "9b0b1fe53db011215486546498c5f258d85359b50a557e12e93fd338fc0165b2"
+        },
+        {
+          "path": "discoveries/0TH-DISC-050_erdos142-slicerank-behrend-keleti/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6007,
+          "sha256": "1338f37b7974f19ba85cdd327826d549e3c0f1dc0d24a4569daa2eb809d9334f"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-051",
+      "slug": "erdos142-behrend4c-record-torus",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-behrend4c-record-torus): New Behrend 4c World Record (C_4c < 2.505332603, Zero Classical.choice + 0-Float Oracle), Bregman Zero-Hessian Trap & 1D Reducible Tori",
+      "domain": "Additive Combinatorics / Spectral Theory / Formal Verification",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-behrend4c-record-torus",
+      "branch": "main",
+      "pinned_commit": "77c9b3a93ba3aad08ae79ef878a557a2344bad9d",
+      "summary": "New Behrend 4c World Record (C_4c < 2.505332603), Bregman Trap & 1D Tori (Behrend4cTorus, 17 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #09, #20, #21, and #35). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-behrend4c-record-torus/actions/runs/49598140271). DigiCert RFC 3161 TSA granted Dec 15 17:06:42 2026 GMT; pinned commit 77c9b3a93ba3 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-051_erdos142-behrend4c-record-torus/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-behrend4c-record-torus@77c9b3a93ba3aad08ae79ef878a557a2344bad9d:README.md",
+          "bytes": 3877,
+          "sha256": "657d3cbeff940ed64f6d732af69805cc313c1d8d517a293cead99df9611b1942"
+        },
+        {
+          "path": "discoveries/0TH-DISC-051_erdos142-behrend4c-record-torus/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-behrend4c-record-torus@77c9b3a93ba3aad08ae79ef878a557a2344bad9d:VERIFICATION_RECEIPT.txt",
+          "bytes": 3043,
+          "sha256": "240ee2431e01d235f6d67e016f06eaefb0bcb7a8717e0a112ae3587d2e75ceae"
+        },
+        {
+          "path": "discoveries/0TH-DISC-051_erdos142-behrend4c-record-torus/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-behrend4c-record-torus@77c9b3a93ba3aad08ae79ef878a557a2344bad9d:CHECKSUMS.sha256",
+          "bytes": 1489,
+          "sha256": "ef64782b317d7267cee8727ce2ae848dc954c099c70e64f7f1c32158217d8e7f"
+        },
+        {
+          "path": "discoveries/0TH-DISC-051_erdos142-behrend4c-record-torus/Donahue_2026_Behrend4c_World_Record_Torus_Bregman.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-behrend4c-record-torus/releases/download/v1.0.0/Donahue_2026_Behrend4c_World_Record_Torus_Bregman.pdf",
+          "bytes": 141181,
+          "sha256": "2c25465d670d0e5e035e64225fd9b6f3f1d40958059790be09f100730f06a492"
+        },
+        {
+          "path": "discoveries/0TH-DISC-051_erdos142-behrend4c-record-torus/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-behrend4c-record-torus/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6008,
+          "sha256": "e64668e0f012db71ee8ea5894507980d2ae99410a93980b6c8bdd6d3f6ac4a55"
+        }
+      ]
+    },
+    {
+      "id": "0TH-DISC-052",
+      "slug": "erdos142-superconst-sos-ag-blockers",
+      "visibility": "PUBLIC",
+      "epistemic_tier": "formal_lean4_and_computational_certificates",
+      "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-superconst-sos-ag-blockers): 10^{64.31}x Order-3 Fourier-Lasserre Sharpening, AG(3,7)<=250 & AG(4,5)<=348 Blockers, Order-32 Arf-Witt Resonance & Twisted Coset Lift",
+      "domain": "Additive Combinatorics / Semidefinite Programming / Finite Geometry",
+      "date": "2026-12-15",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers",
+      "branch": "main",
+      "pinned_commit": "67dedcbb72b67de7c6e640f4cc588257a101fcc4",
+      "summary": "10^{64.3}x SoS Sharpening, AG(3,7)/AG(4,5) Blockers & Order-32 Arf-Witt (SuperconstSoS, 12 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #15, #16, #28, #31, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/49598214492). DigiCert RFC 3161 TSA granted Dec 15 17:07:03 2026 GMT; pinned commit 67dedcbb72b6 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.",
+      "verification_boundary": "Standalone public zero-Mathlib Lean 4.35.0 repository archived with frozen AMS-LaTeX PDF, multi-kernel verification receipt, SHA-256 manifest, DigiCert RFC 3161 .tsr timestamp, and pinned commit SHA; verification scope, Lean 4 axiom bounds, and any external computational oracles are documented inside README.md, CLAIMS.md, and LIMITATIONS.md. Preprints are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains strictly open.",
+      "archived_artifacts": [
+        {
+          "path": "discoveries/0TH-DISC-052_erdos142-superconst-sos-ag-blockers/README.md",
+          "source_path": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers@67dedcbb72b67de7c6e640f4cc588257a101fcc4:README.md",
+          "bytes": 3258,
+          "sha256": "29a0b86aa17808e46e68bb2eeea828090195ba08aa118243f8a3f1df8ca5c8ca"
+        },
+        {
+          "path": "discoveries/0TH-DISC-052_erdos142-superconst-sos-ag-blockers/VERIFICATION_RECEIPT.txt",
+          "source_path": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers@67dedcbb72b67de7c6e640f4cc588257a101fcc4:VERIFICATION_RECEIPT.txt",
+          "bytes": 2173,
+          "sha256": "6286243898ca5a48e8a205dc2f0329256796a84fb399fde767f19e67507df6a3"
+        },
+        {
+          "path": "discoveries/0TH-DISC-052_erdos142-superconst-sos-ag-blockers/CHECKSUMS.sha256",
+          "source_path": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers@67dedcbb72b67de7c6e640f4cc588257a101fcc4:CHECKSUMS.sha256",
+          "bytes": 1398,
+          "sha256": "31ba63030611ef16499a1f1d5ac6e94203b1f1a4cde93343abc1b03e20e2de7e"
+        },
+        {
+          "path": "discoveries/0TH-DISC-052_erdos142-superconst-sos-ag-blockers/Donahue_2026_Superconst_SoS_AG_Blockers.pdf",
+          "source_path": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/releases/download/v1.0.0/Donahue_2026_Superconst_SoS_AG_Blockers.pdf",
+          "bytes": 143480,
+          "sha256": "dc35b8154344ad0ac5c1a1b0a3850e7af4cd46b6ca0f118fe92156eeb690c4b6"
+        },
+        {
+          "path": "discoveries/0TH-DISC-052_erdos142-superconst-sos-ag-blockers/CHECKSUMS.sha256.tsr",
+          "source_path": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/releases/download/v1.0.0/CHECKSUMS.sha256.tsr",
+          "bytes": 6007,
+          "sha256": "2db0adc73dc64de9229b9ce67eed2492dbc7982b854d8d9336d6141189a28644"
         }
       ]
     }

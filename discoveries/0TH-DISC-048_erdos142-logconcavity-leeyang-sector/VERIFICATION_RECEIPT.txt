@@ -1,0 +1,37 @@
+=== MULTI-KERNEL VERIFICATION RECEIPT: LogConcavityLeeYang ===
+Package: L:\Erdos 142\04_Research_Campaigns\10_HighStrangeness_Frontier\14_logconcavity_leeyang_sector
+Toolchain: Lean 4.35.0 (C:\Users\Alexa\.elan\toolchains\leanprover--lean4---v4.35.0\bin)
+[PASS] VerifyAxioms (-DwarningAsError=true): exit=0 (1.82s)
+'LogConcavityLeeYang.SectorEscape.factorPoly_top3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.SectorEscape.factorTop3_vieta_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.SectorEscape.sector_2pi3_implies_top_logconcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogConcavityLeeYang.SectorEscape.top_logconcavity_failure_forces_sector_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogConcavityLeeYang.SectorEscape.sector_2pi3_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.SectorEscape.sector_pi2_implies_2x_logconcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogConcavityLeeYang.TailCensus.product_healing_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.TailCensus.product_healing_threshold_N63' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogConcavityLeeYang.TailCensus.spectator_discriminant_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.TailCensus.spectator_preservation_N63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogConcavityLeeYang.TailCensus.unique_maximizer_fragility_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogConcavityLeeYang.TailCensus.census_all17_verified' does not depend on any axioms
+'LogConcavityLeeYang.TailCensus.failing_intervals_force_leeyang_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[PASS] Palomar lean/Solution.lean (-DwarningAsError=true): exit=0 (1.71s)
+[PASS] leanchecker --fresh LogConcavityLeeYang: exit=0 (73.15s)
+[PASS] leanexport (19,810,201 B in 2.67s) -> nanoda_bin 0.4.19 (Rust kernel, 13 decls, permitted=['propext', 'Classical.choice', 'Quot.sound']): exit=0 (2.58s)
+       nanoda output: Checked 4419 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+[PASS] Live negative tamper test: REJECTED as expected (exit=1, 1.65s): _tamper_audit_tmp.lean:3:2: error: Tactic `decide` proved that the proposition
+[PASS] Independent Python oracle: exit=0 (1.01s)

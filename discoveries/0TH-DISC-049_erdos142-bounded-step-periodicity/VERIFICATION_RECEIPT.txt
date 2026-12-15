@@ -1,0 +1,29 @@
+=== MULTI-KERNEL VERIFICATION RECEIPT: BoundedStepPeriodicity ===
+Package: L:\Erdos 142\04_Research_Campaigns\10_HighStrangeness_Frontier\15_bounded_step_periodicity
+Toolchain: Lean 4.35.0 (C:\Users\Alexa\.elan\toolchains\leanprover--lean4---v4.35.0\bin)
+[PASS] VerifyAxioms (-DwarningAsError=true): exit=0 (1.66s)
+'BoundedStepPeriodicity.RothAndPeriods.roth_escape_D12_period177' depends on axioms: [propext]
+'BoundedStepPeriodicity.RothAndPeriods.k6_D11_period89_certified' depends on axioms: [propext]
+'BoundedStepPeriodicity.RothAndPeriods.two_digit_cantor_avoids_pAP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoundedStepPeriodicity.RothAndPeriods.prime_cantor2_instances' depends on axioms: [propext, Quot.sound]
+'BoundedStepPeriodicity.RothAndPeriods.cantor_tripling_3ap_free' depends on axioms: [propext, Quot.sound]
+'BoundedStepPeriodicity.RothAndPeriods.doubling_reversal_exact' does not depend on any axioms
+'BoundedStepPeriodicity.SparseStepKarp.karp13_verified' does not depend on any axioms
+'BoundedStepPeriodicity.SparseStepKarp.sparse13_upper_bound_all_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoundedStepPeriodicity.SparseStepKarp.sparse13_lower_witness_period7' depends on axioms: [propext, Quot.sound]
+'BoundedStepPeriodicity.SparseStepKarp.sparse12_upper_bound_all_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoundedStepPeriodicity.SparseStepKarp.sparse12_lower_witness_period3' depends on axioms: [propext, Quot.sound]
+[PASS] Palomar lean/Solution.lean (-DwarningAsError=true): exit=0 (1.59s)
+[PASS] leanchecker --fresh BoundedStepPeriodicity: exit=0 (71.76s)
+[PASS] leanexport (10,881,588 B in 1.61s) -> nanoda_bin 0.4.19 (Rust kernel, 11 decls, permitted=['propext', 'Classical.choice', 'Quot.sound']): exit=0 (1.97s)
+       nanoda output: Checked 2456 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+[PASS] Live negative tamper test: REJECTED as expected (exit=1, 1.03s): _tamper_audit_tmp.lean:3:2: error: Tactic `decide` proved that the proposition
+[PASS] Independent Python oracle: exit=0 (1.05s)

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-15T16:31:21Z",
+  "synced_utc": "2026-12-15T17:13:49Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -394,7 +394,7 @@
       "description": "Interactive research atlas for Erd\u0151s #142. Explore the open asymptotic problem for progression-free sets, a computer-assisted prime-length mixed van der Waerden result, the bound register, Lean proofs and finite certificates. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T15:59:21Z",
+      "pushed_at": "2026-12-15T17:04:57Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -418,7 +418,7 @@
       "description": "Behrend 4c world record C_4c < 2.505332615 (lambda = 72564793/125000000), zero-Mathlib Lean 4.35.0 constructive proofs + zero-float exact Python Fraction certificate",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:21:44Z",
+      "pushed_at": "2026-12-15T16:43:45Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -442,7 +442,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic, Rust and SAT checks. The fixed-length asymptotic question remains open. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:09:02Z",
+      "pushed_at": "2026-12-15T17:06:25Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -473,6 +473,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-mb5-minimax-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4",
+      "description": "Complete pure-kernel zero-Mathlib Lean 4.35.0 proof of M_BF(5) <= 32 (79,394 DAG nodes, 1,640,486 replies, zero native_decide, leanchecker --fresh PASS) \u2014 Alexander Stephen Donahue (ORCID 0009-0006-8168-9648)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T16:35:22Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-odd-cycle-infinite-family",
       "repository": "https://github.com/0thernes/erdos-142-odd-cycle-infinite-family",
       "description": "Universal infinite-family odd-cycle Shannon-capacity beat (C_{16j+9}, j >= 1) and four 15-decimal records (C_25, C_41, C_57, C_73) in zero-Mathlib Lean 4.35.0",
@@ -490,7 +502,7 @@
       "description": "Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential Lebesgue-outer-measure arbitrary-deletion lower bounds.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T13:49:17Z",
+      "pushed_at": "2026-12-15T16:40:04Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -502,7 +514,7 @@
       "description": "Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:08:19Z",
+      "pushed_at": "2026-12-15T17:07:11Z",
       "homepage": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -541,6 +553,30 @@
       "pushed_at": "2026-12-15T16:14:00Z",
       "homepage": null,
       "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-behrend4c-record-torus",
+      "repository": "https://github.com/0thernes/erdos142-behrend4c-record-torus",
+      "description": "Zero-Mathlib Lean 4.35.0 NEW WORLD RECORD Behrend 4c constant C_4c < 2.505332603 (lam=0.580518347, ZERO Classical.choice + 0-float 49,152-node oracle), uniform Bregman zero-Hessian trap, 4-AP carry laws, and exact M(2h+1,1)=h+1 (Erdos #142 Frontier, Anomalies #09, #20, #21 & #35).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:06:56Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos142-bounded-step-periodicity",
+      "repository": "https://github.com/0thernes/erdos142-bounded-step-periodicity",
+      "description": "Zero-Mathlib Lean 4.35.0 bit-parallel certification of D=12 period-177 Roth escape (56/177 > 6/19), k=6 period-89 (58/89), universal prime Cantor plateaus beta_p(p^2-1) >= (p-1)^2/p^2, and zero-Choice Karp potentials for beta_3({1,3})=4/7 < 2/3 (Erdos #142 Frontier, Anomaly #29).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:06:15Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
@@ -550,7 +586,7 @@
       "description": "Universal Primorial-Collapse Laws & Exact beta_10(7) = 29/35 (Lean 4.35.0 + LRAT)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:10:49Z",
+      "pushed_at": "2026-12-15T17:08:11Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -598,7 +634,7 @@
       "description": "Zero-Mathlib Choice-Free All-Prime Ellenberg-Gijswijt & Torus Decay (Lean 4.35.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:07:42Z",
+      "pushed_at": "2026-12-15T17:09:16Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -646,7 +682,7 @@
       "description": "Game-Proof Hardy-Field Specification & Oscillation Dichotomy for Erdos #142 (Lean 4.35.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:10:55Z",
+      "pushed_at": "2026-12-15T17:09:21Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -663,6 +699,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-logconcavity-leeyang-sector",
+      "repository": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector",
+      "description": "Zero-Mathlib Lean 4.35.0 universal Lee-Yang 2pi/3 sector-escape theorem, exact product-healing & spectator laws, 2-deletion fragility, and certified 7-failure / 10-post-100-pass census through N=124 (Erdos #142 Frontier, Anomaly #23).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:05:55Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos142-morq71-counting-bridge",
@@ -699,6 +747,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-nonlinear-split-sa3",
+      "repository": "https://github.com/0thernes/erdos142-nonlinear-split-sa3",
+      "description": "Zero-Mathlib Lean 4.35.0 proof breaking the linear dyadic split barrier (169/25 = 6.76 < 34/5 = 6.80 < 7), universal lower bound 487729/72240, exact all-k SA_2(H_k), and 35-row SA_3(H_3) <= 7776/20165 dual (Erdos #142 Frontier, Anomalies #14 & #27).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:05:33Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos142-pentagon198-torus-packing",
@@ -773,6 +833,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-slicerank-behrend-keleti",
+      "repository": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti",
+      "description": "Zero-Mathlib Lean 4.35.0 universal full slice-rank theorem for cyclic 3-AP tensors over arbitrary fields, Ellenberg-Gijswijt onset, Behrend spheres, Keleti sqrt(S) penalty, and exact Cantor/Behrend additive-energy spectral flip (Erdos #142 Frontier, Anomalies #03, #06, #07 & #19).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:06:35Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-step3-baer-impossibility",
       "repository": "https://github.com/0thernes/erdos142-step3-baer-impossibility",
       "description": "Zero-Mathlib Lean 4.35.0 proof of the sharp nilpotency-class-3 Baer impossibility boundary (128*(q.a-p.a)=1 mod m) and exact caps in UT_4(F_2) (Erdos #142 Frontier, Anomalies #15-#16).",
@@ -802,11 +874,23 @@
       "description": "Zero-Mathlib Lean 4.35.0 Rankin k=17, [3,16] adjacent-ratio collapse, Erdos #160 subquarter lift, and Hardy Exp-Log barrier",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:00:30Z",
+      "pushed_at": "2026-12-15T16:57:58Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-superconst-sos-ag-blockers",
+      "repository": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers",
+      "description": "Zero-Mathlib Lean 4.35.0 >2*10^{64}x order-3 Fourier-Lasserre sharpening, super-constant SoS blindness, zero-search alpha_7(AG(3,7))<=250 & alpha_5(AG(4,5))<=348, zero-axiom E_2+/E_2- Arf-Witt resonance, and C_m^{box 4} |D|=44<48 lift (Erdos #142 Frontier, Anomalies #15, #16, #28, #31 & #36).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-15T17:07:16Z",
+      "homepage": "https://orcid.org/0009-0006-8168-9648",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos142-torus-reducibility-v3",
@@ -1402,7 +1486,7 @@
       "description": "HOL4/cake_lpr-Certified 2D/3D Torus Reducible Bounds, 3-Fibre Obstructions & (Z/15)^2 Rigidity (Lean 4.35.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:11:35Z",
+      "pushed_at": "2026-12-15T17:13:01Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
