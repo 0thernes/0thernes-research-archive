@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-042",
+  "slug": "erdos142-subquarter-ghost-and-spec",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-subquarter-ghost-and-spec): Zero-Mathlib Lean 4.35.0 constructive Rankin k=17 bound, [3,16] sub-quarter ghost collapse, exact Erdos #160 transfer, a",
+  "domain": "Additive Combinatorics / Canonical Redirect & Spec / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-subquarter-ghost-and-spec",
+  "branch": "main",
+  "pinned_commit": "4de8ff549990303cb072376cccc5136781bc4d69",
+  "summary": "Zero-Mathlib Lean 4.35.0 constructive Rankin k=17 bound, [3,16] sub-quarter ghost collapse, exact Erdos #160 transfer, and two-tier anti-cheat Hardy spec (Erdos #142 Frontier, Anomalies #01 & #10). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 4de8ff549990 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-042_erdos142-subquarter-ghost-and-spec/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-subquarter-ghost-and-spec@4de8ff549990303cb072376cccc5136781bc4d69:README.md",
+      "bytes": 4343,
+      "sha256": "6dd0d3132566d60434c5f772d5b5c514c1c70c9646df179c8d42d3ac316f9077"
+    }
+  ]
+}

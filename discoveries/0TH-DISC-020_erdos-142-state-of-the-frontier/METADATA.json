@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-020",
+  "slug": "erdos-142-state-of-the-frontier",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-state-of-the-frontier): Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, in",
+  "domain": "Additive Combinatorics / Living Synthesis / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+  "branch": "main",
+  "pinned_commit": "cd3f81985f097ab98ec2c9a31eb94d14e75ea21f",
+  "summary": "Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review. Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit cd3f81985f09 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-020_erdos-142-state-of-the-frontier/README.md",
+      "source_path": "https://github.com/0thernes/erdos-142-state-of-the-frontier@cd3f81985f097ab98ec2c9a31eb94d14e75ea21f:README.md",
+      "bytes": 14298,
+      "sha256": "4247ecc1998fb5b5bcb96bf26e28dbaa4218c46f0b4155309dfc1dd87029495b"
+    }
+  ]
+}

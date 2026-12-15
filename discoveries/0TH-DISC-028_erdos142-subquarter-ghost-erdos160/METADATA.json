@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-028",
+  "slug": "erdos142-subquarter-ghost-erdos160",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-subquarter-ghost-erdos160): Zero-Mathlib Lean 4.35.0 Rankin k=17, [3,16] adjacent-ratio collapse, Erdos #160 subquarter lift, and Hardy Exp-Log barr",
+  "domain": "Additive Combinatorics / Erdos #160 & Hardy-AST / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-subquarter-ghost-erdos160",
+  "branch": "main",
+  "pinned_commit": "a0279423a5b5e4befba3c22db69d6ca332beda7f",
+  "summary": "Zero-Mathlib Lean 4.35.0 Rankin k=17, [3,16] adjacent-ratio collapse, Erdos #160 subquarter lift, and Hardy Exp-Log barrier Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit a0279423a5b5 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-028_erdos142-subquarter-ghost-erdos160/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-subquarter-ghost-erdos160@a0279423a5b5e4befba3c22db69d6ca332beda7f:README.md",
+      "bytes": 3728,
+      "sha256": "21b2e64604a2d81f87a3b1ec07c367e0ff599a212278405834cd2583b5a6586c"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-035",
+  "slug": "erdos142-persistent-rank-smoothing-nof",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-persistent-rank-smoothing-nof): Zero-Mathlib Lean 4.35.0 persistent rank conservation (7 vs 1 collapse), dual smoothing ladders toward the 1/4 Chang wal",
+  "domain": "Additive Combinatorics / Rank Conservation / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-persistent-rank-smoothing-nof",
+  "branch": "main",
+  "pinned_commit": "5f45a4606fd8982644ec08987e7c802777d2c640",
+  "summary": "Zero-Mathlib Lean 4.35.0 persistent rank conservation (7 vs 1 collapse), dual smoothing ladders toward the 1/4 Chang wall, 3-party NOF Exactly-N <-> 3-AP equivalence, and Mahaney sparsity (Erdos #142 Frontier, Anomalies #02, #13, #36 & #38). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 5f45a4606fd8 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-035_erdos142-persistent-rank-smoothing-nof/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-persistent-rank-smoothing-nof@5f45a4606fd8982644ec08987e7c802777d2c640:README.md",
+      "bytes": 4312,
+      "sha256": "0b6f2f68b1021bfb8b6b71d81f0ad1b901bed48489d7bfd87d841392ddec44d8"
+    }
+  ]
+}

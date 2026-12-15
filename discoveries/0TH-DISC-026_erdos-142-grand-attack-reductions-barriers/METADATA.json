@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-026",
+  "slug": "erdos-142-grand-attack-reductions-barriers",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-grand-attack-reductions-barriers): Twelve choice-free zero-Mathlib Lean 4.35.0 strategic reductions, certified dead-end barriers, exact oracles, and AMS-La",
+  "domain": "Additive Combinatorics / Strategic Barriers / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers",
+  "branch": "main",
+  "pinned_commit": "7f559817c67a61adbb65144a4f68efc9a32b7da7",
+  "summary": "Twelve choice-free zero-Mathlib Lean 4.35.0 strategic reductions, certified dead-end barriers, exact oracles, and AMS-LaTeX preprint for Erdos Problem #142 (OPEN). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 7f559817c67a (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-026_erdos-142-grand-attack-reductions-barriers/README.md",
+      "source_path": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers@7f559817c67a61adbb65144a4f68efc9a32b7da7:README.md",
+      "bytes": 8510,
+      "sha256": "91a08b0df88c9f9cf4ff919d02400d23a073c8f22e52133ba5a7c7bbfedd7df6"
+    }
+  ]
+}

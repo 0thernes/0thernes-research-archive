@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-022",
+  "slug": "erdos-142-behrend-4c-world-record",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-behrend-4c-world-record): Behrend 4c world record C_4c < 2.505332615 (lambda = 72564793/125000000), zero-Mathlib Lean 4.35.0 constructive proofs +",
+  "domain": "Additive Combinatorics / Behrend Constant 4c / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos-142-behrend-4c-world-record",
+  "branch": "main",
+  "pinned_commit": "b321de3d196603a1c2f66bf276dd34514c80d6a8",
+  "summary": "Behrend 4c world record C_4c < 2.505332615 (lambda = 72564793/125000000), zero-Mathlib Lean 4.35.0 constructive proofs + zero-float exact Python Fraction certificate Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit b321de3d1966 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-022_erdos-142-behrend-4c-world-record/README.md",
+      "source_path": "https://github.com/0thernes/erdos-142-behrend-4c-world-record@b321de3d196603a1c2f66bf276dd34514c80d6a8:README.md",
+      "bytes": 3148,
+      "sha256": "da1d6a01a1b5b0e7eb57aceabbfb17a52cfd916328a7c34a04a0469b676e7a6b"
+    }
+  ]
+}

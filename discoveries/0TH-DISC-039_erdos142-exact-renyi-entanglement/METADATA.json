@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-039",
+  "slug": "erdos142-exact-renyi-entanglement",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-exact-renyi-entanglement): Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-",
+  "domain": "Additive Combinatorics / Quantum Information / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-exact-renyi-entanglement",
+  "branch": "main",
+  "pinned_commit": "079836a271ad20d59cee01f79c45f5e0f1a3abf2",
+  "summary": "Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-group / 68-cut order-16 4-AP atlas (Erdos #142 Frontier, Anomaly #32). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 079836a271ad (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-039_erdos142-exact-renyi-entanglement/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-exact-renyi-entanglement@079836a271ad20d59cee01f79c45f5e0f1a3abf2:README.md",
+      "bytes": 4069,
+      "sha256": "16bb5b7658fb404d36a2a1387e3c8ea0048299af1f9a4e175cf2b890428c2be2"
+    }
+  ]
+}

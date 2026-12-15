@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-023",
+  "slug": "erdos-142-odd-cycle-infinite-family",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos-142-odd-cycle-infinite-family): Universal infinite-family odd-cycle Shannon-capacity beat (C_{16j+9}, j >= 1) and four 15-decimal records (C_25, C_41, C",
+  "domain": "Information Theory / Zero-Error Graph Capacity / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos-142-odd-cycle-infinite-family",
+  "branch": "main",
+  "pinned_commit": "88d41dbb740372441c2d93c46d8670f4cb44a2aa",
+  "summary": "Universal infinite-family odd-cycle Shannon-capacity beat (C_{16j+9}, j >= 1) and four 15-decimal records (C_25, C_41, C_57, C_73) in zero-Mathlib Lean 4.35.0 Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 88d41dbb7403 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-023_erdos-142-odd-cycle-infinite-family/README.md",
+      "source_path": "https://github.com/0thernes/erdos-142-odd-cycle-infinite-family@88d41dbb740372441c2d93c46d8670f4cb44a2aa:README.md",
+      "bytes": 2168,
+      "sha256": "f87bc1fcaabac66d2b7b928bbc1e9b2dc8c56992bbe323233455696d767117d1"
+    }
+  ]
+}

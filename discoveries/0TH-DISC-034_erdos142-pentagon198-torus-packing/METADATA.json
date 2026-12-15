@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-034",
+  "slug": "erdos142-pentagon198-torus-packing",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-pentagon198-torus-packing): Zero-Mathlib Lean 4.35.0 exhaustive order-3 pentagon census (198 != 202, 1,115 labeled) and universal exact 4x4 torus pa",
+  "domain": "Combinatorics / Pentagon Equation & Shannon Capacity / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-pentagon198-torus-packing",
+  "branch": "main",
+  "pinned_commit": "64fc5874dd3faf272522f33423e6c41d73ae4f05",
+  "summary": "Zero-Mathlib Lean 4.35.0 exhaustive order-3 pentagon census (198 != 202, 1,115 labeled) and universal exact 4x4 torus packing pack_4((Z/(4q+1)Z)^2) = q^2 + floor(q/4) for C_{4q+1}^{box 4} (Erdos #142 Frontier, Anomaly #31). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 64fc5874dd3f (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-034_erdos142-pentagon198-torus-packing/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-pentagon198-torus-packing@64fc5874dd3faf272522f33423e6c41d73ae4f05:README.md",
+      "bytes": 3968,
+      "sha256": "b8b17e6f092f7b1d372e94f8524fb21be54a1f467d875de1f599b4f6aa422edb"
+    }
+  ]
+}

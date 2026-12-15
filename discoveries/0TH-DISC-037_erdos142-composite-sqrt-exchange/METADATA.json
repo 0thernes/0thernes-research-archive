@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-037",
+  "slug": "erdos142-composite-sqrt-exchange",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-composite-sqrt-exchange): Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-2",
+  "domain": "Additive Combinatorics / Composite Moduli / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-composite-sqrt-exchange",
+  "branch": "main",
+  "pinned_commit": "9dfdda5490ed0730e9a545b1b144ced474ed72ad",
+  "summary": "Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 9dfdda5490ed (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-037_erdos142-composite-sqrt-exchange/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-composite-sqrt-exchange@9dfdda5490ed0730e9a545b1b144ced474ed72ad:README.md",
+      "bytes": 3467,
+      "sha256": "adc9a63255d6caf73e019f06fdcc68c5dc4e47575a0cf8ecbb04a2ff38c671d1"
+    }
+  ]
+}

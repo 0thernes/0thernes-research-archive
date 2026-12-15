@@ -1,0 +1,25 @@
+{
+  "id": "0TH-DISC-041",
+  "slug": "erdos142-post-szekeres-echo",
+  "visibility": "PUBLIC",
+  "epistemic_tier": "formal_lean4_and_computational_certificates",
+  "title": "Erd\u0151s Problem #142 Standalone Suite (erdos142-post-szekeres-echo): Zero-Mathlib Lean 4.35.0 proof of scale-free quadratic renormalization fixpoints (1,4,14,41,99,260 for all m>=5) and uni",
+  "domain": "Additive Combinatorics / Perturbation Algebra / Formal Verification",
+  "date": "2026-12-15",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, Washington, USA",
+  "repository": "https://github.com/0thernes/erdos142-post-szekeres-echo",
+  "branch": "main",
+  "pinned_commit": "d72ed347022059ba1abf9959dd95ae66c1fbfc64",
+  "summary": "Zero-Mathlib Lean 4.35.0 proof of scale-free quadratic renormalization fixpoints (1,4,14,41,99,260 for all m>=5) and universal Klein-bottle mirror immunity (Erdos #142 Frontier, Anomalies #26 & #33). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit d72ed3470220 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
+  "archived_artifacts": [
+    {
+      "path": "discoveries/0TH-DISC-041_erdos142-post-szekeres-echo/README.md",
+      "source_path": "https://github.com/0thernes/erdos142-post-szekeres-echo@d72ed347022059ba1abf9959dd95ae66c1fbfc64:README.md",
+      "bytes": 3627,
+      "sha256": "f9227b054c097a48c83ef3eb1c84f2fa1ee207e7ad14d2aab24522d983ca8bbc"
+    }
+  ]
+}
