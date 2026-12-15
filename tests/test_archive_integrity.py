@@ -238,13 +238,14 @@ def test_consolidated_latest_entries_registered() -> None:
         d["id"]: d
         for d in json.loads((ROOT / "registry" / "LAWS_AND_DISCOVERIES.json").read_text(encoding="utf-8"))["discoveries"]
     }
-    assert len(discs) == 16
+    assert len(discs) == 17
     assert "0TH-DISC-011" in discs and discs["0TH-DISC-011"]["slug"] == "alife-singularity-omega-package"
     assert "0TH-DISC-012" in discs and discs["0TH-DISC-012"]["slug"] == "omega-triscale-observatory"
     assert "0TH-DISC-014" in discs and discs["0TH-DISC-014"]["slug"] == "erdos-142-dec14-15-lean4-breakthroughs"
     assert "0TH-DISC-015" in discs and discs["0TH-DISC-015"]["slug"] == "erdos-142-dec15-omni-breakthroughs"
     assert "0TH-DISC-016" in discs and discs["0TH-DISC-016"]["slug"] == "erdos-142-dec15-four-pillar-zenodo-palomar"
     assert "0TH-DISC-017" in discs and discs["0TH-DISC-017"]["slug"] == "erdos-142-dec15-five-kernel-suites"
+    assert "0TH-DISC-018" in discs and discs["0TH-DISC-018"]["slug"] == "erdos-142-dec15-behrend4c-and-odd-cycle-records"
 
 
 def test_solved_and_atlas_bridge_epistemic_honesty() -> None:

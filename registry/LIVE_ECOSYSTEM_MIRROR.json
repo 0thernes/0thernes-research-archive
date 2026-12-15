@@ -7,12 +7,12 @@
   "counts": {
     "tier1_papers": 44,
     "tier2_builds": 17,
-    "tier3_discoveries": 16,
-    "total_entries": 77,
+    "tier3_discoveries": 17,
+    "total_entries": 78,
     "unique_public_repositories": 67,
     "pinned_submodules": 60,
     "exact_pin_match": 13,
-    "ahead_of_pin": 47,
+    "ahead_of_pin": 46,
     "historical_archived": 4,
     "api_errors": 0
   },
@@ -574,7 +574,8 @@
         "0TH-2026-042",
         "0TH-DISC-014",
         "0TH-DISC-015",
-        "0TH-DISC-017"
+        "0TH-DISC-017",
+        "0TH-DISC-018"
       ],
       "tiers": [
         "Tier I",
@@ -586,15 +587,15 @@
       "registered_pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "default_branch": "main",
       "archived": false,
-      "live_head_commit": "c61fa7f35f935526bdfead8f7a4d715114bb15d8",
-      "latest_release_tag": "v0.26.0",
-      "pushed_at": "2026-12-15T07:07:26Z",
-      "ci_run_id": 49485168060,
-      "ci_conclusion": "success",
-      "ci_html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/49485168060",
-      "ci_status_reason": null,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

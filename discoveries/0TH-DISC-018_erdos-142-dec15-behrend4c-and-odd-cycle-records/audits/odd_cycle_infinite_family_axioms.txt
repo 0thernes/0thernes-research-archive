@@ -1,0 +1,5 @@
+'Solution.t1_infinite_family_cgr_beat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.t2_c25_new_world_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.t3_c41_world_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.t4_c57_world_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.t5_c73_world_record' depends on axioms: [propext, Classical.choice, Quot.sound]
