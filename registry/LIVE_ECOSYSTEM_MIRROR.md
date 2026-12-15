@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-15T07:29:20Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-15T08:32:03Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 66 (`13` exact pin match, `49` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -48,8 +48,8 @@
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/49229931191) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
-| [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `c114dd1e81` | `5c4a55e411` | `v3.9.0` | [`in_progress`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/49480706402) | `AHEAD_OF_PIN` |
-| [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `fdb2b97820` | `47bd84811a` | `v2.3.0` | [`in_progress`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/49485551562) | `AHEAD_OF_PIN` |
+| [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `c114dd1e81` | `5c4a55e411` | `v3.9.0` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/49480706448) | `AHEAD_OF_PIN` |
+| [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `fdb2b97820` | `47bd84811a` | `v2.3.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/49485551562) | `AHEAD_OF_PIN` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `17dd42bda4` | `17dd42bda4` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47455373874) | `EXACT_PIN_MATCH` |
 | [`quadirectional-topological-conduit`](https://github.com/0thernes/quadirectional-topological-conduit) | `0TH-2026-033` | Tier I | `426bbc8163` | `fcc8698a91` | `v1.0.0` | [`success`](https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47296554549) | `AHEAD_OF_PIN` |
@@ -65,7 +65,7 @@
 | [`spectral-eclipse-frontier`](https://github.com/0thernes/spectral-eclipse-frontier) | `0TH-2026-024` | Tier I | `780519d24c` | `e6f6cab6e3` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/spectral-eclipse-frontier/actions/runs/47084656736) | `AHEAD_OF_PIN` |
 | [`ultrametrica`](https://github.com/0thernes/ultrametrica) | `0TH-BUILD-003` | Tier II | `d538a4e32e` | `d8ebe5eed9` | `v1.8.1` | [`success`](https://github.com/0thernes/ultrametrica/actions/runs/46106046804) | `AHEAD_OF_PIN` |
 | [`unsolved-black-hole-problems`](https://github.com/0thernes/unsolved-black-hole-problems) | `0TH-DISC-006` | Tier III | `0686cf9729` | `cfcfd8ebe3` | `main` | [`success`](https://github.com/0thernes/unsolved-black-hole-problems/actions/runs/46047529782) | `AHEAD_OF_PIN` |
-| [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `1f3669f35e` | `v0.12.0` | [`failure`](https://github.com/0thernes/unsolved-mathematics/actions/runs/49238660590) | `AHEAD_OF_PIN` |
+| [`unsolved-mathematics`](https://github.com/0thernes/unsolved-mathematics) | `0TH-BUILD-004`, `0TH-DISC-005` | Tier II / Tier III | `0604df5c70` | `1f3669f35e` | `v0.12.0` | [`failure`](https://github.com/0thernes/unsolved-mathematics/actions/runs/49490681302) | `AHEAD_OF_PIN` |
 | [`unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) | `0TH-BUILD-007` | Tier II | `e488704150` | `1a2b6913aa` | `v2.11.0` | [`failure`](https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/49478694566) | `AHEAD_OF_PIN` |
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `0f13715997` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47778484520) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
