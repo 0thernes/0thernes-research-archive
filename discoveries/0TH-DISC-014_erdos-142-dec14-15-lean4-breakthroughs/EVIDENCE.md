@@ -1,6 +1,6 @@
 # Discovery / Law / Pre-Registered Evidence Dossier — `0TH-DISC-014`
 
-**Title:** Erdős Problem #142 (Dec 14–15, 2026): Twelve Beyond-the-Frontier Standalone Lean 4 Breakthroughs  
+**Title:** Erdős Problem #142 (Dec 14–15, 2026): Fifteen Beyond-the-Frontier Standalone Lean 4 Breakthroughs  
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Epistemic Tier:** `formal_lean4_and_computational_certificates`  
 **Domain:** Additive Combinatorics / Formal Verification / Non-Abelian & Finite Geometry Extremal Theory · **Date:** 2026-12-15
@@ -10,13 +10,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-atlas |
-| Branch / Ref | `main` @ `c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/README.md` (from `README.md@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
-| Snapshot SHA-256 | `7a17cdb82666fd74671f19f2bf7e1f9cb22644ea0b176eed020d6791bf0777bf` |
+| Branch / Ref | `main` @ `c61fa7f35f935526bdfead8f7a4d715114bb15d8` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/README.md` (from `README.md@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `15df3d8aa9fd5cfca631b3fa01c6165408247920b953c8d811a62905674b2569` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_CapSet4a_Capacity27.pdf` (from `capacity27_record/paper.pdf@1e5df2f8fc74ceb63e9d85d3943672d7826fb252`) |
 | Snapshot SHA-256 | `a80cfc07f97ff79e3dd931db35ccf5f67ae209758d7299e14347e858be86157c` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_Behrend4c_TowerEnvelopeRecord.pdf` (from `lab/tower_envelope_record/paper.pdf@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `243c806bbfe426193cd0ec90eee4e02aa92991339eac06b14e4c457c9a761ecc` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_Behrend4c_TowerEnvelopeRecord.pdf` (from `lab/tower_envelope_record/paper.pdf@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `182b2a6dd7b1cb47c5348338eaabfa9fa73383aa6fa1080481917389682119f6` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_Subquarter_Bridges_Erdos160_Ghost16.pdf` (from `lab/subquarter_bridges/paper.pdf@96ee855d3938878d963add52970ccd7e561585ce`) |
 | Snapshot SHA-256 | `5aaa4c08fb15293c488076b3cc9351f570e93e06dd125b47d2e03cd48fbbc168` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_PlanarNotch_DistinctEndpoint_Blowup.pdf` (from `lab/planar_notch_blowup/paper.pdf@96ee855d3938878d963add52970ccd7e561585ce`) |
@@ -27,8 +27,8 @@
 | Snapshot SHA-256 | `c252df88a1f78b730a934d42a80d83676b947301d81a8bfd7b852c22ac81fb3c` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/capset_capacity27_axioms.txt` (from `capacity27_record/AXIOMS.txt@1e5df2f8fc74ceb63e9d85d3943672d7826fb252`) |
 | Snapshot SHA-256 | `ac860c5e4e5ada48143c199ff81481a0e50e8a2ca93a33918631d3364ce9349e` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/tower_envelope_record_axioms.txt` (from `lab/tower_envelope_record/axioms.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `b5c4d719b03bb106e5a8899fe94bc31ce18d477b72dfe4fa23380861ec0e05e1` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/tower_envelope_record_axioms.txt` (from `lab/tower_envelope_record/axioms.txt@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `993cb96679ad6c5f7113c87aa90e7fccd609c4a0c07eb998dd47fbf60c2d79c6` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/subquarter_erdos160_axioms.txt` (from `lab/subquarter_bridges/axioms_erdos160.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
 | Snapshot SHA-256 | `5e74b09a5066d0e4e7c386a57c020f0b3618d060e04d6856a0712ecc85bb9e20` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/subquarter_ghost16_axioms.txt` (from `lab/subquarter_bridges/axioms_ghost16.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
@@ -55,25 +55,41 @@
 | Snapshot SHA-256 | `e0325b71972d75c8b05d543b4b505457ddd6af1932782725e3b4526af558c486` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/uniform_prefix_k4_axioms.txt` (from `lab/uniform_prefix_k4/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
 | Snapshot SHA-256 | `395eda93ffdb0ccd50e6ee3ac4f4dec6a5732a3c10c84246814532459fa0c821` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_AG3Q_Asymptotic_And_Finite_Farkas_Records.pdf` (from `lab/ag3q_farkas_records/AG3QFarkasRecords.pdf@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
-| Snapshot SHA-256 | `c73416625cd877d06749f7bfa0f1ae81de61ffa8e591a016e404c455f287848c` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_CapSet4a_WorldRecord_22297163214.pdf` (from `lab/capset_world_record/CapSetWorldRecord.pdf@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
-| Snapshot SHA-256 | `74a92362b7782eee6166f98d4635a9a254b94bc00fdeebb756f3031c948a8d8b` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_MultiBand_Lifts_R5_R8.pdf` (from `lab/multiband_lifts/MultiBandLifts.pdf@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
-| Snapshot SHA-256 | `fa09a4aa9d9c844356a8d07e9a096ac0a198170689d5dde0237a8013767c0b26` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_AG3Q_Asymptotic_And_Finite_Farkas_Records.pdf` (from `lab/ag3q_farkas_records/AG3QFarkasRecords.pdf@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `134a03667dcb6949ff48328835c593484fd1f2c19c3643c5b63d8fec926233f9` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_CapSet4a_WorldRecord_22297163214.pdf` (from `lab/capset_world_record/CapSetWorldRecord.pdf@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `b742e4843b4216fa89977b397a3eac3faa49a34a99d4e5f3152830edd34a4681` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_MultiBand_Lifts_R5_R8.pdf` (from `lab/multiband_lifts/MultiBandLifts.pdf@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `196ba22ed8c1a7bcb122fe0fe01fa2ef08181c1adc7eeff62bd9dd3e2db14679` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_PlanarNotch_OrderedField_Attack45_Closure.pdf` (from `lab/planar_notch_blowup/PlanarNotchBlowup.pdf@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
 | Snapshot SHA-256 | `5e4c2ceb2cb231254fdd45a47d62f0d9acf368024b49dbb916b8f72ef77276c7` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/ag3q_farkas_records_axioms.txt` (from `lab/ag3q_farkas_records/AXIOMS.txt@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
-| Snapshot SHA-256 | `3edb12adffd90fd9bb0b6709fb105cd0ca0cc0da41ec04dc11f3082bb28453ec` |
-| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/capset_world_record_axioms.txt` (from `lab/capset_world_record/AXIOMS.txt@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
-| Snapshot SHA-256 | `2728aa3c3f8d28a7c82cb8f22e6b94a779043739dfb5f0424d4be8955345c92a` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/ag3q_farkas_records_axioms.txt` (from `lab/ag3q_farkas_records/AXIOMS.txt@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `81e81fbf19e35f7a51d4f33f573f639e0bc730f0ecddfdc9bbe28fb9cb8474bf` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/capset_world_record_axioms.txt` (from `lab/capset_world_record/AXIOMS.txt@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `40b95c88b940d2fd04f7b5d0d1bb8e50b2d8920fa710189e2e1e5aed70218825` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/planar_notch_blowup_orderedfield_axioms.txt` (from `lab/planar_notch_blowup/AXIOMS.txt@17c9d82c68cd2a9f3ba603c7c04a6f1628a34b61`) |
 | Snapshot SHA-256 | `25eaf3693d3c1c2bc3000891e902a3198c5f9901ea407344af7e47b0b8ef7c0e` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/multiband_asymptotic_axioms.txt` (from `lab/multiband_lifts/AXIOMS.txt@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `6256b4881d8689cc14384dcbb37ed102d24ad4e4f7ab9fd18ad741e4d05ddfa3` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/persistent_rank_axioms.txt` (from `lab/persistent_rank/AXIOMS.txt@497535e36633b48ed365126615ead64b64ea0efd`) |
+| Snapshot SHA-256 | `5def4999b2fc61fac7f0b3fbd9efaa502603d94534a34f163170bda6c20e42c7` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_BehrendIntegerTransfer.pdf` (from `lab/behrend_integer_transfer/paper.pdf@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `c66ae824a82433672259004359416f31179188c6d4da4a42ab6c75b2c49e7ab2` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_CapSetLuTransfer.pdf` (from `lab/capset_lu_transfer/paper.pdf@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `a75d91c0cdc2ead7cf1d9b679a1140bab72d0cb58015f5b1710819d45a844947` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_FourAPSignedCircle.pdf` (from `lab/four_ap_signed_circle/paper.pdf@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `9f53cd5549be4c5438114eb8a9ab3edce98bd88e9824a1aa813bcc50489e4cd6` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/behrend_integer_transfer_axioms.txt` (from `lab/behrend_integer_transfer/axioms.txt@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `8aca8b8aa60080418572910179bab07a0aeb6395025525d60bd344d51deb8bad` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/capset_lu_transfer_axioms.txt` (from `lab/capset_lu_transfer/axioms.txt@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `a71fa116851ee6024a5e69337c812509a32f7a1ee8b7af38c000bc57205724e5` |
+| Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/four_ap_signed_circle_axioms.txt` (from `lab/four_ap_signed_circle/axioms.txt@c61fa7f35f935526bdfead8f7a4d715114bb15d8`) |
+| Snapshot SHA-256 | `e735192ca0a328f4837f1c23e2214873faf52c690a4245b69894512744ba0497` |
 
 ## Summary
 
-Twelve standalone zero-Mathlib Lean 4 (v4.35.0/v4.36.0) beyond-the-frontier breakthroughs archived with thirteen frozen AMS-LaTeX PDFs and fifteen axiom/Rust verification logs: (1) ternary cap-set 4a world record C_4 > 2.2297163214 (1D pure-kernel Lean 4.36.0, leanchecker --fresh PASS on all 5 modules, 29/29 standard axioms) / 2.2297163382 (2D exact) in lab/capset_world_record/ (+5.758e-6 / +5.775e-6 over Alex Gu 2.229710563); (2) Behrend 4c two-state ceiling breach C_4c < 2.50536707478 (tower_envelope_record) and k=5 asymptotic closure 5.41986 < 5.42 (FiveAsymptotic.lean, F-HOL-04); (3) subquarter bridges pushing Erdős #160 to s < 1/4 and collapsing the adjacent-length ghost from [3,64] to [3,16] (subquarter_bridges); (4) pure-kernel AG(3,5)=70 orbit cover closing F-HOL-01 (OrbitCover5.lean, leanchecker --fresh OrbitCover5 exit 0) plus 3rd independent 24-thread Rust verifier (1.628B triples, 0 hits); (5) zero-Mathlib OrderedField planar notch blow-up K >= (2^(2^(L_0-10))-1)/36 closing Attack #45 via StrictMidpointPotential (leanchecker --fresh NotchBlowup exit 0, 18/18 axioms; planar_notch_blowup); (6) exact step-3 nilpotent alpha_4(UT_4(F_2)) = 34 inside the order-64 abelian spectral gap (32,36) via Lean 4 + monolithic pure-RUP CaDiCaL LRAT verified in Rust (ut4_f2_nonabelian); (7) exact infinite all-m Post-Szekeres perturbation algebra proving mu(m,j) >= 1,4,14,41,99 for every m >= 4 resolving E142-G-1633 (post_szekeres_algebra); (8) universal Klein-bottle mirror-symmetry, all-m Szekeres crystal, and odd-base Behrend zero-carry immunity plus pure-kernel r_3^KB(20) = 8 < 9 = r_3(20) and healing at N=25,30,41 (klein_bottle_immunity); (9) pure-kernel order-16 exact-integer Renyi-2 entanglement splitting S_2 in {5,3,2,0} bits plus non-integer obstructions 5/512 and QD_16 145/578 (renyi2_entanglement_groups); (10) unconditional universal 1/3 all-N (2/3 power-of-4) uniform prefix theorem for every k >= 4 surpassing Uniform.lean (1/4) and UP1 across k=4..11 (uniform_prefix_k4); (11) multi-band higher-k lifts proving C_5 = 5.3774170 (17/28, -0.04218 below FiveTerms.tex) for r_5, r_6 and C_7 = C_8 = 5.1456556 (31/48) for r_7, r_8 (leanchecker --fresh PASS; multiband_lifts); and (12) universal +43.86% all-q asymptotic world record r_q(AG(3,q)) <= q^3 - 2q^2 - (alpha* - o(1))q for ALL prime powers q (quartic alpha* = 0.59590101... of a^4 - 8a^3 + 2a^2 + 35a - 20 = 0 vs Elsholtz et al. 2025 sqrt(2)-1 = 0.41421), with 3 Lean 4.35.0 all-q Bernstein theorems (up to 0.595 q for q >= 15000), 9 Lean-checked finite Farkas bounds (r_5 <= 72, r_7 <= 241 through r_25 <= 14361, leanchecker --fresh PASS on all 3 modules, 24/24 standard axioms), plus exact-integer DP r_19 <= 6125 (-6 below Thm 1.5; ag3q_farkas_records).
+Fifteen standalone zero-Mathlib Lean 4 (v4.35.0/v4.36.0) beyond-the-frontier breakthroughs with four newly formalized Lean 4 transfer bridges and seventeen axiom/Rust verification logs: (1) AG(3,q) universal +43.86% all-q asymptotic record and 9 finite world records now 100% unconditional on concrete F^3 via first-principles JamisonBrouwerSchrijver.lean + FiniteFieldBridge.lean (47/47 theorems, leanchecker --fresh PASS); (2) multi-band lifts C_5 = C_6 <= 5.37744 and C_7 = C_8 <= 5.145666 directly on r 5..8 N via MultibandAsymptotic.lean (leanchecker --fresh PASS); (3) ternary cap-set 4a world record C_4 > 2.2297163214 1D / 2.2297163382 2D plus CapSetTransfer.lean proving cap3 supermultiplicativity, z_0 = 2 seed, exact unrounded rateTest_sound, exact unscaled 1,072-digit walk-matrix Perron growth, and capset_world_record_1d_end_to_end (46/46 theorems, leanchecker --fresh PASS); (4) Behrend 4c ceiling breach 0.58050965917 plus IntegerTransfer.lean (F-HOL-02 / Attack #19: 45-step exact squaring log2 cert B(lambda_-) < 2.50536707478, unconditional Behrend sphere embedding behrend_base2M_lower, and AM-GM tower_4c_asymptotic_250536707478; 27/27 theorems, leanchecker --fresh PASS); plus subquarter bridges (Erdos #160 s<1/4, ghost [3,16]), pure-kernel OrbitCover5.lean (AG(3,5)=70, F-HOL-01), OrderedField planar notch blow-up (Attack #45), UT_4(F_2)=34, Post-Szekeres 1,4,14,41,99, Klein-bottle mirror immunity, Renyi-2 order-16 entanglement splitting, universal 1/3 prefix k>=4, and packaged PersistentRank.lean (Attack #8, leanchecker --fresh PASS) + zero-partial/zero-unauthorized-sorry enforcement (1,145 proved .lean files). Plus three standalone zero-Mathlib Lean 4.36.0 packages: (13) lab/behrend_integer_transfer/ (Behrend sphere shell, discrete Green-Wolf torus potential + line averaging, removal-order histogram pigeonhole, and 12-digit exact kernel exponential cert C_4c < 2.50536707478; 9/9 std axioms); (14) lab/capset_lu_transfer/ (NoDoubleOne synchronized zero-block filling directly into cap3(L*d), Q^-(3,3) 20-cap 20^k <= cap3(4k), 3-colored tensor product, and Perron-to-cap3 growth transfer; 11/11 std axioms); and (15) lab/four_ap_signed_circle/ (direct k=4-native measure-5/9 signed-circle bound (5s)^d <= (d+1)(d(9s-1)^2+1) r_4(N), C_4 < 2.60460654466, plus kernel-verified 3-AP witness (45187066, 417201072, 789215078) inside the 4-AP-free slice (3,7,1,274); 6/6 std axioms).
 
 ## Verification Boundary (Honest Epistemic Scope)
 
-Every Lean 4 package compiles with zero sorry, zero admit, zero native_decide, and strictly standard Lean axioms ([propext, Classical.choice, Quot.sound], with many core theorems axiom-free), paired with independent non-Lean Python/Rust verifiers. Analytic transfer theorems outside the finite Lean certificates (such as Lu's recursive cap-set transfer and Behrend's geometric embedding) are explicitly separated in each paper; the 375 MB raw LRAT proof for UT_4(F_2) <= 34 is deterministically regenerable from the committed 3,976-clause CNF and verified in Rust; all manuscripts are unrefereed, AI assistance is disclosed, and Erdős Problem #142 remains open.
+All twelve AG(3,q) bounds (Jamison-Brouwer-Schrijver + F_q^3 incidence bridge) and all four multi-band r_5..r_8 asymptotic bounds are 100% unconditional inside Lean 4.35.0. In CapSetTransfer.lean and IntegerTransfer.lean, all finite combinatorial, arithmetic, exact 45-step log2, unrounded rate-test, unscaled 1,072-digit matrix-growth, and Behrend sphere-shell steps are kernel-checked; the two remaining external analytic steps (Lu published Stirling/entropy weighted-product recursion LuRecursiveCapSetStep and the continuous-to-discrete reflection-doubling grid realization DiscreteTowerRealization) are isolated as explicit named Lean Prop hypotheses. All manuscripts are unrefereed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.
