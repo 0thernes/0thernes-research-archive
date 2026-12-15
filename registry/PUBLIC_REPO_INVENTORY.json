@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-14T23:24:48Z",
+  "synced_utc": "2026-12-15T00:49:47Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -910,7 +910,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 (28,715 theorems, 6 kernels): 100%-resolved 158-law LD Atlas, Laver power-of-two rigidity, Mazzotta (2020/2025) order-3 Pentagon erratum (198 vs 202 across 3^18 maps), Universal Sub-Haar Rack Barrier & infinite AME(4,4^m) YBE gates.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-06T11:26:55Z",
+      "pushed_at": "2026-12-15T00:22:52Z",
       "homepage": "https://0thernes.art",
       "latest_release": null,
       "archive_registered": true,
@@ -1102,13 +1102,13 @@
       "description": "Zero-Mathlib Lean 4.35.0 proofs, six-kernel checked: lower bounds on the Shannon capacity of C25, C27, C29, C31 (C25 and C29 exceed the largest published values found; C27 and C31 do not), coset-quotient code families, and integer forms of Haemers and Lovasz bounds.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-03T18:15:57Z",
+      "pushed_at": "2026-12-15T00:22:28Z",
       "homepage": "https://0thernes.github.io/zero-error-torus-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
