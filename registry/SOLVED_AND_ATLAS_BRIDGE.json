@@ -21,8 +21,8 @@
       "BARRIER_FORMALIZATION": 1,
       "FORMAL_INVARIANT_SUITE": 13,
       "KNOWN_RESULTS_FORMALIZED": 6,
-      "NEW_THEOREM_SUITE": 11,
-      "PARTIAL_BOUNDED_CASE": 2,
+      "NEW_THEOREM_SUITE": 12,
+      "PARTIAL_BOUNDED_CASE": 3,
       "SOLVED_SUB_CONJECTURE": 3
     }
   },
@@ -551,7 +551,7 @@
       "resolution_class": "NEW_THEOREM_SUITE",
       "grand_atlas_problem_retired": false,
       "related_mega_atlas_ids": [
-        "QIT-001",
+        "QC-018",
         "ALG-001"
       ],
       "target_statement": "Universal dual-unitarity of finite non-degenerate YBE solutions, 42,437 strictly irreducible pure-RUP LRAT no-go theorems closing general 2-unitary YBE at d in {3,5,6} inside Lean's kernel, globally optimal 7-CNOT GL_4(F_2) synthesis of AME(4,4), unimodular SL_4(Z) infinite AME(4,n^2) family, and 100%-closed 25,600-theorem Cycle-Set Equational Atlas.",
@@ -581,7 +581,7 @@
       "grand_atlas_problem_retired": false,
       "related_mega_atlas_ids": [
         "ALG-001",
-        "QIT-001"
+        "QC-018"
       ],
       "target_statement": "Published literature erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) order-3 set-theoretic Pentagon classification across all 3^18 = 387,420,489 maps from 202 to exact 198 non-isomorphic (1,115 labeled) solutions; Universal Sub-Haar Rack Entanglement Barrier e_p < (d-1)^2/(d^2+1) shattered by constructive infinite AME(4,4^m) YBE gates; 100%-resolved 158-law LD Atlas; Laver power-of-two rigidity & midpoint-trap reduction.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 (28,715 theorems, 53 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots + 6-language bare-metal reproduction).",
@@ -596,7 +596,7 @@
       "grand_atlas_problem_retired": false,
       "related_mega_atlas_ids": [
         "ALG-001",
-        "QIT-001"
+        "QC-018"
       ],
       "target_statement": "Characteristic-2 Rigidity for involutive block-linear 2-unitary SYBAs in GL_4(R) over any commutative ring R, unimodular SL_4(Z) AME(4,m^2) gates of exact braid order lcm(2,m), rank-2 flat-QGT birack 2-cocycle torus, and 20,258 individually named theorems across the 144x144 SYBA equational atlas.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 (25,847 theorems, 56 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
@@ -611,7 +611,7 @@
       "grand_atlas_problem_retired": false,
       "related_mega_atlas_ids": [
         "COMB-001",
-        "ANA-001"
+        "ANL-027"
       ],
       "target_statement": "Sharp functional Coven-Meyerowitz (T1)-without-(T2) pair at M*=144 (1..143 UNSAT via exact MILP), exact integer Farkas weak-tiling duality, cyclotomic BH(6,3) in Z_3^4 and BH(6,4) spectral non-tiles, minimal non-periodic Hajos factorizations at |G|=32 and Z_72, and 20,264-theorem exact Fuglede atlas across all 26 abelian groups of order <=18.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 (20,392 theorems, 26 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
@@ -646,7 +646,37 @@
       "target_statement": "Complete classification of all 24 non-abelian groups of order <=21 (9 ambidextrous, 15 chirally broken), complete Dihedral (n>=6) and Dicyclic (n>=6) chiral dichotomies, infinite odd-order Frobenius chirality, SL(2,3) unique-involution refutation, zero-axiom Q_8 x Z_2/Z_3 half-tile self-commuting laws, A_4 SO(3,Z) parity diode, Tao Z_3^5/Q_8/S_3 Peter-Weyl counterexamples, and Pauli_16 quantum chiral barrier.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 (10,916 theorems, 37 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots).",
       "honesty_boundary": "Conjecture 5.3 (3-element ambidexterity for arbitrary finite non-abelian groups) remains explicitly OPEN; 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-030",
+      "slug": "erdos-142-frontier-dossier",
+      "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "version": "v2.1.0",
+      "resolution_class": "PARTIAL_BOUNDED_CASE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "Machine-checked finite, bounded-difference, and structural frontier dossier for Erdos Problem #142 (r_k(N) progression-free sets), covering exact bounded-step cutoffs, Sherali-Adams / Lasserre relaxations, AG(3,5) / H_5 affine blockers, and uniform interval-doubling bounds.",
+      "lean_verification": "Standalone Lean 4.35.0 & 4.37.0-rc1 study suites audited strictly within [propext, Classical.choice, Quot.sound] (see pinned archive record and live v2.7.0 dossier).",
+      "honesty_boundary": "Erdos Problem #142 (explicit asymptotic formula for r_k(N)) remains OPEN; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-042",
+      "slug": "erdos-142-atlas",
+      "repository": "https://github.com/0thernes/erdos-142-atlas",
+      "version": "v0.24.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "Unified Erdos Problem #142 research atlas indexing machine-checked Lean 4 theorems on progression-free sets, bounded-step density plateaus, degree-4/6 Lasserre and Sherali-Adams hierarchies, finite-group caps, and uniform interval-doubling / planar-notch obstructions.",
+      "lean_verification": "Multi-kernel Lean 4 formalization corpus with strict comment-stripped sorry-fence auditing and standard axioms [propext, Classical.choice, Quot.sound] (see pinned archive record and live v0.27.0 atlas).",
+      "honesty_boundary": "Erdos Problem #142 remains OPEN; E35 distinguishes ShearFourierFeasible from FeasibleL3PlusF3; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
     }
   ],
-  "updated_utc": "2026-12-14T23:25:00Z"
+  "updated_utc": "2026-12-15T04:42:00Z"
 }
