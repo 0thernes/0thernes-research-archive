@@ -7533,6 +7533,58 @@
         "Not peer reviewed; the certificates were found by computer search and are checked, not derived, in the kernel."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json --paranoid"
+    },
+    {
+      "n": 134,
+      "archive_id": "0TH-2026-044",
+      "key": "E142-LASSERRE-ALL",
+      "status": "ACTIVE",
+      "title": "Unconditional all-order Lasserre linear lower bound for k-AP-free sets on groups, intervals, and F_3^n",
+      "statement": "For every Lasserre order r >= 1, every k >= 3, and every prime-order group Z/pZ, integer interval {1..N}, or F_3^n cap-set instance, the order-r Lasserre/SoS relaxation with full localizing matrices admits a non-negative PSD moment functional of value at least c_{r,k} N (with sharpened constants c_{1,3} >= 1/2 through c_{5,3} >= 1/32), ruling out sublinear constant-order Lasserre bounds.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 formalization (15 files, 16 audited VerifyAxioms declarations strictly within [propext, Classical.choice, Quot.sound], 0 sorry, 0 custom axioms, 0 native_decide) verified across 6/6 independent C++ and Rust kernels (nanoda_bin 7,738 decls), 2/2 live tamper rejections, exact rational LDL^T oracle (rank 46/46), Ubuntu GitHub Actions CI (run 49482664734), Zenodo DOI 10.5281/zenodo.25226665, SWHID swh:1:snp:251b2d986422d89f25126d527b4ad0b50df733e4, and ORCID 0009-0006-8168-9648.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderLasserreSolution.solve_1_group_all_order",
+          "file": "Solution.lean",
+          "line": 27
+        },
+        {
+          "decl": "AllOrderLasserreSolution.solve_2_interval_all_order",
+          "file": "Solution.lean",
+          "line": 30
+        },
+        {
+          "decl": "AllOrderLasserreSolution.solve_3_capset_all_order",
+          "file": "Solution.lean",
+          "line": 33
+        },
+        {
+          "decl": "AllOrderLasserreSolution.solve_4_localizing_all_order",
+          "file": "Solution.lean",
+          "line": 36
+        },
+        {
+          "decl": "AllOrderLasserreSolution.solve_5_sharpened_constants",
+          "file": "Solution.lean",
+          "line": 39
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "dc6b31cf3b45dce5cefae65398892ece2d176769",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 remains strictly OPEN; this is a barrier against constant-order Lasserre/SoS relaxations, not an upper or lower bound on r_k(N).",
+        "Super-constant Lasserre order r = omega(1) (such as r = Omega(log N)) is not ruled out. Not peer reviewed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && python verify_all_order_lasserre.py"
     }
   ],
   "updated_utc": "2026-12-15T06:13:45Z"

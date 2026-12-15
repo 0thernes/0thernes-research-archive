@@ -175,3 +175,6 @@
 [submodule "repos/erdos-142-fifty-omni-frontier-discoveries"]
 	path = repos/erdos-142-fifty-omni-frontier-discoveries
 	url = https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries.git
+[submodule "repos/erdos-142-all-order-lasserre"]
+	path = repos/erdos-142-all-order-lasserre
+	url = https://github.com/0thernes/erdos-142-all-order-lasserre.git
