@@ -6,12 +6,14 @@
 - **GitHub / Contact:** `https://github.com/0thernes` · `0_0@0thernes.art` · `https://0thernes.art`
 - **Licenses:** Code & Lean 4 formalizations `Apache-2.0`; Manuscripts & documentation `CC-BY-4.0`.
 - **Canonical Pushed Commits (`main`, strictly `main`-only):** `erdos-142-atlas@6e17a9da` (`v0.27.0`), `erdos-142-frontier-dossier@d718c4f` (`v2.7.0`), `erdos-142-state-of-the-frontier@e1402c8` (`v1.4.0`), `erdos-142-ten-frontiers@1e5df2f` (`v1.0.1`), `zero-error-torus-frontier@98667e3`, `simplex-laver-frontier@3cb2d6c`
-- **Live Software Heritage Archival Snapshots (Minted 2026-12-15T04:40Z):**
-  - `erdos-142-atlas` (request `2763757`): `swh:1:snp:91f18e00c171997bd1586cc2b0dbf7d63b40d8c3`
-  - `erdos-142-frontier-dossier` (request `2763758`): `swh:1:snp:845501edb872640e0e558bdba407df83b429c939`
-  - `erdos-142-ten-frontiers` (request `2763759`): `swh:1:snp:f9c5813f2f2f175a05b469cbb55b4d29409fa40a`
-  - `erdos-142-state-of-the-frontier` (request `2763761`): `swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92`
-  - `zero-error-torus-frontier` (request `2763762`): `swh:1:snp:ca4e66dd2733f7f13e645871d3d013eac5cee596`
+- **Live Software Heritage Archival Snapshots (Minted 2026-12-15T04:40Z–05:36Z, all `accepted` / `succeeded` / `full`):**
+  - `erdos-142-atlas` (`6e17a9da`, request `2763894`): `swh:1:snp:547465f69732c3613748872cde8c32151f455b42` (prior `96ee855d`, request `2763757`: `swh:1:snp:91f18e00c171997bd1586cc2b0dbf7d63b40d8c3`)
+  - `erdos-142-frontier-dossier` (`d718c4f`, request `2763758`): `swh:1:snp:845501edb872640e0e558bdba407df83b429c939`
+  - `erdos-142-ten-frontiers` (`1e5df2f`, request `2763759`): `swh:1:snp:f9c5813f2f2f175a05b469cbb55b4d29409fa40a`
+  - `erdos-142-state-of-the-frontier` (`e1402c8`, request `2763761`): `swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92`
+  - `zero-error-torus-frontier` (`98667e3`, request `2763895`): `swh:1:snp:3c81503d89c17559cde8b375679e1eb12337575b` (prior `5985170`, request `2763762`: `swh:1:snp:ca4e66dd2733f7f13e645871d3d013eac5cee596`)
+  - `simplex-laver-frontier` (`3cb2d6c`, request `2763892`): `swh:1:snp:a55eda4af8de0fea4637127b1da3deda19a2cde5`
+  - `0thernes-research-archive` (`64895ad`, request `2763893`): `swh:1:snp:ca7048c5105dc62e6a49864ccc21044fe383bbc0`
 
 ## Contents
 
