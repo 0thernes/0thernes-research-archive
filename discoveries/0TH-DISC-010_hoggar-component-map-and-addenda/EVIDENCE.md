@@ -12,7 +12,7 @@
 | Source Repository | https://github.com/0thernes/hoggar-bound-lab |
 | Branch / Ref | `main` @ `eb2d83ef72f882b33a89d81bead66def2ab5283d` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/PAPER-MAP.md` (from `publication/PAPER-MAP.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
-| Snapshot SHA-256 | `005a9db9e2ba884ee041042b6714447f624d0d9a6d1359baa1f89e34266ac2ce` |
+| Snapshot SHA-256 | `d0356737bbfff09d4cda3d4007149f600eb7289cd4a6edfd1fc4fe85aa2752db` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/ADDENDUM-conjecture-e.md` (from `publication/ADDENDUM-conjecture-e.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
 | Snapshot SHA-256 | `271f052500a7989f22a00e69418b0767b508e3085354d5b58a7392d8b5e7da08` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/CLAIMS.md` (from `docs/CLAIMS.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
