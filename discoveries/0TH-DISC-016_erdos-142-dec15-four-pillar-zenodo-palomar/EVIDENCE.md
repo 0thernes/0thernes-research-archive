@@ -16,15 +16,15 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/pdfs/Donahue_2026_Pillar1_Graded_SliceRank_Palindromic_BCH_EG.pdf` (from `https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg@79f7a83d7f3ab5bc4d64a247fea519a29a3bffae:paper/main.pdf`) |
 | Snapshot SHA-256 | `847352d73f9c019e5657c9c006620858e8806dbddacfed7ef83a7b3a844bc746` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/receipts/pillar1_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg@79f7a83d7f3ab5bc4d64a247fea519a29a3bffae:audit_artifacts/six_kernel_report.json`) |
-| Snapshot SHA-256 | `952de50fb1abab6a52d374d54f850a7214e03651ece4161cdbe25f6a39f6a015` |
+| Snapshot SHA-256 | `3521763333a44b126215ebd29e31bff1987d8b0a2a42b6616525feeb00718a26` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/pdfs/Donahue_2026_Pillar2_Torus_Reducibility_v3_74_243.pdf` (from `https://github.com/0thernes/erdos142-torus-reducibility-v3@a41a44c8a86002f7407fed170c775c53493e8566:paper/main.pdf`) |
 | Snapshot SHA-256 | `a5424f4a8780b2b1d8e0e5ff41d6b9539718ed13a0907fa4db3a7ff1f5b78481` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/receipts/pillar2_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-torus-reducibility-v3@a41a44c8a86002f7407fed170c775c53493e8566:audit_artifacts/six_kernel_report.json`) |
-| Snapshot SHA-256 | `abe21e4eda952735c5c6810cbef2ad2c6463176e86969fee4ebaa66371acad51` |
+| Snapshot SHA-256 | `72b3353a7264019300951f3180a4dfb3b1d656e667216771e1be8bed254a8743` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/pdfs/Donahue_2026_Pillar3_Rankin17_Adjacent16_Erdos160_HardySpec.pdf` (from `https://github.com/0thernes/erdos142-subquarter-ghost-erdos160@0977b062fd3cd736122259fa1d8cdd012adc1ee7:paper/main.pdf`) |
 | Snapshot SHA-256 | `6bd0e3d6319ff6d6f9214357f695db8ea4a8bac709be29b81dc8d5e9fb830809` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/receipts/pillar3_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-subquarter-ghost-erdos160@0977b062fd3cd736122259fa1d8cdd012adc1ee7:audit_artifacts/six_kernel_report.json`) |
-| Snapshot SHA-256 | `c62579b2595e509c0c3379a756458c33ab02f8184ca9a8d2d0c0035488726a69` |
+| Snapshot SHA-256 | `cb7404e667e2a4ba277b31c3b1f6f6faa238945d172a22b82c4d65104e1e2e7c` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/pdfs/Donahue_2026_Pillar4_Sherali_Adams_Hierarchy_Records.pdf` (from `https://github.com/0thernes/erdos142-sherali-adams-hierarchy@b4fe40ba4e96e83588bc7838f5d2c2bc9b772592:paper/main.pdf`) |
 | Snapshot SHA-256 | `bfff5343e0ad14ed13b70cbf619627ab0c8911a2dd392b9bc72977b02a770348` |
 | Frozen Snapshot | `discoveries/0TH-DISC-016_erdos-142-dec15-four-pillar-zenodo-palomar/receipts/pillar4_six_kernel_report.json` (from `https://github.com/0thernes/erdos142-sherali-adams-hierarchy@b4fe40ba4e96e83588bc7838f5d2c2bc9b772592:audit_artifacts/six_kernel_report.json`) |

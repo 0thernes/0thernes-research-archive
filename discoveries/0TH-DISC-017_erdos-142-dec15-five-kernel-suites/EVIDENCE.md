@@ -12,7 +12,7 @@
 | Source Repository | https://github.com/0thernes/erdos-142-atlas |
 | Branch / Ref | `main` @ `f0ab686703220067b584bcf24cba317545d3fd42` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/README.md` (from `README.md@2026-12-15`) |
-| Snapshot SHA-256 | `56f11d27595ed69a2d83212adb5497637e2058074c645ad85a33dca2cc3d28ee` |
+| Snapshot SHA-256 | `778e089b4ed53a271a0161bb4e7b2f13a8fb87200958be42d99a737531a1ee1a` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_SliceRankTorusDecay.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/slice_rank_torus_decay`) |
 | Snapshot SHA-256 | `75ce201f51799ba5a0b971a671bfbb5b9d07def1665195ce3e5211714d70cf91` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/pdfs/Donahue_2026_PostSzekeresEcho.pdf` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/post_szekeres_echo`) |
@@ -28,17 +28,17 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/audits/post_szekeres_echo_axioms.txt` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/post_szekeres_echo/VerifyAxioms.lean`) |
 | Snapshot SHA-256 | `36b024bb99152501a26704e11d88eda64b52292bc70fb5191a421ba0db57d16e` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/audits/torus_cap_bridge_axioms.txt` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/torus_cap_bridge/lean/VerifyAxioms.lean`) |
-| Snapshot SHA-256 | `b1869eb7940189aea8550c02b31458a44235e47f909fe6fad181dd0160381cd3` |
+| Snapshot SHA-256 | `d8ad16b77c6a91691b2d2d70c201bd6b3ed404de6926d1617dc088ad41093c2a` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/audits/mor_q71_counting_bridge_axioms.txt` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/mor_q71_counting_bridge/AXIOMS.txt`) |
-| Snapshot SHA-256 | `810845e3a7002110b874d0367eef1f9a68caf1e3c6eb3bb06764705152d066c9` |
+| Snapshot SHA-256 | `1e75370a1c5da1935b3282b7e0778632c66cd9ddccd7b0a0701d5eac4cc74c52` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/audits/sa3_refutes_8_over_21_axioms.txt` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/sa3_refutes_8_over_21/AXIOMS.txt`) |
-| Snapshot SHA-256 | `9cff47e45ad58cc64aaafaad80c39b3b2d70974e54b5bcc76732c9f5329a2422` |
+| Snapshot SHA-256 | `0e71c5d106297de4deecc18aafae64d1076e9662b523a50905829b67557d1bdf` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/mor_q71_oracle_receipt.json` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/mor_q71_counting_bridge/oracle_receipt.json`) |
-| Snapshot SHA-256 | `6514dd7e4643c45af1ec669e31e1c7cda6fce5f43e8bb2bee36f1930885264db` |
+| Snapshot SHA-256 | `9a1be9a9ef81dc74739c4ed6961b87c5c5242d2e3bf0f14ae4742e8151b0d427` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/sa3_50_131_oracle_receipt.json` (from `https://github.com/0thernes/erdos-142-atlas@f0ab686703220067b584bcf24cba317545d3fd42:lab/sa3_refutes_8_over_21/oracle_receipt.json`) |
-| Snapshot SHA-256 | `3c51d2df255f8c8a705c24758568adf34cbdd57cf38fcaa0ea4cd35d8fb7e98e` |
+| Snapshot SHA-256 | `a6d45aa807a7cd2e9fc9b43a4b19215af364969af7a64b869bb38d878203624c` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/dec14_2026_breakthroughs_sha256sums.txt` (from `Dec14_2026_Breakthroughs/SHA256SUMS.txt`) |
-| Snapshot SHA-256 | `5b70ae9590a6d1971fd83c87704798d7d09e4f9d563cf5ce448285d8128a28cf` |
+| Snapshot SHA-256 | `7957b0d473f50a2b598dda632bd23a793e97c268186365001d0d21a78de38c3f` |
 | Frozen Snapshot | `discoveries/0TH-DISC-017_erdos-142-dec15-five-kernel-suites/receipts/dec14_2026_breakthroughs_sha256sums.txt.tsr` (from `DigiCert RFC 3161 TSA (Dec 15 06:57:33 2026 GMT)`) |
 | Snapshot SHA-256 | `bd506d93611b3aee2129c40755b0c5934e9e8a4de0471b2046486ff699e534c6` |
 
