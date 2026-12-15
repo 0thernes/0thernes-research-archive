@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-12-15T14:40:00Z",
+  "verified_at_utc": "2026-12-15T15:53:00Z",
   "zenodo_suite_deposit": {
     "record_url": "https://zenodo.org/records/25240597",
     "version_doi": "10.5281/zenodo.25240597",
@@ -94,7 +94,7 @@
         "https://0thernes.art"
       ]
     ],
-    "live_works_count_public_api": 146,
+    "live_works_count_public_api": 152,
     "datacite_auto_synced_dois_verified_live": [
       "10.5281/zenodo.25240597",
       "10.5281/zenodo.25000208",
@@ -106,7 +106,7 @@
       "10.5281/zenodo.25241424",
       "10.5281/zenodo.25241426"
     ],
-    "github_software_uris_pending_browser_hub_reopen": [
+    "github_software_uris_verified_live": [
       "https://github.com/0thernes/erdos-142-atlas",
       "https://github.com/0thernes/erdos-142-ten-frontiers",
       "https://github.com/0thernes/erdos-142-state-of-the-frontier",
@@ -236,7 +236,6 @@
     "step2_status": "awaiting first Google-Scholar-indexed article (Zenodo 10.5281/zenodo.25240597 or first endorsed arXiv preprint)"
   },
   "remaining_user_action_gated": {
-    "orcid_optional_github_software_uris": "All Zenodo DOIs (including 10.5281/zenodo.25240597, 25000208, 25000355, Atlas, Ten Frontiers, State of the Frontier, Frontier Dossier, Uniform Doubling, Planar Notch) are ALREADY live on ORCID (146 works); adding the 6 optional GitHub Software URI mirror entries paused when the browser Hub window reloaded (WINDOW_CLOSED_OR_RELOADED) and can be resumed once reopened.",
     "arxiv_endorser_approval": "Share https://arxiv.org/auth/endorse?x=ZJR7OJ (math.CO) and/or https://arxiv.org/auth/endorse?x=PN9TMG (math.NT) with an arXiv endorser; once endorsed, upload the 6 verified tarballs from tarballs/"
   }
 }
