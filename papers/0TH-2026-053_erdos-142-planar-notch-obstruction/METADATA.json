@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-053",
+  "slug": "erdos-142-planar-notch-obstruction",
+  "title": "All-beta in (1/12, 1/8] Planar Notched-Domain Midpoint-Potential Obstruction and Exponential Lebesgue-Outer-Measure Deletion Bounds",
+  "domain": "Additive Combinatorics / Measure Theory / Formal Verification",
+  "date_released": "2026-12-15",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-planar-notch-obstruction",
+  "submodule_path": "repos/erdos-142-planar-notch-obstruction",
+  "pinned_commit": "b783596cd9369522b73761083893e9fa19351b8b",
+  "release_url": "https://github.com/0thernes/erdos-142-planar-notch-obstruction/tree/b783596cd9369522b73761083893e9fa19351b8b",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-053_erdos-142-planar-notch-obstruction/Donahue_2026_planar_notch_obstruction.pdf",
+  "pdf_sha256": "9659cfc08758c302a0dca4495b9b530f281c53153f5c40fb3f194a19c7352c3e",
+  "arxiv_bundle_url": null,
+  "arxiv_bundle_sha256": "source-in-repo-paper-dir",
+  "lean_verification": {
+    "framework": "Lean 4.37.0-rc1 + Mathlib (c47f9ad906c5) Palomar v0.4 formalization (13/13 .lean files with module headers, inspect_lean_sources 0 issues; 4 Palomar targets + 5 non-vacuity witnesses + 3 rejected Falsify negative controls; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; exact Python verifier + GREEN GitHub Actions CI)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "PalomarSolution.lean",
+    "axiom_audit_file": "VerifyAxioms.lean",
+    "audited_theorems": 9
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions",
+  "preservation": {
+    "software_heritage": "swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Proves full-domain midpoint-potential impossibility and quantitative exponential oscillation lower bounds K >= (2^chainLen(beta, eta) - 1)/36 across the ENTIRE continuous Elsholtz-Roth parameter regime beta in (1/12, 1/8] (including the endpoint beta = 1/8) for arbitrary unmeasurable deletions of 2D Lebesgue outer measure < eta^2/(2*1024^2), via an explicit finite dyadic grid obstruction and 2D Lebesgue translation pigeonhole bridge.",
+  "verification_boundary": "Obstructs bounded midpoint potentials on the Elsholtz-Roth planar notched domain R_beta for beta in (1/12, 1/8]; does NOT rule out other torus geometries or resolve the integer asymptotic in Erdos Problem #142 (which remains strictly OPEN). Not peer reviewed; AI assistance disclosed.",
+  "falsification_command": "cd repos/erdos-142-planar-notch-obstruction && lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite2.py"
+}

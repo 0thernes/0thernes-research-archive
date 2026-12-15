@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-15T16:31:21Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 95 (`37` exact pin match, `53` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 95 (`33` exact pin match, `53` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -37,10 +37,10 @@
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `f2b9efb641` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49586475799) | `AHEAD_OF_PIN` |
 | [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-DISC-026` | Tier III | `7f559817c6` | `7f559817c6` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49572047160) | `EXACT_PIN_MATCH` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `8a956dcda7` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/49586089307) | `AHEAD_OF_PIN` |
-| [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-DISC-025` | Tier III | `4f1e0263fa` | `4f1e0263fa` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/49553230279) | `EXACT_PIN_MATCH` |
-| [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-DISC-020` | Tier III | `cd3f81985f` | `cd3f81985f` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/49563494979) | `EXACT_PIN_MATCH` |
-| [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-DISC-021` | Tier III | `f0c5ca6f2d` | `f0c5ca6f2d` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/49573021487) | `EXACT_PIN_MATCH` |
-| [`erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) | `0TH-DISC-024` | Tier III | `7018e1bbed` | `7018e1bbed` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-uniform-doubling-k/actions/runs/49553240935) | `EXACT_PIN_MATCH` |
+| [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | — | `v1.4.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | — | `v1.2.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) | `0TH-2026-052`, `0TH-DISC-024` | Tier I / Tier III | `bd1b3c7433` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-composite-sqrt-exchange`](https://github.com/0thernes/erdos142-composite-sqrt-exchange) | `0TH-DISC-037` | Tier III | `9dfdda5490` | `9dfdda5490` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-composite-sqrt-exchange/actions/runs/49553334173) | `EXACT_PIN_MATCH` |
 | [`erdos142-cyclic-rigidity-degree5`](https://github.com/0thernes/erdos142-cyclic-rigidity-degree5) | `0TH-DISC-038` | Tier III | `433af354d8` | `433af354d8` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-cyclic-rigidity-degree5/actions/runs/49553360619) | `EXACT_PIN_MATCH` |
 | [`erdos142-dyadic-split-slope-decoupling`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling) | `0TH-DISC-033` | Tier III | `16fbd0c6ad` | `16fbd0c6ad` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling/actions/runs/49572077667) | `EXACT_PIN_MATCH` |

@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-052",
+  "slug": "erdos-142-uniform-doubling-k",
+  "title": "Sharp All-k Uniform Interval Doubling and Binary-Tree Cantor Packing for r_k(N)",
+  "domain": "Additive Combinatorics / Uniform Interval Doubling / Formal Verification",
+  "date_released": "2026-12-15",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-uniform-doubling-k",
+  "submodule_path": "repos/erdos-142-uniform-doubling-k",
+  "pinned_commit": "bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+  "release_url": "https://github.com/0thernes/erdos-142-uniform-doubling-k/tree/bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-052_erdos-142-uniform-doubling-k/Donahue_2026_all_k_uniform_doubling.pdf",
+  "pdf_sha256": "e6d832f185d3fb90834acbdc7ed63ffad3f365457c4806b168611dc49cffbf21",
+  "arxiv_bundle_url": null,
+  "arxiv_bundle_sha256": "source-in-repo-paper-dir",
+  "lean_verification": {
+    "framework": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 formalization (11/11 .lean files with module headers, inspect_lean_sources 0 issues; 6 Palomar targets + 4 Cantor corollaries + 5 non-vacuity witnesses + 3 rejected Falsify negative controls; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; leanchecker + GREEN GitHub Actions CI)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "PalomarSolution.lean",
+    "axiom_audit_file": "VerifyAxioms.lean",
+    "audited_theorems": 15
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-uniform-doubling-k/actions",
+  "preservation": {
+    "software_heritage": "swh:1:snp:39471a954d48990597ad9fc37df16690cb95633d",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Proves exact all-k, all-N binary-tree Cantor packing for r_k(N) with zero rounding loss, general multiplier M >= 2 doubling bounds matching the universal ceiling M - 1/ceil(k/M) to exact first order 2 - 2/k - O((log k)/k^2), uniform convergence inf_{N>=1} r_k(2N)/r_k(N) -> 2 as k -> infinity, and 7 sharp all-N rational improvements strictly exceeding 3/2 (k >= 6..16, plus k >= 20, 32, 64, 128).",
+  "verification_boundary": "Establishes uniform interval-doubling lower bounds and exact universal ceilings for r_k(M*N)/r_k(N); does NOT determine an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",
+  "falsification_command": "cd repos/erdos-142-uniform-doubling-k && lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite1.py --check-lean"
+}

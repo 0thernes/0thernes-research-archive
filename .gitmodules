@@ -193,3 +193,15 @@
 [submodule "repos/erdos142-erdos160-upper-direct4ap"]
 	path = repos/erdos142-erdos160-upper-direct4ap
 	url = https://github.com/0thernes/erdos142-erdos160-upper-direct4ap.git
+[submodule "repos/erdos-142-ten-frontiers"]
+	path = repos/erdos-142-ten-frontiers
+	url = https://github.com/0thernes/erdos-142-ten-frontiers.git
+[submodule "repos/erdos-142-state-of-the-frontier"]
+	path = repos/erdos-142-state-of-the-frontier
+	url = https://github.com/0thernes/erdos-142-state-of-the-frontier.git
+[submodule "repos/erdos-142-uniform-doubling-k"]
+	path = repos/erdos-142-uniform-doubling-k
+	url = https://github.com/0thernes/erdos-142-uniform-doubling-k.git
+[submodule "repos/erdos-142-planar-notch-obstruction"]
+	path = repos/erdos-142-planar-notch-obstruction
+	url = https://github.com/0thernes/erdos-142-planar-notch-obstruction.git

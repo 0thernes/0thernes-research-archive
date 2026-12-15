@@ -16,7 +16,7 @@
     "grand_mega_atlas_problems_retired": 0,
     "published_open_subconjectures_proved_in_lean": 3,
     "preprint_conjectures_proved_with_external_citation_caveat": 1,
-    "statement": "0 of the 2,000 catalogued problems in the Unsolved Problems Mega-Atlas are solved by this work. Three entries resolve a question or published-count erratum from external literature in Lean 4.35.0: Conjecture 7.7 of Bani\u0107 and Elezovi\u0107 (arXiv:2610.17046v1) in 0TH-2026-006, the limit question of Section 6 of Muller and Saniga (arXiv:2609.19862v1) and Jonah Conjecture E representatives in 0TH-2026-009, and the exhaustive 3^18 order-3 Pentagon classification erratum (198 vs 202 correcting Mazzotta 2020/2025, Comm. Math. 33(3)) in 0TH-2026-036. None of these preprints is yet peer reviewed. Each row's class follows its strongest audited result in RESULTS.md.",
+    "statement": "0 of the 2,000 catalogued problems in the Unsolved Problems Mega-Atlas are solved by this work. Three entries resolve a question or published-count erratum from external literature in Lean 4.35.0: Conjecture 7.7 of Banić and Elezović (arXiv:2610.17046v1) in 0TH-2026-006, the limit question of Section 6 of Muller and Saniga (arXiv:2609.19862v1) and Jonah Conjecture E representatives in 0TH-2026-009, and the exhaustive 3^18 order-3 Pentagon classification erratum (198 vs 202 correcting Mazzotta 2020/2025, Comm. Math. 33(3)) in 0TH-2026-036. None of these preprints is yet peer reviewed. Each row's class follows its strongest audited result in RESULTS.md.",
     "rows_by_class": {
       "BARRIER_FORMALIZATION": 1,
       "FORMAL_INVARIANT_SUITE": 13,
@@ -583,7 +583,7 @@
         "ALG-001",
         "QC-018"
       ],
-      "target_statement": "Published literature erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) \u00a71) order-3 set-theoretic Pentagon classification across all 3^18 = 387,420,489 maps from 202 to exact 198 non-isomorphic (1,115 labeled) solutions; Universal Sub-Haar Rack Entanglement Barrier e_p < (d-1)^2/(d^2+1) shattered by constructive infinite AME(4,4^m) YBE gates; 100%-resolved 158-law LD Atlas; Laver power-of-two rigidity & midpoint-trap reduction.",
+      "target_statement": "Published literature erratum correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) order-3 set-theoretic Pentagon classification across all 3^18 = 387,420,489 maps from 202 to exact 198 non-isomorphic (1,115 labeled) solutions; Universal Sub-Haar Rack Entanglement Barrier e_p < (d-1)^2/(d^2+1) shattered by constructive infinite AME(4,4^m) YBE gates; 100%-resolved 158-law LD Atlas; Laver power-of-two rigidity & midpoint-trap reduction.",
       "lean_verification": "Zero-Mathlib Lean 4.35.0 (28,715 theorems, 53 files, 6/6 independent kernels, Palomar v0.4 valid, DigiCert RFC 3161 .tsr + 3-cal Bitcoin .ots + 6-language bare-metal reproduction).",
       "honesty_boundary": "Resolves the finite order-3 Pentagon erratum and sub-Haar rack barrier unconditionally in Lean 4.35.0; parent Laver Period Conjecture remains OPEN in ZFC (biconditional reduction only); 0/2,000 grand Mega-Atlas problems retired; not peer reviewed."
     },
@@ -676,7 +676,67 @@
       "target_statement": "Unified Erdos Problem #142 research atlas indexing machine-checked Lean 4 theorems on progression-free sets, bounded-step density plateaus, degree-4/6 Lasserre and Sherali-Adams hierarchies, finite-group caps, and uniform interval-doubling / planar-notch obstructions.",
       "lean_verification": "Multi-kernel Lean 4 formalization corpus with strict comment-stripped sorry-fence auditing and standard axioms [propext, Classical.choice, Quot.sound] (see pinned archive record and live v0.27.0 atlas).",
       "honesty_boundary": "Erdos Problem #142 remains OPEN; E35 distinguishes ShearFourierFeasible from FeasibleL3PlusF3; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-050",
+      "slug": "erdos-142-ten-frontiers",
+      "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
+      "version": "v1.2.0",
+      "resolution_class": "KNOWN_RESULTS_FORMALIZED",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "Zero-Mathlib Lean 4 formalizations of 6 Palomar-contract theorems from 4 2026 additive-combinatorics preprints around Erdos #142 plus companion 32-step cap-set capacity package.",
+      "lean_verification": "6-kernel verified Lean 4.36.0 Palomar v0.4 suite strictly within [propext, Classical.choice, Quot.sound] (listed in PalomarRegistry).",
+      "honesty_boundary": "Formalizes published/preprint results without claiming new asymptotic bounds; Erdos Problem #142 remains OPEN; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-051",
+      "slug": "erdos-142-state-of-the-frontier",
+      "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "version": "v1.4.0",
+      "resolution_class": "FORMAL_INVARIANT_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "Living comparative synthesis, interactive Atlas/Lab, 30-tier audit, and 3-engine WCAG 2.1 AA audited edition comparing 22 Erdos #142 results and 89 ecosystem repositories.",
+      "lean_verification": "3 Std-only Lean 4.35.0 witness/bridge blobs (6 declarations strictly within [propext, Classical.choice, Quot.sound]) + 1,200 seeded differential tests + 24/24 Chromium/Firefox/WebKit axe-core runs.",
+      "honesty_boundary": "Living comparative synthesis; claims no solution to Erdos Problem #142 (OPEN) and retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-052",
+      "slug": "erdos-142-uniform-doubling-k",
+      "repository": "https://github.com/0thernes/erdos-142-uniform-doubling-k",
+      "version": "v1.0.0",
+      "resolution_class": "NEW_THEOREM_SUITE",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "Exact all-k, all-N binary-tree Cantor packing, universal ceilings M - 1/ceil(k/M), first-order rate 2 - 2/k - O((log k)/k^2), uniform limit -> 2, and 7 sharp small-k doubling bounds for r_k(N).",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 suite (11/11 module headers, inspect_lean_sources 0 issues, 15 declarations strictly within [propext, Classical.choice, Quot.sound], leanchecker PASS, 3/3 Falsify rejected).",
+      "honesty_boundary": "Establishes uniform doubling ratios for r_k(N); Erdos Problem #142 remains OPEN; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
+    },
+    {
+      "archive_id": "0TH-2026-053",
+      "slug": "erdos-142-planar-notch-obstruction",
+      "repository": "https://github.com/0thernes/erdos-142-planar-notch-obstruction",
+      "version": "v1.0.0",
+      "resolution_class": "REFUTATION",
+      "grand_atlas_problem_retired": false,
+      "related_mega_atlas_ids": [
+        "COMB-039",
+        "NT-076"
+      ],
+      "target_statement": "All-beta in (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential 2D Lebesgue outer-measure arbitrary-deletion oscillation lower bounds.",
+      "lean_verification": "Lean 4.37.0-rc1 + Mathlib (c47f9ad906c5) Palomar v0.4 suite (13/13 module headers, inspect_lean_sources 0 issues, 9 declarations strictly within [propext, Classical.choice, Quot.sound], 3/3 Falsify rejected).",
+      "honesty_boundary": "Obstructs bounded midpoint potentials on R_beta for beta in (1/12, 1/8]; Erdos Problem #142 remains OPEN; retires 0/2,000 grand Mega-Atlas problems; not peer reviewed."
     }
   ],
-  "updated_utc": "2026-12-15T04:42:00Z"
+  "updated_utc": "2026-12-15T16:51:26Z"
 }

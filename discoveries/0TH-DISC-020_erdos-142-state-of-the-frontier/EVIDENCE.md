@@ -10,8 +10,8 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-state-of-the-frontier |
-| Branch / Ref | `main` @ `cd3f81985f097ab98ec2c9a31eb94d14e75ea21f` |
-| Frozen Snapshot | `discoveries/0TH-DISC-020_erdos-142-state-of-the-frontier/README.md` (from `https://github.com/0thernes/erdos-142-state-of-the-frontier@cd3f81985f097ab98ec2c9a31eb94d14e75ea21f:README.md`) |
+| Branch / Ref | `main` @ `7e1a5e47631d987a2a2ff3d50393644403af2cd6` |
+| Frozen Snapshot | `discoveries/0TH-DISC-020_erdos-142-state-of-the-frontier/README.md` (from `https://github.com/0thernes/erdos-142-state-of-the-frontier@7e1a5e47631d987a2a2ff3d50393644403af2cd6:README.md`) |
 | Snapshot SHA-256 | `4247ecc1998fb5b5bcb96bf26e28dbaa4218c46f0b4155309dfc1dd87029495b` |
 
 ## Summary

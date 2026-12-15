@@ -7836,7 +7836,205 @@
         "For direct 4-AP lower-bound constants, Dylan Strijker achieves < 2.50725 in Python/manuscript; Erdos Problems #142 and #160 remain strictly OPEN. Not peer reviewed."
       ],
       "check": "lake build Erdos160Direct4AP Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
+    },
+    {
+      "n": 140,
+      "archive_id": "0TH-2026-050",
+      "key": "E142-TEN-FRONTIERS-PALOMAR",
+      "status": "ACTIVE",
+      "title": "Six zero-Mathlib Palomar-contract formalizations of 2026 additive-combinatorics frontier theorems",
+      "statement": "Formalizes Sabatini Lemma 2.1 and class-2 nilpotent Baer abelian transfer, Csajbok-Nagy Theorem 1.2 for all m >= 1, Karingula-Lovett Theorem 3 maximal slice rank for k=4, and Elsholtz-Roth Theorem 3.5 block induction and T3 comparison in zero-Mathlib Lean 4, audited across 6 independent proof kernels.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 Palomar v0.4 suite (6/6 targets in PalomarSolution.lean, 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound], live GREEN 6-kernel palomar-preflight workflow, listed in PalomarRegistry).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TenFrontiers.Palomar.sabatini_lemma_2_1_subgroup_density",
+          "file": "PalomarSolution.lean",
+          "line": 226
+        },
+        {
+          "decl": "TenFrontiers.Palomar.sabatini_class2_baer_abelian_transfer",
+          "file": "PalomarSolution.lean",
+          "line": 242
+        },
+        {
+          "decl": "TenFrontiers.Palomar.csajbok_nagy_thm_1_2_all_m",
+          "file": "PalomarSolution.lean",
+          "line": 288
+        },
+        {
+          "decl": "TenFrontiers.Palomar.karingula_lovett_thm_3_k4_maximal_slice_rank",
+          "file": "PalomarSolution.lean",
+          "line": 292
+        },
+        {
+          "decl": "TenFrontiers.Palomar.elsholtz_roth_thm_3_5_block_induction",
+          "file": "PalomarSolution.lean",
+          "line": 335
+        },
+        {
+          "decl": "TenFrontiers.Palomar.elsholtz_roth_T3_beats_EHPS_and_555tery",
+          "file": "PalomarSolution.lean",
+          "line": 343
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f0c5ca6f2dbbc4b757a46b9703846c8321e270b8",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes 6 results from 4 2026 preprints (not new mathematical bounds); companion capacity32 package lives outside comparator.json and relies on Lu filling in prose.",
+        "Erdos Problem #142 remains strictly OPEN; not peer reviewed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh PalomarSolution"
+    },
+    {
+      "n": 141,
+      "archive_id": "0TH-2026-051",
+      "key": "E142-STATE-OF-THE-FRONTIER-SYNTHESIS",
+      "status": "ACTIVE",
+      "title": "Living comparative synthesis, reproducible receipt suite, and 3-engine WCAG 2.1 AA audit for Erdos #142",
+      "statement": "Cross-audits 22 mathematical results, 31 public GitHub records, 89 ecosystem repositories, 2,126 catalogue rows, and 3 Std-only Lean 4.35.0 witness/bridge files (6 declarations including AG(3,5) 70-point line-free witness) with 1,200 seeded differential tests and 24/24 Chromium/Firefox/WebKit + axe-core WCAG 2.1 AA checks passing.",
+      "kind": "ENGINEERING_INVARIANTS",
+      "evidence": "computation",
+      "evidence_note": "All 231 SHA-256 manifest hashes, 1,200 seeded differential tests, 90 controls, 3 Std-only Lean 4.35.0 blobs (6 declarations strictly [propext, Classical.choice, Quot.sound]), and 24/24 Chromium 160 / Firefox 162 / WebKit 27.2 + axe-core runs verified with 0 violations.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FivePointWitness.size_selected",
+          "file": "formal/Witness70.lean",
+          "line": 73
+        },
+        {
+          "decl": "FivePointWitness.lineFree_selected",
+          "file": "formal/Witness70.lean",
+          "line": 77
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7e1a5e47631d987a2a2ff3d50393644403af2cd6",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Comparative synthesis and verification harness; does not claim a new asymptotic bound on r_k(N) or a solution to Erdos Problem #142 (which remains OPEN).",
+        "Automated axe-core checks across 3 desktop/mobile browser engines do not replace physical mobile hardware or live human screen-reader evaluation; not peer reviewed."
+      ],
+      "check": "python3 -B verify.py && python3 -B tasks.py audit"
+    },
+    {
+      "n": 142,
+      "archive_id": "0TH-2026-052",
+      "key": "E142-UNIFORM-DOUBLING-CANTOR-ALL-K",
+      "status": "ACTIVE",
+      "title": "All-k uniform interval doubling, binary-tree Cantor packing, and universal ceilings for r_k(N)",
+      "statement": "Proves exact all-k, all-N binary-tree Cantor packing for r_k(N) with general multiplier M >= 2, matching the universal ceiling M - 1/ceil(k/M) to exact first order 2 - 2/k - O((log k)/k^2), uniform convergence inf_{N>=1} r_k(2N)/r_k(N) -> 2 as k -> infinity, and 7 sharp all-N rational bounds > 3/2 for k >= 6, 7, 8, 9, 10, 12, 16.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 suite (11/11 module headers, inspect_lean_sources 0 issues, 15 axiom-audited declarations strictly [propext, Classical.choice, Quot.sound], leanchecker PASS, 3/3 Falsify negative controls rejected, exact Python verifier PASS).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "UniformDoublingK.Palomar.all_k_cantor_doubling",
+          "file": "PalomarSolution.lean",
+          "line": 22
+        },
+        {
+          "decl": "UniformDoublingK.Palomar.all_k_general_multiplier_cantor",
+          "file": "PalomarSolution.lean",
+          "line": 29
+        },
+        {
+          "decl": "UniformDoublingK.Palomar.universal_ceiling_all_M",
+          "file": "PalomarSolution.lean",
+          "line": 36
+        },
+        {
+          "decl": "UniformDoublingK.Palomar.all_k_exact_first_order_rate",
+          "file": "PalomarSolution.lean",
+          "line": 41
+        },
+        {
+          "decl": "UniformDoublingK.Palomar.inf_doubling_tends_to_two",
+          "file": "PalomarSolution.lean",
+          "line": 47
+        },
+        {
+          "decl": "UniformDoublingK.Palomar.small_k_sharp_all_N_bounds",
+          "file": "PalomarSolution.lean",
+          "line": 52
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Bounds uniform doubling ratios r_k(M*N)/r_k(N) for all N >= 1; does NOT yield an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN.",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite1.py --check-lean"
+    },
+    {
+      "n": 143,
+      "archive_id": "0TH-2026-053",
+      "key": "E142-PLANAR-NOTCH-ALL-BETA-OBSTRUCTION",
+      "status": "ACTIVE",
+      "title": "All-beta in (1/12, 1/8] planar notched-domain midpoint-potential obstruction and outer-measure deletion bounds",
+      "statement": "Proves full-domain midpoint-potential impossibility and exponential oscillation lower bounds K >= (2^chainLen(beta, eta) - 1)/36 across the entire continuous interval beta in (1/12, 1/8] (including endpoint beta = 1/8) for arbitrary unmeasurable deletions of 2D Lebesgue outer measure < eta^2/(2*1024^2).",
+      "kind": "REFUTATION",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.37.0-rc1 + Mathlib (c47f9ad906c5) Palomar v0.4 suite (13/13 module headers, inspect_lean_sources 0 issues, 9 axiom-audited declarations strictly [propext, Classical.choice, Quot.sound], 3/3 Falsify negative controls rejected, exact Python verifier PASS).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PlanarNotch.Palomar.all_beta_uniform_gap_exponential",
+          "file": "PalomarSolution.lean",
+          "line": 23
+        },
+        {
+          "decl": "PlanarNotch.Palomar.all_beta_full_domain_impossibility",
+          "file": "PalomarSolution.lean",
+          "line": 36
+        },
+        {
+          "decl": "PlanarNotch.Palomar.all_beta_finite_grid_obstruction",
+          "file": "PalomarSolution.lean",
+          "line": 41
+        },
+        {
+          "decl": "PlanarNotch.Palomar.all_beta_arbitrary_measurable_deletion_exponential",
+          "file": "PalomarSolution.lean",
+          "line": 57
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b783596cd9369522b73761083893e9fa19351b8b",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Obstructs bounded midpoint potentials on the Elsholtz-Roth planar notched domain R_beta for beta in (1/12, 1/8]; does not obstruct other torus geometries or resolve Erdos Problem #142 (which remains strictly OPEN).",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite2.py"
     }
   ],
-  "updated_utc": "2026-12-15T06:13:45Z"
+  "updated_utc": "2026-12-15T16:51:26Z"
 }

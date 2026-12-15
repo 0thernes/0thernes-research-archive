@@ -11,13 +11,13 @@
   "affiliation": "Independent Researcher, Spokane, Washington, USA",
   "repository": "https://github.com/0thernes/erdos-142-uniform-doubling-k",
   "branch": "main",
-  "pinned_commit": "7018e1bbedc39a43c4f69dba96a2777013835ec1",
+  "pinned_commit": "bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
   "summary": "Zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX paper proving sharp all-k uniform interval doubling bounds and exact binary-tree Cantor packing for r_k(N). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 7018e1bbedc3 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
   "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
   "archived_artifacts": [
     {
       "path": "discoveries/0TH-DISC-024_erdos-142-uniform-doubling-k/README.md",
-      "source_path": "https://github.com/0thernes/erdos-142-uniform-doubling-k@7018e1bbedc39a43c4f69dba96a2777013835ec1:README.md",
+      "source_path": "https://github.com/0thernes/erdos-142-uniform-doubling-k@bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c:README.md",
       "bytes": 4745,
       "sha256": "acbf2bc8bda6c3a55fdc58cbbb1133142814bdea75444afb5e04df15a436200a"
     }

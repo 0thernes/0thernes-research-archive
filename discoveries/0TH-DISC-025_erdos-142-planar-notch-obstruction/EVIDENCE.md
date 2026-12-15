@@ -10,8 +10,8 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-planar-notch-obstruction |
-| Branch / Ref | `main` @ `4f1e0263fadd4e1497d084d5cc2b4da35b9ea06f` |
-| Frozen Snapshot | `discoveries/0TH-DISC-025_erdos-142-planar-notch-obstruction/README.md` (from `https://github.com/0thernes/erdos-142-planar-notch-obstruction@4f1e0263fadd4e1497d084d5cc2b4da35b9ea06f:README.md`) |
+| Branch / Ref | `main` @ `b783596cd9369522b73761083893e9fa19351b8b` |
+| Frozen Snapshot | `discoveries/0TH-DISC-025_erdos-142-planar-notch-obstruction/README.md` (from `https://github.com/0thernes/erdos-142-planar-notch-obstruction@b783596cd9369522b73761083893e9fa19351b8b:README.md`) |
 | Snapshot SHA-256 | `eea571a51325a3404c8f64dc1c431b0245b6325ddfccb5d5c94585948c0f0e06` |
 
 ## Summary

@@ -10,8 +10,8 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-uniform-doubling-k |
-| Branch / Ref | `main` @ `7018e1bbedc39a43c4f69dba96a2777013835ec1` |
-| Frozen Snapshot | `discoveries/0TH-DISC-024_erdos-142-uniform-doubling-k/README.md` (from `https://github.com/0thernes/erdos-142-uniform-doubling-k@7018e1bbedc39a43c4f69dba96a2777013835ec1:README.md`) |
+| Branch / Ref | `main` @ `bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c` |
+| Frozen Snapshot | `discoveries/0TH-DISC-024_erdos-142-uniform-doubling-k/README.md` (from `https://github.com/0thernes/erdos-142-uniform-doubling-k@bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c:README.md`) |
 | Snapshot SHA-256 | `acbf2bc8bda6c3a55fdc58cbbb1133142814bdea75444afb5e04df15a436200a` |
 
 ## Summary

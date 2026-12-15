@@ -128,7 +128,19 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 49
+    assert len(papers) == 53
+    assert papers["0TH-2026-053"]["slug"] == "erdos-142-planar-notch-obstruction"
+    assert papers["0TH-2026-053"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-053"]["lean_verification"]["audited_theorems"] == 9
+    assert papers["0TH-2026-052"]["slug"] == "erdos-142-uniform-doubling-k"
+    assert papers["0TH-2026-052"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-052"]["lean_verification"]["audited_theorems"] == 15
+    assert papers["0TH-2026-051"]["slug"] == "erdos-142-state-of-the-frontier"
+    assert papers["0TH-2026-051"]["version"] == "v1.4.0"
+    assert papers["0TH-2026-051"]["lean_verification"]["audited_theorems"] == 6
+    assert papers["0TH-2026-050"]["slug"] == "erdos-142-ten-frontiers"
+    assert papers["0TH-2026-050"]["version"] == "v1.2.0"
+    assert papers["0TH-2026-050"]["lean_verification"]["audited_theorems"] == 6
     assert papers["0TH-2026-049"]["slug"] == "erdos142-erdos160-upper-direct4ap"
     assert papers["0TH-2026-049"]["version"] == "v1.0.0"
     assert papers["0TH-2026-049"]["lean_verification"]["audited_theorems"] == 8

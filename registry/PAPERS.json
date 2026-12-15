@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-15T14:26:13Z"
+    "updated_utc": "2026-12-15T16:51:26Z"
   },
   "papers": [
     {
@@ -2304,7 +2304,173 @@
       "core_result": "Formalizes the Sharp Quadruple-Sphere Shell {R, R+1, R+2, R+3} in base 2b-1 as a direct 4-AP-free family allowing 3-APs (width-4 sharpness, 3-AP witness (2,8,14), width-5 4-AP (3,9,15,21), exact 4x Behrend density pigeonhole bound, squared-norm ABBA rigidity) together with base-p product lifting, an explicit deterministic sub-3/5 upper bound k^5 <= 59049 * N^3 for all N >= 1 (Z/41Z 9-col, log 9 / log 41 ~ 0.5917), all-prime cubic-norm ABBA obstruction (p >= 5), prefix-2/3 Roth lower reduction, and exact h_160(12) = 3, h_160(13) = 4.",
       "verification_boundary": "Explicitly distinguishes our deterministic polynomial upper bound N^(0.5917) from stronger external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1) and Strijker numerical Python direct 4-AP cone-tower constant (< 2.50725). Permanent Software Heritage full snapshot swh:1:snp:654825066f6ce694e6e90bc8c6394021401ea6f4 archived (request #2766144). Erdos Problems #142 and #160 remain strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
       "falsification_command": "cd repos/erdos142-erdos160-upper-direct4ap && lake build Erdos160Direct4AP Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
+    },
+    {
+      "id": "0TH-2026-050",
+      "slug": "erdos-142-ten-frontiers",
+      "title": "Ten Frontiers Around Erdos Problem #142: Zero-Mathlib Lean 4 Formalizations of Four 2026 Preprints and 32-Step Cap-Set Capacity Bounds",
+      "domain": "Additive Combinatorics / Formal Verification",
+      "date_released": "2026-12-15",
+      "version": "v1.2.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
+      "submodule_path": "repos/erdos-142-ten-frontiers",
+      "pinned_commit": "f0c5ca6f2dbbc4b757a46b9703846c8321e270b8",
+      "release_url": "https://github.com/0thernes/erdos-142-ten-frontiers/tree/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-050_erdos-142-ten-frontiers/TenFrontiers_Capacity32_Paper.pdf",
+      "pdf_sha256": "16879116c3842762404ae67c98c18bd9d865b1e56c37639af8e0e536541a71d1",
+      "arxiv_bundle_url": null,
+      "arxiv_bundle_sha256": "not-applicable-companion-paper",
+      "lean_verification": {
+        "framework": "Zero-Mathlib Lean 4.36.0 Palomar v0.4 formalization (6 Palomar targets in PalomarSolution.lean covering Sabatini, Csajbok-Nagy, Karingula-Lovett, and Elsholtz-Roth + 6 companion modules; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; verified across 6 independent kernels via live GREEN palomar-preflight workflow)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "PalomarSolution.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 6
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-ten-frontiers/actions",
+      "preservation": {
+        "software_heritage": "swh:1:snp:492072c6939a00fc5e64d215158c340290e53d88",
+        "wayback_machine": null,
+        "doi": null,
+        "palomar_id": "0thernes/erdos-142-ten-frontiers",
+        "palomar_url": "https://github.com/PalomarRegistry/PalomarSubmission"
+      },
+      "core_result": "Machine-checks 6 Palomar-contract theorems from 4 2026 additive-combinatorics preprints (Sabatini Lemma 2.1 & class-2 Baer transfer, Csajbok-Nagy Theorem 1.2 for all m >= 1, Karingula-Lovett Theorem 3 maximal slice rank, Elsholtz-Roth Theorem 3.5 block induction & T3 comparison) in zero-Mathlib Lean 4 across 6 independent kernels, alongside the companion 32-step cap-set capacity package (Lambda > 2.22965686417 conditional on Lu filling).",
+      "verification_boundary": "The 6 Palomar targets formalize known 2026 preprint results rather than claiming new bounds; the companion capacity32 package lives outside lakefile.toml/comparator.json and depends on Lu alphabet/filling in written prose. Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-ten-frontiers && lake build && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh PalomarSolution"
+    },
+    {
+      "id": "0TH-2026-051",
+      "slug": "erdos-142-state-of-the-frontier",
+      "title": "State of the Frontier on Erdos Problem #142: Living Comparative Synthesis, Interactive Atlas, Verification Lab, and 30-Tier Audit (Edition 1.4.0)",
+      "domain": "Additive Combinatorics / Living Synthesis / Reproducible Software",
+      "date_released": "2026-12-15",
+      "version": "v1.4.0",
+      "peer_review_status": "Research preprint / living synthesis (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "submodule_path": "repos/erdos-142-state-of-the-frontier",
+      "pinned_commit": "7e1a5e47631d987a2a2ff3d50393644403af2cd6",
+      "release_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/tree/7e1a5e47631d987a2a2ff3d50393644403af2cd6",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-051_erdos-142-state-of-the-frontier/Erdos142_StateOfTheFrontier_WhitePaper.pdf",
+      "pdf_sha256": "95a67aa3bbc8a1101ba98dbae4aca0b855ee8a67b3d006ced639d23e9aa3587f",
+      "arxiv_bundle_url": null,
+      "arxiv_bundle_sha256": "not-applicable-synthesis-edition",
+      "lean_verification": {
+        "framework": "Std-only Lean 4.35.0 pinned witness/bridge files (formal/Witness70.lean, formal/Chart5.lean, formal/Pencil54.lean; 6 axiom-audited declarations strictly within [propext, Classical.choice, Quot.sound]) paired with 1,200 seeded differential tests, 231 SHA-256 manifest checks, and a 24-run Chromium/Firefox/WebKit + axe-core WCAG 2.1 AA audit (0 errors, 0 violations)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "formal/Witness70.lean",
+        "axiom_audit_file": "formal/replay.py",
+        "audited_theorems": 6
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/actions",
+      "preservation": {
+        "software_heritage": "swh:1:snp:10b9e95a3c485549ffdf850f967f58970156ab0e",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Synthesizes and cross-audits 22 mathematical results, 31 public GitHub records, 89 ecosystem repositories, 2,126 catalogue rows, and 28 project decisions across a 69-page report, WhitePaper.pdf, interactive Atlas.html, Verification Lab.html, and 30-tier audit, with 24/24 cross-browser (Chromium 160, Firefox 162, WebKit 27.2) + axe-core WCAG 2.1 AA checks passing (0 violations).",
+      "verification_boundary": "Living comparative synthesis and verification harness; does not claim a new asymptotic bound on r_k(N) or a solution to Erdos Problem #142 (which remains strictly OPEN). Standard verify.py validates stored receipts and 1,200 seeded differential tests without re-solving full external SAT/Lean builds. Not peer reviewed.",
+      "falsification_command": "cd repos/erdos-142-state-of-the-frontier && python3 -B verify.py && python3 -B tasks.py audit"
+    },
+    {
+      "id": "0TH-2026-052",
+      "slug": "erdos-142-uniform-doubling-k",
+      "title": "Sharp All-k Uniform Interval Doubling and Binary-Tree Cantor Packing for r_k(N)",
+      "domain": "Additive Combinatorics / Uniform Interval Doubling / Formal Verification",
+      "date_released": "2026-12-15",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-uniform-doubling-k",
+      "submodule_path": "repos/erdos-142-uniform-doubling-k",
+      "pinned_commit": "bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+      "release_url": "https://github.com/0thernes/erdos-142-uniform-doubling-k/tree/bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-052_erdos-142-uniform-doubling-k/Donahue_2026_all_k_uniform_doubling.pdf",
+      "pdf_sha256": "e6d832f185d3fb90834acbdc7ed63ffad3f365457c4806b168611dc49cffbf21",
+      "arxiv_bundle_url": null,
+      "arxiv_bundle_sha256": "source-in-repo-paper-dir",
+      "lean_verification": {
+        "framework": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 formalization (11/11 .lean files with module headers, inspect_lean_sources 0 issues; 6 Palomar targets + 4 Cantor corollaries + 5 non-vacuity witnesses + 3 rejected Falsify negative controls; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; leanchecker + GREEN GitHub Actions CI)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "PalomarSolution.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 15
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-uniform-doubling-k/actions",
+      "preservation": {
+        "software_heritage": "swh:1:snp:39471a954d48990597ad9fc37df16690cb95633d",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves exact all-k, all-N binary-tree Cantor packing for r_k(N) with zero rounding loss, general multiplier M >= 2 doubling bounds matching the universal ceiling M - 1/ceil(k/M) to exact first order 2 - 2/k - O((log k)/k^2), uniform convergence inf_{N>=1} r_k(2N)/r_k(N) -> 2 as k -> infinity, and 7 sharp all-N rational improvements strictly exceeding 3/2 (k >= 6..16, plus k >= 20, 32, 64, 128).",
+      "verification_boundary": "Establishes uniform interval-doubling lower bounds and exact universal ceilings for r_k(M*N)/r_k(N); does NOT determine an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-uniform-doubling-k && lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite1.py --check-lean"
+    },
+    {
+      "id": "0TH-2026-053",
+      "slug": "erdos-142-planar-notch-obstruction",
+      "title": "All-beta in (1/12, 1/8] Planar Notched-Domain Midpoint-Potential Obstruction and Exponential Lebesgue-Outer-Measure Deletion Bounds",
+      "domain": "Additive Combinatorics / Measure Theory / Formal Verification",
+      "date_released": "2026-12-15",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-planar-notch-obstruction",
+      "submodule_path": "repos/erdos-142-planar-notch-obstruction",
+      "pinned_commit": "b783596cd9369522b73761083893e9fa19351b8b",
+      "release_url": "https://github.com/0thernes/erdos-142-planar-notch-obstruction/tree/b783596cd9369522b73761083893e9fa19351b8b",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-053_erdos-142-planar-notch-obstruction/Donahue_2026_planar_notch_obstruction.pdf",
+      "pdf_sha256": "9659cfc08758c302a0dca4495b9b530f281c53153f5c40fb3f194a19c7352c3e",
+      "arxiv_bundle_url": null,
+      "arxiv_bundle_sha256": "source-in-repo-paper-dir",
+      "lean_verification": {
+        "framework": "Lean 4.37.0-rc1 + Mathlib (c47f9ad906c5) Palomar v0.4 formalization (13/13 .lean files with module headers, inspect_lean_sources 0 issues; 4 Palomar targets + 5 non-vacuity witnesses + 3 rejected Falsify negative controls; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; exact Python verifier + GREEN GitHub Actions CI)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "PalomarSolution.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 9
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions",
+      "preservation": {
+        "software_heritage": "swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Proves full-domain midpoint-potential impossibility and quantitative exponential oscillation lower bounds K >= (2^chainLen(beta, eta) - 1)/36 across the ENTIRE continuous Elsholtz-Roth parameter regime beta in (1/12, 1/8] (including the endpoint beta = 1/8) for arbitrary unmeasurable deletions of 2D Lebesgue outer measure < eta^2/(2*1024^2), via an explicit finite dyadic grid obstruction and 2D Lebesgue translation pigeonhole bridge.",
+      "verification_boundary": "Obstructs bounded midpoint potentials on the Elsholtz-Roth planar notched domain R_beta for beta in (1/12, 1/8]; does NOT rule out other torus geometries or resolve the integer asymptotic in Erdos Problem #142 (which remains strictly OPEN). Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-planar-notch-obstruction && lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite2.py"
     }
   ],
-  "updated_utc": "2026-12-15T15:50:15Z"
+  "updated_utc": "2026-12-15T16:51:26Z"
 }

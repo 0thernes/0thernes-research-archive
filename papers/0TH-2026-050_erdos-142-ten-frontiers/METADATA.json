@@ -1,0 +1,43 @@
+{
+  "id": "0TH-2026-050",
+  "slug": "erdos-142-ten-frontiers",
+  "title": "Ten Frontiers Around Erdos Problem #142: Zero-Mathlib Lean 4 Formalizations of Four 2026 Preprints and 32-Step Cap-Set Capacity Bounds",
+  "domain": "Additive Combinatorics / Formal Verification",
+  "date_released": "2026-12-15",
+  "version": "v1.2.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
+  "submodule_path": "repos/erdos-142-ten-frontiers",
+  "pinned_commit": "f0c5ca6f2dbbc4b757a46b9703846c8321e270b8",
+  "release_url": "https://github.com/0thernes/erdos-142-ten-frontiers/tree/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-050_erdos-142-ten-frontiers/TenFrontiers_Capacity32_Paper.pdf",
+  "pdf_sha256": "16879116c3842762404ae67c98c18bd9d865b1e56c37639af8e0e536541a71d1",
+  "arxiv_bundle_url": null,
+  "arxiv_bundle_sha256": "not-applicable-companion-paper",
+  "lean_verification": {
+    "framework": "Zero-Mathlib Lean 4.36.0 Palomar v0.4 formalization (6 Palomar targets in PalomarSolution.lean covering Sabatini, Csajbok-Nagy, Karingula-Lovett, and Elsholtz-Roth + 6 companion modules; 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound]; verified across 6 independent kernels via live GREEN palomar-preflight workflow)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "PalomarSolution.lean",
+    "axiom_audit_file": "VerifyAxioms.lean",
+    "audited_theorems": 6
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-ten-frontiers/actions",
+  "preservation": {
+    "software_heritage": "swh:1:snp:492072c6939a00fc5e64d215158c340290e53d88",
+    "wayback_machine": null,
+    "doi": null,
+    "palomar_id": "0thernes/erdos-142-ten-frontiers",
+    "palomar_url": "https://github.com/PalomarRegistry/PalomarSubmission"
+  },
+  "core_result": "Machine-checks 6 Palomar-contract theorems from 4 2026 additive-combinatorics preprints (Sabatini Lemma 2.1 & class-2 Baer transfer, Csajbok-Nagy Theorem 1.2 for all m >= 1, Karingula-Lovett Theorem 3 maximal slice rank, Elsholtz-Roth Theorem 3.5 block induction & T3 comparison) in zero-Mathlib Lean 4 across 6 independent kernels, alongside the companion 32-step cap-set capacity package (Lambda > 2.22965686417 conditional on Lu filling).",
+  "verification_boundary": "The 6 Palomar targets formalize known 2026 preprint results rather than claiming new bounds; the companion capacity32 package lives outside lakefile.toml/comparator.json and depends on Lu alphabet/filling in written prose. Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",
+  "falsification_command": "cd repos/erdos-142-ten-frontiers && lake build && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh PalomarSolution"
+}

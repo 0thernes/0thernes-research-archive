@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-051",
+  "slug": "erdos-142-state-of-the-frontier",
+  "title": "State of the Frontier on Erdos Problem #142: Living Comparative Synthesis, Interactive Atlas, Verification Lab, and 30-Tier Audit (Edition 1.4.0)",
+  "domain": "Additive Combinatorics / Living Synthesis / Reproducible Software",
+  "date_released": "2026-12-15",
+  "version": "v1.4.0",
+  "peer_review_status": "Research preprint / living synthesis (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+  "submodule_path": "repos/erdos-142-state-of-the-frontier",
+  "pinned_commit": "7e1a5e47631d987a2a2ff3d50393644403af2cd6",
+  "release_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/tree/7e1a5e47631d987a2a2ff3d50393644403af2cd6",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-051_erdos-142-state-of-the-frontier/Erdos142_StateOfTheFrontier_WhitePaper.pdf",
+  "pdf_sha256": "95a67aa3bbc8a1101ba98dbae4aca0b855ee8a67b3d006ced639d23e9aa3587f",
+  "arxiv_bundle_url": null,
+  "arxiv_bundle_sha256": "not-applicable-synthesis-edition",
+  "lean_verification": {
+    "framework": "Std-only Lean 4.35.0 pinned witness/bridge files (formal/Witness70.lean, formal/Chart5.lean, formal/Pencil54.lean; 6 axiom-audited declarations strictly within [propext, Classical.choice, Quot.sound]) paired with 1,200 seeded differential tests, 231 SHA-256 manifest checks, and a 24-run Chromium/Firefox/WebKit + axe-core WCAG 2.1 AA audit (0 errors, 0 violations)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "formal/Witness70.lean",
+    "axiom_audit_file": "formal/replay.py",
+    "audited_theorems": 6
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/actions",
+  "preservation": {
+    "software_heritage": "swh:1:snp:10b9e95a3c485549ffdf850f967f58970156ab0e",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Synthesizes and cross-audits 22 mathematical results, 31 public GitHub records, 89 ecosystem repositories, 2,126 catalogue rows, and 28 project decisions across a 69-page report, WhitePaper.pdf, interactive Atlas.html, Verification Lab.html, and 30-tier audit, with 24/24 cross-browser (Chromium 160, Firefox 162, WebKit 27.2) + axe-core WCAG 2.1 AA checks passing (0 violations).",
+  "verification_boundary": "Living comparative synthesis and verification harness; does not claim a new asymptotic bound on r_k(N) or a solution to Erdos Problem #142 (which remains strictly OPEN). Standard verify.py validates stored receipts and 1,200 seeded differential tests without re-solving full external SAT/Lean builds. Not peer reviewed.",
+  "falsification_command": "cd repos/erdos-142-state-of-the-frontier && python3 -B verify.py && python3 -B tasks.py audit"
+}

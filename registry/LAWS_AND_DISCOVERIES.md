@@ -2,7 +2,7 @@
 
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA) · **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648)  
 **Totals:** 42 public registries · 161 SHA-256 frozen snapshots  
-**Updated:** `2026-12-15T16:28:00Z`
+**Updated:** `2026-12-15T16:51:26Z`
 
 > **Epistemic Discipline:** Tier III entries preserve binding architectural laws, SHA-256-locked pre-registrations, controlled empirical discoveries (including null/falsified results), finite computational certificates, and structured open-problem atlases. None of these are represented as Lean-proved general mathematical theorems.
 
@@ -181,7 +181,7 @@
 
 ## 0TH-DISC-020 — Erdős Problem #142 Standalone Suite (erdos-142-state-of-the-frontier): Erdős #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, in
 
-- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-state-of-the-frontier (`main` @ `cd3f81985f09`)
+- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-state-of-the-frontier (`main` @ `7e1a5e47631d`)
 - **Summary:** Erdős #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review. Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit cd3f81985f09 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
 - **Verification Boundary:** Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.
 - **Dossier:** [`EVIDENCE.md`](../discoveries/0TH-DISC-020_erdos-142-state-of-the-frontier/EVIDENCE.md) · [`METADATA.json`](../discoveries/0TH-DISC-020_erdos-142-state-of-the-frontier/METADATA.json)
@@ -209,14 +209,14 @@
 
 ## 0TH-DISC-024 — Erdős Problem #142 Standalone Suite (erdos-142-uniform-doubling-k): Zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX paper proving sharp all-k uniform interval doubling bounds and exac
 
-- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-uniform-doubling-k (`main` @ `7018e1bbedc3`)
+- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-uniform-doubling-k (`main` @ `bd1b3c74334e`)
 - **Summary:** Zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX paper proving sharp all-k uniform interval doubling bounds and exact binary-tree Cantor packing for r_k(N). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 7018e1bbedc3 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
 - **Verification Boundary:** Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.
 - **Dossier:** [`EVIDENCE.md`](../discoveries/0TH-DISC-024_erdos-142-uniform-doubling-k/EVIDENCE.md) · [`METADATA.json`](../discoveries/0TH-DISC-024_erdos-142-uniform-doubling-k/METADATA.json)
 
 ## 0TH-DISC-025 — Erdős Problem #142 Standalone Suite (erdos-142-planar-notch-obstruction): Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-
 
-- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-planar-notch-obstruction (`main` @ `4f1e0263fadd`)
+- **Epistemic Tier:** `formal_lean4_and_computational_certificates` · **Repository:** https://github.com/0thernes/erdos-142-planar-notch-obstruction (`main` @ `b783596cd936`)
 - **Summary:** Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential Lebesgue-outer-measure arbitrary-deletion lower bounds. Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 4f1e0263fadd (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
 - **Verification Boundary:** Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.
 - **Dossier:** [`EVIDENCE.md`](../discoveries/0TH-DISC-025_erdos-142-planar-notch-obstruction/EVIDENCE.md) · [`METADATA.json`](../discoveries/0TH-DISC-025_erdos-142-planar-notch-obstruction/METADATA.json)
