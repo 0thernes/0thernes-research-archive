@@ -24,12 +24,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout canonical archive hub
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -53,14 +53,30 @@ jobs:
           python -m pytest -v tests/
 
       - name: Commit and push live mirror update directly to main (if changed)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- registry/ README.md RESULTS.md CHECKSUMS.sha256 data/MANIFEST.sha256 llms.txt llms-full.txt; then
-            echo "Live ecosystem mirror already up to date; nothing to commit."
-            exit 0
-          fi
           git config user.name "0thernes-live-sync[bot]"
           git config user.email "0_0@0thernes.art"
-          git add registry/ README.md RESULTS.md CHECKSUMS.sha256 data/MANIFEST.sha256 llms.txt llms-full.txt
-          git commit -m "chore(live-sync): refresh upstream ecosystem mirror [skip-sync]"
-          git pull --rebase origin main
-          git push origin main
+          for attempt in 1 2 3; do
+            if git diff --quiet -- registry/ README.md RESULTS.md CHECKSUMS.sha256 data/MANIFEST.sha256 llms.txt llms-full.txt; then
+              echo "Live ecosystem mirror already up to date; nothing to commit."
+              exit 0
+            fi
+            git add registry/ README.md RESULTS.md CHECKSUMS.sha256 data/MANIFEST.sha256 llms.txt llms-full.txt
+            git commit -m "chore(live-sync): refresh upstream ecosystem mirror [skip-sync]"
+            if git pull --rebase origin main && git push origin main; then
+              exit 0
+            fi
+            echo "Concurrent push detected on attempt ${attempt}; replaying sync on latest origin/main..."
+            git rebase --abort || true
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/live_sync.py
+            python scripts/verify_archive.py --sync
+            python scripts/generate_llms_full.py
+            python scripts/build_site.py
+            python scripts/verify_archive.py
+          done
+          echo "Failed to push after 3 concurrent-push retries."
+          exit 1
