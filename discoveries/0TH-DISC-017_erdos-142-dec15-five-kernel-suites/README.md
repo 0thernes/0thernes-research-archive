@@ -42,3 +42,15 @@
 - `0thernes/unsolved-problems-mega-atlas`: `swh:1:snp:487ce5ecfba629a449d3c9cc01d75f42cb0a3e91`
 - `0thernes/erdos142-morq71-counting-bridge` (`v1.0.0`, `d33834a9`): `swh:1:snp:a00a3dfa5823176769a917209cb20c967b14c84f` (`2026-12-15T15:41Z`, `succeeded`)
 - `0thernes/erdos142-sa3-50-over-131` (`v1.0.0`, `a85cb783`): `swh:1:snp:8cfef199d8b62a9b489aa723df02272426dd8aaa` (`2026-12-15T15:41Z`, `succeeded`)
+
+## Live Minted Zenodo DOIs & Portal Verification (`2026-12-15`)
+
+- **`0thernes/erdos142-morq71-counting-bridge`** (`v1.0.2`, `d33834a9`):
+  - **Zenodo Version DOI:** [`10.5281/zenodo.25246094`](https://doi.org/10.5281/zenodo.25246094) · **Concept DOI:** `10.5281/zenodo.25246093`
+  - **SWHID:** `swh:1:snp:a00a3dfa5823176769a917209cb20c967b14c84f`
+  - **Palomar v0.4 Live Preflight:** **PASSED** (`5 declarations selected by comparator.json`, 0 warnings/errors; submission queued behind Palomar account-wide 30-active-submission HTTP 429 2-hour cooldown)
+- **`0thernes/erdos142-sa3-50-over-131`** (`v1.0.2`, `a85cb783`):
+  - **Zenodo Version DOI:** [`10.5281/zenodo.25246104`](https://doi.org/10.5281/zenodo.25246104) · **Concept DOI:** `10.5281/zenodo.25246103`
+  - **SWHID:** `swh:1:snp:8cfef199d8b62a9b489aa723df02272426dd8aaa`
+  - **Palomar v0.4 Live Preflight:** **PASSED** (`5 declarations selected by comparator.json`, 0 warnings/errors; submission queued behind Palomar account-wide 30-active-submission HTTP 429 2-hour cooldown)
+- **Ecosystem Portal Checks (`2026-12-15`):** Legacy Zenodo `25000208` & `25000355` confirmed backfilled with ORCID `0009-0006-8168-9648` (`76` total ORCID-linked Zenodo records live); GigaLean `@0thernes` claimed with zero integrity flags & `Palomar Verified` badge on `erdos-142-ten-frontiers`; ORCID `0009-0006-8168-9648` verified at `159` works with DataCite & Zenodo Trusted Organizations active.
