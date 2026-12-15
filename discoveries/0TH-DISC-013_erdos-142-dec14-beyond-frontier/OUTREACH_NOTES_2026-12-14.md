@@ -1,4 +1,4 @@
-# Technical Outreach & Submission Notes — Erdős Problem #142 (December 14, 2026)
+# Technical Outreach & Submission Notes — Erdős Problem #142 (December 14–15, 2026)
 
 **Sender:** Alexander Stephen Donahue (`0_0@0thernes.art`, ORCID `0009-0006-8168-9648`, Independent Researcher, Spokane, Washington, USA)  
 **Repository Hub:** `https://github.com/0thernes`
@@ -45,17 +45,17 @@ ORCID: `0009-0006-8168-9648`
 
 ---
 
-## 2. Note to A. Raghavan (cc: Terence Tao / Kelley–Meka Formalizers) — Localized Erratum & Repair for Theorem 4.9 of `arXiv:2603.27045v3`
+## 2. Note to Rushil Raghavan (cc: Terence Tao / Kelley–Meka Formalizers) — Localized Erratum & Repair for Theorem 4.9 of `arXiv:2603.27045v3` (Point 13)
 
 **Subject:** Localized translational erratum and exact symmetrized repair for Theorem 4.9 of `arXiv:2603.27045v3` (with Lean 4 verification)
 
-Dear Dr. Raghavan,
+Dear Rushil,
 
-While auditing the almost-periodicity step of your preprint *Quantitative bounds for sets without three-term arithmetic progressions* (`arXiv:2603.27045v3`), I noticed a small localized translational omission in the literal statement of Theorem 4.9, which has a clean one-line repair that leaves all downstream parameters and the main theorem completely intact:
+While auditing the almost-periodicity step of your preprint *Improved Bounds for 3-Progressions* (`arXiv:2603.27045v3`), I noticed a small localized translational omission in the literal statement of Theorem 4.9, which has a clean one-line repair that leaves all downstream parameters and the main theorem completely intact:
 
 - **Literal counterexample:** On $G = \mathbb{Z}/3\mathbb{Z}$, set $A = M = L = \{0\}$ and $S = \{1\}$. Then $|A + S| = 1 = |A|$ (doubling $K = 1$, density $\eta = 1$) and $f := \mathbf{1}_A * \mathbf{1}_M * \mathbf{1}_L = \mathbf{1}_{\{0\}}$. Every nonempty subset $X \subseteq S$ is forced to be $X = \{1\}$, whose unbalanced one-sided convolution $(\mu_X^{*1} * f)(0) = 0$ while $f(0) = 1$, violating the asserted $L^\infty$ approximation for $q = 1, \varepsilon = 1/2$ with error $1 > 1/2$.
 - **Exact repair:** Replacing the unbalanced power $\mu_X^{*q}$ by the symmetric difference-of-shifts convolution power $(\mu_X * \mu_{-X})^{*q}$ restores exact invariance $(\mu_X * \mu_{-X})^{*q} * f = f$ for all $q \in \mathbb{N}$ by cancelling arbitrary coset shifts, without changing the Fourier/Croot–Sisask sampling budgets or asymptotic constants.
-- **Verification:** Both the literal counterexample, the exact symmetrized repair, and the cleared-denominator numerical/sharpness budgets ($q = 8$ failing vs. $q = 9$ succeeding) are packaged in a standalone, Mathlib-free Lean 4.35.0 module `RaghavanErratum` passing 5/5 operational independent Lean 4 kernels with zero `Classical.choice`, accompanied by a 2-page technical note.
+- **Verification:** Both the literal counterexample, the exact symmetrized repair, and the cleared-denominator numerical/sharpness budgets ($q = 8$ failing vs. $q = 9$ succeeding) are packaged in a standalone, Mathlib-free Lean 4.35.0 module `RaghavanErratum` passing 5/5 operational independent Lean 4 kernels with zero `Classical.choice`, accompanied by a concise technical note.
 
 Please let me know if you would like a copy of the PDF and Lean repository for the next revision of `arXiv:2603.27045`.
 
@@ -65,29 +65,75 @@ ORCID: `0009-0006-8168-9648`
 
 ---
 
-## 3. Note to L. Sabatini, J. Bronder (`Aargau`), and C. Elsholtz — Universal Class-2 Baer Rigidity (All $k \ge 3$) & Concrete $\mathrm{AG}(3,5)$ Flag Realization
+## 3. Reply to Danil Pokulevskii (`@555tery`) on `0thernes/quandle-orbit-conduit-frontier#1` (Point 41)
 
-**Subject:** Zero-Mathlib Lean 4 formalizations: Universal class-2 Baer $k$-AP rigidity (all $k \ge 3$) and complete concrete realization of the $\mathrm{AG}(3,5)$ 54-blocker flag certificate
+**Target URL:** `https://github.com/0thernes/quandle-orbit-conduit-frontier/issues/1`
+
+Hi Danil (`@555tery`),
+
+Thank you very much for flagging the attribution wording on BCNW Q5.25 Part 2 — and apologies for the delayed reply during our December 14 verification pass! You are completely right to want exact credit boundaries recorded clearly. I will update the attribution note in `quandle-orbit-conduit-frontier` and the corresponding `R116` row in `0thernes-research-archive` so your prior contribution is credited explicitly with commit/issue pointers.
+
+Separately, thank you again for your earlier collaboration on `erdos-142-atlas#6` and congratulations on your Palomar mechanical verification (`PALOMAR-2026-12-13-000020`) on `teorth/optimizationproblems/constants/4c.md`! We also just completed an independent local Lean 4.34.1 replay of `c0ldzy17/roth-subquarter`, a 6-tier signed-displacement tower certifying `4c < 2.50533586`, and an updated `erdos-142-state-of-the-frontier` addendum. Happy to stay in sync whenever helpful!
+
+Best regards,  
+Alexander (`@0thernes`)
+
+---
+
+## 4. Note to Authors Formalized Under `PALOMAR-2026-12-07-000031` & TheoremRadar (Point 17)
+
+**Recipients:**
+- **Christian Elsholtz, Jakob Führer, Erik Füredi, Benedek Kovács, Péter Pál Pach, Dániel G. Simon, & Nóra Velich** (`arXiv:2310.03382`) and **Arnd Roth** (`arXiv:2611.40206`)
+- **Bence Csajbók & Zoltán Lóránt Nagy** (ELTE / HUN-REN) — `arXiv:2606.30186`
+- **Sankeerth Rao Karingula & Shachar Lovett** (UCSD) — `arXiv:2609.27044`
+- **Luca Sabatini** (Warwick / Florence) — `arXiv:2611.14464`
+- **Justin Bronder (`Aargau`)** — `Aargau/r5-f5-3-upper-bound`
+
+**Subject:** Machine-checked zero-Mathlib Lean 4 formalizations & extensions of your recent arithmetic-progression preprints (`PALOMAR-2026-12-07-000031`)
 
 Dear colleagues,
 
-Following recent work on class-2 nilpotent groups (`arXiv:2611.14464`) and $\mathrm{AG}(3,5)$ line-free sets (`Aargau/r5-f5-3-upper-bound`, Elsholtz–Fu–Füredi–Kovács–Proske–Sauermann–Verstraete), I wanted to share two new standalone, Mathlib-free Lean 4.35.0 formalizations verified across 5 independent kernels:
+I wanted to share a brief update that your recent work is formally verified in Lean 4 under Palomar Registry entry `PALOMAR-2026-12-07-000031` (`0thernes/erdos-142-ten-frontiers`, indexed on TheoremRadar), along with two new Dec 14–15 standalone, Mathlib-free Lean 4.35.0 extensions audited across 5 independent kernels:
 
-1. **`UniversalBaer` (990 LOC, zero `Classical.choice`):** Extends the class-2 Baer correspondence from $3$-APs to **every** length $k \ge 3$ and **every** nilpotency class-2 group $G$ with a 2-divisible central commutator subgroup, proving pointwise identity $a \circ (d \cdot h(a,d)^{-1})^{\circ j} = a d^j$ and hence $r_k(H_n) = r_k((\mathbb{Z}/n\mathbb{Z})^3)$ for every odd $n \ge 3$ and every $k \ge 3$ (plus an explicit $H_2$ counterexample showing odd order is necessary).
-2. **`AG35Geometry` (2,287 LOC):** Eliminates every abstract incidence axiom from `Pencil54.lean` directly on concrete indicator functions $B : \mathbb{F}_5^3 \to \mathrm{Bool}$, machine-checking Brouwer–Schrijver $|Q| \ge 9$ in $\mathrm{AG}(2,5)$ (with sharpness witness), the 3D line-pencil partition across all 775 lines, the exact 4,650-flag balance identity, and the crown theorem forcing one of the four parallel-class profiles $(9,9,9,9,18)$, $(9,9,9,10,17)$, $(9,9,9,11,16)$, or $(9,9,10,10,16)$ (leaving only the LRAT/DRAT proof-trace certification of those 4 finite profiles open).
+1. **`UniversalBaer` (990 LOC, zero `Classical.choice`):** Extends the class-2 Baer correspondence (`arXiv:2611.14464`) from $3$-APs to **every** length $k \ge 3$ and **every** nilpotency class-2 group $G$ with a 2-divisible central commutator subgroup, proving $a \circ (d \cdot h(a,d)^{-1})^{\circ j} = a d^j$ and hence $r_k(H_n) = r_k((\mathbb{Z}/n\mathbb{Z})^3)$ for every odd $n \ge 3$ and every $k \ge 3$ (plus an explicit $H_2$ counterexample showing odd order is necessary).
+2. **`AG35Geometry` (2,287 LOC):** Eliminates every abstract incidence axiom from `Pencil54.lean` directly on concrete indicator functions $B : \mathbb{F}_5^3 \to \mathrm{Bool}$, machine-checking Brouwer–Schrijver $|Q| \ge 9$ in $\mathrm{AG}(2,5)$ (with sharpness witness), the 3D line-pencil partition across all 775 lines, the exact 4,650-flag balance identity, and the crown theorem forcing one of the four parallel-class profiles $(9,9,9,9,18)$, $(9,9,9,10,17)$, $(9,9,9,11,16)$, or $(9,9,10,10,16)$ (leaving only LRAT/DRAT proof-trace certification of those 4 finite profiles open).
 
-Happy to share the preprints and Lean packages directly.
+Happy to share the PDFs and Lean packages directly for any v2/journal revision.
 
 Best regards,  
 Alexander Stephen Donahue  
+Independent Researcher, Spokane, Washington  
 ORCID: `0009-0006-8168-9648`
 
 ---
 
-## 4. Archival Deposit Checklist (Human Execution — Zenodo / arXiv / Palomar / Software Heritage)
+## 5. Community / PR Notes for `teorth/optimizationproblems`, `google-deepmind/formal-conjectures`, and Lean Zulip (Points 15, 20, 36)
 
-All 5 preprints have camera-ready PDFs, clean `arxiv_submission.tar.gz` archives, and `CHECKSUMS.sha256` manifests; all 6 Lean 4.35.0 packages have `Challenge.lean`, `Solution.lean`, `NonVacuity.lean`, `VerifyAxioms.lean`, `comparator.json`, and `formalization.yaml`:
+1. **`teorth/optimizationproblems` (`constants/4a.md` & `constants/4c.md`):**
+   - Submit independent verification receipts + new world-record entries:
+     - `4a.md`: `0thernes/erdos-142-ten-frontiers@1e5df2f` Lean 4.36.0 cap-set bound `C_4 > 2.2297157343` (beating `[Gu2026]` `2.229710563*`).
+     - `4c.md`: 6-tier signed-displacement tower `4c < 2.50533586` (`C_nat < 2.08582892`, beating `ZachL111` `2.5053379476`, backed by `SignedTowerMultiTier`).
+2. **`google-deepmind/formal-conjectures` & `lefttosolve2/open-math-agents` (Point 36):**
+   - Propose upgrading `FormalConjectures/ErdosProblems/142.lean` (`#8740`) with `Erdos142Foundations.ElemExpr` + `PolyBoundedCost`, accompanied by our kernel-checked proof `exhaustive_subset_oracle_excluded` permanently closing the `#14031` $2^N$ soft-max specification loophole.
+3. **Lean Zulip `#announce` / `#mathlib4` (Point 20):**
+   - Announce: (a) independent local Lean 4.34.1 verification verdict on `c0ldzy17/roth-subquarter`, (b) forensic source-code diff of OpenAI Family 159's single-log PDF vs. double-log Lean theorem (`OAI/Combinatorics/Progressions`), (c) Raghavan Theorem 4.9 counterexample & repair, and (d) 7 standalone zero-Mathlib Lean 4.35.0 packages passing 5 independent kernels.
 
-1. **Zenodo / arXiv:** Upload each `dist/arxiv_submission.tar.gz` and frozen `dist/*.pdf` with dual licenses (`Apache-2.0` code / `CC-BY-4.0` paper), ORCID `0009-0006-8168-9648`, affiliation `Independent Researcher, Spokane, Washington, USA`, and transparent AI-assistance disclosure.
-2. **Palomar Registry:** Register `HigherKRecords`, `SignedTowerMultiTier`, `UniversalBaer`, `AG35Geometry`, `Q9LogConcavityAndGames`, and `RaghavanErratum` once pushed to public GitHub commits (each passes `lean`, `leanchecker-paranoid --fresh`, `con-leche`, `con-ron`, `nanoda_bin`).
-3. **Software Heritage (SWHID):** Trigger Save Code Now on the tagged GitHub commits after pushing, and record the resulting live SWHIDs and DOIs in `0thernes-research-archive`.
+---
+
+## 6. Archival & Platform Checklist (Human-Auth Execution — Zenodo / arXiv / Palomar / ORCID / GigaLean / Scholar)
+
+All **6** preprints have camera-ready PDFs, clean `arxiv_submission.tar.gz` archives, and `CHECKSUMS.sha256` manifests; all **7** Lean 4.35.0 packages have `Challenge.lean`, `Solution.lean`, `NonVacuity.lean`, `VerifyAxioms.lean`, `comparator.json`, and `formalization.yaml`:
+
+1. **Software Heritage (ALREADY ARCHIVED LIVE — Dec 15, 2026, `swh_save_receipts_2026-12-14.json`, ALL 5 `succeeded`):**
+   - `erdos-142-state-of-the-frontier`: `swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92` (SWH `id=2763761`, fixed former HTTP 404)
+   - `erdos-142-ten-frontiers`: `swh:1:snp:f9c5813f2f2f175a05b469cbb55b4d29409fa40a` (SWH `id=2763759`, fixed former HTTP 404)
+   - `erdos-142-atlas`: `swh:1:snp:91f18e00c171997bd1586cc2b0dbf7d63b40d8c3` (SWH `id=2763757`)
+   - `0thernes-research-archive`: `swh:1:snp:8f5d3c3061c0d0d16300c241ac2a7675b23105ae` (SWH `id=2763745`)
+   - `erdos-142-frontier-dossier`: `swh:1:snp:845501edb872640e0e558bdba407df83b429c939` (SWH `id=2763758`)
+2. **Zenodo / arXiv (Human Login Required — Zero Tokens in Local Env):**
+   - Upload each `dist/arxiv_submission.tar.gz` and frozen `dist/*.pdf` with dual licenses (`Apache-2.0` code / `CC-BY-4.0` paper), ORCID `0009-0006-8168-9648`, affiliation `Independent Researcher, Spokane, Washington, USA`, structured DataCite `related_identifiers` (`Cites`, `IsSupplementTo`), and transparent AI-assistance disclosure.
+   - Attach ORCID `0009-0006-8168-9648` to orphan Zenodo records `25000208` & `25000355` (Point 8).
+3. **Palomar Registry, GigaLean, ORCID & Google Scholar (Human Login Required):**
+   - Register all 7 standalone Lean 4.35.0 packages (`HigherKRecords`, `SignedTowerMultiTier`, `UniversalBaer`, `AG35Geometry`, `Q9LogConcavityAndGames`, `RaghavanErratum`, `Erdos142Foundations`) on Palomar Registry (Point 14).
+   - Claim `0thernes` on `gigalean.org` and request Palomar stub exception for `PalomarChallenge.lean` (Point 10).
+   - Add `"Stephen"`, `"0thernes"`, GitHub URLs, and missing repos on ORCID, and claim Google Scholar disambiguated from GWU's Alexander Donahue (Points 19, 47).

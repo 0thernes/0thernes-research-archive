@@ -1,0 +1,49 @@
+{
+  "captured_at_utc": "2026-12-15T05:18:00Z",
+  "source": "https://archive.softwareheritage.org/api/1/origin/save/git/url/...",
+  "all_succeeded": true,
+  "receipts": [
+    {
+      "repo": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "id": 2763761,
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "snapshot_swhid": "swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92",
+      "visit_date": "2026-12-15T04:41:05.083000+00:00",
+      "note": "Fixed former Software Heritage HTTP 404 (Dossier Point 47)"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-ten-frontiers",
+      "id": 2763759,
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "snapshot_swhid": "swh:1:snp:f9c5813f2f2f175a05b469cbb55b4d29409fa40a",
+      "visit_date": "2026-12-15T04:40:54.884000+00:00",
+      "note": "Fixed former Software Heritage HTTP 404 (Dossier Point 47)"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-atlas",
+      "id": 2763757,
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "snapshot_swhid": "swh:1:snp:91f18e00c171997bd1586cc2b0dbf7d63b40d8c3",
+      "visit_date": "2026-12-15T04:40:54.863000+00:00"
+    },
+    {
+      "repo": "https://github.com/0thernes/0thernes-research-archive",
+      "id": 2763745,
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "snapshot_swhid": "swh:1:snp:8f5d3c3061c0d0d16300c241ac2a7675b23105ae",
+      "visit_date": "2026-12-15T04:34:30.934000+00:00"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "id": 2763758,
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "snapshot_swhid": "swh:1:snp:845501edb872640e0e558bdba407df83b429c939",
+      "visit_date": "2026-12-15T04:40:54.865000+00:00"
+    }
+  ]
+}
