@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-15T06:39:18Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 65 (`14` exact pin match, `47` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-15T06:39:18Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 66 (`14` exact pin match, `47` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -31,6 +31,7 @@
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015` | Tier I / Tier III | `2011171bf2` | `0a3e97c20e` | `v0.26.0` | [`pending`](https://github.com/0thernes/erdos-142-atlas/actions/runs/49480865158) | `AHEAD_OF_PIN` |
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `4f02e4fefd` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/49477050144) | `EXACT_PIN_MATCH` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `e9347e1621` | `v2.6.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/49479557546) | `AHEAD_OF_PIN` |
+| [`erdos142-torus-reducibility-v3`](https://github.com/0thernes/erdos142-torus-reducibility-v3) | `0TH-DISC-016` | Tier III | `a41a44c8a8` | — | `main` | — | `OFFLINE_PIN_ONLY` |
 | [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `0TH-2026-038` | Tier I | `36078ecb4c` | `36078ecb4c` | `v1.0.1` | [`success`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions/runs/47783937903) | `EXACT_PIN_MATCH` |
 | [`glitchling-jam`](https://github.com/0thernes/glitchling-jam) | `0TH-BUILD-015`, `0TH-DISC-007` | Tier II / Tier III | `92799daae8` | `7c6f540950` | `v2.3.0` | [`success`](https://github.com/0thernes/glitchling-jam/actions/runs/46105936341) | `AHEAD_OF_PIN` |
 | [`grimoire-algorithms-of-the-arcane`](https://github.com/0thernes/grimoire-algorithms-of-the-arcane) | `0TH-DISC-009` | Tier III | `edca7f8dc2` | `1c6b5cbab3` | `main` | — | `AHEAD_OF_PIN` |

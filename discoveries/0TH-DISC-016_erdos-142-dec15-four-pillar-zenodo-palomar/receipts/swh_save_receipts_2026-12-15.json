@@ -1,0 +1,160 @@
+{
+  "captured_at_utc": "2026-12-15T06:36:43Z",
+  "source": "https://archive.softwareheritage.org/api/1/origin/save/git/url/...",
+  "receipts": [
+    {
+      "repo": "https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg",
+      "id": 2764054,
+      "origin_url": "https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T06:36:01.433033+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T06:36:02.819000+00:00",
+      "loading_task_id": 422969108,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:c9d0199bcbda76066efb3b734ce042935ded7567",
+      "next_run": "2026-12-15T06:36:01.398589Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-bdd5989d8-kz7jk"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/c9d0199bcbda76066efb3b734ce042935ded7567/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2764054/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "id": 2764055,
+      "origin_url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T06:36:04.327329+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T06:36:12.962000+00:00",
+      "loading_task_id": 422969110,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9",
+      "next_run": "2026-12-15T06:36:04.300112Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-d48f6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/62f906f105f671afdfaaaef22cc61470deb223f9/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2764055/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos142-subquarter-ghost-erdos160",
+      "id": 2764056,
+      "origin_url": "https://github.com/0thernes/erdos142-subquarter-ghost-erdos160",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T06:36:07.125378+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T06:36:13.375000+00:00",
+      "loading_task_id": 422969111,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:12029ed80bf1e06bdf171c06baf83ae3a7b0cdc8",
+      "next_run": "2026-12-15T06:36:07.093185Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-bdd5989d8-g2xwr"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/12029ed80bf1e06bdf171c06baf83ae3a7b0cdc8/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2764056/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos142-sherali-adams-hierarchy",
+      "id": 2764057,
+      "origin_url": "https://github.com/0thernes/erdos142-sherali-adams-hierarchy",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T06:36:09.952071+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T06:36:13.022000+00:00",
+      "loading_task_id": 422969113,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:1c504cb94b704f21389b7f7863ca70778e4a46e6",
+      "next_run": "2026-12-15T06:36:09.920462Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-bdd5989d8-wmsp6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/1c504cb94b704f21389b7f7863ca70778e4a46e6/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2764057/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
+      "id": 2763929,
+      "origin_url": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T05:52:23.369518+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T05:52:32.784000+00:00",
+      "loading_task_id": 422968768,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:d4221794b97bafa9200f84c3a32fdde53a434dc4",
+      "next_run": "2026-12-15T05:52:23.330248Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-d48f6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/d4221794b97bafa9200f84c3a32fdde53a434dc4/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2763929/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "id": 2763913,
+      "origin_url": "https://github.com/0thernes/erdos-142-state-of-the-frontier",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T05:46:25.472680+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T05:46:28.392000+00:00",
+      "loading_task_id": 422968720,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:d7f0cd4f34cefbe66d16a4f36575e75ecb050bbc",
+      "next_run": "2026-12-15T05:46:25.430731Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-8v7j6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/d7f0cd4f34cefbe66d16a4f36575e75ecb050bbc/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2763913/"
+    },
+    {
+      "repo": "https://github.com/0thernes/erdos-142-atlas",
+      "id": 2763907,
+      "origin_url": "https://github.com/0thernes/erdos-142-atlas",
+      "visit_type": "git",
+      "save_request_date": "2026-12-15T05:41:42.603683+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-12-15T05:41:45.546000+00:00",
+      "loading_task_id": 422968692,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": "swh:1:snp:6bc41bd7aa97e7b2e32174e31472051131d267ce",
+      "next_run": "2026-12-15T05:41:42.572025Z",
+      "metadata": {
+        "worker": "loader@loader-save-code-now-git-6589748944-d48f6"
+      },
+      "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/6bc41bd7aa97e7b2e32174e31472051131d267ce/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2763907/"
+    }
+  ]
+}

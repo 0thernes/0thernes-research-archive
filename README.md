@@ -13,10 +13,10 @@ The single public archive of the research of Alexander Stephen Donahue, an indep
 - **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648)
 - **Live Portal:** [`https://0thernes.github.io/0thernes-research-archive/`](https://0thernes.github.io/0thernes-research-archive/)
 - **Contact:** `0_0@0thernes.art` · [0thernes.art](https://0thernes.art) · [github.com/0thernes](https://github.com/0thernes)
-- **Scope:** **74 public research entries** (`43 Tier I + 17 Tier II + 14 Tier III`) + **59 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
+- **Scope:** **75 public research entries** (`43 Tier I + 17 Tier II + 15 Tier III`) + **59 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
 
 <!-- LIVE_ECOSYSTEM_STATUS:START -->
-> **Live Canonical Hub Mirror (`2026-12-15T06:39:18Z`):** Tracking **74 public research entries** (43 Tier I preprints · 17 Tier II builds · 14 Tier III laws/discoveries/atlases) across **65 unique public repositories** and **59 pinned Git submodules** (`14` exact pin matches · `47` active upstream ahead of release pin · `4` archived historical snapshots).  
+> **Live Canonical Hub Mirror (`2026-12-15T06:39:18Z`):** Tracking **75 public research entries** (43 Tier I preprints · 17 Tier II builds · 15 Tier III laws/discoveries/atlases) across **66 unique public repositories** and **59 pinned Git submodules** (`14` exact pin matches · `47` active upstream ahead of release pin · `4` archived historical snapshots).  
 > **Mega-Atlas V2 Cross-Check:** **`0 / 2000` grand open problems retired by this work** · **4 open questions from published preprints answered in Lean 4.35.0** (none peer reviewed; statements and limits in [`RESULTS.md`](RESULTS.md) section A). Full tables: [`registry/LIVE_ECOSYSTEM_MIRROR.md`](registry/LIVE_ECOSYSTEM_MIRROR.md) · [`registry/SOLVED_AND_ATLAS_BRIDGE.md`](registry/SOLVED_AND_ATLAS_BRIDGE.md) · [Live Portal](https://0thernes.github.io/0thernes-research-archive/).
 <!-- LIVE_ECOSYSTEM_STATUS:END -->
 

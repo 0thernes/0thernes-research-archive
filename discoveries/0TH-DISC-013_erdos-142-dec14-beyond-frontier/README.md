@@ -14,6 +14,11 @@
   - `zero-error-torus-frontier` (`98667e3`, request `2763895`): `swh:1:snp:3c81503d89c17559cde8b375679e1eb12337575b` (prior `5985170`, request `2763762`: `swh:1:snp:ca4e66dd2733f7f13e645871d3d013eac5cee596`)
   - `simplex-laver-frontier` (`3cb2d6c`, request `2763892`): `swh:1:snp:a55eda4af8de0fea4637127b1da3deda19a2cde5`
   - `0thernes-research-archive` (`64895ad`, request `2763893`): `swh:1:snp:ca7048c5105dc62e6a49864ccc21044fe383bbc0`
+  - `erdos-142-planar-notch-obstruction` (`6dd312e`, standalone `v1.0.0`, request `2764072`): `swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52`
+- **Standalone Published GitHub Repositories (Breakthrough Suites 1 & 2, `v1.0.0` Releases with attached PDFs & `SHA256SUMS.txt`):**
+  - [`0thernes/erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) (`v1.0.0` release live, `main` @ `997c370`; Build Standard v1.2.0 90/90 schema-validated; mirrored & SWH-archived via `erdos-142-atlas`, `erdos-142-frontier-dossier`, and this archive; standalone SWH Save Code Now pending IP throttle reset)
+  - [`0thernes/erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) (`v1.0.0` release live, `main` @ `362e8cf`; Build Standard v1.2.0 90/90 schema-validated; dedicated SWHID `swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52`)
+- **Additional Forensic Closures Pushed (`erdos-142-atlas@0a3e97c2`):** `F-HOL-05` (`lab/sa3-angle14/SubadditiveLimit.lean` zero-Mathlib Lean 4.35.0 Fekete limit passage), `F-HOL-07` (`lab/prime_thresholds/{drat_check.rs,drat_certify.py,DRAT_CERTIFICATES.txt}` independent Rust RUP/RAT verification for $p \in \{5,7,11,13,17,19,23\}$, 369,709 pure-RUP steps), `F-BLD-04` (`lab/attack18/{halves_rust.rs,halves-12-rust-replay.txt}` independent 24-thread safe-Rust exact byte match across budgets `0..=12`), and `F-ISS-01` (`Z:\` root duplicates safely archived/cleaned).
 
 ## Contents
 
