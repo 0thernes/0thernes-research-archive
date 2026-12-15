@@ -1,0 +1,194 @@
+{
+  "UniversalBaer": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.25
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 100.47
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 3.91
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 1.37
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.61
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.73
+    }
+  },
+  "RaghavanErratum": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.27
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 93.81
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 4.09
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.58
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.36
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.32
+    }
+  },
+  "SignedTowerMultiTier": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.3
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 96.36
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 3.17
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.72
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 1.97
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.86
+    }
+  },
+  "Q9LogConcavityAndGames": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.22
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 88.21
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 4.52
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 1.61
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.8
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 1.24
+    }
+  },
+  "HigherKRecords": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.26
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 149.32
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 2.72
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 15.29
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 7.39
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 34.95
+    }
+  },
+  "AG35Geometry": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "rc": 0,
+      "sec": 0.28
+    },
+    "2_leanchecker_paranoid": {
+      "ok": true,
+      "rc": 0,
+      "sec": 330.33
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "rc": 1,
+      "sec": 3.17
+    },
+    "4_con_leche": {
+      "ok": true,
+      "rc": 0,
+      "sec": 74.4
+    },
+    "5_con_ron": {
+      "ok": true,
+      "rc": 0,
+      "sec": 46.51
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "rc": 0,
+      "sec": 136.92
+    }
+  }
+}
