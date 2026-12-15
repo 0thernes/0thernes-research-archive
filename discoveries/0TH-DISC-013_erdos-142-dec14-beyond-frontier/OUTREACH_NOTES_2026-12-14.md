@@ -110,8 +110,9 @@ ORCID: `0009-0006-8168-9648`
 ## 5. Community / PR Notes for `teorth/optimizationproblems`, `google-deepmind/formal-conjectures`, and Lean Zulip (Points 15, 20, 36)
 
 1. **`teorth/optimizationproblems` (`constants/4a.md` & `constants/4c.md`):**
-   - `4a.md` (**OPEN LIVE AS PR `#857`** — `https://github.com/teorth/optimizationproblems/pull/857`): `0thernes/erdos-142-atlas@43a4827/lab/capset_world_record` certifying `C_4 > 2.2297163382*` (2D exact + Lean Perron) / `2.2297163214*` (1D zero-Mathlib Lean 4.36.0 kernel, beating `[Gu2026]` `2.229710563*` by `+5.775e-6`).
-   - `4c.md`: Note that Alex Gu (`FireflySentinel/optimization-constants-llm-experiment@313f0c2`, merged into `teorth/optimizationproblems` PR `#840` on 2026-12-15 `06:02Z`) leads overall at `C_4c < 2.505333822*` ($\lambda = 14512951/25000000$, row-state $h$-memory Python checker); our $K=6$ (`2.50533586`) and $K=16$ (`2.50533574`, `0thernes/erdos-142-behrend-4c-multitier`, DOI `10.5281/zenodo.25226958`) signed-displacement multi-tier towers surpass `ZachL111` (`2.5053379476`) and the 1-tier ceiling across 6 Lean 4.35.0 kernels.
+   - Submit independent verification receipts + new world-record entries:
+     - `4a.md`: `0thernes/erdos-142-ten-frontiers@1e5df2f` Lean 4.36.0 cap-set bound `C_4 > 2.2297157343` (beating `[Gu2026]` `2.229710563*`).
+     - `4c.md`: 6-tier signed-displacement tower `4c < 2.50533586` (`C_nat < 2.08582892`, beating `ZachL111` `2.5053379476`, backed by `SignedTowerMultiTier`).
 2. **`google-deepmind/formal-conjectures` & `lefttosolve2/open-math-agents` (Point 36):**
    - Propose upgrading `FormalConjectures/ErdosProblems/142.lean` (`#8740`) with `Erdos142Foundations.ElemExpr` + `PolyBoundedCost`, accompanied by our kernel-checked proof `exhaustive_subset_oracle_excluded` permanently closing the `#14031` $2^N$ soft-max specification loophole.
 3. **Lean Zulip `#announce` / `#mathlib4` (Point 20):**

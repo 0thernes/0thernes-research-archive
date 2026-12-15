@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-12-15T13:46:00Z",
+  "verified_at_utc": "2026-12-15T14:15:00Z",
   "zenodo_suite_deposit": {
     "record_url": "https://zenodo.org/records/25240597",
     "version_doi": "10.5281/zenodo.25240597",
@@ -133,10 +133,53 @@
       "attachment": "Donahue_2026_Erdos142_Foundations_and_Audits.pdf"
     }
   ],
-  "remaining_user_login_gated": {
-    "gigalean": "https://gigalean.org/@0thernes (Claim Profile requires login)",
-    "orcid_works_login": "https://orcid.org/signin (session timed out; header/AKA/URLs already live)",
-    "google_scholar": "https://scholar.google.com/citations?view_op=new_profile (wizard open; confirm account email before creating)",
-    "arxiv": "https://arxiv.org/login?next_page=/user/ (6 clean tarballs ready in tarballs/)"
+  "gigalean": {
+    "profile_url": "https://gigalean.org/@0thernes",
+    "status": "Claimed",
+    "display_name": "Alexander Donahue",
+    "erdos_142_ten_frontiers_lean_files": 31,
+    "erdos_142_ten_frontiers_declarations": 765,
+    "erdos_142_ten_frontiers_contains_sorry_badge": false,
+    "verified_via": "browser_host_facts"
+  },
+  "arxiv": {
+    "user_dashboard_url": "https://arxiv.org/user/",
+    "username": "AlexanderDonahue",
+    "name": "Alexander Stephen Donahue",
+    "affiliation": "Independent Researcher, Spokane, Washington, USA",
+    "empty_test_draft_deleted": "submit/8534695",
+    "preserved_existing_drafts": [
+      "submit/8353762",
+      "submit/8423456"
+    ],
+    "endorsement_requests": {
+      "math.CO": {
+        "subject": "Combinatorics",
+        "code": "ZJR7OJ",
+        "url": "https://arxiv.org/auth/endorse?x=ZJR7OJ",
+        "source": "help@arxiv.org email verified in 0_0@0thernes.art Gmail"
+      },
+      "math.NT": {
+        "subject": "Number Theory",
+        "code": "PN9TMG",
+        "url": "https://arxiv.org/auth/endorse?x=PN9TMG",
+        "source": "help@arxiv.org email verified in 0_0@0thernes.art Gmail"
+      }
+    }
+  },
+  "google_scholar": {
+    "account": "0_0@0thernes.art",
+    "authuser": 1,
+    "step1_saved": true,
+    "name": "Alexander Stephen Donahue",
+    "affiliation": "Independent Researcher, Spokane, Washington, USA",
+    "homepage": "https://0thernes.art",
+    "gwu_articles_selected": 0,
+    "step2_status": "awaiting first Google-Scholar-indexed article (Zenodo 10.5281/zenodo.25240597 or first endorsed arXiv preprint)"
+  },
+  "remaining_user_action_gated": {
+    "orcid_works_login": "https://orcid.org/signin (header/AKA/URLs already live & Zenodo 10.5281/zenodo.25240597 auto-syncs via DataCite; sign in only if adding the 4 standalone GitHub repo works manually)",
+    "arxiv_endorser_approval": "Share https://arxiv.org/auth/endorse?x=ZJR7OJ (math.CO) and/or https://arxiv.org/auth/endorse?x=PN9TMG (math.NT) with an arXiv endorser; once endorsed, upload the 6 verified tarballs from tarballs/",
+    "gmail_outreach_send": "Review and click Send on the 5 PDF-attached drafts in 0_0@0thernes.art Gmail"
   }
 }
