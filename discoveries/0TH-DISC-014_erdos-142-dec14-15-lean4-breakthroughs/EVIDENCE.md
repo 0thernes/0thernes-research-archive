@@ -28,21 +28,21 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/capset_capacity27_axioms.txt` (from `capacity27_record/AXIOMS.txt@1e5df2f8fc74ceb63e9d85d3943672d7826fb252`) |
 | Snapshot SHA-256 | `ac860c5e4e5ada48143c199ff81481a0e50e8a2ca93a33918631d3364ce9349e` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/tower_envelope_record_axioms.txt` (from `lab/tower_envelope_record/axioms.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `0b42066d2771df1eb0fed1bc6a4539ec0544b2a820f73bb8a81c89041741d271` |
+| Snapshot SHA-256 | `b5c4d719b03bb106e5a8899fe94bc31ce18d477b72dfe4fa23380861ec0e05e1` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/subquarter_erdos160_axioms.txt` (from `lab/subquarter_bridges/axioms_erdos160.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `11957fb94dc54822cd71a25465f3faa07d5aa1efce294714e03f335e8bce2e10` |
+| Snapshot SHA-256 | `5e74b09a5066d0e4e7c386a57c020f0b3618d060e04d6856a0712ecc85bb9e20` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/subquarter_ghost16_axioms.txt` (from `lab/subquarter_bridges/axioms_ghost16.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `6d53c3ac446bad174ecc4f06de7926a593c6f06bbd3f9ecf3927292558be9c81` |
+| Snapshot SHA-256 | `99819a579fdefa0d5987cad85907302c313866926e13aaa0a51f7b5a7fdd9be3` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/h5_five_orbit_cover_axioms.txt` (from `lab/h5_five/orbit_cover_axioms.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `62759b4764f911071a17847d54752370a67b539458680b8fd6fb38765f18bb34` |
+| Snapshot SHA-256 | `1a0ddb0f99e10c3360613062e8a44b133a0b43b3e50ad0f4fd55741ce5242cc0` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/h5_five_rust_verify_log.txt` (from `lab/h5_five/rust_verify_log.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `9be28593113ffa45ebd4cd14766d48c78ba41d54c03d77ba1ee72ff6b17f2d9e` |
+| Snapshot SHA-256 | `f44cb1b0563a5d826284613c47e6f3d8ec0b0213953f91d46aa730d2653529fd` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/planar_notch_blowup_axioms.txt` (from `lab/planar_notch_blowup/AXIOMS.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `b6e593a555fb5849bf7eb3f747eb682ee021b7ce1ce83e08983f9b3635e8f3b5` |
+| Snapshot SHA-256 | `25eaf3693d3c1c2bc3000891e902a3198c5f9901ea407344af7e47b0b8ef7c0e` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/ut4_f2_nonabelian_axioms.txt` (from `lab/ut4_f2_nonabelian/axioms.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `99f651ead10e78526c133305306243922478c0660c2b695807161cc5c941ef28` |
+| Snapshot SHA-256 | `156b9d953add2d7a3973921859f314cf377fd54c5094558c01b81d4d0ca7f28d` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/post_szekeres_algebra_axioms.txt` (from `lab/post_szekeres_algebra/axioms.txt@96ee855d3938878d963add52970ccd7e561585ce`) |
-| Snapshot SHA-256 | `65475630ef4b4894b586028c8410b4d332c9e3524dd3b1e939dfed9f5c25a31c` |
+| Snapshot SHA-256 | `d41cbcada34c8b98bf298cecd85f2f08c0669a0c6a7d23c472941c18af9df525` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_KleinBottle_MirrorImmunity.pdf` (from `lab/klein_bottle_immunity/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
 | Snapshot SHA-256 | `7e2f2208b70b45c836f12c458072c9bbec310324f75e58602f00deec2ac45fca` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_Renyi2_Order16_EntanglementSplitting.pdf` (from `lab/renyi2_entanglement_groups/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
@@ -50,11 +50,11 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_UniformPrefix_OneThird_AllK4.pdf` (from `lab/uniform_prefix_k4/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
 | Snapshot SHA-256 | `68abf80a632a8bab2fd8cada948df81c1d172c7d1bb8dcf2f45922fd997e8a62` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/klein_bottle_immunity_axioms.txt` (from `lab/klein_bottle_immunity/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
-| Snapshot SHA-256 | `aaef63387bde951e645e7928ec25b158a6d04f6c1deb26393485ece02c5e3e2e` |
+| Snapshot SHA-256 | `cebfb50e68c69109ee90dcaf9efcc76941de53b83e34836b17950f008e097f0b` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/renyi2_entanglement_groups_axioms.txt` (from `lab/renyi2_entanglement_groups/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
-| Snapshot SHA-256 | `6ed7704dba62fc0c934a13e05d51217aa1524886de8e71a8edbabd7ce078b84f` |
+| Snapshot SHA-256 | `e0325b71972d75c8b05d543b4b505457ddd6af1932782725e3b4526af558c486` |
 | Frozen Snapshot | `discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/uniform_prefix_k4_axioms.txt` (from `lab/uniform_prefix_k4/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6`) |
-| Snapshot SHA-256 | `6e5bf06ab005a8ae63a50b3a6541f15ead1721be8a913bc975f3421ead3b357a` |
+| Snapshot SHA-256 | `395eda93ffdb0ccd50e6ee3ac4f4dec6a5732a3c10c84246814532459fa0c821` |
 
 ## Summary
 
