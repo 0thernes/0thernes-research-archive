@@ -13,10 +13,10 @@ The single public archive of the research of Alexander Stephen Donahue, an indep
 - **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648)
 - **Live Portal:** [`https://0thernes.github.io/0thernes-research-archive/`](https://0thernes.github.io/0thernes-research-archive/)
 - **Contact:** `0_0@0thernes.art` · [0thernes.art](https://0thernes.art) · [github.com/0thernes](https://github.com/0thernes)
-- **Scope:** **73 public research entries** (`43 Tier I + 17 Tier II + 13 Tier III`) + **59 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
+- **Scope:** **74 public research entries** (`43 Tier I + 17 Tier II + 14 Tier III`) + **59 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
 
 <!-- LIVE_ECOSYSTEM_STATUS:START -->
-> **Live Canonical Hub Mirror (`2026-12-15T00:49:47Z`):** Tracking **73 public research entries** (43 Tier I preprints · 17 Tier II builds · 13 Tier III laws/discoveries/atlases) across **65 unique public repositories** and **59 pinned Git submodules** (`14` exact pin matches · `45` active upstream ahead of release pin · `4` archived historical snapshots).  
+> **Live Canonical Hub Mirror (`2026-12-15T00:49:47Z`):** Tracking **74 public research entries** (43 Tier I preprints · 17 Tier II builds · 14 Tier III laws/discoveries/atlases) across **65 unique public repositories** and **59 pinned Git submodules** (`14` exact pin matches · `45` active upstream ahead of release pin · `4` archived historical snapshots).  
 > **Mega-Atlas V2 Cross-Check:** **`0 / 2000` grand open problems retired by this work** · **4 open questions from published preprints answered in Lean 4.35.0** (none peer reviewed; statements and limits in [`RESULTS.md`](RESULTS.md) section A). Full tables: [`registry/LIVE_ECOSYSTEM_MIRROR.md`](registry/LIVE_ECOSYSTEM_MIRROR.md) · [`registry/SOLVED_AND_ATLAS_BRIDGE.md`](registry/SOLVED_AND_ATLAS_BRIDGE.md) · [Live Portal](https://0thernes.github.io/0thernes-research-archive/).
 <!-- LIVE_ECOSYSTEM_STATUS:END -->
 
@@ -213,6 +213,8 @@ Strictly separated from Lean-proved theorems, Tier III preserves SHA-256-verifie
 | `0TH-DISC-010` | `formal_addenda_and_provenance_map` | [`hoggar-bound-lab`](https://github.com/0thernes/hoggar-bound-lab) | Provenance map of 3 historical component papers, `CLAIMS.md`, `ADDENDUM-conjecture-e.md`, exact JSON certificates, and v1.8.0 100-decl axiom log | [Evidence](discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/EVIDENCE.md) |
 | `0TH-DISC-011` | `ecosystem_synthesis_dossier` | [`alife-singularity-omega-package`](https://github.com/0thernes/alife-singularity-omega-package) | 7-repo A-Life Singularity SuperLife Omega Master Dossier PDF (`542 KB` lossless) & SHA-256 manifest (`v3.4.0`, companion to `0TH-BUILD-013`) | [Evidence](discoveries/0TH-DISC-011_alife-singularity-omega-package/EVIDENCE.md) |
 | `0TH-DISC-012` | `interactive_observatory_architecture` | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | 7-repo Omega TriScale Observatory (`v6.7.0`) telemetry, D7RO isolation & 8-page architecture preprint (also `0TH-BUILD-014`) | [Evidence](discoveries/0TH-DISC-012_omega-triscale-observatory/EVIDENCE.md) |
+| `0TH-DISC-014` | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Dec 14–15 Twelve Beyond-the-Frontier Standalone Lean 4 Breakthroughs (13 PDFs, 15 audit logs) | [Evidence](discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/EVIDENCE.md) |
+| `0TH-DISC-015` | `formal_lean4_and_computational_certificates` | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | Dec 15 Five Standalone Omni-Breakthrough Packages (`UnconditionalLasserre` 7,327 LOC, `ConcreteAG35` + 2,759/2,759 `drat-trim` $r_5(\mathbb{F}_5^3)\le 71$ across 1.485B steps, constructive $104/89$ doubling, sub-quarter #160/`[3,16]`/Sabatini, class-3 $Q_{16}$/Hardy #142; 5 PDFs, 75 audited decls) | [Evidence](discoveries/0TH-DISC-015_erdos-142-dec15-omni-breakthroughs/EVIDENCE.md) |
 
 Full Tier III registry: [`registry/LAWS_AND_DISCOVERIES.md`](registry/LAWS_AND_DISCOVERIES.md) · Machine-readable schema: [`registry/LAWS_AND_DISCOVERIES.json`](registry/LAWS_AND_DISCOVERIES.json)
 

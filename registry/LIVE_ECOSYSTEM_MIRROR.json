@@ -7,8 +7,8 @@
   "counts": {
     "tier1_papers": 43,
     "tier2_builds": 17,
-    "tier3_discoveries": 13,
-    "total_entries": 73,
+    "tier3_discoveries": 14,
+    "total_entries": 74,
     "unique_public_repositories": 65,
     "pinned_submodules": 59,
     "exact_pin_match": 14,
@@ -546,7 +546,8 @@
       "repository": "https://github.com/0thernes/erdos-142-atlas",
       "archive_ids": [
         "0TH-2026-042",
-        "0TH-DISC-014"
+        "0TH-DISC-014",
+        "0TH-DISC-015"
       ],
       "tiers": [
         "Tier I",
