@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 42,
+    "tier1_papers": 43,
     "tier2_builds": 17,
     "tier3_discoveries": 13,
-    "total_entries": 72,
-    "unique_public_repositories": 64,
-    "pinned_submodules": 58,
+    "total_entries": 73,
+    "unique_public_repositories": 65,
+    "pinned_submodules": 59,
     "exact_pin_match": 14,
     "ahead_of_pin": 45,
     "historical_archived": 4,
@@ -566,6 +566,32 @@
       "ci_html_url": null,
       "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-fifty-omni-frontier-discoveries",
+      "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
+      "archive_ids": [
+        "0TH-2026-043"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "4f02e4fefd8421377ba0c373d4681f71aec0b406",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-fifty-omni-frontier-discoveries",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
       "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },

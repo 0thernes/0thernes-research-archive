@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-14T23:25:00Z"
+    "updated_utc": "2026-12-15T06:11:18Z"
   },
   "papers": [
     {
@@ -2016,6 +2016,47 @@
       "core_result": "Edition 12.0 (v0.24.0) of the Erd\u0151s #142 Atlas integrates 777 findings, 290 bounds, a 5-paper white-paper suite (E142-P1..P5, 118 pp, 61/61 Git-blob appendix digests verified), a 10-format A24 academic pack (18/18 checks pass, ZIP 3.65 MiB), 22 single-topic journal preprints (Papers 1-21 incl. 2a/2b; 5 priority arXiv tarballs clean-room Tectonic verified with 0 warnings/0 overfulls), 16 standalone Palomar packages, and 614 proved-tier zero-Mathlib Lean 4.35.0 files (13,371 proved theorems, 0 sorries, 0 custom axioms, 1,316 audited root theorems across 27 Verify*Axioms files). Headline v0.24.0 advances: (1) sharded both world-record Behrend reducible towers (TiltedReducibleTower 11 shards; MultiSpeciesReducibleTower 23 shards, r_infty in [0.559472, 0.559714], C' < 2.15549 beating Elsholtz-Roth 2026) via zero-axiom checkPairs_slice_join from 18.4 GiB OOM down to < 2 GiB/shard so both compile and leanchecker-pass LIVE on 16 GiB GitHub Actions CI (with independent numerical optimization confirming 0.559472 achieves 99.9995% of the ~0.559475 multi-species affine/convex ceiling); (2) integrated DS21 Paper 21 (Lasserre3CapSetLinearBarrier 3^n/6, choice-free Lasserre3CapSetUpper compressing the Degree-6 cap-set sandwich 2.666x to [1/6, 47/200], exact F_3^3 floor separation 9 <= L_3^SF <= 91/10 < 10 < 52/5 <= L_2^+, universal infinite-window coprime-step SA_2 no-go for all k >= 5, and exact SA_2(H_17) = 3856/4129 extending unbroken exact SA_2 to 15 rungs k = 3..17); (3) verified & promoted 7 rescued zero-sorry modules (PG(n,3) L_3^+ >= 3^n/7, exact 5-tier cap-set SA tower with 4 zero-axiom phase jumps, odd-abelian monoidal L_2^{loc+} closure) plus the 6-module finite Behrend transfer chain. Build Standard v1.2.0 73/73 (100.0%) and 100% green CI (run 48007948355).",
       "verification_boundary": "Erd\u0151s Problem #142 ($10,000 prize) remains strictly OPEN; no asymptotic formula or order of magnitude for r_k(N) is claimed. All 614 proved-tier Lean 4.35.0 files have 0 sorries, 0 admits, 0 native_decide, and 0 custom axioms (8 fenced open-draft files are strictly isolated by scripts/lean_sorry_fence_audit.py). Both sharded Behrend reducible towers (TiltedReducibleTower, MultiSpeciesReducibleTower), all DS21 Paper 21 modules, all 7 rescued modules, and all 6 Behrend transfer modules now build and leanchecker-pass LIVE inside 16 GiB GitHub Actions CI (263 defaultTargets, 415 lean_lib). Exploratory Moonlab/QGTL/QRNG hardware-entropy experiments remain strictly quarantined in lab/ and methodology Paper 6 with honest null RCTs and zero mentions in pure-math papers. Working preprints are unrefereed and carry no externally minted DOIs or arXiv IDs (docs/SUBMISSION_PACKAGE_V024.md & .zenodo.json prepare human deposit without fabricating identifiers).",
       "falsification_command": "cd repos/erdos-142-atlas && python3 -B scripts/lean_sorry_fence_audit.py && python3 -B scripts/verify_academic_pack.py . --require-zip --strict-current && python3 -B papers/suite/tools/verify_appendices.py --pdf && python3 -B scripts/make_manifest.py --check && (cd lean && lake build TiltedReducibleTower MultiSpeciesReducibleTower VerifyCapSetDeg6SandwichAxioms VerifyV024RescuedAxioms && lake env leanchecker MultiSpeciesReducibleTower && lake env leanchecker Lasserre3CapSetLinearBarrier && lake env leanchecker CapSetSATowerExact && lake env leanchecker Lasserre2AbelianMonoidal)"
+    },
+    {
+      "id": "0TH-2026-043",
+      "slug": "erdos-142-fifty-omni-frontier-discoveries",
+      "title": "Fifty Machine-Checked Omni-Domain Discoveries for Erd\u0151s Problem #142: Zero-Mathlib Lean 4.35.0 Formalizations Across Six Structural Pillars",
+      "domain": "Additive Combinatorics / Spectral Graph Theory / Finite Geometry / Algebraic Topology / Formal Verification",
+      "date_released": "2026-12-14",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
+      "submodule_path": "repos/erdos-142-fifty-omni-frontier-discoveries",
+      "pinned_commit": "4f02e4fefd8421377ba0c373d4681f71aec0b406",
+      "release_url": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-043_erdos-142-fifty-omni-frontier-discoveries/Donahue_2026_Erdos142_Fifty_OmniFrontier_Discoveries.pdf",
+      "pdf_sha256": "5dc292e929d7f41e8e68a46546d3139ddfa6882c939f295a16a9d474663898b8",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "6e5ee2a8a08a7b88c4c2e602445b3aec9484b0a78391ce22abf3f64fa4f8722e",
+      "lean_verification": {
+        "framework": "Pure Lean 4.35.0 zero-Mathlib Palomar formalization (12 Lean files, 50 discoveries Solution.D01-D50, 16 non-vacuity witnesses, 12 formal adversarial counterexamples, 0 sorry, 0 custom axioms, 0 native_decide, 40/50 strictly choice-free with D26 strictly [propext], 50/50 within [propext, Classical.choice, Quot.sound]; verified across 5/5 ABI-compatible independent C++ and Rust kernels plus 4/4 live tamper tests and live Ubuntu GitHub Actions SLSA CI)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/Solution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 50
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/49475781054",
+      "preservation": {
+        "software_heritage": "swh:1:snp:d4221794b97bafa9200f84c3a32fdde53a434dc4",
+        "wayback_machine": null,
+        "doi": "10.5281/zenodo.25224624"
+      },
+      "core_result": "Establishes, verifies in exact integer/rational arithmetic (65/65 pytest), and formally machine-checks 50 distinct discoveries (D01-D50) for Erdos Problem #142 across six structural pillars: anisotropic mixed-radix Behrend ellipsoids (1.7143x matched-N gain, D02), controlled-carry cyclic tensors (2.0x gain over C4, D03), exact r_4(F_5^2)=11 with universal k>=4 slice-rank median-degree involution barrier (D07), exact symplectic Pauli Doily W(3,2) (15 pts, 15 lines, max ovoid 5, max line-free 10, D12), universal all-k (prime and composite) second-difference block induction expanding block windows up to 45.55x at k=101, M=1001 (D14), propext-only reduced Euler sign flip of Delta_3(5..8) = (-1, 0, +1, -2) (D26), exact constant-1 Generalized von Neumann 3-AP control (D29), choice-free constructive Ruzsa triangle inequality and sharp 3-AP-free floor |A+A|>=3|A|-3 (D30), universal all-k Varnavides on Z/pZ (D31), exact all-k D-flow <-> N-flow sandwich (D32), exact-integer biclique Renyi-2 purity law (D33), complete Chandra-Furst-Lipton 3-party NOF equivalence (D34), balanced s-split infinite tracking achieving tau*(k) ~ (1-1/sqrt(k))^2 -> 1 (D36), universal zero-carry Szekeres Klein-bottle immunity for all crystals T_m (D38), strict +1-monotonicity refutation (5->6) and universal +2-pairing for Avoider-Enforcer games (D40), complete linear-window classification and N=2k-1 parity fracture (D41), Euclidean p=2 shell optimality over all L^{2m} norms (D46), exact AGL(1,F_p) cross-ratio orbit completeness yielding p(p-1)x Lasserre-3 compression (D48), and six-pillar unification (D50).",
+      "verification_boundary": "Erdos Problem #142 remains strictly OPEN; no asymptotic formula for r_k(N) or asymptotic exponent improvement over Kelley-Meka or Leng-Sah-Sawhney is claimed. All 50 discoveries pass 5/5 ABI-compatible independent Lean 4.35.0 kernels (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin) across Solution, NonVacuity, and AdversarialTests; the local lean4lean.exe binary embeds 4.35.0-nightly-2026-09-06 and exhibits an external release-.olean header ABI mismatch documented in LIMITATIONS.md. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/1,900 external Mega-Atlas grand problems retired.",
+      "falsification_command": "cd repos/erdos-142-fifty-omni-frontier-discoveries && (cd lean && lake build --wfail && lake env lean VerifyAxioms.lean) && python scripts/test_tamper.py && python scripts/verify_all_50.py && pytest -v"
     }
   ],
   "updated_utc": "2026-12-08T07:54:34Z"
