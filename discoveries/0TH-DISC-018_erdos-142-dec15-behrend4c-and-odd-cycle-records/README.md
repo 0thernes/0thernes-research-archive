@@ -25,3 +25,16 @@
 ## Honest Verification Boundary
 
 Erdős Problem #142 remains strictly OPEN. Both manuscripts are unrefereed preprints prepared with AI assistance under human direction and review; no external DOI or peer review is claimed for these newly frozen PDFs. For `behrend_4c_world_record`, the discrete algebraic carry-exclusion lemmas, geometry/concavity checks, and 10-term `atanh` log conversion are Lean 4 kernel-checked, while the 49,152-bin rational integration and 1,340-breakpoint sensitivity sweep are verified in exact Python `Fraction` arithmetic (with the continuous Fubini/Green–Wolf measure-theoretic step prose-checked in the manuscript).
+
+## Live Public Releases, Clean-Room Ubuntu CI & Upstream PR Receipts (2026-12-15)
+
+- **`teorth/optimizationproblems` PR `#860` (OPEN, MERGEABLE):** `https://github.com/teorth/optimizationproblems/pull/860` (`[Don2026-4c]`, $C_{4c} < 2.505332615^*$ beating `[Gu2026]` PR `#840`, branch `0thernes:don2026-4c-2505332615@db465bc`, `check_pages.py` 0 errors; cross-linked on PR `#857` at `#issuecomment-7739241840` and CI receipt posted at `#issuecomment-7739665713`).
+- **Standalone Behrend `4c` Repo (`v1.0.0`, commit `b321de3d196603a1c2f66bf276dd34514c80d6a8`):**
+  - Release: `https://github.com/0thernes/erdos-142-behrend-4c-world-record/releases/tag/v1.0.0` (PDF + `arxiv_submission.tar.gz` + `VERIFICATION_RECEIPT.txt` + `CHECKSUMS.sha256`)
+  - Clean-Room Ubuntu CI (PASS): `https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/49571752468` (`verify.py --controls` + `lake build` + `VerifyAxioms.lean` strictly `[propext, Quot.sound]` + `leanchecker --fresh Solution`)
+- **Standalone Odd-Cycle Infinite Family Repo (`v1.0.0`, commit `88d41dbb740372441c2d93c46d8670f4cb44a2aa`):**
+  - Release: `https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/releases/tag/v1.0.0` (PDF + `arxiv_submission.tar.gz` + `VERIFICATION_RECEIPT.txt` + `CHECKSUMS.sha256`)
+  - Clean-Room Ubuntu CI (PASS): `https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/49571792749` (`verify.py --controls` + `lake build` + `VerifyAxioms.lean` + `leanchecker --fresh Solution`)
+- **Scholarly Outreach Drafts Staged in `0_0@0thernes.art` (PDF-attached, awaiting author review/send):**
+  - Alex Gu (`phoenix1203@uchicago.edu`): Draft `ID=r3302007350008364123`
+  - Eric Weisstein / Wolfram MathWorld (`eww@wolfram.com`): Draft `ID=r-4851901045293757957`
