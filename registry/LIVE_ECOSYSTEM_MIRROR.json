@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-15T08:32:03Z",
+  "synced_utc": "2026-12-15T09:29:39Z",
   "sync_mode": "live-github-api",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
@@ -563,9 +563,9 @@
       "live_head_commit": "c61fa7f35f935526bdfead8f7a4d715114bb15d8",
       "latest_release_tag": "v0.26.0",
       "pushed_at": "2026-12-15T07:07:26Z",
-      "ci_run_id": 49485168072,
-      "ci_conclusion": "failure",
-      "ci_html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/49485168072",
+      "ci_run_id": 49485168060,
+      "ci_conclusion": "success",
+      "ci_html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/49485168060",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "sync_status": "AHEAD_OF_PIN",
