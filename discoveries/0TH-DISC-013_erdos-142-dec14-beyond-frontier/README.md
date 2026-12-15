@@ -5,7 +5,7 @@
 - **Affiliation:** Independent Researcher, Spokane, Washington, USA
 - **GitHub / Contact:** `https://github.com/0thernes` · `0_0@0thernes.art` · `https://0thernes.art`
 - **Licenses:** Code & Lean 4 formalizations `Apache-2.0`; Manuscripts & documentation `CC-BY-4.0`.
-- **Canonical Frontier Update Commit (Pushed):** `0thernes/erdos-142-state-of-the-frontier@c5d59c0`
+- **Canonical Pushed Commits (`main`):** `erdos-142-atlas@96ee855d` (`v0.27.0`), `erdos-142-frontier-dossier@d718c4f` (`v2.7.0`), `erdos-142-state-of-the-frontier@c3fad29` (`v1.4.0`), `erdos-142-ten-frontiers@1e5df2f` (`v1.0.1`)
 
 ## Contents
 
@@ -22,3 +22,7 @@
    - `OUTREACH_NOTES_2026-12-14.md`
    - `manifests/STRANDED_SUITES_INVENTORY.md` (22,260 stranded `.lean` files hashed across `L:\Erdos 142`)
    - `manifests/verified_8_records.json`
+
+4. **Two Additional Palomar-Packaged Lean 4 Breakthrough Preprints & SHA-256 Manifests (`pdfs/`, `manifests/`):**
+   - `Donahue_2026_all_k_uniform_doubling.pdf` (SHA-256 `e6d832f185d3fb90834acbdc7ed63ffad3f365457c4806b168611dc49cffbf21`, manifest `manifests/BreakthroughSuite1_UniformDoublingK_SHA256SUMS.txt`): **Breakthrough Suite 1** (`lab/uniform_doubling_k/` in Atlas & Dossier) — zero-Mathlib Lean 4.35.0 (`leanchecker` PASS on `PalomarSolution` & `NonVacuity`, 15/15 strictly `[propext, Classical.choice, Quot.sound]`, 3 negative `Falsify/*.lean` controls rejected) proving sharp all-$k$ uniform interval doubling matching the universal ceiling $2 - 1/\lceil k/2 \rceil$ to leading constant $2/k$, plus 7 dual-certified rational doubling bounds strictly surpassing $3/2$ for $k \ge 6, 7, 8, 9, 10, 12, 16$ and exact integer binary-tree Cantor packing corollaries for $k \ge 20, 32, 64, 128$.
+   - `Donahue_2026_planar_notch_obstruction.pdf` (SHA-256 `9659cfc08758c302a0dca4495b9b530f281c53153f5c40fb3f194a19c7352c3e`, manifest `manifests/BreakthroughSuite2_PlanarNotchObstruction_SHA256SUMS.txt`): **Breakthrough Suite 2** (`lab/planar_notch_obstruction/` in Atlas & Dossier) — Lean 4.37.0-rc1 + Mathlib (`c47f9ad906c5ec32a953f99911b446cd26dcc123`, `lake build` 5,757/5,757 exit 0, `leanchecker` PASS on `PalomarSolution` & `NonVacuity`, 9/9 strictly `[propext, Classical.choice, Quot.sound]`, 3 negative `Falsify/*.lean` controls rejected, exact zero-float Python `Fraction` verifier across 5 $\beta$ regimes) proving directly over Mathlib $\mathbb{R}^2$ and 2D Lebesgue outer measure—with zero measurability assumption on $S$ or $f$—that no midpoint-subadditive potential exists on $R_\beta \setminus S$ across the entire continuous regime $\beta \in (1/12, 1/8]$ (including $\beta = 1/10$ and exact upper endpoint $\beta = 1/8$), yielding $K \ge \exp(\Omega_\beta(\delta^{-1/2}))$.
