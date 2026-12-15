@@ -12,7 +12,7 @@ are formalized in Lean 4 (`ConjectureECore.lean`, `ConjectureECones.lean`, `Conj
 ([paper/unified-contextuality.md](../paper/unified-contextuality.md)), after
 [ADDENDUM-c3-all-qubits.md](ADDENDUM-c3-all-qubits.md) (Theorem 17, case C3). Release `v1.2.0` is not
 changed by this file. Obtained on 10 November 2026 by the Claude (Anthropic) line of work, under the
-direction of Alexander S. Donahue, 0thernes LLC.
+direction of Alexander S. Donahue (Independent Researcher, Spokane, Washington).
 
 * **Proof.** Below. It uses two results of the source: the restriction lemma and the graded law
   ([J3, Theorems A and B3]). For case C8 it also uses the identification of [J3, Remark 2].

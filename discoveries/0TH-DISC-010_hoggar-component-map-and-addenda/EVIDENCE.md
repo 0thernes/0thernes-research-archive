@@ -14,7 +14,7 @@
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/PAPER-MAP.md` (from `publication/PAPER-MAP.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
 | Snapshot SHA-256 | `005a9db9e2ba884ee041042b6714447f624d0d9a6d1359baa1f89e34266ac2ce` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/ADDENDUM-conjecture-e.md` (from `publication/ADDENDUM-conjecture-e.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
-| Snapshot SHA-256 | `daffa4f7f4cf71bef1104b2145aa453d905a76dba5b97a392b6266db99a6aa61` |
+| Snapshot SHA-256 | `271f052500a7989f22a00e69418b0767b508e3085354d5b58a7392d8b5e7da08` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/CLAIMS.md` (from `docs/CLAIMS.md@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |
 | Snapshot SHA-256 | `7f280b0a5057a9a460afe0a3d9b9cbab5f942d58c06a9a1f0a64103ab0018bdb` |
 | Frozen Snapshot | `discoveries/0TH-DISC-010_hoggar-component-map-and-addenda/new-formalizations-lean-axioms.log` (from `results/new-formalizations-lean-axioms.log@eb2d83ef72f882b33a89d81bead66def2ab5283d`) |

@@ -5951,7 +5951,7 @@
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean",
       "asked_in": {
         "citation": "M. Mazzotta, Set-theoretical solutions of the pentagon equation: a survey, Communications in Mathematics 33(3) (2025), Section 1 (and 2020 Appendix B)",
-        "url": "https://doi.org/10.46298/cm.13199",
+        "url": "https://doi.org/10.46298/cm.12763",
         "locator": "Section 1 / Appendix B (order-3 classification count)"
       }
     },
@@ -7196,7 +7196,8 @@
       },
       "limits": [
         "Erdős Problem #142 remains OPEN; the 3-species reducible tower improves only the Behrend constant C' < 2.15549 (leaving exponent 1/2 unchanged) and numerical optimization shows 0.559472 reaches 99.9995% of the ~0.559475 multi-species linear-tilt ceiling.",
-        "Working preprints are unrefereed and carry no externally minted DOIs or arXiv IDs."
+        "Working preprints are unrefereed and carry no externally minted DOIs or arXiv IDs.",
+        "Scope clarification (E35): L_3^{SF} denotes the shear-Fourier slice (ShearFourierFeasible), which is strictly distinct from the general degree-6 nonnegativity + F_3 cone (FeasibleL3PlusF3) and full degree-6 SoS/Lasserre."
       ],
       "check": "cd lean && lake build MultiSpeciesReducibleTower VerifyCapSetDeg6SandwichAxioms VerifyV024RescuedAxioms && lake env leanchecker MultiSpeciesReducibleTower && lake env leanchecker Lasserre3CapSetLinearBarrier && lake env leanchecker CapSetSATowerExact && lake env leanchecker Lasserre2AbelianMonoidal"
     },
