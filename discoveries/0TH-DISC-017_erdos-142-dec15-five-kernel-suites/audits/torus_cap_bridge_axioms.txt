@@ -1,0 +1,14 @@
+'TorusCapBridge.reducible_iff_capSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.cap1_le_2' depends on axioms: [propext, Quot.sound]
+'TorusCapBridge.cap3_plane_le_4' depends on axioms: [propext, Quot.sound]
+'TorusCapBridge.cap3_le_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.cap3_unique_Q9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.pellegrino_cap4_le_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.pel20_is_reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.reducible4_le_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.reducible_coset_pullback' depends on axioms: [propext, Quot.sound]
+'TorusCapBridge.torus4_reducible_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCapBridge.ratio_d4_bounds' does not depend on any axioms
+'TorusCapBridge.ratio_d5_exact' does not depend on any axioms
+'TorusCapBridge.ratio_d6_bounds' does not depend on any axioms
+'TorusCapBridge.eg_decay_strict' does not depend on any axioms

@@ -1,0 +1,28 @@
+# 0TH-DISC-017 — Erdős Problem #142 (Dec 15, 2026): Five Sealed Zero-Mathlib Lean 4.35.0 Pure-Kernel Suites (Points 26, 35, 37, Post-Szekeres Echo & Pellegrino Cap Bridge)
+
+- **Author:** Alexander Stephen Donahue (ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))
+- **Affiliation:** Independent Researcher, Spokane, Washington, USA
+- **Date:** 2026-12-15
+- **Canonical Repositories & Annotated Release Tags:**
+  - [`0thernes/erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) @ `f0ab686703220067b584bcf24cba317545d3fd42` · tag **`v0.27.0`**
+  - [`0thernes/erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) @ `2a5940823296d92ea611b0e8f6a508f7e348333d` · tag **`v2.7.0`**
+  - [`0thernes/erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) @ `1d8dea6122932edf17fc894927bc95086c8d804f` · tag **`v1.4.0`**
+  - [`0thernes/erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) @ `003ef670340d583c5a84f10423af4bce673b2bb9` · tag **`v1.1.0`**
+- **Status:** Not externally peer reviewed; AI-assisted formalization disclosed; Erdős Problem #142 remains **OPEN**.
+
+## Five Sealed Zero-Mathlib Lean 4.35.0 Pure-Kernel Suites
+
+| # | Suite (`atlas/lab/` & `dossier/lab/`) | Core Mathematical Result | Axioms & Fresh Kernel Check |
+| :--- | :--- | :--- | :--- |
+| **1** | `slice_rank_torus_decay` (Dossier Point 35) | Zero-Mathlib Ellenberg–Gijswijt slice-rank cap-set bound + universal all-$d$ midpoint-reducible torus decay | Standard axioms strictly within `[propext, Classical.choice, Quot.sound]`; `leanchecker --fresh` EXIT 0 |
+| **2** | `post_szekeres_echo` | Universal all-$m \ge 4$ Szekeres echo `260(+2)` family + $N = 46,127$ tri-residue bridges | Standard axioms strictly within `[propext, Classical.choice, Quot.sound]`; `leanchecker --fresh` EXIT 0 |
+| **3** | `torus_cap_bridge` | Pure-kernel Pellegrino exact cap-set bound $r_3(\mathbb{F}_3^4) = 20$ & midpoint-reducible torus density $v_4 \le 20/81$ | 14/14 decls strictly within `[propext, Classical.choice, Quot.sound]` (4 zero-axiom, 3 choice-free); `leanchecker --fresh` EXIT 0 |
+| **4** | `mor_q71_counting_bridge` (Dossier Point 37 — Morris–Ortega–Rué `arXiv:2607.17746` Q7.1) | Literal `maskFree_iff_KAPFree`, hereditary $2^{r_k(N)} \le I_k(N)$, multi-extremizer lift $3\cdot 2^{r-1} \le I_k(N)$, container-cover ceiling coupled to scale-drop defect $\Delta = q r_k(m) - r_k(qm)$, exact dyadic defect conservation, uniform doubling caps (`160/137`, `3/2`), Multiplicative Bad-Scale Counting Theorem, and pure-kernel finite census ($k=3, N=1..7$; $k=4, N=1..6$) | 25/25 decls strictly within `[propext, Classical.choice, Quot.sound]` (18/25 choice-free, census `[propext]`); `leanchecker --fresh` EXIT 0 on all 3 modules + Python exact oracle (`3/3` adversarial false controls rejected) |
+| **5** | `sa3_refutes_8_over_21` (Dossier Point 26 & Finding #24) | Compact 11-integer closed-form Round-3 Sherali–Adams witness $50/131 > 8/21$ using only 3 triple gap ratios (`1:1, 1:2, 1:3`) and zero 4-point gap-shape tables, plus choice-free `3×3` Cramer specialization bridge (`cramer_3x3_identity`, `poly3_specialization_nonzero`) and 0-axiom 256-atom & strict rational ladder checks | 16/16 decls strictly within `[propext, Classical.choice, Quot.sound]` (0 axioms on `all_256_atoms_nonneg_fin` & `sa3_strict_rational_ladder`, choice-free Cramer); `leanchecker --fresh` EXIT 0 on all 3 modules + Python exact verification across all `397,231` 3-plane intersections of the 162-plane $\mathbb{Q}^3$ arrangement (`min_atom = 0, min_lift = 0`, `3/3` adversarial perturbations rejected) |
+
+## Cryptographic Integrity & Verification Boundaries
+
+- Every Lean 4.35.0 suite compiles cleanly with `autoImplicit = false`, `-DwarningAsError=true`, zero `sorry`, zero `admit`, zero `native_decide`, zero `bv_decide`, and zero custom axioms, and passes independent zero-cache replay via `lake env leanchecker --fresh`.
+- The master release pack `Dec14_2026_Breakthroughs` is sealed by a live DigiCert RFC 3161 TSA timestamp (`Dec 15 06:57:33 2026 GMT`, archived in `receipts/dec14_2026_breakthroughs_sha256sums.txt.tsr`).
+- For `mor_q71_counting_bridge`, asymptotic Balogh–Morris–Samotij hypergraph container existence is formulated parametrically via an explicit container-cover hypothesis (`ContainerCover`), keeping all proved consequences unconditional on that cover. For `sa3_refutes_8_over_21`, the Lean kernel verifies all 256 atom inequalities, the strict rational ladder `50/131 > 8/21`, and the `3×3` rational Cramer specialization theorem, while the exhaustive 397,231-vertex sweep of the 162-plane $\mathbb{Q}^3$ arrangement is certified by the standalone zero-float Python `Fraction` oracle.
+- No external Zenodo DOI, arXiv ID, or Palomar Registry ID is fabricated here; Zenodo-ready metadata (`zenodo_bundle_metadata.json` with structured DataCite `related_identifiers`) and Palomar `formalization.yaml` v0.4 manifests are staged in the release pack pending human authentication and recovery of `submit.palomar-registry.org`.
