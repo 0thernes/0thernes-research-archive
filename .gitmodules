@@ -178,3 +178,9 @@
 [submodule "repos/erdos-142-all-order-lasserre"]
 	path = repos/erdos-142-all-order-lasserre
 	url = https://github.com/0thernes/erdos-142-all-order-lasserre.git
+[submodule "repos/erdos-142-behrend-4c-multitier"]
+	path = repos/erdos-142-behrend-4c-multitier
+	url = https://github.com/0thernes/erdos-142-behrend-4c-multitier.git
+[submodule "repos/erdos-142-gameproof-oscillation"]
+	path = repos/erdos-142-gameproof-oscillation
+	url = https://github.com/0thernes/erdos-142-gameproof-oscillation.git

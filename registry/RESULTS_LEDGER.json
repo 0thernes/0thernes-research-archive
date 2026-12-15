@@ -7585,6 +7585,116 @@
         "Super-constant Lasserre order r = omega(1) (such as r = Omega(log N)) is not ruled out. Not peer reviewed."
       ],
       "check": "lake build && lake env lean VerifyAxioms.lean && python verify_all_order_lasserre.py"
+    },
+    {
+      "n": 135,
+      "archive_id": "0TH-2026-045",
+      "key": "E142-BEHREND-K16",
+      "status": "ACTIVE",
+      "title": "Certified K=16 multi-tier signed-displacement torus tower giving C_2 < 2.50533574 for Behrend constant 4c",
+      "statement": "Proves mixed-tier displacement exclusion, local-curvature chord bounds, exactness of all 272 cuts of a K=16 signed-displacement torus tower, and rational Taylor/arctanh log bounds yielding lambda >= 0.58051756, C_e < 2.08582882, and C_2 < 2.50533574 in zero-Mathlib Lean 4.35.0, paired with a 272,033-cell zero-float exact rational cell verifier.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Pure Lean 4.35.0 zero-Mathlib Palomar v0.4 formalization (9 Lean files, 22 VerifyAxioms declarations including Solution.solve_1..solve_5, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 6/6 independent C++ and Rust kernels including nanoda_bin 4,528 decls plus 2/2 live tamper rejections, 272,033-cell zero-float exact rational verifier, and live Ubuntu GitHub Actions CI); Ubuntu GitHub Actions CI (49551669973), Zenodo DOI 10.5281/zenodo.25226958, SWHID swh:1:snp:51a8b7991b02761bdeb1c7715a8614b59f1465ec, and ORCID 0009-0006-8168-9648.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MultiTier4cSolution.solve_1_displacement_identity",
+          "file": "Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "MultiTier4cSolution.solve_2_mixed_tier_lemma2",
+          "file": "Solution.lean",
+          "line": 27
+        },
+        {
+          "decl": "MultiTier4cSolution.solve_3_local_curvature_chord",
+          "file": "Solution.lean",
+          "line": 31
+        },
+        {
+          "decl": "MultiTier4cSolution.solve_4_k16_all_272_cuts_exact",
+          "file": "Solution.lean",
+          "line": 34
+        },
+        {
+          "decl": "MultiTier4cSolution.solve_5_world_record_constants",
+          "file": "Solution.lean",
+          "line": 37
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "058898eaf14d939fa940fc19a2773548d3f8b75c",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 remains strictly OPEN; this certifies an improved Behrend 4c leading constant, not an asymptotic formula for r_3(N).",
+        "Contemporaneous unformalized work by Alex Gu (FireflySentinel/optimization-constants-llm-experiment@313f0c2, 14 Dec 2026) reports a tighter Python-checked row-state bound C_2 < 2.505333822*; the present entry is a 6-kernel Lean 4.35.0 formalization of the K=16 multi-tier signed-displacement tower (2.50533574, improving ZachL111's 2.50533581 at N=16,000).",
+        "The 272,033-cell grid verification runs in exact rational arithmetic via verify_multitier_4c.py alongside the Lean-certified 272 cuts and algebraic/log bounds; not peer reviewed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && python verify_multitier_4c.py"
+    },
+    {
+      "n": 136,
+      "archive_id": "0TH-2026-046",
+      "key": "E142-GAMEPROOF-OSC",
+      "status": "ACTIVE",
+      "title": "Game-proof specification theory, bounded-syntax anti-exploit barrier, and fixed-radix oscillation dichotomy for Erdos #142",
+      "statement": "Proves vacuity of naive existential asymptotic specifications and finite-table lookup exploits, establishes completeness of bounded-syntax AST enumeration allExprsLe with a cardinality barrier defeating infinite families while encoding classical asymptotics at tiny AST size, and proves an exact discrete-dimension resonance/anti-resonance oscillation dichotomy separating impossible fixed-radix literal asymptotics from valid log-scale asymptotics.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Pure Lean 4.35.0 zero-Mathlib Palomar v0.4 formalization (8 Lean files, 18 VerifyAxioms declarations including 9 Solution.proof_* theorems and 9 AdversarialTests, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 6/6 independent C++ and Rust kernels including nanoda_bin 4,644 decls plus 2/2 live tamper rejections, 14,625-check exact rational oracle, and live Ubuntu GitHub Actions CI); Ubuntu GitHub Actions CI (49553217445), Zenodo DOI 10.5281/zenodo.25240338, SWHID swh:1:snp:44e0c01324290f295f84afe6c334ba882f028f6e, and ORCID 0009-0006-8168-9648.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Solution.proof_naive_existential_spec_vacuous",
+          "file": "Solution.lean",
+          "line": 23
+        },
+        {
+          "decl": "Solution.proof_finite_table_lookup_exploit",
+          "file": "Solution.lean",
+          "line": 26
+        },
+        {
+          "decl": "Solution.proof_allExprsLe_complete",
+          "file": "Solution.lean",
+          "line": 29
+        },
+        {
+          "decl": "Solution.proof_bounded_syntax_defeats_infinite_family",
+          "file": "Solution.lean",
+          "line": 32
+        },
+        {
+          "decl": "Solution.proof_fixed_radix_literal_asymptotic_impossible",
+          "file": "Solution.lean",
+          "line": 46
+        },
+        {
+          "decl": "Solution.proof_fixed_radix_log_asymptotic_succeeds",
+          "file": "Solution.lean",
+          "line": 50
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c1111ac180586c168c82d492820ccc3d15f11ad8",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 remains strictly OPEN; these results constrain formal asymptotic specification design and fixed-radix models rather than determining r_k(N).",
+        "Bounded-AST guarantees depend on the fixed expression grammar Expr; extending the grammar requires re-checking the decidable enumeration bound. Not peer reviewed."
+      ],
+      "check": "lake build && lake env lean VerifyAxioms.lean && python verify_gameproof_oscillation.py"
     }
   ],
   "updated_utc": "2026-12-15T06:13:45Z"

@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 44,
+    "tier1_papers": 46,
     "tier2_builds": 17,
     "tier3_discoveries": 17,
-    "total_entries": 78,
-    "unique_public_repositories": 67,
-    "pinned_submodules": 60,
+    "total_entries": 80,
+    "unique_public_repositories": 69,
+    "pinned_submodules": 62,
     "exact_pin_match": 13,
     "ahead_of_pin": 46,
     "historical_archived": 4,
@@ -599,6 +599,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-behrend-4c-multitier",
+      "repository": "https://github.com/0thernes/erdos-142-behrend-4c-multitier",
+      "archive_ids": [
+        "0TH-2026-045"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "058898eaf14d939fa940fc19a2773548d3f8b75c",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-behrend-4c-multitier",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos-142-fifty-omni-frontier-discoveries",
       "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
       "archive_ids": [
@@ -648,6 +674,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-gameproof-oscillation",
+      "repository": "https://github.com/0thernes/erdos-142-gameproof-oscillation",
+      "archive_ids": [
+        "0TH-2026-046"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "c1111ac180586c168c82d492820ccc3d15f11ad8",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-gameproof-oscillation",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

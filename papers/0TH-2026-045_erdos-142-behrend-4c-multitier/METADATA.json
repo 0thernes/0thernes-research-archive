@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-045",
+  "slug": "erdos-142-behrend-4c-multitier",
+  "title": "A Certified Multi-Tier Signed-Displacement Torus Tower for Behrend's Constant 4c",
+  "domain": "Additive Combinatorics / Discrete Geometry / Exact Interval Certification / Formal Verification",
+  "date_released": "2026-12-15",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-behrend-4c-multitier",
+  "submodule_path": "repos/erdos-142-behrend-4c-multitier",
+  "pinned_commit": "058898eaf14d939fa940fc19a2773548d3f8b75c",
+  "release_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/releases/tag/v1.0.0",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-045_erdos-142-behrend-4c-multitier/MultiTier4c_WorldRecord_Erdos142.pdf",
+  "pdf_sha256": "1531c4c6216b010d162940f332d02570379c5549e8275f33f10b5e9b1f4bb5bf",
+  "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/releases/download/v1.0.0/arxiv_MultiTier4c_WorldRecord_Erdos142.tar.gz",
+  "arxiv_bundle_sha256": "18dacc9e0750fd2f27e5e782ddb2232d7be2f2cf8c35302e56225738c9594f2e",
+  "lean_verification": {
+    "framework": "Pure Lean 4.35.0 zero-Mathlib Palomar v0.4 formalization (9 Lean files, 22 VerifyAxioms declarations including Solution.solve_1..solve_5, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 6/6 independent C++ and Rust kernels including nanoda_bin 4,528 decls plus 2/2 live tamper rejections, 272,033-cell zero-float exact rational verifier, and live Ubuntu GitHub Actions CI)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "Solution.lean",
+    "axiom_audit_file": "VerifyAxioms.lean",
+    "audited_theorems": 22
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49551669973",
+  "preservation": {
+    "software_heritage": "swh:1:snp:51a8b7991b02761bdeb1c7715a8614b59f1465ec",
+    "wayback_machine": null,
+    "doi": "10.5281/zenodo.25226958"
+  },
+  "core_result": "Formulates and machine-checks a K=16 multi-tier signed-displacement torus tower for Behrend's constant 4c, certifying all 272 discrete cuts and 272,033 exact rational cells without floating point to prove lambda >= 0.58051756, C_e < 2.08582882, and C_2 < 2.50533574 (strictly improving ZachL111's 2.50533581 at half the grid resolution N=16,000), while explicitly acknowledging Alex Gu's contemporaneous 14 Dec 2026 unformalized Python-checked row-state bound 2.505333822*.",
+  "verification_boundary": "Erdos Problem #142 remains strictly OPEN. This result improves the formalized zero-Mathlib Lean 4.35.0 certificate for the Behrend 4c tower constant to C_2 < 2.50533574 (lambda >= 0.58051756), while contemporaneous unformalized row-state work by Alex Gu (FireflySentinel, 14 Dec 2026, 2.505333822*) reaches a tighter numerical bound using an h-memory DP architecture. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
+  "falsification_command": "cd repos/erdos-142-behrend-4c-multitier && lake build && lake env lean VerifyAxioms.lean && python verify_multitier_4c.py"
+}
