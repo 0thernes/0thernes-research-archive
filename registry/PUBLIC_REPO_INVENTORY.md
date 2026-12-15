@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-15T19:24:03Z` · **Public non-fork repositories:** `144` · **Registered:** `103` · **Unregistered candidates:** `41`
+**Synced (UTC):** `2026-12-15T20:27:29Z` · **Public non-fork repositories:** `144` · **Registered:** `103` · **Unregistered candidates:** `41`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
