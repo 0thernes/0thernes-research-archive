@@ -153,18 +153,18 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-032"]["version"] == "v1.0.0"
     assert papers["0TH-2026-032"]["lean_verification"]["audited_theorems"] == 139
     assert papers["0TH-2026-031"]["slug"] == "pauli-doily-bridge"
-    assert papers["0TH-2026-031"]["version"] == "v2.2.0"
-    assert papers["0TH-2026-031"]["lean_verification"]["audited_theorems"] == 62
+    assert papers["0TH-2026-031"]["version"] == "v2.3.0"
+    assert papers["0TH-2026-031"]["lean_verification"]["audited_theorems"] == 68
     assert papers["0TH-2026-030"]["slug"] == "erdos-142-frontier-dossier"
     assert papers["0TH-2026-030"]["version"] == "v2.1.0"
     assert papers["0TH-2026-030"]["lean_verification"]["audited_theorems"] == 132
     assert papers["0TH-2026-029"]["slug"] == "barker-hadamard-frontier"
     assert papers["0TH-2026-006"]["version"] == "v2.7.1"
     assert papers["0TH-2026-006"]["lean_verification"]["audited_theorems"] == 903
-    assert papers["0TH-2026-009"]["version"] == "v3.8.0"
-    assert papers["0TH-2026-009"]["lean_verification"]["audited_theorems"] == 3238
-    assert papers["0TH-2026-009"]["lean_verification"]["comparator_targets"] == 35
-    assert papers["0TH-2026-009"]["lean_verification"]["explicit_print_axioms"] == 300
+    assert papers["0TH-2026-009"]["version"] == "v3.9.0"
+    assert papers["0TH-2026-009"]["lean_verification"]["audited_theorems"] == 3361
+    assert papers["0TH-2026-009"]["lean_verification"]["comparator_targets"] == 37
+    assert papers["0TH-2026-009"]["lean_verification"]["explicit_print_axioms"] == 319
     assert papers["0TH-2026-004"]["version"] == "v2.3.0"
     assert papers["0TH-2026-011"]["version"] == "v2.5.0"
     assert papers["0TH-2026-012"]["version"] == "v5.4.0"

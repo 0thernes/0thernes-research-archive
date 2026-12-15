@@ -2158,18 +2158,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_square_degree",
           "file": "lean/Solution.lean",
-          "line": 114
+          "line": 116
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_disjoint_pentagram_degree",
           "file": "lean/Solution.lean",
-          "line": 123
+          "line": 125
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "NONE_FOUND"
@@ -2216,13 +2216,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_jonah_conjecture_e_all_nine_cases",
           "file": "lean/Solution.lean",
-          "line": 86
+          "line": 88
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2266,13 +2266,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_infinite_nonclosed_saturated_family",
           "file": "lean/Solution.lean",
-          "line": 62
+          "line": 64
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -2311,13 +2311,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_c3_exact_binary_optima",
           "file": "lean/Solution.lean",
-          "line": 75
+          "line": 77
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NOT_SEARCHED"
@@ -2364,13 +2364,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_spectral_floor",
           "file": "lean/Solution.lean",
-          "line": 39
+          "line": 41
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2413,18 +2413,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_w72_ge_1455",
           "file": "lean/Solution.lean",
-          "line": 104
+          "line": 106
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_q9plus_ge_6444",
           "file": "lean/Solution.lean",
-          "line": 109
+          "line": 111
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_NARROWER",
         "prior_work": "OVERLAP_FOUND"
@@ -2467,18 +2467,18 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_peres_mermin_sharp_minimum",
           "file": "lean/Solution.lean",
-          "line": 132
+          "line": 134
         },
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_sequential_hitting_bound",
           "file": "lean/Solution.lean",
-          "line": 138
+          "line": 140
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -2525,9 +2525,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "KNOWN"
@@ -6594,28 +6594,28 @@
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1a",
           "file": "lean/Solution.lean",
-          "line": 27
+          "line": 28
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1b",
           "file": "lean/Solution.lean",
-          "line": 28
+          "line": 29
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1c",
           "file": "lean/Solution.lean",
-          "line": 29
+          "line": 30
         },
         {
           "decl": "PauliDoilyBridge.Palomar.prove_t1d",
           "file": "lean/Solution.lean",
-          "line": 30
+          "line": 31
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "fdb2b97820f9826aa66b0afec4f8cfe6ac0615de",
+      "audited_commit": "47bd84811a8a3a1e840b512aad6d0f34090c1928",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6871,13 +6871,13 @@
         {
           "decl": "PauliContextualityLab.ComparatorTarget.target_octad_troilies_exact_308",
           "file": "lean/Solution.lean",
-          "line": 317
+          "line": 319
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -6922,9 +6922,9 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "fdb2b97820f9826aa66b0afec4f8cfe6ac0615de",
+      "audited_commit": "47bd84811a8a3a1e840b512aad6d0f34090c1928",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "OVERLAP_FOUND"
@@ -7016,9 +7016,9 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "fdb2b97820f9826aa66b0afec4f8cfe6ac0615de",
+      "audited_commit": "47bd84811a8a3a1e840b512aad6d0f34090c1928",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -7068,9 +7068,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -7250,9 +7250,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "c114dd1e81ebe02579ca36cc404e08f8a40d07bc",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -7297,9 +7297,9 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "fdb2b97820f9826aa66b0afec4f8cfe6ac0615de",
+      "audited_commit": "47bd84811a8a3a1e840b512aad6d0f34090c1928",
       "audit": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
@@ -7366,6 +7366,172 @@
         "Independent multi-kernel verification covers 5/5 ABI-compatible Lean 4.35.0 kernels (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin); the local lean4lean.exe binary targets 4.35.0-nightly-2026-09-06 and exhibits an external release-.olean header mismatch documented in LIMITATIONS.md."
       ],
       "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && cd .. && python scripts/test_tamper.py && python scripts/verify_all_50.py && pytest -v"
+    },
+    {
+      "n": 131,
+      "archive_id": "0TH-2026-009",
+      "key": "T1-QuasiQuadricExact",
+      "status": "ACTIVE",
+      "title": "Theorem 29: exact contextuality degrees 55, 107, 123 and 127 of four four-qubit quasi-quadrics",
+      "statement": "A GF(2) negative-parity-circuit packing lemma gives a lower bound on contextuality degree; kernel-checked circuit packings and matching valuations give d(K_95) = 55, d(K_103) = 107, d(S_B^(4)) = 123 (64 above its spectral floor 59) and d(S_B^+) = 127, closing the four brackets of Theorem 25.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Packing certificates (QuasiQuadricExactData.lean) are checked by the Lean kernel; Target 36 of the 37-target six-kernel comparator in CI run 49480706402.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.parity_circuit_packing_lower_bound",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1030
+        },
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.k95_exact_degree_55",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1200
+        },
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.k103_exact_degree_107",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1211
+        },
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.sb4flip_exact_degree_123",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1222
+        },
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.sb_aug_exact_degree_127",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1234
+        },
+        {
+          "decl": "HoggarBound.QuasiQuadricExact.theorem_29_quasi_quadric_exact_closures",
+          "file": "lean/HoggarBound/QuasiQuadricExact.lean",
+          "line": 1246
+        },
+        {
+          "decl": "PauliContextualityLab.ComparatorTarget.target_quasi_quadric_exact_closures",
+          "file": "lean/Solution.lean",
+          "line": 403
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The four configurations are the specific quasi-quadric residuals defined in Theorem 25 of this work, arising from the Saniga-Muller correspondence; no general formula for quasi-quadric degrees is claimed.",
+        "Not peer reviewed. The packing certificates were found by computer search; only their checking is in the Lean kernel."
+      ],
+      "check": "cd lean && lake build HoggarBound.QuasiQuadricExact Solution VerifyAll && lake env lean VerifyAll.lean && lake comparator --config comparator.json --paranoid"
+    },
+    {
+      "n": 132,
+      "archive_id": "0TH-2026-009",
+      "key": "T1-Q7MinusKramers28",
+      "status": "ACTIVE",
+      "title": "Theorem 30: Kramers 28 x 28 reduction and kernel-checked Q-(7,2) certificates for all 42 W(5,2) orbits",
+      "statement": "For every section mask on W(5,2), the Q-(7,2) completion form has 28 x 28 Kramers-Hermitian block structure. With certificate soundness for Gaussian-integer Cholesky and frustrated-triangle cuts, the kernel checks that every +-1 extension of each of the 42 Sp(6,2) orbit representatives (n <= 92) violates at least 315 contexts of Q-(7,2).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "All 42 certificates are checked in the dedicated CI job lean-verify-q7minus42 (run 49480706402); the conjunction with orbits 41 and 24 is comparator Target 37.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "HoggarBound.Q7MinusKernelCerts.lambda_kramers_block",
+          "file": "lean/HoggarBound/Q7MinusKernelCerts.lean",
+          "line": 918
+        },
+        {
+          "decl": "HoggarBound.Q7MinusKernelCerts.q7minus_orbit_cert_sound",
+          "file": "lean/HoggarBound/Q7MinusKernelCerts.lean",
+          "line": 2477
+        },
+        {
+          "decl": "HoggarBound.Q7MinusKernelCerts.theorem_30_kramers28_soundness_and_sharp_orbits",
+          "file": "lean/HoggarBound/Q7MinusKernelCerts.lean",
+          "line": 2731
+        },
+        {
+          "decl": "HoggarBound.Q7MinusVerifyAll.theorem_30_all_42_orbits_ge_315",
+          "file": "lean/VerifyQ7Minus42.lean",
+          "line": 39
+        },
+        {
+          "decl": "PauliContextualityLab.ComparatorTarget.target_kramers28_soundness_and_sharp_orbits",
+          "file": "lean/Solution.lean",
+          "line": 426
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "5c4a55e41181b88e347a823091602fa394859690",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_NARROWER",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "The value d(Q-(7,2)) = 315 is Jonah's earlier computer-assisted result (doi:10.5281/zenodo.23510634, unreviewed); this entry formalizes the per-orbit certificates, not a new value.",
+        "The formal statement is per orbit representative. The census reducing every valuation to the 42 representatives is the external C11 program w52_census_verify.c, so d(Q-(7,2)) >= 315 is not a single kernel theorem here."
+      ],
+      "check": "cd lean && lake build VerifyQ7Minus42 && lake env lean VerifyQ7Minus42.lean"
+    },
+    {
+      "n": 133,
+      "archive_id": "0TH-2026-031",
+      "key": "QCB-010",
+      "status": "ACTIVE",
+      "title": "Zero-Classical.choice parity-circuit proof of quasi-quadric degrees 55, 107, 123 and 127",
+      "statement": "In zero-Mathlib, zero-Classical.choice Lean 4.35.0: a GF(2) negative-parity-circuit packing lower bound and kernel-checked certificates give d(K_95) = 55, d(K_103) = 107, d(S_B^(4)) = 123 (64 above the spectral floor 59) and d(S_B^+) = 127.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "68/68 audited declarations strictly in [propext, Quot.sound], 43 Palomar targets across 6 independent kernels; four-way bit-exact parity across Lean, Safe Rust, ISO C11 and Python (digest 6dd2e4a1bc9d39bd).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliDoilyBridge.QuasiQuadricExact.parity_circuit_packing_lower_bound",
+          "file": "lean/PauliDoilyBridge/QuasiQuadricExact.lean",
+          "line": 1016
+        },
+        {
+          "decl": "PauliDoilyBridge.QuasiQuadricExact.t10a_parity_circuit_packing_soundness_and_k95_exact_55",
+          "file": "lean/PauliDoilyBridge/QuasiQuadricExact.lean",
+          "line": 1174
+        },
+        {
+          "decl": "PauliDoilyBridge.QuasiQuadricExact.t10b_k103_exact_107",
+          "file": "lean/PauliDoilyBridge/QuasiQuadricExact.lean",
+          "line": 1188
+        },
+        {
+          "decl": "PauliDoilyBridge.QuasiQuadricExact.t10c_sb4flip_exact_123_beats_floor_by_64",
+          "file": "lean/PauliDoilyBridge/QuasiQuadricExact.lean",
+          "line": 1198
+        },
+        {
+          "decl": "PauliDoilyBridge.QuasiQuadricExact.t10d_sb_aug_exact_127_and_qq_digest",
+          "file": "lean/PauliDoilyBridge/QuasiQuadricExact.lean",
+          "line": 1209
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "47bd84811a8a3a1e840b512aad6d0f34090c1928",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Same four values as companion result R131 (0TH-2026-009, Theorem 29); this is an independent constructive formalization without Mathlib or Classical.choice, not a second discovery.",
+        "Not peer reviewed; the certificates were found by computer search and are checked, not derived, in the kernel."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json --paranoid"
     }
   ],
   "updated_utc": "2026-12-15T06:13:45Z"
