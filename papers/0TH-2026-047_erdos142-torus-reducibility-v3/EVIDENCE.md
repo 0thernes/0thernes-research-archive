@@ -17,7 +17,7 @@
 | Frozen PDF SHA-256 | `14e74e44d9475a0dcb8452bbde9063bb8e79ff5af109af30f255a025ad8ed340` |
 | arXiv / Source Bundle SHA-256 | `197a11baa405bb5afbf05fbbbf7a97fc5030f1635d3d8c93107c8a48f113de04` |
 | CI Verification Run | https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/49581703136 |
-| Software Heritage SWHID | `swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9` |
+| Software Heritage SWHID | `swh:1:snp:6cb8d07429444f10fff940b3bfcae6dac6f88834` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25242519 |
 

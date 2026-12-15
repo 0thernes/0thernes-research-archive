@@ -7747,7 +7747,7 @@
       "statement": "Proves complete residue-class rigidity, MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s for 0 <= s <= 3, r_p(m+2) = r_p(m+3) = (p-1)^2), and exact minimal transversal counts (p, 1+p(p-1), 2p+(p-2)p^2) in zero-Mathlib Lean 4.35.0 for all primes p >= 29, plus pure-kernel BlockCert refutations for p = 5 and p = 7 and non-class witnesses at (5,1), (5,2), (7,2).",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (10 Lean files, 7 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 60,822 decls, 6/6 exact Python oracle, and GREEN Ubuntu GitHub Actions CI run 49573144020).",
+      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (10 Lean files, 7 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 60,822 decls, 6/6 exact Python oracle, GREEN Ubuntu GitHub Actions CI run 49573144020, and PASSED official Palomar Registry bubblewrap verification run 49585909545, submission vz1n14clcse3).",
       "asked_in": null,
       "lean": [
         {
@@ -7794,7 +7794,7 @@
       "statement": "Proves that four consecutive squared-norm spheres {R..R+3} in base 2b-1 are 4-AP-free, allow 3-APs (sharp at width 4), achieve 4*b^d <= (d*(b-1)^2+4)*|S|, and leave only ABBA under 2-colorings; proves base-p product lifting, deterministic k^5 <= 59049*N^3 for all N >= 1 (Z/41Z 9-coloring), all-prime cubic-norm ABBA obstruction (p >= 5), prefix-2/3 Roth lower reduction, and h_160(12) = 3, h_160(13) = 4.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (6 Lean files, 8 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 59,662 decls, 6/6 exact Python oracle, and GREEN Ubuntu GitHub Actions CI run 49573362119).",
+      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (6 module-clean Lean files, 8 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 59,662 decls, 6/6 exact Python oracle, and GREEN Ubuntu GitHub Actions CI run 49586600470).",
       "asked_in": null,
       "lean": [
         {
@@ -7824,7 +7824,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "732d1e10f83b5eba904225aefa4479d453ef9b7b",
+      "audited_commit": "6571068ca899ed9aea5c73f80324eb55e8c4f068",
       "audit": {
         "date": "2026-12-15",
         "rebuild": "PASS",

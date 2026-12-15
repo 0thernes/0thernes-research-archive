@@ -2215,7 +2215,7 @@
       },
       "ci_run_url": "https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/49581703136",
       "preservation": {
-        "software_heritage": "swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9",
+        "software_heritage": "swh:1:snp:6cb8d07429444f10fff940b3bfcae6dac6f88834",
         "wayback_machine": null,
         "doi": "10.5281/zenodo.25242519"
       },
@@ -2244,7 +2244,7 @@
       "arxiv_bundle_url": "https://github.com/0thernes/erdos142-mrst-all-prime/releases/download/v1.0.0/arxiv_submission.tar.gz",
       "arxiv_bundle_sha256": "ed89b28a13e6476c9744146dcbf0b50bc46e65be38bb18015e8bcc11c2ae3741",
       "lean_verification": {
-        "framework": "Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (10 Lean files, 7 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 59,389 decls, con-ron --verified 59,389 decls, nanoda_bin 60,822 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI)",
+        "framework": "Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (10 Lean files, 7 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 59,389 decls, con-ron --verified 59,389 decls, nanoda_bin 60,822 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI 49573144020; PASSED official Palomar Registry bubblewrap multi-kernel verification run 49585909545, submission vz1n14clcse3)",
         "axiom_allowlist": [
           "propext",
           "Classical.choice",
@@ -2256,12 +2256,12 @@
       },
       "ci_run_url": "https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/49573144020",
       "preservation": {
-        "software_heritage": "swh:1:rev:9cb05ccbd6627efda442499a544c0402c5e702cd",
+        "software_heritage": "swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a",
         "wayback_machine": null,
         "doi": null
       },
       "core_result": "End-to-end zero-Mathlib Lean 4.35.0 proof of complete residue-class rigidity, MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s, r_p(m+2) = r_p(m+3) = (p-1)^2), and exact extremal minimal transversal counts (p, 1+p(p-1), 2p+(p-2)p^2) for all primes p >= 29, together with pure-kernel BlockCert decision-tree refutations for p = 5 (854 DFS nodes) and p = 7 (4,906 DFS nodes) and explicit non-class witnesses at (5,1), (5,2), and (7,2).",
-      "verification_boundary": "Proves MRST Conjecture 4.2 inside Lean 4.35.0 unconditionally for all primes p >= 29 and p in {5, 7}; the five intermediate primes {11, 13, 17, 19, 23} are certified externally by Deldor14 DRAT traces (p <= 31) and standalone Rust RUP/RAT checking rather than inside this Lean kernel. Intrinsic ISO/IEC 18670 Git-object revision SWHID recorded for pinned commit 9cb05ccbd662; Software Heritage Save Code Now snapshot ingestion pending anonymous API rate-limit reset. Erdos Problem #142 remains strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
+      "verification_boundary": "Proves MRST Conjecture 4.2 inside Lean 4.35.0 unconditionally for all primes p >= 29 and p in {5, 7} (passed official Palomar Registry bubblewrap verification run 49585909545, submission vz1n14clcse3); the five intermediate primes {11, 13, 17, 19, 23} are certified externally by Deldor14 DRAT traces (p <= 31) and standalone Rust RUP/RAT checking rather than inside this Lean kernel. Permanent Software Heritage full snapshot swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a archived (request #2766143); Zenodo draft 25244204 saved with reserved DOI 10.5281/zenodo.25244204 awaiting manual depositor publish (doi stays null until published). Erdos Problem #142 remains strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
       "falsification_command": "cd repos/erdos142-mrst-all-prime && lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
     },
     {
@@ -2277,7 +2277,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap",
       "submodule_path": "repos/erdos142-erdos160-upper-direct4ap",
-      "pinned_commit": "732d1e10f83b5eba904225aefa4479d453ef9b7b",
+      "pinned_commit": "6571068ca899ed9aea5c73f80324eb55e8c4f068",
       "release_url": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-049_erdos142-erdos160-upper-direct4ap/QuadSphere_4AP_Erdos160_Sub35.pdf",
@@ -2285,7 +2285,7 @@
       "arxiv_bundle_url": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/releases/download/v1.0.0/arxiv_submission.tar.gz",
       "arxiv_bundle_sha256": "3cbfbb4bf356ef1253545a53639534da51fcab109aec42e94c6628a5fa0b2df1",
       "lean_verification": {
-        "framework": "Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (6 Lean files, 8 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 58,233 decls, con-ron --verified 58,233 decls, nanoda_bin 59,662 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI)",
+        "framework": "Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (6 Lean files all module-clean, 8 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 58,233 decls, con-ron --verified 58,233 decls, nanoda_bin 59,662 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI 49586600470)",
         "axiom_allowlist": [
           "propext",
           "Classical.choice",
@@ -2295,14 +2295,14 @@
         "axiom_audit_file": "VerifyAxioms.lean",
         "audited_theorems": 8
       },
-      "ci_run_url": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/49573362119",
+      "ci_run_url": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/49586600470",
       "preservation": {
-        "software_heritage": "swh:1:rev:732d1e10f83b5eba904225aefa4479d453ef9b7b",
+        "software_heritage": "swh:1:snp:654825066f6ce694e6e90bc8c6394021401ea6f4",
         "wayback_machine": null,
         "doi": null
       },
       "core_result": "Formalizes the Sharp Quadruple-Sphere Shell {R, R+1, R+2, R+3} in base 2b-1 as a direct 4-AP-free family allowing 3-APs (width-4 sharpness, 3-AP witness (2,8,14), width-5 4-AP (3,9,15,21), exact 4x Behrend density pigeonhole bound, squared-norm ABBA rigidity) together with base-p product lifting, an explicit deterministic sub-3/5 upper bound k^5 <= 59049 * N^3 for all N >= 1 (Z/41Z 9-col, log 9 / log 41 ~ 0.5917), all-prime cubic-norm ABBA obstruction (p >= 5), prefix-2/3 Roth lower reduction, and exact h_160(12) = 3, h_160(13) = 4.",
-      "verification_boundary": "Explicitly distinguishes our deterministic polynomial upper bound N^(0.5917) from stronger external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1) and Strijker numerical Python direct 4-AP cone-tower constant (< 2.50725). Intrinsic ISO/IEC 18670 Git-object revision SWHID recorded for pinned commit 732d1e10f83b; Software Heritage Save Code Now snapshot ingestion pending anonymous API rate-limit reset. Erdos Problems #142 and #160 remain strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
+      "verification_boundary": "Explicitly distinguishes our deterministic polynomial upper bound N^(0.5917) from stronger external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1) and Strijker numerical Python direct 4-AP cone-tower constant (< 2.50725). Permanent Software Heritage full snapshot swh:1:snp:654825066f6ce694e6e90bc8c6394021401ea6f4 archived (request #2766144). Erdos Problems #142 and #160 remain strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
       "falsification_command": "cd repos/erdos142-erdos160-upper-direct4ap && lake build Erdos160Direct4AP Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
     }
   ],

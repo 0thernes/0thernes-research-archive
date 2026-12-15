@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos142-erdos160-upper-direct4ap |
-| Pinned Git Submodule | `repos/erdos142-erdos160-upper-direct4ap` @ `732d1e10f83b5eba904225aefa4479d453ef9b7b` |
+| Pinned Git Submodule | `repos/erdos142-erdos160-upper-direct4ap` @ `6571068ca899ed9aea5c73f80324eb55e8c4f068` |
 | GitHub Release | https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-049_erdos142-erdos160-upper-direct4ap/QuadSphere_4AP_Erdos160_Sub35.pdf` |
 | Frozen PDF SHA-256 | `fcf24e78a2f105e6d8f3af1bb0bfb40cb71242a44405a061445ab25c5916b01e` |
 | arXiv / Source Bundle SHA-256 | `3cbfbb4bf356ef1253545a53639534da51fcab109aec42e94c6628a5fa0b2df1` |
-| CI Verification Run | https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/49573362119 |
-| Software Heritage SWHID | `swh:1:rev:732d1e10f83b5eba904225aefa4479d453ef9b7b` |
+| CI Verification Run | https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/49586600470 |
+| Software Heritage SWHID | `swh:1:snp:654825066f6ce694e6e90bc8c6394021401ea6f4` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 
@@ -27,14 +27,14 @@ Formalizes the Sharp Quadruple-Sphere Shell {R, R+1, R+2, R+3} in base 2b-1 as a
 
 ## Lean 4 Formal Verification & Axiom Allowlist
 
-- **Framework:** Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (6 Lean files, 8 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 58,233 decls, con-ron --verified 58,233 decls, nanoda_bin 59,662 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI)
+- **Framework:** Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (6 Lean files all module-clean, 8 Palomar targets in Solution.lean, 0 sorry, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels: lean, leanchecker, leanchecker-paranoid, con-leche --verified 58,233 decls, con-ron --verified 58,233 decls, nanoda_bin 59,662 decls; 6/6 exact Python oracle; live GREEN Ubuntu GitHub Actions CI 49586600470)
 - **Library Entry Point:** `Solution.lean`
 - **Primary Axiom Audit Script:** `VerifyAxioms.lean`
 - **Permitted Axioms:** `propext, Classical.choice, Quot.sound`
 
 ## Verification Boundary (Honest Epistemic Scope)
 
-Explicitly distinguishes our deterministic polynomial upper bound N^(0.5917) from stronger external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1) and Strijker numerical Python direct 4-AP cone-tower constant (< 2.50725). Intrinsic ISO/IEC 18670 Git-object revision SWHID recorded for pinned commit 732d1e10f83b; Software Heritage Save Code Now snapshot ingestion pending anonymous API rate-limit reset. Erdos Problems #142 and #160 remain strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.
+Explicitly distinguishes our deterministic polynomial upper bound N^(0.5917) from stronger external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1) and Strijker numerical Python direct 4-AP cone-tower constant (< 2.50725). Permanent Software Heritage full snapshot swh:1:snp:654825066f6ce694e6e90bc8c6394021401ea6f4 archived (request #2766144). Erdos Problems #142 and #160 remain strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.
 
 ## Independent Reproduction & Falsification Protocol
 

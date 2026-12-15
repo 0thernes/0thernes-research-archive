@@ -31,7 +31,7 @@
   },
   "ci_run_url": "https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/49581703136",
   "preservation": {
-    "software_heritage": "swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9",
+    "software_heritage": "swh:1:snp:6cb8d07429444f10fff940b3bfcae6dac6f88834",
     "wayback_machine": null,
     "doi": "10.5281/zenodo.25242519"
   },
