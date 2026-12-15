@@ -7695,6 +7695,147 @@
         "Bounded-AST guarantees depend on the fixed expression grammar Expr; extending the grammar requires re-checking the decidable enumeration bound. Not peer reviewed."
       ],
       "check": "lake build && lake env lean VerifyAxioms.lean && python verify_gameproof_oscillation.py"
+    },
+    {
+      "n": 137,
+      "archive_id": "0TH-2026-047",
+      "key": "E142-TORUS-V3-NOLINE27",
+      "status": "ACTIVE",
+      "title": "Unconditional pure-kernel NoLine27 (M(C_3^2 x C_9) <= 26) and conditional 3D torus density bound v_3 <= 74/243",
+      "statement": "Proves NoLine27 (M(C_3^2 x C_9) <= 26) unconditionally in zero-Mathlib Lean 4.35.0 via AGL(3,3) uniqueness of 9-caps and the 9-Cap Sumset Dichotomy, proves the F_3^3 affine-plane deficit inequality and global reduction NoPlane76 -> M((Z/9Z)^3) <= 222 and 243*|S| <= 74*(9m)^3 for all m >= 1, and certifies NoPlane76 externally by dual C++20 exhaustors (251,666,838 K_4 tuples -> 0 hits).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (6 Palomar targets + 2 auxiliary declarations, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 60,557 decls, 7/7 exact Python oracle, prior Palomar run 49481527162, Zenodo DOI 10.5281/zenodo.25225162, SWHID swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9, and dual C++20 NoPlane76 audit).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TorusReducible.Palomar.noLine27_unconditional",
+          "file": "Solution.lean",
+          "line": 162
+        },
+        {
+          "decl": "TorusReducible.Palomar.c9_cube_shatter_222",
+          "file": "Solution.lean",
+          "line": 134
+        },
+        {
+          "decl": "TorusReducible.Palomar.torus_v3_shatter_74_243",
+          "file": "Solution.lean",
+          "line": 140
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "051d15abad1e4e360fa2f4512034e400dec4507f",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "NoLine27 and the global 3D reduction are unconditional in Lean 4, while M((Z/9Z)^3) <= 222 and v_3 <= 74/243 depend on the single remaining finite hypothesis NoPlane76 certified externally by two independent C++20 programs.",
+        "Improves numerically on the prior 3D torus density benchmark 25/81 = 75/243 (Ciracioglu, Dec 2026) under NoPlane76; Erdos Problem #142 remains strictly OPEN. Not peer reviewed."
+      ],
+      "check": "lake build TorusReducible Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
+    },
+    {
+      "n": 138,
+      "archive_id": "0TH-2026-048",
+      "key": "E142-MRST-ALL-PRIME",
+      "status": "ACTIVE",
+      "title": "End-to-end zero-Mathlib Lean 4 proof of MRST Conjecture 4.2 for primes p >= 29 and p = 5, 7",
+      "statement": "Proves complete residue-class rigidity, MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s for 0 <= s <= 3, r_p(m+2) = r_p(m+3) = (p-1)^2), and exact minimal transversal counts (p, 1+p(p-1), 2p+(p-2)p^2) in zero-Mathlib Lean 4.35.0 for all primes p >= 29, plus pure-kernel BlockCert refutations for p = 5 and p = 7 and non-class witnesses at (5,1), (5,2), (7,2).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (10 Lean files, 7 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 60,822 decls, 6/6 exact Python oracle, and GREEN Ubuntu GitHub Actions CI run 49573144020).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MRST.Palomar.complete_residue_class_all_prime_ge_29",
+          "file": "Solution.lean",
+          "line": 79
+        },
+        {
+          "decl": "MRST.Palomar.mrst_conjecture_4_2_all_prime_ge_29",
+          "file": "Solution.lean",
+          "line": 88
+        },
+        {
+          "decl": "MRST.Palomar.mrst_exact_extremal_counts_ge_29",
+          "file": "Solution.lean",
+          "line": 101
+        },
+        {
+          "decl": "MRST.Palomar.mrst_small_primes_5_and_7_exact",
+          "file": "Solution.lean",
+          "line": 116
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9cb05ccbd6627efda442499a544c0402c5e702cd",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Covers all primes p >= 29 and p in {5, 7} inside the Lean 4 kernel; the five intermediate finite primes {11, 13, 17, 19, 23} are certified externally by Deldor14 DRAT traces (open-math-agents PR #1, Nov 2026, p <= 31) and standalone Rust RUP/RAT checking rather than inside Lean.",
+        "Determines the mixed van der Waerden prime boundary r_p(p(p-1)+3) = (p-1)^2; Erdos Problem #142 remains strictly OPEN. Not peer reviewed."
+      ],
+      "check": "lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
+    },
+    {
+      "n": 139,
+      "archive_id": "0TH-2026-049",
+      "key": "E142-QUADSPHERE-E160",
+      "status": "ACTIVE",
+      "title": "Sharp Quadruple-Sphere direct 4-AP-free shell and explicit deterministic sub-3/5 Erdos #160 bounds",
+      "statement": "Proves that four consecutive squared-norm spheres {R..R+3} in base 2b-1 are 4-AP-free, allow 3-APs (sharp at width 4), achieve 4*b^d <= (d*(b-1)^2+4)*|S|, and leave only ABBA under 2-colorings; proves base-p product lifting, deterministic k^5 <= 59049*N^3 for all N >= 1 (Z/41Z 9-coloring), all-prime cubic-norm ABBA obstruction (p >= 5), prefix-2/3 Roth lower reduction, and h_160(12) = 3, h_160(13) = 4.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib zero-bv_decide Lean 4.35.0 formalization (6 Lean files, 8 Palomar targets, 0 sorry, 0 custom axioms, strictly within [propext, Classical.choice, Quot.sound]; verified across 5 independent kernels including nanoda_bin 59,662 decls, 6/6 exact Python oracle, and GREEN Ubuntu GitHub Actions CI run 49573362119).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Erdos160Direct4AP.Palomar.quadSphere_4AP_free",
+          "file": "Solution.lean",
+          "line": 88
+        },
+        {
+          "decl": "Erdos160Direct4AP.Palomar.quadSphere_4x_pigeonhole_lower",
+          "file": "Solution.lean",
+          "line": 101
+        },
+        {
+          "decl": "Erdos160Direct4AP.Palomar.erdos160_all_N_explicit_sub_3_5",
+          "file": "Solution.lean",
+          "line": 130
+        },
+        {
+          "decl": "Erdos160Direct4AP.Palomar.cubic_norm_kills_ABBA_all_prime",
+          "file": "Solution.lean",
+          "line": 139
+        },
+        {
+          "decl": "Erdos160Direct4AP.Palomar.erdos160_two_sided_sandwich",
+          "file": "Solution.lean",
+          "line": 148
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "732d1e10f83b5eba904225aefa4479d453ef9b7b",
+      "audit": {
+        "date": "2026-12-15",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Our deterministic zero-Mathlib upper bound k <= 9*N^(3/5) (exponent log 9 / log 41 ~ 0.5917) is asymptotically weaker than external probabilistic subpolynomial upper bounds (Shi-Dong arXiv:2607.20752; 555tery Lean+Mathlib PR #1).",
+        "For direct 4-AP lower-bound constants, Dylan Strijker achieves < 2.50725 in Python/manuscript; Erdos Problems #142 and #160 remain strictly OPEN. Not peer reviewed."
+      ],
+      "check": "lake build Erdos160Direct4AP Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
     }
   ],
   "updated_utc": "2026-12-15T06:13:45Z"

@@ -2,17 +2,17 @@
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "synced_utc": "2026-12-15T15:27:43Z",
-  "sync_mode": "live-github-api",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 46,
+    "tier1_papers": 49,
     "tier2_builds": 17,
     "tier3_discoveries": 18,
-    "total_entries": 81,
-    "unique_public_repositories": 69,
-    "pinned_submodules": 62,
+    "total_entries": 84,
+    "unique_public_repositories": 71,
+    "pinned_submodules": 65,
     "exact_pin_match": 16,
-    "ahead_of_pin": 49,
+    "ahead_of_pin": 48,
     "historical_archived": 4,
     "api_errors": 0
   },
@@ -704,29 +704,83 @@
       "error": null
     },
     {
-      "slug": "erdos142-torus-reducibility-v3",
-      "repository": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "slug": "erdos142-erdos160-upper-direct4ap",
+      "repository": "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap",
       "archive_ids": [
-        "0TH-DISC-016"
+        "0TH-2026-049"
       ],
       "tiers": [
-        "Tier III"
+        "Tier I"
       ],
-      "pinned_commit": "a41a44c8a86002f7407fed170c775c53493e8566",
-      "archived_version": "main",
-      "submodule_path": null,
+      "pinned_commit": "732d1e10f83b5eba904225aefa4479d453ef9b7b",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos142-erdos160-upper-direct4ap",
       "registered_pages_url": null,
       "default_branch": "main",
       "archived": false,
-      "live_head_commit": "b457a95657baddef249c16fd59cad9debaee2fb6",
-      "latest_release_tag": "v1.1.1",
-      "pushed_at": "2026-12-15T15:11:34Z",
-      "ci_run_id": 49572577204,
-      "ci_conclusion": "failure",
-      "ci_html_url": "https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/49572577204",
-      "ci_status_reason": null,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos142-mrst-all-prime",
+      "repository": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "archive_ids": [
+        "0TH-2026-048"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "9cb05ccbd6627efda442499a544c0402c5e702cd",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos142-mrst-all-prime",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos142-torus-reducibility-v3",
+      "repository": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "archive_ids": [
+        "0TH-2026-047",
+        "0TH-DISC-016"
+      ],
+      "tiers": [
+        "Tier I",
+        "Tier III"
+      ],
+      "pinned_commit": "051d15abad1e4e360fa2f4512034e400dec4507f",
+      "archived_version": "v1.1.1",
+      "submodule_path": "repos/erdos142-torus-reducibility-v3",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

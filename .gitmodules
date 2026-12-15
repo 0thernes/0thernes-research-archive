@@ -184,3 +184,12 @@
 [submodule "repos/erdos-142-gameproof-oscillation"]
 	path = repos/erdos-142-gameproof-oscillation
 	url = https://github.com/0thernes/erdos-142-gameproof-oscillation.git
+[submodule "repos/erdos142-torus-reducibility-v3"]
+	path = repos/erdos142-torus-reducibility-v3
+	url = https://github.com/0thernes/erdos142-torus-reducibility-v3.git
+[submodule "repos/erdos142-mrst-all-prime"]
+	path = repos/erdos142-mrst-all-prime
+	url = https://github.com/0thernes/erdos142-mrst-all-prime.git
+[submodule "repos/erdos142-erdos160-upper-direct4ap"]
+	path = repos/erdos142-erdos160-upper-direct4ap
+	url = https://github.com/0thernes/erdos142-erdos160-upper-direct4ap.git

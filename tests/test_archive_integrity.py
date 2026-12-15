@@ -128,7 +128,17 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 46
+    assert len(papers) == 49
+    assert papers["0TH-2026-049"]["slug"] == "erdos142-erdos160-upper-direct4ap"
+    assert papers["0TH-2026-049"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-049"]["lean_verification"]["audited_theorems"] == 8
+    assert papers["0TH-2026-048"]["slug"] == "erdos142-mrst-all-prime"
+    assert papers["0TH-2026-048"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-048"]["lean_verification"]["audited_theorems"] == 7
+    assert papers["0TH-2026-047"]["slug"] == "erdos142-torus-reducibility-v3"
+    assert papers["0TH-2026-047"]["version"] == "v1.1.1"
+    assert papers["0TH-2026-047"]["lean_verification"]["audited_theorems"] == 8
+    assert papers["0TH-2026-047"]["preservation"]["doi"] == "10.5281/zenodo.25242519"
     assert papers["0TH-2026-046"]["slug"] == "erdos-142-gameproof-oscillation"
     assert papers["0TH-2026-046"]["version"] == "v1.0.0"
     assert papers["0TH-2026-046"]["lean_verification"]["audited_theorems"] == 18
