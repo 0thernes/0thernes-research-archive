@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-15T17:13:49Z",
+  "synced_utc": "2026-12-15T17:27:53Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -565,8 +565,8 @@
       "pushed_at": "2026-12-15T17:06:56Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-bounded-step-periodicity",
@@ -577,8 +577,8 @@
       "pushed_at": "2026-12-15T17:06:15Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-boundeddiff-primorial-lean4",
@@ -658,7 +658,7 @@
       "description": "All-Dimension Closure of Erratum E35 & Frontier Forensic Audits (Lean 4.35.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:11:03Z",
+      "pushed_at": "2026-12-15T17:18:58Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -709,8 +709,8 @@
       "pushed_at": "2026-12-15T17:05:55Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-morq71-counting-bridge",
@@ -757,8 +757,8 @@
       "pushed_at": "2026-12-15T17:05:33Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-pentagon198-torus-packing",
@@ -841,8 +841,8 @@
       "pushed_at": "2026-12-15T17:06:35Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-step3-baer-impossibility",
@@ -889,8 +889,8 @@
       "pushed_at": "2026-12-15T17:07:16Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-torus-reducibility-v3",
@@ -1402,7 +1402,7 @@
       "description": "World-Record 1616/4195 Round-3 Sherali-Adams Lower Bound on H_3(N) & Two-Face Rigidity (Lean 4.35.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T16:11:26Z",
+      "pushed_at": "2026-12-15T17:15:18Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -1661,6 +1661,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
