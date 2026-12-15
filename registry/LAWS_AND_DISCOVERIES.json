@@ -6,7 +6,7 @@
     "orcid": "0009-0006-8168-9648",
     "affiliation": "Independent Researcher, Spokane, WA, USA"
   },
-  "updated_utc": "2026-12-15T04:40:01Z",
+  "updated_utc": "2026-12-15T05:24:39Z",
   "discoveries": [
     {
       "id": "0TH-DISC-001",
@@ -511,7 +511,7 @@
       "slug": "erdos-142-dec14-15-lean4-breakthroughs",
       "visibility": "PUBLIC",
       "epistemic_tier": "formal_lean4_and_computational_certificates",
-      "title": "Erd\u0151s Problem #142 (Dec 14\u201315, 2026): Seven Beyond-the-Frontier Standalone Lean 4 Breakthroughs",
+      "title": "Erd\u0151s Problem #142 (Dec 14\u201315, 2026): Ten Beyond-the-Frontier Standalone Lean 4 Breakthroughs",
       "domain": "Additive Combinatorics / Formal Verification / Non-Abelian & Finite Geometry Extremal Theory",
       "date": "2026-12-15",
       "author": "Alexander Stephen Donahue",
@@ -519,15 +519,15 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
       "branch": "main",
-      "pinned_commit": "96ee855d3938878d963add52970ccd7e561585ce",
-      "summary": "Seven standalone zero-Mathlib Lean 4 (v4.35.0/v4.36.0) beyond-the-frontier breakthroughs archived with six frozen AMS-LaTeX PDFs and nine axiom/Rust verification logs: (1) ternary cap-set 4a world record C_4 > 2.2297157343 (capacity27_record, extended to 2.2297163214 1D / 2.2297163382 2D in lab/capset_world_record/); (2) Behrend 4c two-state ceiling breach C_4c < 2.50536707478 (tower_envelope_record) and k=5 asymptotic closure 5.41986 < 5.42 (FiveAsymptotic.lean, F-HOL-04); (3) subquarter bridges pushing Erd\u0151s #160 to s < 1/4 and collapsing the adjacent-length ghost from [3,64] to [3,16] (subquarter_bridges); (4) pure-kernel AG(3,5)=70 orbit cover closing F-HOL-01 (OrbitCover5.lean, zero axioms on kernel_gl_to_S and kernel_pair_cover) plus 3rd independent 24-thread Rust verifier (1.628B triples, 0 hits); (5) distinct-endpoint (x != z) rational dyadic planar notch blow-up refuting the repeated-endpoint caveat (planar_notch_blowup); (6) exact step-3 nilpotent alpha_4(UT_4(F_2)) = 34 breaking past Baer correspondence and landing inside the order-64 abelian spectral gap (32,36) via Lean 4 + monolithic pure-RUP CaDiCaL LRAT verified in Rust (ut4_f2_nonabelian); and (7) exact infinite all-m Post-Szekeres perturbation algebra proving mu(m,j) >= 1,4,14,41,99 for every m >= 4 resolving E142-G-1633 (post_szekeres_algebra).",
+      "pinned_commit": "c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+      "summary": "Ten standalone zero-Mathlib Lean 4 (v4.35.0/v4.36.0) beyond-the-frontier breakthroughs archived with nine frozen AMS-LaTeX PDFs and twelve axiom/Rust verification logs: (1) ternary cap-set 4a world record C_4 > 2.2297157343 (capacity27_record, extended to 2.2297163214 1D / 2.2297163382 2D in lab/capset_world_record/); (2) Behrend 4c two-state ceiling breach C_4c < 2.50536707478 (tower_envelope_record) and k=5 asymptotic closure 5.41986 < 5.42 (FiveAsymptotic.lean, F-HOL-04); (3) subquarter bridges pushing Erd\u0151s #160 to s < 1/4 and collapsing the adjacent-length ghost from [3,64] to [3,16] (subquarter_bridges); (4) pure-kernel AG(3,5)=70 orbit cover closing F-HOL-01 (OrbitCover5.lean, zero axioms on kernel_gl_to_S and kernel_pair_cover) plus 3rd independent 24-thread Rust verifier (1.628B triples, 0 hits); (5) distinct-endpoint (x != z) rational dyadic planar notch blow-up refuting the repeated-endpoint caveat (planar_notch_blowup); (6) exact step-3 nilpotent alpha_4(UT_4(F_2)) = 34 breaking past Baer correspondence and landing inside the order-64 abelian spectral gap (32,36) via Lean 4 + monolithic pure-RUP CaDiCaL LRAT verified in Rust (ut4_f2_nonabelian); (7) exact infinite all-m Post-Szekeres perturbation algebra proving mu(m,j) >= 1,4,14,41,99 for every m >= 4 resolving E142-G-1633 (post_szekeres_algebra); (8) universal Klein-bottle mirror-symmetry, all-m Szekeres crystal, and odd-base Behrend zero-carry immunity plus pure-kernel r_3^KB(20) = 8 < 9 = r_3(20) and healing at N=25,30,41 (klein_bottle_immunity); (9) pure-kernel order-16 exact-integer Renyi-2 entanglement splitting S_2 in {5,3,2,0} bits plus non-integer obstructions 5/512 and QD_16 145/578 (renyi2_entanglement_groups); and (10) unconditional universal 1/3 all-N (2/3 power-of-4) uniform prefix theorem for every k >= 4 surpassing Uniform.lean (1/4) and UP1 across k=4..11 (uniform_prefix_k4).",
       "verification_boundary": "Every Lean 4 package compiles with zero sorry, zero admit, zero native_decide, and strictly standard Lean axioms ([propext, Classical.choice, Quot.sound], with many core theorems axiom-free), paired with independent non-Lean Python/Rust verifiers. Analytic transfer theorems outside the finite Lean certificates (such as Lu's recursive cap-set transfer and Behrend's geometric embedding) are explicitly separated in each paper; the 375 MB raw LRAT proof for UT_4(F_2) <= 34 is deterministically regenerable from the committed 3,976-clause CNF and verified in Rust; all manuscripts are unrefereed, AI assistance is disclosed, and Erd\u0151s Problem #142 remains open.",
       "archived_artifacts": [
         {
           "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/README.md",
-          "source_path": "README.md@96ee855d3938878d963add52970ccd7e561585ce",
-          "bytes": 4962,
-          "sha256": "15d1af3400cbe1f070fa9e0e4a323c33f04b7d3e3c8dfa0a26da1f966526ef63"
+          "source_path": "README.md@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 6995,
+          "sha256": "f01693da5dd7c204ee81408c9d46a59b753768ede4c5208b1333a09307260c9c"
         },
         {
           "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_CapSet4a_Capacity27.pdf",
@@ -618,6 +618,42 @@
           "source_path": "lab/post_szekeres_algebra/axioms.txt@96ee855d3938878d963add52970ccd7e561585ce",
           "bytes": 1123,
           "sha256": "65475630ef4b4894b586028c8410b4d332c9e3524dd3b1e939dfed9f5c25a31c"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_KleinBottle_MirrorImmunity.pdf",
+          "source_path": "lab/klein_bottle_immunity/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 97644,
+          "sha256": "7e2f2208b70b45c836f12c458072c9bbec310324f75e58602f00deec2ac45fca"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_Renyi2_Order16_EntanglementSplitting.pdf",
+          "source_path": "lab/renyi2_entanglement_groups/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 101611,
+          "sha256": "26f2d08fa55ecd0fba2da6258d6c78b21516820b38d51adcd1d1ca44643f0963"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/pdfs/Donahue_2026_UniformPrefix_OneThird_AllK4.pdf",
+          "source_path": "lab/uniform_prefix_k4/paper.pdf@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 86795,
+          "sha256": "68abf80a632a8bab2fd8cada948df81c1d172c7d1bb8dcf2f45922fd997e8a62"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/klein_bottle_immunity_axioms.txt",
+          "source_path": "lab/klein_bottle_immunity/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 1248,
+          "sha256": "aaef63387bde951e645e7928ec25b158a6d04f6c1deb26393485ece02c5e3e2e"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/renyi2_entanglement_groups_axioms.txt",
+          "source_path": "lab/renyi2_entanglement_groups/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 1048,
+          "sha256": "6ed7704dba62fc0c934a13e05d51217aa1524886de8e71a8edbabd7ce078b84f"
+        },
+        {
+          "path": "discoveries/0TH-DISC-014_erdos-142-dec14-15-lean4-breakthroughs/audits/uniform_prefix_k4_axioms.txt",
+          "source_path": "lab/uniform_prefix_k4/axioms.txt@c7ac9a41692e8c9f7e2abc985c55c4f576c3d2c6",
+          "bytes": 651,
+          "sha256": "6e5bf06ab005a8ae63a50b3a6541f15ead1721be8a913bc975f3421ead3b357a"
         }
       ]
     }
