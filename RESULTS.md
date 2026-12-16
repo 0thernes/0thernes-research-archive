@@ -799,6 +799,7 @@ Source repositories at the last live sync (`2026-12-16T08:29:11Z`): 19 of 67 mat
 - **Audit (2026-12-15).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: overlapping earlier or parallel work found (see Limits).
 - **Limit.** NoLine27 and the global 3D reduction are unconditional in Lean 4, while M((Z/9Z)^3) <= 222 and v_3 <= 74/243 depend on the single remaining finite hypothesis NoPlane76 certified externally by two independent C++20 programs.
 - **Limit.** Improves numerically on the prior 3D torus density benchmark 25/81 = 75/243 (Ciracioglu, Dec 2026) under NoPlane76; Erdos Problem #142 remains strictly OPEN. Not peer reviewed.
+- **Upstream.** The source repository has commits newer than the archived pin (latest release `v1.1.2`). They are not covered by this audit.
 - **Check it.** `lake build TorusReducible Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py`
 - **Source.** [erdos142-torus-reducibility-v3](https://github.com/0thernes/erdos142-torus-reducibility-v3) `v1.1.1` · archive entry `0TH-2026-047` · [paper](papers/0TH-2026-047_erdos142-torus-reducibility-v3/TorusReducibility_NoLine27_v1_1_1.pdf)
 

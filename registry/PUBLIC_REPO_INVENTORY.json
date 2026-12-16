@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-16T08:29:11Z",
+  "synced_utc": "2026-12-16T09:24:51Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -425,6 +425,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-behrend-4c-record-v3",
+      "repository": "https://github.com/0thernes/erdos-142-behrend-4c-record-v3",
+      "description": "Certified Behrend constant 4c upper bound C_4c < 2.505332199 (< 2.505332200) via nonzero marked-state memory, localized signed chi-support, quadratic concave envelope, dual zero-float Python Fraction verifiers, and zero-Mathlib constructive Lean 4.35.0",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T09:20:15Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-behrend-4c-signed-asymmetric",
       "repository": "https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric",
       "description": "Behrend constant 4c world record (C_4c < 2.505332346, C_nat < 2.085825997, lambda = 145129603/250000000): signed one-sided second-order memory + decoupled sigma-asymmetric torus tower, dual zero-float Python Fraction verifiers (12/12 controls), and 6-kernel constructive zero-Mathlib Lean 4.35.0 suite",
@@ -442,11 +454,23 @@
       "description": "Behrend 4c world record C_4c < 2.505332615 (lambda = 72564793/125000000), zero-Mathlib Lean 4.35.0 constructive proofs + zero-float exact Python Fraction certificate",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T08:20:35Z",
+      "pushed_at": "2026-12-16T08:29:40Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-bose-fermi-tensor-frontiers",
+      "repository": "https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers",
+      "description": "Bose-Fermi-Gentile spectral windows, composite-torsion cut ranks, Hypergraph-Turan slice-rank dominance, Fontaine primorial jet obstructions, and universal palindromic even-degree barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, 6-kernel verified).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T09:23:58Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-cyclotomic-spectral-cascade",
