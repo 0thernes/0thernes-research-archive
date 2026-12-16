@@ -229,3 +229,6 @@
 [submodule "repos/erdos-142-arithmetic-tensor-geometry"]
 	path = repos/erdos-142-arithmetic-tensor-geometry
 	url = https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry.git
+[submodule "repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers"]
+	path = repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers
+	url = https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers.git
