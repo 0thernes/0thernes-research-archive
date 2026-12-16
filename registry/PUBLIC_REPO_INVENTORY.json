@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-16T04:25:11Z",
+  "synced_utc": "2026-12-16T05:24:07Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -10,7 +10,7 @@
       "description": "Alexander Stephen Donahue (ORCID 0009-0006-8168-9648) \u2014 Independent Researcher | Zero-Mathlib Lean 4 Formalizations & Erdos Problem #142 Hub",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:22:45Z",
+      "pushed_at": "2026-12-16T04:51:38Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -382,7 +382,7 @@
       "description": "100 zero-Mathlib, choice-free Lean 4.35.0 frontier theorems (N001-N100) and sharper A01-A05 bounds for Erdos Problem #142 (problem remains OPEN).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:53:00Z",
+      "pushed_at": "2026-12-16T04:42:43Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -490,7 +490,7 @@
       "description": "Twelve choice-free zero-Mathlib Lean 4.35.0 strategic reductions, certified dead-end barriers, exact oracles, and AMS-LaTeX preprint for Erdos Problem #142 (OPEN).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:52:57Z",
+      "pushed_at": "2026-12-16T04:42:40Z",
       "homepage": "https://0thernes.art",
       "latest_release": null,
       "archive_registered": true,
@@ -514,7 +514,7 @@
       "description": "Erdos Problem #142 (OPEN): Next 100 zero-overlap choice-free Lean 4.35.0 frontier theorems (M001-M100) & strictly sharper lower/upper bounds for k=3..7 (5/5 kernels, 4/4 tamper gate, 2 zero-warning PDFs)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:53:02Z",
+      "pushed_at": "2026-12-16T04:42:45Z",
       "homepage": "https://0thernes.art",
       "latest_release": null,
       "archive_registered": true,
@@ -694,7 +694,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 formalization of the Sharp Quadruple-Sphere direct 4-AP-free shell and explicit deterministic sub-3/5 Erdos #160 upper bound, all-prime cubic-norm ABBA obstruction, and h_160(12)=3, h_160(13)=4.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:47:22Z",
+      "pushed_at": "2026-12-16T04:27:08Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -778,7 +778,7 @@
       "description": "End-to-end zero-Mathlib Lean 4.35.0 proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1)+3) for all primes p >= 29 and pure-kernel BlockCert refutations for p = 5, 7.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:47:25Z",
+      "pushed_at": "2026-12-16T04:28:38Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -1757,6 +1757,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
