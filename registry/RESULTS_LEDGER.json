@@ -8200,7 +8200,64 @@
         "Not externally peer reviewed; AI assistance transparently disclosed."
       ],
       "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json"
+    },
+    {
+      "n": 147,
+      "archive_id": "0TH-2026-057",
+      "key": "E142-CYCLOTOMIC-L1-SPECTRAL-CASCADE",
+      "status": "ACTIVE",
+      "title": "Cyclotomic L^1 spectral cascade, universal central-binomial period-2 bound, and sharpened Tier-4/Tier-5 Rankin constants for Erdos Problem #142",
+      "statement": "Proves L(D,{2}) = C(D+1, D/2) and rho_D = 1/C(D+1, D/2) for all even D >= 2 and k >= 3D+2; splits Q_S(E) unimodularly via 9 Bezout identities and 718 dual peeling certificates giving rho_4 = 1/5 (k >= 26, M = 144), rho_8 = 1/81 (k >= 26), and rho_8 = 1/42 (k >= 46); sharpens Tier-4 constants to C_16 < 5.469280 and computes Tier-5 k = 17..32 down to C_32 < 9.837145.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 suite (21/21 jobs, 0 warnings, 0 sorry in Solution/PalomarSolution, 0 native_decide, strictly standard Lean 4 axioms; 3 Lean checker modes + 3 independent export checkers con-leche, con-ron, Rust nanoda_bin [2,335 decls] + live tamper rejection) + dual independent pure-stdlib zero-float Python Fraction verifiers (12/12 negative controls rejected) + live Ubuntu CI #49749307823 + Zenodo DOI 10.5281/zenodo.25276688 (concept 10.5281/zenodo.25276687) + SWHID swh:1:snp:42f0ff876c6645c061a14cb857a3bedb36a12d73.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CyclotomicCascade.Palomar.target_universal_central_binomial_and_cascade",
+          "file": "lean/PalomarSolution.lean",
+          "line": 13
+        },
+        {
+          "decl": "CyclotomicCascade.Palomar.target_bezout_splitting_dual_and_m144",
+          "file": "lean/PalomarSolution.lean",
+          "line": 16
+        },
+        {
+          "decl": "CyclotomicCascade.Palomar.target_all_718_peeling_and_mixed_duals",
+          "file": "lean/PalomarSolution.lean",
+          "line": 19
+        },
+        {
+          "decl": "CyclotomicCascade.Palomar.target_unequal_intervals_and_gamma_d16",
+          "file": "lean/PalomarSolution.lean",
+          "line": 22
+        },
+        {
+          "decl": "CyclotomicCascade.Palomar.target_headline_tier4_tier5_rational_bounds",
+          "file": "lean/PalomarSolution.lean",
+          "line": 25
+        },
+        {
+          "decl": "CyclotomicCascade.Palomar.target_strict_world_record_dominance",
+          "file": "lean/PalomarSolution.lean",
+          "line": 28
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bcb9a94e41a972aa3aba7f9c9cd0e2f28fd3fd4f",
+      "audit": {
+        "date": "2026-12-16",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Certifies Rankin-type lower-bound constants C_k across Tier 4 (k=10..16) and Tier 5 (k=17..32) and the universal period-2 L^1 identity; analytic Rankin composition and Stage-1 linear inputs are proved in prose/literature; Erdos Problem #142 remains open for all k >= 3.",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "python verify.py --controls && python verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
     }
   ],
-  "updated_utc": "2026-12-16T04:55:00Z"
+  "updated_utc": "2026-12-16T08:15:00Z"
 }

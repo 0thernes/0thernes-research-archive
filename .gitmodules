@@ -214,3 +214,6 @@
 [submodule "repos/erdos-142-next-100-frontiers-and-sharper-bounds"]
 	path = repos/erdos-142-next-100-frontiers-and-sharper-bounds
 	url = https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds.git
+[submodule "repos/erdos-142-cyclotomic-spectral-cascade"]
+	path = repos/erdos-142-cyclotomic-spectral-cascade
+	url = https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade.git
