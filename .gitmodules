@@ -220,3 +220,6 @@
 [submodule "repos/erdos-142-bose-fermi-tensor-frontiers"]
 	path = repos/erdos-142-bose-fermi-tensor-frontiers
 	url = https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers.git
+[submodule "repos/erdos-142-behrend-4c-record-v3"]
+	path = repos/erdos-142-behrend-4c-record-v3
+	url = https://github.com/0thernes/erdos-142-behrend-4c-record-v3.git
