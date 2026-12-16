@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-16T11:24:31Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-16T12:28:12Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 115 (`41` exact pin match, `70` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -31,7 +31,7 @@
 | [`erdos-142-100-new-frontier-discoveries`](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries) | `0TH-2026-055` | Tier I | `a35721932c` | `a35721932c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49720426425) | `EXACT_PIN_MATCH` |
 | [`erdos-142-all-order-lasserre`](https://github.com/0thernes/erdos-142-all-order-lasserre) | `0TH-2026-044` | Tier I | `dc6b31cf3b` | `1d2c85f78f` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49613814115) | `AHEAD_OF_PIN` |
 | [`erdos-142-arithmetic-tensor-geometry`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry) | `0TH-2026-061` | Tier I | `0ca93203d6` | `0ca93203d6` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry/actions/runs/49767047736) | `EXACT_PIN_MATCH` |
-| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `ed92a424d2` | `v0.27.1` | [`failure`](https://github.com/0thernes/erdos-142-atlas/actions/runs/49766561292) | `AHEAD_OF_PIN` |
+| [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `ed92a424d2` | `v0.27.1` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/49766561368) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e3e0c6b040` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49613823277) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-record-v3`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3) | `0TH-2026-059` | Tier I | `eccc7982d3` | `eccc7982d3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3/actions/runs/49764031201) | `EXACT_PIN_MATCH` |
 | [`erdos-142-behrend-4c-signed-asymmetric`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric) | `0TH-DISC-053` | Tier III | `febcccef2c` | `febcccef2c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric/actions/runs/49624849051) | `EXACT_PIN_MATCH` |
