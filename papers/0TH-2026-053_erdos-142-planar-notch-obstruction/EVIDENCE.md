@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions |
 | Software Heritage SWHID | `swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25241423 |
 
 ## Core Result
 

@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-state-of-the-frontier/actions |
 | Software Heritage SWHID | `swh:1:snp:10b9e95a3c485549ffdf850f967f58970156ab0e` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25240534 |
 
 ## Core Result
 

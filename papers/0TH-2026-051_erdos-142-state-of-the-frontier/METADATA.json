@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:10b9e95a3c485549ffdf850f967f58970156ab0e",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.25240534"
   },
   "core_result": "Synthesizes and cross-audits 22 mathematical results, 31 public GitHub records, 89 ecosystem repositories, 2,126 catalogue rows, and 28 project decisions across a 69-page report, WhitePaper.pdf, interactive Atlas.html, Verification Lab.html, and 30-tier audit, with 24/24 cross-browser (Chromium 160, Firefox 162, WebKit 27.2) + axe-core WCAG 2.1 AA checks passing (0 violations).",
   "verification_boundary": "Living comparative synthesis and verification harness; does not claim a new asymptotic bound on r_k(N) or a solution to Erdos Problem #142 (which remains strictly OPEN). Standard verify.py validates stored receipts and 1,200 seeded differential tests without re-solving full external SAT/Lean builds. Not peer reviewed.",

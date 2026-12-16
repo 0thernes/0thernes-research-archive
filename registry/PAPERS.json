@@ -2012,7 +2012,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:8d1324a9476477119461eb3e71549d8681b95e3b",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.25240523"
       },
       "core_result": "Edition 12.0 (v0.24.0) of the Erd\u0151s #142 Atlas integrates 777 findings, 290 bounds, a 5-paper white-paper suite (E142-P1..P5, 118 pp, 61/61 Git-blob appendix digests verified), a 10-format A24 academic pack (18/18 checks pass, ZIP 3.65 MiB), 22 single-topic journal preprints (Papers 1-21 incl. 2a/2b; 5 priority arXiv tarballs clean-room Tectonic verified with 0 warnings/0 overfulls), 16 standalone Palomar packages, and 614 proved-tier zero-Mathlib Lean 4.35.0 files (13,371 proved theorems, 0 sorries, 0 custom axioms, 1,316 audited root theorems across 27 Verify*Axioms files). Headline v0.24.0 advances: (1) sharded both world-record Behrend reducible towers (TiltedReducibleTower 11 shards; MultiSpeciesReducibleTower 23 shards, r_infty in [0.559472, 0.559714], C' < 2.15549 beating Elsholtz-Roth 2026) via zero-axiom checkPairs_slice_join from 18.4 GiB OOM down to < 2 GiB/shard so both compile and leanchecker-pass LIVE on 16 GiB GitHub Actions CI (with independent numerical optimization confirming 0.559472 achieves 99.9995% of the ~0.559475 multi-species affine/convex ceiling); (2) integrated DS21 Paper 21 (Lasserre3CapSetLinearBarrier 3^n/6, choice-free Lasserre3CapSetUpper compressing the Degree-6 cap-set sandwich 2.666x to [1/6, 47/200], exact F_3^3 floor separation 9 <= L_3^SF <= 91/10 < 10 < 52/5 <= L_2^+, universal infinite-window coprime-step SA_2 no-go for all k >= 5, and exact SA_2(H_17) = 3856/4129 extending unbroken exact SA_2 to 15 rungs k = 3..17); (3) verified & promoted 7 rescued zero-sorry modules (PG(n,3) L_3^+ >= 3^n/7, exact 5-tier cap-set SA tower with 4 zero-axiom phase jumps, odd-abelian monoidal L_2^{loc+} closure) plus the 6-module finite Behrend transfer chain. Build Standard v1.2.0 73/73 (100.0%) and 100% green CI (run 48007948355).",
       "verification_boundary": "Erd\u0151s Problem #142 ($10,000 prize) remains strictly OPEN; no asymptotic formula or order of magnitude for r_k(N) is claimed. All 614 proved-tier Lean 4.35.0 files have 0 sorries, 0 admits, 0 native_decide, and 0 custom axioms (8 fenced open-draft files are strictly isolated by scripts/lean_sorry_fence_audit.py). Both sharded Behrend reducible towers (TiltedReducibleTower, MultiSpeciesReducibleTower), all DS21 Paper 21 modules, all 7 rescued modules, and all 6 Behrend transfer modules now build and leanchecker-pass LIVE inside 16 GiB GitHub Actions CI (263 defaultTargets, 415 lean_lib). Exploratory Moonlab/QGTL/QRNG hardware-entropy experiments remain strictly quarantined in lab/ and methodology Paper 6 with honest null RCTs and zero mentions in pure-math papers. Working preprints are unrefereed and carry no externally minted DOIs or arXiv IDs (docs/SUBMISSION_PACKAGE_V024.md & .zenodo.json prepare human deposit without fabricating identifiers).",
@@ -2349,7 +2349,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:492072c6939a00fc5e64d215158c340290e53d88",
         "wayback_machine": null,
-        "doi": null,
+        "doi": "10.5281/zenodo.25240538",
         "palomar_id": "PALOMAR-2026-12-07-000031",
         "palomar_url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000031"
       },
@@ -2392,7 +2392,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:10b9e95a3c485549ffdf850f967f58970156ab0e",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.25240534"
       },
       "core_result": "Synthesizes and cross-audits 22 mathematical results, 31 public GitHub records, 89 ecosystem repositories, 2,126 catalogue rows, and 28 project decisions across a 69-page report, WhitePaper.pdf, interactive Atlas.html, Verification Lab.html, and 30-tier audit, with 24/24 cross-browser (Chromium 160, Firefox 162, WebKit 27.2) + axe-core WCAG 2.1 AA checks passing (0 violations).",
       "verification_boundary": "Living comparative synthesis and verification harness; does not claim a new asymptotic bound on r_k(N) or a solution to Erdos Problem #142 (which remains strictly OPEN). Standard verify.py validates stored receipts and 1,200 seeded differential tests without re-solving full external SAT/Lean builds. Not peer reviewed.",
@@ -2433,7 +2433,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:39471a954d48990597ad9fc37df16690cb95633d",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.25241426"
       },
       "core_result": "Proves exact all-k, all-N binary-tree Cantor packing for r_k(N) with zero rounding loss, general multiplier M >= 2 doubling bounds matching the universal ceiling M - 1/ceil(k/M) to exact first order 2 - 2/k - O((log k)/k^2), uniform convergence inf_{N>=1} r_k(2N)/r_k(N) -> 2 as k -> infinity, and 7 sharp all-N rational improvements strictly exceeding 3/2 (k >= 6..16, plus k >= 20, 32, 64, 128).",
       "verification_boundary": "Establishes uniform interval-doubling lower bounds and exact universal ceilings for r_k(M*N)/r_k(N); does NOT determine an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",
@@ -2474,7 +2474,7 @@
       "preservation": {
         "software_heritage": "swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52",
         "wayback_machine": null,
-        "doi": null
+        "doi": "10.5281/zenodo.25241423"
       },
       "core_result": "Proves full-domain midpoint-potential impossibility and quantitative exponential oscillation lower bounds K >= (2^chainLen(beta, eta) - 1)/36 across the ENTIRE continuous Elsholtz-Roth parameter regime beta in (1/12, 1/8] (including the endpoint beta = 1/8) for arbitrary unmeasurable deletions of 2D Lebesgue outer measure < eta^2/(2*1024^2), via an explicit finite dyadic grid obstruction and 2D Lebesgue translation pigeonhole bridge.",
       "verification_boundary": "Obstructs bounded midpoint potentials on the Elsholtz-Roth planar notched domain R_beta for beta in (1/12, 1/8]; does NOT rule out other torus geometries or resolve the integer asymptotic in Erdos Problem #142 (which remains strictly OPEN). Not peer reviewed; AI assistance disclosed.",
@@ -2493,7 +2493,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers",
       "submodule_path": "repos/erdos-142-grand-attack-reductions-barriers",
-      "pinned_commit": "04706b5848c2526258c4195e89e586db835935ea",
+      "pinned_commit": "67e1d89c22bfb3e03c2a63557f15275ff737deaf",
       "release_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/releases/tag/v1.1.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-054_erdos-142-grand-attack-reductions-barriers/Donahue_2026_Erdos142_Grand_Attack_Reductions_Barriers.pdf",
@@ -2501,7 +2501,7 @@
       "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/releases/download/v1.1.0/arxiv_submission.tar.gz",
       "arxiv_bundle_sha256": "5db64f6baa51c4ff7fe27a5decb527a218503f6d2bff4afd343580619fb5fa12",
       "lean_verification": {
-        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 12/12 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 12/12 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720420527 [0 err, 0 warn, con-ron 1,772 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
         "axiom_allowlist": [
           "propext",
           "Quot.sound"
@@ -2510,7 +2510,7 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 34
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49712688304",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49720420527",
       "preservation": {
         "software_heritage": "swh:1:snp:00451c54c13b9ae911930633a96d9f145f6efd20",
         "wayback_machine": null,
@@ -2533,7 +2533,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries",
       "submodule_path": "repos/erdos-142-100-new-frontier-discoveries",
-      "pinned_commit": "8c3f82128e6a03f7713853616b17140be92a7eab",
+      "pinned_commit": "a35721932caa7b8fd4e7abddc54c3094b082cdc7",
       "release_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/releases/tag/v1.1.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-055_erdos-142-100-new-frontier-discoveries/Donahue_2026_Erdos142_100_New_Frontier_Discoveries.pdf",
@@ -2541,7 +2541,7 @@
       "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/releases/download/v1.1.0/arxiv_100_discoveries_submission.tar.gz",
       "arxiv_bundle_sha256": "aedd33b78fa3a17f953470d6bc83b0b18f04be735b6d3ef12420f8a837f0d288",
       "lean_verification": {
-        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 18/18 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720426425 [0 err, 0 warn, con-ron 2,158 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
         "axiom_allowlist": [
           "propext",
           "Quot.sound"
@@ -2550,7 +2550,7 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 135
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49712703733",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49720426425",
       "preservation": {
         "software_heritage": "swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266",
         "wayback_machine": null,
@@ -2573,7 +2573,7 @@
       "affiliation": "Independent Researcher, Spokane, WA, USA",
       "repository": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds",
       "submodule_path": "repos/erdos-142-next-100-frontiers-and-sharper-bounds",
-      "pinned_commit": "099ebefa93939ee506bd034f7037681304b1eab5",
+      "pinned_commit": "ae53805bbe76e70f3122d3d73e9cc0876b4bfe4a",
       "release_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/releases/tag/v1.1.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-056_erdos-142-next-100-frontiers-and-sharper-bounds/Donahue_2026_Erdos142_Next100_ZeroOverlap_Frontiers.pdf",
@@ -2581,7 +2581,7 @@
       "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/releases/download/v1.1.0/arxiv_next100_submission.tar.gz",
       "arxiv_bundle_sha256": "81f3843968a5ea806a4f521e1c4dcb02445a6659b6cbe79ba371ac3a7bd41060",
       "lean_verification": {
-        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+        "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720432210 [0 err, 0 warn, con-ron 2,813 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
         "axiom_allowlist": [
           "propext",
           "Quot.sound"
@@ -2590,7 +2590,7 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 135
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49712720087",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49720432210",
       "preservation": {
         "software_heritage": "swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc",
         "wayback_machine": null,

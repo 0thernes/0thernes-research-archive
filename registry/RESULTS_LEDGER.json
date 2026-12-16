@@ -8044,7 +8044,7 @@
       "statement": "Proves twelve exact structural theorems for Erdos Problem #142: Faulhaber 1/(q+1) wall versus geometric escape, all-n Gowers U^2/U^3 bent separation, constant-1 4-AP Generalized von Neumann on Z/NZ, Abel reciprocal bridge, double-invariant Behrend sphere-hyperplane compression, LP1 and universal all-k level-2 Lasserre (k-2)/(k-1) barriers, off-diagonal energy floor, Ruzsa-Szemeredi reduction, base-p carry destruction, and container bounds.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (12/12 module headers, 34/34 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 15/15 pytest, Zenodo DOI 10.5281/zenodo.25266875, SWHID swh:1:snp:00451c54c13b9ae911930633a96d9f145f6efd20).",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (12/12 module headers, 34/34 audited declarations strictly [propext, Quot.sound], PASSED official PalomarSubmission mode:full preflight #49720420527 [0 err, 0 warn, con-ron 1,772 decls + nanoda], 5/5 kernels, 4/4 tamper gate, 15/15 pytest, Zenodo DOI 10.5281/zenodo.25266875, OpenAIRE od______2659::d5ece9a5a6e7eeff5eb68945f64474a3, SWHID swh:1:snp:00451c54c13b9ae911930633a96d9f145f6efd20).",
       "asked_in": null,
       "lean": [
         {
@@ -8074,7 +8074,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "04706b5848c2526258c4195e89e586db835935ea",
+      "audited_commit": "67e1d89c22bfb3e03c2a63557f15275ff737deaf",
       "audit": {
         "date": "2026-12-16",
         "rebuild": "PASS",
@@ -8096,7 +8096,7 @@
       "statement": "Formalizes 100 discrete and analytic theorems (N001-N100) across ten pillars plus 20 non-vacuity witnesses and 15 sharpness proofs: q=5 sifting wall, cubic-phase exponential U^3/U^4 separation on F_2^{3n}, constant-1 5-AP Generalized von Neumann, 8x centered zero-sum Behrend compression, sharp width-4 (k=4) and width-2m^2 (k=2m+1) annuli, exact ceilings r_3(19)<=8, r_4(16)<=10, r_5(22)<=16, Ellenberg-Gijswijt n=4 threshold (45<81), and universal Sarkozy C_5 2/5 ceiling.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 13/13 pytest, Zenodo DOI 10.5281/zenodo.25266879, SWHID swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266).",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], PASSED official PalomarSubmission mode:full preflight #49720426425 [0 err, 0 warn, con-ron 2,158 decls + nanoda], 5/5 kernels, 4/4 tamper gate, 13/13 pytest, Zenodo DOI 10.5281/zenodo.25266879, OpenAIRE od______2659::7b566d276b3c9d5adcdeab53b8d2c71b, SWHID swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266).",
       "asked_in": null,
       "lean": [
         {
@@ -8131,7 +8131,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "8c3f82128e6a03f7713853616b17140be92a7eab",
+      "audited_commit": "a35721932caa7b8fd4e7abddc54c3094b082cdc7",
       "audit": {
         "date": "2026-12-16",
         "rebuild": "PASS",
@@ -8153,7 +8153,7 @@
       "statement": "Formalizes 100 zero-overlap theorems (M001-M100) across ten pillars plus 20 non-vacuity witnesses and 15 sharpness proofs: [8,4,4] H_8 16x Behrend shell compression, Construction-A min(p^2, d_min) norm bound, width-8 (k=4) and width-16 (k=5) annuli, five sharp ceilings r_3(29)=11, r_4(26)=15, r_5(26)=18, r_6(30)=23, r_7(44)=36 beating Campaign 16 and Lasserre-2, Donoho-Stark Walsh uncertainty, all-d>=2 GL_d(F_2) Gowers separation (<7/16), and exact Ramsey numbers W(3,2)=9, F(2;2)=9, B(3,2)=17, CR(3)=9.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 11/11 pytest, Zenodo DOI 10.5281/zenodo.25266886, SWHID swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc).",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], PASSED official PalomarSubmission mode:full preflight #49720432210 [0 err, 0 warn, con-ron 2,813 decls + nanoda], 5/5 kernels, 4/4 tamper gate, 11/11 pytest, Zenodo DOI 10.5281/zenodo.25266886, OpenAIRE od______2659::4f5ea79398cab27e4384943b583c421a, SWHID swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc).",
       "asked_in": null,
       "lean": [
         {
@@ -8188,7 +8188,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "099ebefa93939ee506bd034f7037681304b1eab5",
+      "audited_commit": "ae53805bbe76e70f3122d3d73e9cc0876b4bfe4a",
       "audit": {
         "date": "2026-12-16",
         "rebuild": "PASS",
@@ -8202,5 +8202,5 @@
       "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json"
     }
   ],
-  "updated_utc": "2026-12-16T04:20:00Z"
+  "updated_utc": "2026-12-16T04:55:00Z"
 }

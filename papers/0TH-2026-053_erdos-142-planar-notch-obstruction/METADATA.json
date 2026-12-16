@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.25241423"
   },
   "core_result": "Proves full-domain midpoint-potential impossibility and quantitative exponential oscillation lower bounds K >= (2^chainLen(beta, eta) - 1)/36 across the ENTIRE continuous Elsholtz-Roth parameter regime beta in (1/12, 1/8] (including the endpoint beta = 1/8) for arbitrary unmeasurable deletions of 2D Lebesgue outer measure < eta^2/(2*1024^2), via an explicit finite dyadic grid obstruction and 2D Lebesgue translation pigeonhole bridge.",
   "verification_boundary": "Obstructs bounded midpoint potentials on the Elsholtz-Roth planar notched domain R_beta for beta in (1/12, 1/8]; does NOT rule out other torus geometries or resolve the integer asymptotic in Erdos Problem #142 (which remains strictly OPEN). Not peer reviewed; AI assistance disclosed.",

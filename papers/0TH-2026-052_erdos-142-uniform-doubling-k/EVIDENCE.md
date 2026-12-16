@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-uniform-doubling-k/actions |
 | Software Heritage SWHID | `swh:1:snp:39471a954d48990597ad9fc37df16690cb95633d` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25241426 |
 
 ## Core Result
 

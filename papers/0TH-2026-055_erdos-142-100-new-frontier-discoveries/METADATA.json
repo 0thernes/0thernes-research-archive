@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries",
   "submodule_path": "repos/erdos-142-100-new-frontier-discoveries",
-  "pinned_commit": "8c3f82128e6a03f7713853616b17140be92a7eab",
+  "pinned_commit": "a35721932caa7b8fd4e7abddc54c3094b082cdc7",
   "release_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/releases/tag/v1.1.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-055_erdos-142-100-new-frontier-discoveries/Donahue_2026_Erdos142_100_New_Frontier_Discoveries.pdf",
@@ -19,7 +19,7 @@
   "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/releases/download/v1.1.0/arxiv_100_discoveries_submission.tar.gz",
   "arxiv_bundle_sha256": "aedd33b78fa3a17f953470d6bc83b0b18f04be735b6d3ef12420f8a837f0d288",
   "lean_verification": {
-    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 18/18 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720426425 [0 err, 0 warn, con-ron 2,158 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
     "axiom_allowlist": [
       "propext",
       "Quot.sound"
@@ -28,7 +28,7 @@
     "axiom_audit_file": "lean/VerifyAxioms.lean",
     "audited_theorems": 135
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49712703733",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49720426425",
   "preservation": {
     "software_heritage": "swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266",
     "wayback_machine": null,

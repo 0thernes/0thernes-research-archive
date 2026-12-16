@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-atlas/actions/runs/48007948355 |
 | Software Heritage SWHID | `swh:1:snp:8d1324a9476477119461eb3e71549d8681b95e3b` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25240523 |
 
 ## Core Result
 

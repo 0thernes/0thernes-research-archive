@@ -33,7 +33,7 @@
   "preservation": {
     "software_heritage": "swh:1:snp:39471a954d48990597ad9fc37df16690cb95633d",
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.25241426"
   },
   "core_result": "Proves exact all-k, all-N binary-tree Cantor packing for r_k(N) with zero rounding loss, general multiplier M >= 2 doubling bounds matching the universal ceiling M - 1/ceil(k/M) to exact first order 2 - 2/k - O((log k)/k^2), uniform convergence inf_{N>=1} r_k(2N)/r_k(N) -> 2 as k -> infinity, and 7 sharp all-N rational improvements strictly exceeding 3/2 (k >= 6..16, plus k >= 20, 32, 64, 128).",
   "verification_boundary": "Establishes uniform interval-doubling lower bounds and exact universal ceilings for r_k(M*N)/r_k(N); does NOT determine an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",

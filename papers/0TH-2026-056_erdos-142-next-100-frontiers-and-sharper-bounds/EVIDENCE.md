@@ -11,12 +11,12 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds |
-| Pinned Git Submodule | `repos/erdos-142-next-100-frontiers-and-sharper-bounds` @ `099ebefa93939ee506bd034f7037681304b1eab5` |
+| Pinned Git Submodule | `repos/erdos-142-next-100-frontiers-and-sharper-bounds` @ `ae53805bbe76e70f3122d3d73e9cc0876b4bfe4a` |
 | GitHub Release | https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/releases/tag/v1.1.0 |
 | Frozen Archived PDF | `papers/0TH-2026-056_erdos-142-next-100-frontiers-and-sharper-bounds/Donahue_2026_Erdos142_Next100_ZeroOverlap_Frontiers.pdf` |
 | Frozen PDF SHA-256 | `cbdb49e7ca79ec948344491ade4759d693759526120b6e684da95766ce8a6567` |
 | arXiv / Source Bundle SHA-256 | `81f3843968a5ea806a4f521e1c4dcb02445a6659b6cbe79ba371ac3a7bd41060` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49712720087 |
+| CI Verification Run | https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49720432210 |
 | Software Heritage SWHID | `swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25266886 |
@@ -27,7 +27,7 @@ Formalizes 100 zero-overlap theorems (M001-M100) across 10 orthogonal pillars pl
 
 ## Lean 4 Formal Verification & Axiom Allowlist
 
-- **Framework:** Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])
+- **Framework:** Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720432210 [0 err, 0 warn, con-ron 2,813 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])
 - **Library Entry Point:** `lean/PalomarSolution.lean`
 - **Primary Axiom Audit Script:** `lean/VerifyAxioms.lean`
 - **Permitted Axioms:** `propext, Quot.sound`

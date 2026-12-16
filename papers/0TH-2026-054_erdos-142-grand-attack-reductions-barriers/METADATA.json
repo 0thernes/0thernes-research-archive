@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers",
   "submodule_path": "repos/erdos-142-grand-attack-reductions-barriers",
-  "pinned_commit": "04706b5848c2526258c4195e89e586db835935ea",
+  "pinned_commit": "67e1d89c22bfb3e03c2a63557f15275ff737deaf",
   "release_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/releases/tag/v1.1.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-054_erdos-142-grand-attack-reductions-barriers/Donahue_2026_Erdos142_Grand_Attack_Reductions_Barriers.pdf",
@@ -19,7 +19,7 @@
   "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/releases/download/v1.1.0/arxiv_submission.tar.gz",
   "arxiv_bundle_sha256": "5db64f6baa51c4ff7fe27a5decb527a218503f6d2bff4afd343580619fb5fa12",
   "lean_verification": {
-    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 12/12 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 12/12 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720420527 [0 err, 0 warn, con-ron 1,772 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
     "axiom_allowlist": [
       "propext",
       "Quot.sound"
@@ -28,7 +28,7 @@
     "axiom_audit_file": "lean/VerifyAxioms.lean",
     "audited_theorems": 34
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49712688304",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49720420527",
   "preservation": {
     "software_heritage": "swh:1:snp:00451c54c13b9ae911930633a96d9f145f6efd20",
     "wayback_machine": null,

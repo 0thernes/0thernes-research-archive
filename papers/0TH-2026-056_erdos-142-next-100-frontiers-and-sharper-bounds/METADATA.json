@@ -11,7 +11,7 @@
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds",
   "submodule_path": "repos/erdos-142-next-100-frontiers-and-sharper-bounds",
-  "pinned_commit": "099ebefa93939ee506bd034f7037681304b1eab5",
+  "pinned_commit": "ae53805bbe76e70f3122d3d73e9cc0876b4bfe4a",
   "release_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/releases/tag/v1.1.0",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-056_erdos-142-next-100-frontiers-and-sharper-bounds/Donahue_2026_Erdos142_Next100_ZeroOverlap_Frontiers.pdf",
@@ -19,7 +19,7 @@
   "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/releases/download/v1.1.0/arxiv_next100_submission.tar.gz",
   "arxiv_bundle_sha256": "81f3843968a5ea806a4f521e1c4dcb02445a6659b6cbe79ba371ac3a7bd41060",
   "lean_verification": {
-    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
+    "framework": "Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720432210 [0 err, 0 warn, con-ron 2,813 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])",
     "axiom_allowlist": [
       "propext",
       "Quot.sound"
@@ -28,7 +28,7 @@
     "axiom_audit_file": "lean/VerifyAxioms.lean",
     "audited_theorems": 135
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49712720087",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/49720432210",
   "preservation": {
     "software_heritage": "swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc",
     "wayback_machine": null,

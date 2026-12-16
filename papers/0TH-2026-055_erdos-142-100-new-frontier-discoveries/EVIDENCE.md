@@ -11,12 +11,12 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-100-new-frontier-discoveries |
-| Pinned Git Submodule | `repos/erdos-142-100-new-frontier-discoveries` @ `8c3f82128e6a03f7713853616b17140be92a7eab` |
+| Pinned Git Submodule | `repos/erdos-142-100-new-frontier-discoveries` @ `a35721932caa7b8fd4e7abddc54c3094b082cdc7` |
 | GitHub Release | https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/releases/tag/v1.1.0 |
 | Frozen Archived PDF | `papers/0TH-2026-055_erdos-142-100-new-frontier-discoveries/Donahue_2026_Erdos142_100_New_Frontier_Discoveries.pdf` |
 | Frozen PDF SHA-256 | `8df0932f88e1a3871f2a0a1ed4809d91327c63ba5040f3a06dc8f441f94097c7` |
 | arXiv / Source Bundle SHA-256 | `aedd33b78fa3a17f953470d6bc83b0b18f04be735b6d3ef12420f8a837f0d288` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49712703733 |
+| CI Verification Run | https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/49720426425 |
 | Software Heritage SWHID | `swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25266879 |
@@ -27,7 +27,7 @@ Formalizes 100 theorems (N001-N100) across 10 pillars plus 20 non-vacuity witnes
 
 ## Lean 4 Formal Verification & Axiom Allowlist
 
-- **Framework:** Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 18/18 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, sandboxed lake comparator exit 0, 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])
+- **Framework:** Zero-Mathlib, 100% choice-free Lean 4.35.0 (Palomar v0.4, 19/19 .lean files with module headers, zero-import lean/PalomarChallenge.lean + lean/PalomarSolution.lean, PASSED official PalomarSubmission@371b1027 mode:full mechanical preflight #49720426425 [0 err, 0 warn, con-ron 2,158 decls + nanoda], 5/5 ABI-compatible independent kernels, 4/4 live tamper gate, strictly [propext, Quot.sound])
 - **Library Entry Point:** `lean/PalomarSolution.lean`
 - **Primary Axiom Audit Script:** `lean/VerifyAxioms.lean`
 - **Permitted Axioms:** `propext, Quot.sound`
