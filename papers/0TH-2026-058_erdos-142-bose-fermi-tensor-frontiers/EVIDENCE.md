@@ -19,7 +19,7 @@
 | CI Verification Run | https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers/actions/runs/49763382827 |
 | Software Heritage SWHID | `swh:1:snp:f37446d449eebc7e7e230db39c0647317db27f62` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25295448 |
 
 ## Core Result
 

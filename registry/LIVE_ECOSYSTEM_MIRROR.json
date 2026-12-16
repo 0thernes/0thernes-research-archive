@@ -1166,8 +1166,8 @@
       "tiers": [
         "Tier I"
       ],
-      "pinned_commit": "a42658de7c9d71b4dca2504ea216601ba66d397f",
-      "archived_version": "v1.0.0",
+      "pinned_commit": "7fce8965adde34505108741e610fa04467fd8c5d",
+      "archived_version": "v1.0.1",
       "submodule_path": "repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
       "registered_pages_url": null,
       "default_branch": "main",

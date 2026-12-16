@@ -3,7 +3,7 @@
 **Title:** Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33 <= k <= 64), and Euclidean Spectral-Width Barriers for Erdos Problem #142  
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Additive Combinatorics / Arithmetic Tensor Geometry / Formal Verification  
-**Version / Date:** `v1.0.0` (2026-12-16)  
+**Version / Date:** `v1.0.1` (2026-12-16)  
 **Status:** Research preprint (not peer reviewed; AI-assisted under human direction)
 
 ## Cryptographic Identity & Provenance
@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers |
-| Pinned Git Submodule | `repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers` @ `a42658de7c9d71b4dca2504ea216601ba66d397f` |
-| GitHub Release | https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/tag/v1.0.0 |
+| Pinned Git Submodule | `repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers` @ `7fce8965adde34505108741e610fa04467fd8c5d` |
+| GitHub Release | https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/tag/v1.0.1 |
 | Frozen Archived PDF | `papers/0TH-2026-062_erdos-142-vandermonde-cyclotomic-and-atg-barriers/main.pdf` |
-| Frozen PDF SHA-256 | `c9f3c1fcacfd78472dda94f9998029762c08a682f2a129ac4c1cea4a00402806` |
-| arXiv / Source Bundle SHA-256 | `aaa1efc315c03caded74c58c36ee720da643cc655ce769a0984a8a344b8f3fd9` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/49818297958 |
-| Software Heritage SWHID | `swh:1:snp:c105d8f3de3c850e79b35e0fb94f8c0c1da7e9a5` |
+| Frozen PDF SHA-256 | `ec576d028116d799a8024c2046e44d2efebb7283f5e2184c03eeedc212f239b2` |
+| arXiv / Source Bundle SHA-256 | `7af82c565f2960953df384e9eb7cd042c35259550925b0d68cbb7aa2665a20d5` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/49820059216 |
+| Software Heritage SWHID | `swh:1:snp:b7143b4038668d12f8ec7805dcb781f1ce712ee4` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 

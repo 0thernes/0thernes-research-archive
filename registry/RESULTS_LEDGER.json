@@ -8508,7 +8508,7 @@
       "statement": "Proves six zero-Mathlib Lean 4.35.0 pillars for Erdos #142: repeated-root cyclotomic lifting and Vandermonde-Hadamard tower F_m(z) yielding C_k = O(k^{2/5}(log k)^2); one-polynomial peeling for rho_8 >= 1/34, 1/26 and universal dual rho_16 >= 1/6561; sharpened Tier-6 bounds 33 <= k <= 64 (C_33 < 21.090997 to C_64 < 16.139458); Rankin-code spectral width and k >= 4 Euclidean no-go wall; quadratic k-AP telescope and detour rigidity; [SAC] I(2,8) and Weak Nullstellensatz.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 suite (19/19 jobs, 39 audited declarations, 0 warnings, 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound] with Tier-6 records zero-axiom []; 6 ABI-compatible checkers: lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin [2,382 decls] + live tamper rejection) + dual zero-float Python verifiers (12/12 controls, 189,847 Delta^33 rays) + Ubuntu CI #49818297958 GREEN + SWHID swh:1:snp:c105d8f3de3c850e79b35e0fb94f8c0c1da7e9a5.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 suite (19/19 jobs, 39 audited declarations, 0 warnings, 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound] with Tier-6 records zero-axiom []; 6 ABI-compatible checkers: lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin [2,382 decls] + live tamper rejection) + dual zero-float Python verifiers (12/12 controls, 189,847 Delta^33 rays) + Ubuntu CI #49820059216 GREEN + SWHID swh:1:snp:b7143b4038668d12f8ec7805dcb781f1ce712ee4.",
       "asked_in": null,
       "lean": [
         {
@@ -8543,7 +8543,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "a42658de7c9d71b4dca2504ea216601ba66d397f",
+      "audited_commit": "7fce8965adde34505108741e610fa04467fd8c5d",
       "audit": {
         "date": "2026-12-16",
         "rebuild": "PASS",
