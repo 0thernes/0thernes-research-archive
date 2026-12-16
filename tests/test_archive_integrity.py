@@ -268,7 +268,7 @@ def test_consolidated_latest_entries_registered() -> None:
         d["id"]: d
         for d in json.loads((ROOT / "registry" / "LAWS_AND_DISCOVERIES.json").read_text(encoding="utf-8"))["discoveries"]
     }
-    assert len(discs) == 51
+    assert len(discs) == 56
     assert "0TH-DISC-011" in discs and discs["0TH-DISC-011"]["slug"] == "alife-singularity-omega-package"
     assert "0TH-DISC-012" in discs and discs["0TH-DISC-012"]["slug"] == "omega-triscale-observatory"
     assert "0TH-DISC-014" in discs and discs["0TH-DISC-014"]["slug"] == "erdos-142-dec14-15-lean4-breakthroughs"
@@ -286,6 +286,11 @@ def test_consolidated_latest_entries_registered() -> None:
     assert "0TH-DISC-050" in discs and discs["0TH-DISC-050"]["slug"] == "erdos142-slicerank-behrend-keleti"
     assert "0TH-DISC-051" in discs and discs["0TH-DISC-051"]["slug"] == "erdos142-behrend4c-record-torus"
     assert "0TH-DISC-052" in discs and discs["0TH-DISC-052"]["slug"] == "erdos142-superconst-sos-ag-blockers"
+    assert "0TH-DISC-053" in discs and discs["0TH-DISC-053"]["slug"] == "erdos-142-behrend-4c-signed-asymmetric"
+    assert "0TH-DISC-054" in discs and discs["0TH-DISC-054"]["slug"] == "erdos142-multistate-k4-k5-towers"
+    assert "0TH-DISC-055" in discs and discs["0TH-DISC-055"]["slug"] == "erdos142-universal-cut-split-sa3"
+    assert "0TH-DISC-056" in discs and discs["0TH-DISC-056"]["slug"] == "erdos142-torus-3fibre-m73-4d"
+    assert "0TH-DISC-057" in discs and discs["0TH-DISC-057"]["slug"] == "erdos142-ut4f3-renyi64-frontier"
 
 
 def test_solved_and_atlas_bridge_epistemic_honesty() -> None:

@@ -1,0 +1,34 @@
+=== MULTI-KERNEL VERIFICATION RECEIPT: NilpotentRenyiFrontier ===
+Package: L:\Erdos 142\04_Research_Campaigns\10_HighStrangeness_Frontier\22_ut4_f3_caps_renyi64_and_frontier
+Toolchain: Lean 4.35.0 (C:\Users\Alexa\.elan\toolchains\leanprover--lean4---v4.35.0\bin)
+[PASS] lake build: exit=0 (0.20s)
+[PASS] VerifyAxioms (-DwarningAsError=true): exit=0 (1.05s)
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_mul_assoc' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_cube_formula' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_pow9_eq_one' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_order9_iff' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4_fp_exponent_dichotomy' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_order_spectrum' depends on axioms: [propext]
+'NilpotentRenyiFrontier.UT4F3Caps.orbit_bijection_left' depends on axioms: [propext]
+'NilpotentRenyiFrontier.UT4F3Caps.orbit_bijection_right' depends on axioms: [propext]
+'NilpotentRenyiFrontier.UT4F3Caps.ut4f3_five_exact_caps' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.Order64RenyiAndGauge.left_trans_3ap_iff' does not depend on any axioms
+'NilpotentRenyiFrontier.Order64RenyiAndGauge.order64_inverses_and_spectra_match' does not depend on any axioms
+'NilpotentRenyiFrontier.Order64RenyiAndGauge.order64_h4_vs_twist2_purity_split' does not depend on any axioms
+'NilpotentRenyiFrontier.Order64RenyiAndGauge.h4_purity_not_inv_pow2' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.Order64RenyiAndGauge.clock_xy_3ap_gauge_invariant' depends on axioms: [propext, Quot.sound]
+'NilpotentRenyiFrontier.FrontierSubpokes.half_density_oscillation_witnesses_certified' does not depend on any axioms
+'NilpotentRenyiFrontier.FrontierSubpokes.half_density_parity_oscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NilpotentRenyiFrontier.FrontierSubpokes.sat3_plateaus_certified' does not depend on any axioms
+'NilpotentRenyiFrontier.FrontierSubpokes.pairing_strategy_avoids_kap' does not depend on any axioms
+[PASS] Palomar lean/Solution.lean (-DwarningAsError=true): exit=0 (1.04s)
+[PASS] leanchecker --fresh NilpotentRenyiFrontier: exit=0 (57.10s)
+[PASS] leanexport (8,684,665 B in 1.32s) -> nanoda_bin 0.4.19 (Rust kernel, 18 decls, permitted=['propext', 'Classical.choice', 'Quot.sound']): exit=0 (9.45s)
+       nanoda output: Checked 2034 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+[PASS] ZERO-Classical.choice Rust check (8,602,583 B in 1.41s) -> nanoda_bin 0.4.19 (17 decls, permitted=['propext','Quot.sound']): exit=0 (9.67s)
+[PASS] Live negative tamper test: REJECTED as expected (exit=1, 2.60s): _tamper_tmp.lean:7:2: error: Tactic `decide` proved that the proposition
+[PASS] Independent Python oracle: exit=0 (0.66s)

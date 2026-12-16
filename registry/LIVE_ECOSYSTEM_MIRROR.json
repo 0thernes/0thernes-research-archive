@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-16T02:24:36Z",
-  "sync_mode": "live-github-api",
+  "synced_utc": "2026-12-15T18:31:26Z",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
     "tier1_papers": 53,
     "tier2_builds": 17,
-    "tier3_discoveries": 51,
-    "total_entries": 121,
-    "unique_public_repositories": 103,
+    "tier3_discoveries": 56,
+    "total_entries": 126,
+    "unique_public_repositories": 108,
     "pinned_submodules": 69,
     "exact_pin_match": 45,
     "ahead_of_pin": 54,
@@ -627,6 +627,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-behrend-4c-signed-asymmetric",
+      "repository": "https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric",
+      "archive_ids": [
+        "0TH-DISC-053"
+      ],
+      "tiers": [
+        "Tier III"
+      ],
+      "pinned_commit": "febcccef2cf25cbdfd5fcc5c0aaf8d6cf85f99c0",
+      "archived_version": "main",
+      "submodule_path": null,
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos-142-behrend-4c-world-record",
       "repository": "https://github.com/0thernes/erdos-142-behrend-4c-world-record",
       "archive_ids": [
@@ -1233,6 +1259,32 @@
       "error": null
     },
     {
+      "slug": "erdos142-multistate-k4-k5-towers",
+      "repository": "https://github.com/0thernes/erdos142-multistate-k4-k5-towers",
+      "archive_ids": [
+        "0TH-DISC-054"
+      ],
+      "tiers": [
+        "Tier III"
+      ],
+      "pinned_commit": "0fb5260e59e8666c365df1d2e7c1bd8e813eceac",
+      "archived_version": "main",
+      "submodule_path": null,
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos142-nilpotent-slice-rank-eg",
       "repository": "https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg",
       "archive_ids": [
@@ -1571,6 +1623,32 @@
       "error": null
     },
     {
+      "slug": "erdos142-torus-3fibre-m73-4d",
+      "repository": "https://github.com/0thernes/erdos142-torus-3fibre-m73-4d",
+      "archive_ids": [
+        "0TH-DISC-056"
+      ],
+      "tiers": [
+        "Tier III"
+      ],
+      "pinned_commit": "a6fee9ed68d0f3350222a8f2061c3492486d63d6",
+      "archived_version": "main",
+      "submodule_path": null,
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos142-torus-reducibility-v3",
       "repository": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
       "archive_ids": [
@@ -1596,6 +1674,58 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos142-universal-cut-split-sa3",
+      "repository": "https://github.com/0thernes/erdos142-universal-cut-split-sa3",
+      "archive_ids": [
+        "0TH-DISC-055"
+      ],
+      "tiers": [
+        "Tier III"
+      ],
+      "pinned_commit": "ba6c59b5f2851b809a54116079e94c5de1daf6f3",
+      "archived_version": "main",
+      "submodule_path": null,
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos142-ut4f3-renyi64-frontier",
+      "repository": "https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier",
+      "archive_ids": [
+        "0TH-DISC-057"
+      ],
+      "tiers": [
+        "Tier III"
+      ],
+      "pinned_commit": "8efa201d54df813d1db3c11ea29323bf464dc28c",
+      "archived_version": "main",
+      "submodule_path": null,
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

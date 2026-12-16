@@ -1,13 +1,13 @@
 # Archive Architecture (`docs/architecture.md`)
 
-`0thernes-research-archive` is the **single canonical public master hub** organizing all public scientific outputs authored by Alexander Stephen Donahue (`ORCID 0009-0006-8168-9648`) into **three strictly separated epistemic tiers** (**121 entries**: 53 Tier I + 17 Tier II + 51 Tier III), backed by **69 pinned public Git submodules** under `repos/`, a **143-result audited Results Ledger** (`RESULTS.md` generated from `registry/RESULTS_LEDGER.json`), a **42-row Solved Sub-Conjectures & Mega-Atlas V2 Bridge**, an **hourly-refreshed Upstream Ecosystem Mirror** (the current count is generated in `registry/LIVE_ECOSYSTEM_MIRROR.json` and `registry/PUBLIC_REPO_INVENTORY.json`), a unified SHA-256 integrity manifest (`CHECKSUMS.sha256` & `data/MANIFEST.sha256`), and an immutable DigiCert RFC 3161 TSA–sealed frozen release manifest (`data/RELEASE_FREEZE.sha256` + `data/RELEASE_FREEZE.sha256.tsr`).
+`0thernes-research-archive` is the **single canonical public master hub** organizing all public scientific outputs authored by Alexander Stephen Donahue (`ORCID 0009-0006-8168-9648`) into **three strictly separated epistemic tiers** (**126 entries**: 53 Tier I + 17 Tier II + 56 Tier III), backed by **69 pinned public Git submodules** under `repos/`, a **143-result audited Results Ledger** (`RESULTS.md` generated from `registry/RESULTS_LEDGER.json`), a **42-row Solved Sub-Conjectures & Mega-Atlas V2 Bridge**, an **hourly-refreshed Upstream Ecosystem Mirror** (the current count is generated in `registry/LIVE_ECOSYSTEM_MIRROR.json` and `registry/PUBLIC_REPO_INVENTORY.json`), a unified SHA-256 integrity manifest (`CHECKSUMS.sha256` & `data/MANIFEST.sha256`), and an immutable DigiCert RFC 3161 TSA–sealed frozen release manifest (`data/RELEASE_FREEZE.sha256` + `data/RELEASE_FREEZE.sha256.tsr`).
 
 ```mermaid
 flowchart LR
     UP["Upstream Public 0thernes/* Repos (65 tracked)"] -->|hourly cron; repository_dispatch optional, not configured| LS["scripts/live_sync.py"]
     R1["registry/PAPERS.json<br/>Tier I: 53 Standalone Preprints"] --> V["scripts/verify_archive.py"]
     R2["registry/BUILD_PAPERS.json<br/>Tier II: 17 Builds · 1,119 Lean Decls at pins"] --> V
-    R3["registry/LAWS_AND_DISCOVERIES.json<br/>Tier III: 51 Laws, Claims & Atlases"] --> V
+    R3["registry/LAWS_AND_DISCOVERIES.json<br/>Tier III: 56 Laws, Claims & Atlases"] --> V
     RL["registry/RESULTS_LEDGER.json<br/>104 Audited Results"] --> BL["scripts/build_ledger.py -> RESULTS.md"]
     BL --> V
     BR["registry/SOLVED_AND_ATLAS_BRIDGE.json<br/>0/1900 Grand · 3 Answered Preprint Questions"] --> V

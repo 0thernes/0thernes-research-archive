@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-16T02:24:36Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 103 (`45` exact pin match, `54` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-15T18:31:26Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 108 (`45` exact pin match, `54` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -31,6 +31,7 @@
 | [`erdos-142-all-order-lasserre`](https://github.com/0thernes/erdos-142-all-order-lasserre) | `0TH-2026-044` | Tier I | `dc6b31cf3b` | `1d2c85f78f` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49613814115) | `AHEAD_OF_PIN` |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046` | Tier I / Tier III | `2011171bf2` | `9160f61c5a` | `v0.27.1` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/49605679929) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e3e0c6b040` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49613823277) | `AHEAD_OF_PIN` |
+| [`erdos-142-behrend-4c-signed-asymmetric`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric) | `0TH-DISC-053` | Tier III | `febcccef2c` | — | `main` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-behrend-4c-world-record`](https://github.com/0thernes/erdos-142-behrend-4c-world-record) | `0TH-DISC-022` | Tier III | `b321de3d19` | `ec3620aeea` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/49593639663) | `AHEAD_OF_PIN` |
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `e0f913288d` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/49553256204) | `AHEAD_OF_PIN` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `6a296d0212` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/49598025924) | `AHEAD_OF_PIN` |
@@ -54,6 +55,7 @@
 | [`erdos142-logconcavity-leeyang-sector`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector) | `0TH-DISC-048` | Tier III | `f4caf60c7c` | `f4caf60c7c` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/49597921114) | `EXACT_PIN_MATCH` |
 | [`erdos142-morq71-counting-bridge`](https://github.com/0thernes/erdos142-morq71-counting-bridge) | `0TH-DISC-030` | Tier III | `0aee227995` | `0aee227995` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-morq71-counting-bridge/actions/runs/49581590429) | `EXACT_PIN_MATCH` |
 | [`erdos142-mrst-all-prime`](https://github.com/0thernes/erdos142-mrst-all-prime) | `0TH-2026-048` | Tier I | `9cb05ccbd6` | `9cb05ccbd6` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/49573144020) | `EXACT_PIN_MATCH` |
+| [`erdos142-multistate-k4-k5-towers`](https://github.com/0thernes/erdos142-multistate-k4-k5-towers) | `0TH-DISC-054` | Tier III | `0fb5260e59` | — | `main` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-nilpotent-slice-rank-eg`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg) | `0TH-DISC-027` | Tier III | `26f18aa7ae` | `26f18aa7ae` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg/actions/runs/49581661679) | `EXACT_PIN_MATCH` |
 | [`erdos142-nonlinear-split-sa3`](https://github.com/0thernes/erdos142-nonlinear-split-sa3) | `0TH-DISC-047` | Tier III | `d864924a17` | `d864924a17` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/49597844455) | `EXACT_PIN_MATCH` |
 | [`erdos142-pentagon198-torus-packing`](https://github.com/0thernes/erdos142-pentagon198-torus-packing) | `0TH-DISC-034` | Tier III | `64fc5874dd` | `64fc5874dd` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-pentagon198-torus-packing/actions/runs/49572100699) | `EXACT_PIN_MATCH` |
@@ -67,7 +69,10 @@
 | [`erdos142-subquarter-ghost-and-spec`](https://github.com/0thernes/erdos142-subquarter-ghost-and-spec) | `0TH-DISC-042` | Tier III | `4de8ff5499` | `4de8ff5499` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-subquarter-ghost-and-spec/actions/runs/49553307589) | `EXACT_PIN_MATCH` |
 | [`erdos142-subquarter-ghost-erdos160`](https://github.com/0thernes/erdos142-subquarter-ghost-erdos160) | `0TH-DISC-028` | Tier III | `a0279423a5` | `a0279423a5` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-subquarter-ghost-erdos160/actions/runs/49581753366) | `EXACT_PIN_MATCH` |
 | [`erdos142-superconst-sos-ag-blockers`](https://github.com/0thernes/erdos142-superconst-sos-ag-blockers) | `0TH-DISC-052` | Tier III | `67dedcbb72` | `67dedcbb72` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/49598214492) | `EXACT_PIN_MATCH` |
+| [`erdos142-torus-3fibre-m73-4d`](https://github.com/0thernes/erdos142-torus-3fibre-m73-4d) | `0TH-DISC-056` | Tier III | `a6fee9ed68` | — | `main` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-torus-reducibility-v3`](https://github.com/0thernes/erdos142-torus-reducibility-v3) | `0TH-2026-047`, `0TH-DISC-016` | Tier I / Tier III | `051d15abad` | `051d15abad` | `v1.1.2` | [`success`](https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/49581703136) | `EXACT_PIN_MATCH` |
+| [`erdos142-universal-cut-split-sa3`](https://github.com/0thernes/erdos142-universal-cut-split-sa3) | `0TH-DISC-055` | Tier III | `ba6c59b5f2` | — | `main` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos142-ut4f3-renyi64-frontier`](https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier) | `0TH-DISC-057` | Tier III | `8efa201d54` | — | `main` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-z4-4-exact128-hadamard`](https://github.com/0thernes/erdos142-z4-4-exact128-hadamard) | `0TH-DISC-043` | Tier III | `eb82663522` | `eb82663522` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-z4-4-exact128-hadamard/actions/runs/49553322557) | `EXACT_PIN_MATCH` |
 | [`fuglede-spectral-tiling-frontier`](https://github.com/0thernes/fuglede-spectral-tiling-frontier) | `0TH-2026-038` | Tier I | `36078ecb4c` | `36078ecb4c` | `v1.0.1` | [`success`](https://github.com/0thernes/fuglede-spectral-tiling-frontier/actions/runs/47783937903) | `EXACT_PIN_MATCH` |
 | [`glitchling-jam`](https://github.com/0thernes/glitchling-jam) | `0TH-BUILD-015`, `0TH-DISC-007` | Tier II / Tier III | `92799daae8` | `7c6f540950` | `v2.3.0` | [`success`](https://github.com/0thernes/glitchling-jam/actions/runs/46105936341) | `AHEAD_OF_PIN` |
