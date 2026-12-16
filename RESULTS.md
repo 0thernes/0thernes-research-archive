@@ -895,6 +895,7 @@ Source repositories at the last live sync (`2026-12-16T12:28:12Z`): 22 of 74 mat
 - **Audit (2026-12-16).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** Proves structural identities, stability dominance bounds, local r-full obstructions, and terminal Rankin barriers; real-analytic integral evaluations are proved in prose/mpmath and conditional bridges depend on OpenAI Dec 2026 unrefereed preprints [AT]/[EMW]; Erdos Problem #142 remains open.
 - **Limit.** Not externally peer reviewed; AI assistance transparently disclosed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `python verify.py --controls && python verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean`
 - **Source.** [erdos-142-bose-fermi-tensor-frontiers](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers) `v1.0.0` · archive entry `0TH-2026-058` · [paper](papers/0TH-2026-058_erdos-142-bose-fermi-tensor-frontiers/main.pdf)
 
@@ -941,6 +942,7 @@ Source repositories at the last live sync (`2026-12-16T12:28:12Z`): 22 of 74 mat
 - **Audit (2026-12-16).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
 - **Limit.** 189,847 Delta^33 thin-set rays are dual-Python certified rather than expanded inside the Lean kernel; analytic Rankin transfer and asymptotic C_k = O(k^{2/5}(log k)^2) are proved in paper/main.tex; Erdos Problem #142 remains open worldwide.
 - **Limit.** Not externally peer reviewed; AI assistance transparently disclosed.
+- **Upstream.** The source repository has commits newer than the archived pin. They are not covered by this audit.
 - **Check it.** `python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean`
 - **Source.** [erdos-142-vandermonde-cyclotomic-and-atg-barriers](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers) `v1.0.1` · archive entry `0TH-2026-062` · [paper](papers/0TH-2026-062_erdos-142-vandermonde-cyclotomic-and-atg-barriers/main.pdf)
 
