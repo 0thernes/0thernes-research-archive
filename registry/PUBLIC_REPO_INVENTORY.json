@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-16T12:28:12Z",
+  "synced_utc": "2026-12-16T15:24:03Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -418,11 +418,23 @@
       "description": "Interactive research atlas for Erd\u0151s #142. Explore the open asymptotic problem for progression-free sets, a computer-assisted prime-length mixed van der Waerden result, the bound register, Lean proofs and finite certificates. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T09:41:18Z",
+      "pushed_at": "2026-12-16T15:16:09Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-beal-order3-jet-windows",
+      "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
+      "description": "Erdos #142: Eisenstein order-3 cubic-residue 3-AP classification, Witt W2 carry-coupled caps, Beal log windows, Vandermonde matroid duality - zero-Mathlib Lean 4.35.0, six-kernel audited (not peer reviewed; #142 remains open)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T15:15:33Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-behrend-4c-multitier",
@@ -478,7 +490,7 @@
       "description": "Bose-Fermi-Gentile spectral windows, composite-torsion cut ranks, Hypergraph-Turan slice-rank dominance, Fontaine primorial jet obstructions, and universal palindromic even-degree barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, 6-kernel verified).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T09:23:58Z",
+      "pushed_at": "2026-12-16T14:28:31Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -509,6 +521,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-direct-k4-signed-asymmetric-tower",
+      "repository": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower",
+      "description": "Direct k=4-native signed-memory torus tower (Erdos 142): 6-kernel Lean 4.35 algebraic core. Preprint, not peer reviewed.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T15:17:19Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-fifty-omni-frontier-discoveries",
       "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
       "description": "Fifty machine-checked zero-Mathlib Lean 4.35.0 discoveries (D01-D50), 5-kernel audited, exact-arithmetic oracle (65/65 pytest), and 16-page AMS-LaTeX preprint monograph for Erdos Problem #142 (problem remains OPEN).",
@@ -526,7 +550,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic, Rust and SAT checks. The fixed-length asymptotic question remains open. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T09:33:20Z",
+      "pushed_at": "2026-12-16T15:16:13Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -610,7 +634,7 @@
       "description": "Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T09:34:15Z",
+      "pushed_at": "2026-12-16T15:16:17Z",
       "homepage": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -622,7 +646,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 formalizations (not new bounds) of 6 Palomar-contract theorems from 4 2026 preprints (Csajb\u00f3k\u2013Nagy, Karingula\u2013Lovett, Elsholtz\u2013Roth, Sabatini) plus 6 companion modules around Erd\u0151s #142, which stays open. Multi-AI collaboration directed by Alexander S. Donahue (0thernes).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T09:34:21Z",
+      "pushed_at": "2026-12-16T15:16:20Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -658,7 +682,19 @@
       "description": "Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33<=k<=64), and ATG Euclidean Spectral-Width Barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, 6 Kernels)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T14:20:33Z",
+      "pushed_at": "2026-12-16T15:11:23Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-wave4-spectral-unequal-cascade",
+      "repository": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade",
+      "description": "Wave 4 Spectral Unequal-Interval Cascade for Erdos Problem #142: 12 new Rankin world records (k=9, 22..32; C_32 < 9.595394), standalone zero-Mathlib Lean 4.35.0 formalization & 6-kernel audit",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T14:34:49Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -1829,6 +1865,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
