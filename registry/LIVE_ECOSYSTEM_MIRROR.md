@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-16T03:24:47Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 108 (`49` exact pin match, `54` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 110 (`48` exact pin match, `54` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -28,6 +28,7 @@
 | [`contextuality-tensor-lab`](https://github.com/0thernes/contextuality-tensor-lab) | `0TH-2026-003` | Tier I | `f7a1e6e74f` | `81f8d20c95` | `v0.1.0` | [`success`](https://github.com/0thernes/contextuality-tensor-lab/actions/runs/42752465789) | `HISTORICAL_ARCHIVED` |
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `0TH-BUILD-005`, `0TH-DISC-001` | Tier II / Tier III | `b0dcf153b9` | `cbfcca867a` | `v0.23.0` | [`success`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom/actions/runs/49220154229) | `AHEAD_OF_PIN` |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `0TH-DISC-008` | Tier III | `c9a35f0a0b` | `d839bc1d18` | `main` | [`success`](https://github.com/0thernes/dimension-omega-singularity/actions/runs/46105975761) | `AHEAD_OF_PIN` |
+| [`erdos-142-100-new-frontier-discoveries`](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries) | `0TH-2026-055` | Tier I | `8c3f82128e` | — | `v1.1.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-all-order-lasserre`](https://github.com/0thernes/erdos-142-all-order-lasserre) | `0TH-2026-044` | Tier I | `dc6b31cf3b` | `1d2c85f78f` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49613814115) | `AHEAD_OF_PIN` |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | — | `v0.24.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e3e0c6b040` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49613823277) | `AHEAD_OF_PIN` |
@@ -36,8 +37,9 @@
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `e0f913288d` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/49553256204) | `AHEAD_OF_PIN` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `7616e740d9` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/49705699296) | `AHEAD_OF_PIN` |
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `e69f534839` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49613830948) | `AHEAD_OF_PIN` |
-| [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-DISC-026` | Tier III | `7f559817c6` | `7f559817c6` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/49572047160) | `EXACT_PIN_MATCH` |
+| [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-2026-054`, `0TH-DISC-026` | Tier I / Tier III | `04706b5848` | — | `v1.1.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `68f6b8f12f` | `main` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/49591197003) | `EXACT_PIN_MATCH` |
+| [`erdos-142-next-100-frontiers-and-sharper-bounds`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds) | `0TH-2026-056` | Tier I | `099ebefa93` | — | `v1.1.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `8a956dcda7` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/49586089307) | `AHEAD_OF_PIN` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `b783596cd9` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/49592202430) | `EXACT_PIN_MATCH` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `c8d675b4b3` | `v1.4.0` | [`failure`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/49705705183) | `AHEAD_OF_PIN` |

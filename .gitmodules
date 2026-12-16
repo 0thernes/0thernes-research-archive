@@ -205,3 +205,12 @@
 [submodule "repos/erdos-142-planar-notch-obstruction"]
 	path = repos/erdos-142-planar-notch-obstruction
 	url = https://github.com/0thernes/erdos-142-planar-notch-obstruction.git
+[submodule "repos/erdos-142-grand-attack-reductions-barriers"]
+	path = repos/erdos-142-grand-attack-reductions-barriers
+	url = https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers.git
+[submodule "repos/erdos-142-100-new-frontier-discoveries"]
+	path = repos/erdos-142-100-new-frontier-discoveries
+	url = https://github.com/0thernes/erdos-142-100-new-frontier-discoveries.git
+[submodule "repos/erdos-142-next-100-frontiers-and-sharper-bounds"]
+	path = repos/erdos-142-next-100-frontiers-and-sharper-bounds
+	url = https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds.git

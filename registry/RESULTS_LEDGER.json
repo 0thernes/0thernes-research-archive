@@ -8034,7 +8034,173 @@
         "Not externally peer reviewed; AI assistance transparently disclosed."
       ],
       "check": "lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite2.py"
+    },
+    {
+      "n": 144,
+      "archive_id": "0TH-2026-054",
+      "key": "E142-GRAND-ATTACK-REDUCTIONS-BARRIERS",
+      "status": "ACTIVE",
+      "title": "Twelve choice-free quantitative reductions, Gowers separations, and all-k Lasserre barriers for Erdos Problem #142 (A01-A12)",
+      "statement": "Proves twelve exact structural theorems for Erdos Problem #142: Faulhaber 1/(q+1) wall versus geometric escape, all-n Gowers U^2/U^3 bent separation, constant-1 4-AP Generalized von Neumann on Z/NZ, Abel reciprocal bridge, double-invariant Behrend sphere-hyperplane compression, LP1 and universal all-k level-2 Lasserre (k-2)/(k-1) barriers, off-diagonal energy floor, Ruzsa-Szemeredi reduction, base-p carry destruction, and container bounds.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (12/12 module headers, 34/34 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 15/15 pytest, Zenodo DOI 10.5281/zenodo.25266875, SWHID swh:1:snp:00451c54c13b9ae911930633a96d9f145f6efd20).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Attack12.Palomar.a01_faulhaber_wall_and_geometric_escape",
+          "file": "lean/PalomarSolution.lean",
+          "line": 103
+        },
+        {
+          "decl": "Attack12.Palomar.a03_exact_constant1_4ap_generalized_von_neumann",
+          "file": "lean/PalomarSolution.lean",
+          "line": 112
+        },
+        {
+          "decl": "Attack12.Palomar.a05_double_invariant_sphere_hyperplane_compression",
+          "file": "lean/PalomarSolution.lean",
+          "line": 123
+        },
+        {
+          "decl": "Attack12.Palomar.a07_all_k_level2_lasserre_barrier",
+          "file": "lean/PalomarSolution.lean",
+          "line": 143
+        },
+        {
+          "decl": "Attack12.Palomar.a10_base_p_carry_destruction_and_freiman_loss",
+          "file": "lean/PalomarSolution.lean",
+          "line": 162
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "04706b5848c2526258c4195e89e586db835935ea",
+      "audit": {
+        "date": "2026-12-16",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Formalizes twelve quantitative reductions, lower bounds, and obstruction barriers; does not yield an asymptotic formula for r_k(N), and Erdos Problem #142 remains strictly OPEN.",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json"
+    },
+    {
+      "n": 145,
+      "archive_id": "0TH-2026-055",
+      "key": "E142-100-NEW-FRONTIER-DISCOVERIES-A01-A05",
+      "status": "ACTIVE",
+      "title": "One hundred choice-free frontier discoveries (N001-N100) and winning-front bounds A01-A05 for Erdos Problem #142",
+      "statement": "Formalizes 100 discrete and analytic theorems (N001-N100) across ten pillars plus 20 non-vacuity witnesses and 15 sharpness proofs: q=5 sifting wall, cubic-phase exponential U^3/U^4 separation on F_2^{3n}, constant-1 5-AP Generalized von Neumann, 8x centered zero-sum Behrend compression, sharp width-4 (k=4) and width-2m^2 (k=2m+1) annuli, exact ceilings r_3(19)<=8, r_4(16)<=10, r_5(22)<=16, Ellenberg-Gijswijt n=4 threshold (45<81), and universal Sarkozy C_5 2/5 ceiling.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 13/13 pytest, Zenodo DOI 10.5281/zenodo.25266879, SWHID swh:1:snp:5cc095d3c28774d1e7d2613c078d63616b35e266).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier100.Palomar.n001_raghavan_q5_sifting_wall",
+          "file": "lean/PalomarSolution.lean",
+          "line": 136
+        },
+        {
+          "decl": "Frontier100.Palomar.n016_cubic_phase_u3_u4_exponential_separation",
+          "file": "lean/PalomarSolution.lean",
+          "line": 142
+        },
+        {
+          "decl": "Frontier100.Palomar.n034_behrend_8x_centered_hyperplane_compression",
+          "file": "lean/PalomarSolution.lean",
+          "line": 150
+        },
+        {
+          "decl": "Frontier100.Palomar.n045_n046_sharp_hyperplane_annuli_k4_k5",
+          "file": "lean/PalomarSolution.lean",
+          "line": 163
+        },
+        {
+          "decl": "Frontier100.Palomar.n053_n055_exact_ceilings_k3_k4_k5",
+          "file": "lean/PalomarSolution.lean",
+          "line": 189
+        },
+        {
+          "decl": "Frontier100.Palomar.n072_ellenberg_gijswijt_threshold_n4",
+          "file": "lean/PalomarSolution.lean",
+          "line": 198
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "8c3f82128e6a03f7713853616b17140be92a7eab",
+      "audit": {
+        "date": "2026-12-16",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Establishes finite-window ceilings, structural reductions, and algebraic barriers across k=3..5; does not resolve Erdos Problem #142 asymptotically (which remains strictly OPEN for all k >= 3).",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json"
+    },
+    {
+      "n": 146,
+      "archive_id": "0TH-2026-056",
+      "key": "E142-NEXT-100-ZERO-OVERLAP-SHARPER-BOUNDS",
+      "status": "ACTIVE",
+      "title": "One hundred additional zero-overlap choice-free discoveries (M001-M100) and sharper k=3..7 bounds for Erdos #142",
+      "statement": "Formalizes 100 zero-overlap theorems (M001-M100) across ten pillars plus 20 non-vacuity witnesses and 15 sharpness proofs: [8,4,4] H_8 16x Behrend shell compression, Construction-A min(p^2, d_min) norm bound, width-8 (k=4) and width-16 (k=5) annuli, five sharp ceilings r_3(29)=11, r_4(26)=15, r_5(26)=18, r_6(30)=23, r_7(44)=36 beating Campaign 16 and Lasserre-2, Donoho-Stark Walsh uncertainty, all-d>=2 GL_d(F_2) Gowers separation (<7/16), and exact Ramsey numbers W(3,2)=9, F(2;2)=9, B(3,2)=17, CR(3)=9.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib, 100% choice-free Lean 4.35.0 Palomar v0.4 suite (19/19 module headers, 135/135 audited declarations strictly [propext, Quot.sound], Ubuntu bubblewrap lake comparator exit 0, 5/5 ABI-compatible kernels, 4/4 tamper gate, 11/11 pytest, Zenodo DOI 10.5281/zenodo.25266886, SWHID swh:1:snp:58cb5defac9005c9eefb74a338b83c4122bf38fc).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier100C17.Palomar.m001_m002_H8_doubly_even_16x_shell_compression",
+          "file": "lean/PalomarSolution.lean",
+          "line": 166
+        },
+        {
+          "decl": "Frontier100C17.Palomar.m003_m005_construction_A_and_doubled_annuli",
+          "file": "lean/PalomarSolution.lean",
+          "line": 187
+        },
+        {
+          "decl": "Frontier100C17.Palomar.m012_m016_five_exact_record_ceilings_k3_to_k7",
+          "file": "lean/PalomarSolution.lean",
+          "line": 213
+        },
+        {
+          "decl": "Frontier100C17.Palomar.m030_donoho_stark_walsh_uncertainty",
+          "file": "lean/PalomarSolution.lean",
+          "line": 228
+        },
+        {
+          "decl": "Frontier100C17.Palomar.m043_universal_all_d_GL_d_gowers_separation",
+          "file": "lean/PalomarSolution.lean",
+          "line": 236
+        },
+        {
+          "decl": "Frontier100C17.Palomar.m083_m090_exact_vdw_folkman_brauer_canonical_ramsey",
+          "file": "lean/PalomarSolution.lean",
+          "line": 257
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "099ebefa93939ee506bd034f7037681304b1eab5",
+      "audit": {
+        "date": "2026-12-16",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Sharpens finite-window ceilings across k=3..7 and lattice-coded Behrend shells without changing asymptotic exponents; Erdos Problem #142 remains strictly OPEN for all k >= 3.",
+        "Not externally peer reviewed; AI assistance transparently disclosed."
+      ],
+      "check": "cd lean && lake build --wfail && lake env lean VerifyAxioms.lean && lake comparator --config comparator.json"
     }
   ],
-  "updated_utc": "2026-12-15T16:51:26Z"
+  "updated_utc": "2026-12-16T04:20:00Z"
 }

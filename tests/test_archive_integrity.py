@@ -128,7 +128,19 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 53
+    assert len(papers) == 56
+    assert papers["0TH-2026-056"]["slug"] == "erdos-142-next-100-frontiers-and-sharper-bounds"
+    assert papers["0TH-2026-056"]["version"] == "v1.1.0"
+    assert papers["0TH-2026-056"]["lean_verification"]["audited_theorems"] == 135
+    assert papers["0TH-2026-056"]["preservation"]["doi"] == "10.5281/zenodo.25266886"
+    assert papers["0TH-2026-055"]["slug"] == "erdos-142-100-new-frontier-discoveries"
+    assert papers["0TH-2026-055"]["version"] == "v1.1.0"
+    assert papers["0TH-2026-055"]["lean_verification"]["audited_theorems"] == 135
+    assert papers["0TH-2026-055"]["preservation"]["doi"] == "10.5281/zenodo.25266879"
+    assert papers["0TH-2026-054"]["slug"] == "erdos-142-grand-attack-reductions-barriers"
+    assert papers["0TH-2026-054"]["version"] == "v1.1.0"
+    assert papers["0TH-2026-054"]["lean_verification"]["audited_theorems"] == 34
+    assert papers["0TH-2026-054"]["preservation"]["doi"] == "10.5281/zenodo.25266875"
     assert papers["0TH-2026-053"]["slug"] == "erdos-142-planar-notch-obstruction"
     assert papers["0TH-2026-053"]["version"] == "v1.0.0"
     assert papers["0TH-2026-053"]["lean_verification"]["audited_theorems"] == 9
