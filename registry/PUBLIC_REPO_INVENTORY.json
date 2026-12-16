@@ -449,6 +449,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-cyclotomic-spectral-cascade",
+      "repository": "https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade",
+      "description": "Cyclotomic L^1 Spectral Cascade for Erdos Problem #142: Universal Central-Binomial Theorem, 6 new Tier-4 records (C_16 < 5.469280), first Tier-5 table (C_32 < 9.837145 < 10), zero-Mathlib Lean 4.35.0 + dual zero-float Python verifiers.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T07:05:07Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-fifty-omni-frontier-discoveries",
       "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
       "description": "Fifty machine-checked zero-Mathlib Lean 4.35.0 discoveries (D01-D50), 5-kernel audited, exact-arithmetic oracle (65/65 pytest), and 16-page AMS-LaTeX preprint monograph for Erdos Problem #142 (problem remains OPEN).",
