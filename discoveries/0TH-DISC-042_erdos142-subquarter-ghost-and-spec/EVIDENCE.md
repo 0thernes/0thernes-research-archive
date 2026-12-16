@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 constructive Rankin k=17 bound, [3,16] sub-quarter ghost collapse, exact Erdos #160 transfer, and two-tier anti-cheat Hardy spec (Erdos #142 Frontier, Anomalies #01 & #10). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 4de8ff549990 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 constructive Rankin k=17 bound, [3,16] sub-quarter ghost collapse, exact Erdos #160 transfer, and two-tier anti-cheat Hardy spec (Erdos #142 Frontier, Anomalies #01 & #10). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 4de8ff549990 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241450 (concept 10.5281/zenodo.25241449) (ORCID auto-synced). Software Heritage swh:1:snp:35cc60ae48bee5c4e7c9a453a415a63d1e1e1b02. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

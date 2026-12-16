@@ -24,7 +24,7 @@
 
 ## Summary
 
-Lee-Yang 2pi/3 Sector Escape, Product Healing & Log-Concavity Census (LogConcavityLeeYang, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #23). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/49597921114). DigiCert RFC 3161 TSA granted Dec 15 17:05:41 2026 GMT; pinned commit f4caf60c7cc6 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Lee-Yang 2pi/3 Sector Escape, Product Healing & Log-Concavity Census (LogConcavityLeeYang, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #23). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/49597921114). DigiCert RFC 3161 TSA granted Dec 15 17:05:41 2026 GMT; pinned commit f4caf60c7cc6 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267007 (concept 10.5281/zenodo.25267006) (ORCID auto-synced). Software Heritage swh:1:snp:a1a9f00f669b3c6a7c8275c45034a34e5f12e6de. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

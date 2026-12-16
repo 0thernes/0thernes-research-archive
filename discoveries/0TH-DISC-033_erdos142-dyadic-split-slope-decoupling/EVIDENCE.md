@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 exact sharp improvement of the 3-part dyadic split slope from 7 to 34/5 = 6.8, full-axiom sharpness of b <= 1, and local-vs.-global decoupling quartet (Erdos #142 Frontier, Anomalies #05, #14 & #25). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 16fbd0c6ad61 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 exact sharp improvement of the 3-part dyadic split slope from 7 to 34/5 = 6.8, full-axiom sharpness of b <= 1, and local-vs.-global decoupling quartet (Erdos #142 Frontier, Anomalies #05, #14 & #25). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 16fbd0c6ad61 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25266970 (concept 10.5281/zenodo.25266969) (ORCID auto-synced). Software Heritage swh:1:snp:1e3eb7619ee735ea1545d32b8bd7591c55f9c30c. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

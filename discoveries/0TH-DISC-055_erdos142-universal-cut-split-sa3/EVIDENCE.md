@@ -24,7 +24,7 @@
 
 ## Summary
 
-Universal 31/40 Cut Bound, 337/50 Dyadic Slope, SA_3 Tie-Break & L_3^+(Z_23) (CutSplitSA3, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #14, #27, #28, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-universal-cut-split-sa3/actions/runs/49624102380). DigiCert RFC 3161 TSA granted Dec 15 19:09:52 2026 GMT; Software Heritage SWHID swh:1:snp:9f1f05392873921f350d43fc8f065e1c4a036f97; pinned commit ba6c59b5f285 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Universal 31/40 Cut Bound, 337/50 Dyadic Slope, SA_3 Tie-Break & L_3^+(Z_23) (CutSplitSA3, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #14, #27, #28, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-universal-cut-split-sa3/actions/runs/49624102380). DigiCert RFC 3161 TSA granted Dec 15 19:09:52 2026 GMT; Software Heritage SWHID swh:1:snp:9f1f05392873921f350d43fc8f065e1c4a036f97; pinned commit ba6c59b5f285 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267017 (concept 10.5281/zenodo.25267016) (ORCID auto-synced). Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

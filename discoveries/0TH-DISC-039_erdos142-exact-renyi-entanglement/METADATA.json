@@ -12,7 +12,7 @@
   "repository": "https://github.com/0thernes/erdos142-exact-renyi-entanglement",
   "branch": "main",
   "pinned_commit": "079836a271ad20d59cee01f79c45f5e0f1a3abf2",
-  "summary": "Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-group / 68-cut order-16 4-AP atlas (Erdos #142 Frontier, Anomaly #32). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 079836a271ad (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "summary": "Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-group / 68-cut order-16 4-AP atlas (Erdos #142 Frontier, Anomaly #32). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 079836a271ad (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241434 (concept 10.5281/zenodo.25241433) (ORCID auto-synced). Software Heritage swh:1:snp:a23d982ac5efcabd3b80f8cc3e66ab981b85cd29. Erdos Problem #142 itself remains strictly OPEN.",
   "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
   "archived_artifacts": [
     {

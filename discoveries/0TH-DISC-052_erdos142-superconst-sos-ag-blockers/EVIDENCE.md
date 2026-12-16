@@ -24,7 +24,7 @@
 
 ## Summary
 
-10^{64.3}x SoS Sharpening, AG(3,7)/AG(4,5) Blockers & Order-32 Arf-Witt (SuperconstSoS, 12 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #15, #16, #28, #31, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/49598214492). DigiCert RFC 3161 TSA granted Dec 15 17:07:03 2026 GMT; pinned commit 67dedcbb72b6 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+10^{64.3}x SoS Sharpening, AG(3,7)/AG(4,5) Blockers & Order-32 Arf-Witt (SuperconstSoS, 12 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #15, #16, #28, #31, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/49598214492). DigiCert RFC 3161 TSA granted Dec 15 17:07:03 2026 GMT; pinned commit 67dedcbb72b6 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267015 (concept 10.5281/zenodo.25267014) (ORCID auto-synced). Software Heritage swh:1:snp:b9ff43b6eef0c36e4688ce078fc1e7a93535ce96. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

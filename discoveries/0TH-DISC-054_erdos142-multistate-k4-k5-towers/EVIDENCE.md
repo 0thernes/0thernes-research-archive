@@ -24,7 +24,7 @@
 
 ## Summary
 
-k=4 (5/9) & 4-Band k=6 (11/18) Lifts, Odd-Group Bregman Stability & 2D Corners (MultistateTowers, 14 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #09, #20, #35, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-multistate-k4-k5-towers/actions/runs/49623775713). DigiCert RFC 3161 TSA granted Dec 15 19:09:33 2026 GMT; Software Heritage SWHID swh:1:snp:a97bc9b2e6aba7b072152ca64b001df5a8de2701; pinned commit 0fb5260e59e8 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+k=4 (5/9) & 4-Band k=6 (11/18) Lifts, Odd-Group Bregman Stability & 2D Corners (MultistateTowers, 14 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #09, #20, #35, and #36). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-multistate-k4-k5-towers/actions/runs/49623775713). DigiCert RFC 3161 TSA granted Dec 15 19:09:33 2026 GMT; Software Heritage SWHID swh:1:snp:a97bc9b2e6aba7b072152ca64b001df5a8de2701; pinned commit 0fb5260e59e8 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267001 (concept 10.5281/zenodo.25267000) (ORCID auto-synced). Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

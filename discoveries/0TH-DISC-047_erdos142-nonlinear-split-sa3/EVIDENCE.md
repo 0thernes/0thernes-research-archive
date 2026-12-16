@@ -24,7 +24,7 @@
 
 ## Summary
 
-Nonlinear Dyadic Split Potential (169/25 < 34/5) & Exact SA_2/SA_3 Hierarchy (NonlinearSplitSA3, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #14 and #27). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/49597844455). DigiCert RFC 3161 TSA granted Dec 15 17:05:20 2026 GMT; pinned commit d864924a17b2 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Nonlinear Dyadic Split Potential (169/25 < 34/5) & Exact SA_2/SA_3 Hierarchy (NonlinearSplitSA3, 13 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #14 and #27). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/49597844455). DigiCert RFC 3161 TSA granted Dec 15 17:05:20 2026 GMT; pinned commit d864924a17b2 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267005 (concept 10.5281/zenodo.25267004) (ORCID auto-synced). Software Heritage swh:1:snp:c208454e2bce27ad37db5aa8011f63080887cd41. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

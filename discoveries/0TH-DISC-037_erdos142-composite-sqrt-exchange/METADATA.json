@@ -12,7 +12,7 @@
   "repository": "https://github.com/0thernes/erdos142-composite-sqrt-exchange",
   "branch": "main",
   "pinned_commit": "9dfdda5490ed0730e9a545b1b144ced474ed72ad",
-  "summary": "Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 9dfdda5490ed (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.",
+  "summary": "Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 9dfdda5490ed (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241429 (concept 10.5281/zenodo.25241428) (ORCID auto-synced). Software Heritage swh:1:snp:5110412b8ea2c71b5ec05c62997f60d56a430fa4. Erdos Problem #142 itself remains strictly OPEN.",
   "verification_boundary": "Standalone public repository archived via frozen README snapshot and pinned upstream commit SHA; verification scope, Lean 4 axiom bounds, and any non-Lean computational components are documented inside the repository's README, CLAIMS, and LIMITATIONS files. Manuscript/preprint artifacts are not peer reviewed, AI assistance is transparently disclosed, and Erdos Problem #142 remains open.",
   "archived_artifacts": [
     {

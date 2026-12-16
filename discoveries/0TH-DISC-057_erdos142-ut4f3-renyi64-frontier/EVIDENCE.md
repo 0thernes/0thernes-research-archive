@@ -24,7 +24,7 @@
 
 ## Summary
 
-Exact UT_4(F_3) Caps (486/567/648), Order-64 Renyi-2 Split & Frontier Sub-Pokes (NilpotentRenyiFrontier, 18 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #04, #12, #15, #16, #25, #32, and #33). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier/actions/runs/49624230250). DigiCert RFC 3161 TSA granted Dec 15 19:11:44 2026 GMT; Software Heritage SWHID swh:1:snp:4ba4be62ee6bf1f091ca6f6b8c90589f3854bc86; pinned commit 8efa201d54df (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Exact UT_4(F_3) Caps (486/567/648), Order-64 Renyi-2 Split & Frontier Sub-Pokes (NilpotentRenyiFrontier, 18 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #04, #12, #15, #16, #25, #32, and #33). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier/actions/runs/49624230250). DigiCert RFC 3161 TSA granted Dec 15 19:11:44 2026 GMT; Software Heritage SWHID swh:1:snp:4ba4be62ee6bf1f091ca6f6b8c90589f3854bc86; pinned commit 8efa201d54df (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267011 (concept 10.5281/zenodo.25267010) (ORCID auto-synced). Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

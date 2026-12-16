@@ -24,7 +24,7 @@
 
 ## Summary
 
-New Behrend 4c World Record (C_4c < 2.505332603), Bregman Trap & 1D Tori (Behrend4cTorus, 17 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #09, #20, #21, and #35). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-behrend4c-record-torus/actions/runs/49598140271). DigiCert RFC 3161 TSA granted Dec 15 17:06:42 2026 GMT; pinned commit 77c9b3a93ba3 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+New Behrend 4c World Record (C_4c < 2.505332603), Bregman Trap & 1D Tori (Behrend4cTorus, 17 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #09, #20, #21, and #35). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-behrend4c-record-torus/actions/runs/49598140271). DigiCert RFC 3161 TSA granted Dec 15 17:06:42 2026 GMT; pinned commit 77c9b3a93ba3 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25266992 (concept 10.5281/zenodo.25266991) (ORCID auto-synced). Software Heritage swh:1:snp:429ec2bab9ab079214cd4c72de2008fae902d258. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

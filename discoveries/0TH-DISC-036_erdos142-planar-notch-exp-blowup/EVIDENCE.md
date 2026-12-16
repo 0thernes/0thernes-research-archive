@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 proof of planar Elsholtz-Roth notch exponential blowup K >= (2^n-1)/36, binary-grid disjoint translation footprints, and strict distinct-endpoint continuity survival (Erdos #142 Frontier, Anomalies #18 & #37). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit bb31c496681c (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 proof of planar Elsholtz-Roth notch exponential blowup K >= (2^n-1)/36, binary-grid disjoint translation footprints, and strict distinct-endpoint continuity survival (Erdos #142 Frontier, Anomalies #18 & #37). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit bb31c496681c (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25266999 (concept 10.5281/zenodo.25266998) (ORCID auto-synced). Software Heritage swh:1:snp:f69fe97f48f927630d65b7419db6f56216cdb834. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

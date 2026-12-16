@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 odd-length cyclic 3-AP rigidity, universal no-doubling-pair theorem, prime half-window variance law, and exact degree-5 Cameron-Erdos barrier (Erdos #142 Frontier, Anomalies #22 & #30). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 433af354d826 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 odd-length cyclic 3-AP rigidity, universal no-doubling-pair theorem, prime half-window variance law, and exact degree-5 Cameron-Erdos barrier (Erdos #142 Frontier, Anomalies #22 & #30). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 433af354d826 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241432 (concept 10.5281/zenodo.25241431) (ORCID auto-synced). Software Heritage swh:1:snp:66f199b5bbc32c07c456de5c20a8a614577d69b5. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 proof of scale-free quadratic renormalization fixpoints (1,4,14,41,99,260 for all m>=5) and universal Klein-bottle mirror immunity (Erdos #142 Frontier, Anomalies #26 & #33). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit d72ed3470220 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 proof of scale-free quadratic renormalization fixpoints (1,4,14,41,99,260 for all m>=5) and universal Klein-bottle mirror immunity (Erdos #142 Frontier, Anomalies #26 & #33). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit d72ed3470220 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241448 (concept 10.5281/zenodo.25241447) (ORCID auto-synced). Software Heritage swh:1:snp:cefe4f35f1c224df176e8562366ce279e34477ab. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

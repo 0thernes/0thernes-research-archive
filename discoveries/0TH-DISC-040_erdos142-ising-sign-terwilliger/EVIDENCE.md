@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 Eisenstein-ring Z/3Z Ising sign barrier and exact AGL(1, F_p) cross-ratio mod-6 Terwilliger dimension collapse for all primes p >= 5 (Erdos #142 Frontier, Anomalies #12, #28, #36). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 02864008d575 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 Eisenstein-ring Z/3Z Ising sign barrier and exact AGL(1, F_p) cross-ratio mod-6 Terwilliger dimension collapse for all primes p >= 5 (Erdos #142 Frontier, Anomalies #12, #28, #36). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 02864008d575 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241438 (concept 10.5281/zenodo.25241437) (ORCID auto-synced). Software Heritage swh:1:snp:58fbb15e26abb83216bd4f77fd1fc7bee7b8b488. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

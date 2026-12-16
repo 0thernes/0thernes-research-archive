@@ -24,7 +24,7 @@
 
 ## Summary
 
-3-Torsion Collapse, Odd-Group Supermultiplicativity, 51-pt 3-Fibre & M(7,3)/4D Records (TorusSupermult, 11 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #21). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-torus-3fibre-m73-4d/actions/runs/49624162102). DigiCert RFC 3161 TSA granted Dec 15 19:11:25 2026 GMT; Software Heritage SWHID swh:1:snp:ddecd62bcf59f6842f91b464263fe787c3f5d47d; pinned commit a6fee9ed68d0 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+3-Torsion Collapse, Odd-Group Supermultiplicativity, 51-pt 3-Fibre & M(7,3)/4D Records (TorusSupermult, 11 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #21). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent pure-stdlib Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-torus-3fibre-m73-4d/actions/runs/49624162102). DigiCert RFC 3161 TSA granted Dec 15 19:11:25 2026 GMT; Software Heritage SWHID swh:1:snp:ddecd62bcf59f6842f91b464263fe787c3f5d47d; pinned commit a6fee9ed68d0 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267009 (concept 10.5281/zenodo.25267008) (ORCID auto-synced). Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

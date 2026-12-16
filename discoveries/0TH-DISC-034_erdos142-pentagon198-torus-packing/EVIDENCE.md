@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 exhaustive order-3 pentagon census (198 != 202, 1,115 labeled) and universal exact 4x4 torus packing pack_4((Z/(4q+1)Z)^2) = q^2 + floor(q/4) for C_{4q+1}^{box 4} (Erdos #142 Frontier, Anomaly #31). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 64fc5874dd3f (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 exhaustive order-3 pentagon census (198 != 202, 1,115 labeled) and universal exact 4x4 torus packing pack_4((Z/(4q+1)Z)^2) = q^2 + floor(q/4) for C_{4q+1}^{box 4} (Erdos #142 Frontier, Anomaly #31). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 64fc5874dd3f (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25266983 (concept 10.5281/zenodo.25266982) (ORCID auto-synced). Software Heritage swh:1:snp:d246d93f8a45f17771bbed09eb0596584c658d67. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

@@ -24,7 +24,7 @@
 
 ## Summary
 
-Universal Cyclic Full Slice Rank, Behrend-Keleti Chasm & Spectral Flip (SliceRankBehrendChasm, 10 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #03, #06, #07, and #19). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-slicerank-behrend-keleti/actions/runs/49598060328). DigiCert RFC 3161 TSA granted Dec 15 17:06:21 2026 GMT; pinned commit 7139d8d23658 (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Universal Cyclic Full Slice Rank, Behrend-Keleti Chasm & Spectral Flip (SliceRankBehrendChasm, 10 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomalies #03, #06, #07, and #19). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-slicerank-behrend-keleti/actions/runs/49598060328). DigiCert RFC 3161 TSA granted Dec 15 17:06:21 2026 GMT; pinned commit 7139d8d23658 (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267013 (concept 10.5281/zenodo.25267012) (ORCID auto-synced). Software Heritage swh:1:snp:5a67cfa16e641daaaf22d33c6aed0af0dc648115. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 proof of the sharp nilpotency-class-3 Baer impossibility boundary (128*(q.a-p.a)=1 mod m) and exact caps in UT_4(F_2) (Erdos #142 Frontier, Anomalies #15-#16). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 24348b9c3ecd (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 proof of the sharp nilpotency-class-3 Baer impossibility boundary (128*(q.a-p.a)=1 mod m) and exact caps in UT_4(F_2) (Erdos #142 Frontier, Anomalies #15-#16). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 24348b9c3ecd (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241442 (concept 10.5281/zenodo.25241441) (ORCID auto-synced). Software Heritage swh:1:snp:4452b437f61feaf506add2d869946b14db218537. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

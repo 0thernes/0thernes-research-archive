@@ -24,7 +24,7 @@
 
 ## Summary
 
-Bounded-Step Period Explosions, Prime Cantor Plateaus & Karp Potentials (BoundedStepPeriodicity, 11 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #29). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-bounded-step-periodicity/actions/runs/49597994332). DigiCert RFC 3161 TSA granted Dec 15 17:06:02 2026 GMT; pinned commit a7824e42503f (Apache-2.0 / CC-BY-4.0). Erdos Problem #142 itself remains strictly OPEN.
+Bounded-Step Period Explosions, Prime Cantor Plateaus & Karp Potentials (BoundedStepPeriodicity, 11 kernel-audited zero-Mathlib Lean 4.35.0 theorems, Anomaly #29). Verified by Lean 4.35.0 (-DwarningAsError=true), leanchecker --fresh, Rust kernel nanoda_bin 0.4.19, live tamper test, independent Python oracle, and GREEN Ubuntu CI (https://github.com/0thernes/erdos142-bounded-step-periodicity/actions/runs/49597994332). DigiCert RFC 3161 TSA granted Dec 15 17:06:02 2026 GMT; pinned commit a7824e42503f (Apache-2.0 / CC-BY-4.0). Zenodo DOI 10.5281/zenodo.25267003 (concept 10.5281/zenodo.25267002) (ORCID auto-synced). Software Heritage swh:1:snp:8c990b14a1c7b23ee40d0395b02f401e7aaae951. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

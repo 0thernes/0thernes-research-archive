@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 exact closure alpha_4((Z/4Z)^4) = 128 via Clebsch rigidity and universal Hadamard-rank half-cube collapse m <= (n+1)^2 for all n >= 6 (Erdos #142 Frontier, Anomaly #17). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit eb82663522b1 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 exact closure alpha_4((Z/4Z)^4) = 128 via Clebsch rigidity and universal Hadamard-rank half-cube collapse m <= (n+1)^2 for all n >= 6 (Erdos #142 Frontier, Anomaly #17). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit eb82663522b1 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241446 (concept 10.5281/zenodo.25241445) (ORCID auto-synced). Software Heritage swh:1:snp:836eb54accc73934aef41cf8552ba8cf02128ed3. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

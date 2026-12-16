@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 9dfdda5490ed (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 9dfdda5490ed (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241429 (concept 10.5281/zenodo.25241428) (ORCID auto-synced). Software Heritage swh:1:snp:5110412b8ea2c71b5ec05c62997f60d56a430fa4. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

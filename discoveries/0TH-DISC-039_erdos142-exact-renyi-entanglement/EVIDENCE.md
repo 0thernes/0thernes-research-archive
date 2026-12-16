@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-group / 68-cut order-16 4-AP atlas (Erdos #142 Frontier, Anomaly #32). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 079836a271ad (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 proof of exact-integer Renyi-alpha spectral moments, the Pauli Renyi-2 mirage, and complete 14-group / 68-cut order-16 4-AP atlas (Erdos #142 Frontier, Anomaly #32). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 079836a271ad (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25241434 (concept 10.5281/zenodo.25241433) (ORCID auto-synced). Software Heritage swh:1:snp:a23d982ac5efcabd3b80f8cc3e66ab981b85cd29. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 

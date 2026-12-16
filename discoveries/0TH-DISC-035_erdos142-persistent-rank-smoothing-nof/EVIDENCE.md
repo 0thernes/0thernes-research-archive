@@ -16,7 +16,7 @@
 
 ## Summary
 
-Zero-Mathlib Lean 4.35.0 persistent rank conservation (7 vs 1 collapse), dual smoothing ladders toward the 1/4 Chang wall, 3-party NOF Exactly-N <-> 3-AP equivalence, and Mahaney sparsity (Erdos #142 Frontier, Anomalies #02, #13, #36 & #38). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 5f45a4606fd8 (Apache-2.0, public GitHub release and reproducible verification receipts). Erdos Problem #142 itself remains strictly OPEN.
+Zero-Mathlib Lean 4.35.0 persistent rank conservation (7 vs 1 collapse), dual smoothing ladders toward the 1/4 Chang wall, 3-party NOF Exactly-N <-> 3-AP equivalence, and Mahaney sparsity (Erdos #142 Frontier, Anomalies #02, #13, #36 & #38). Registered for live cryptographic mirror tracking and SHA-256 provenance at pinned commit 5f45a4606fd8 (Apache-2.0, public GitHub release and reproducible verification receipts). Zenodo DOI 10.5281/zenodo.25266981 (concept 10.5281/zenodo.25266980) (ORCID auto-synced). Software Heritage swh:1:snp:8a8878bcec1eccffba67349a55e1ba78e9feaae8. Erdos Problem #142 itself remains strictly OPEN.
 
 ## Verification Boundary (Honest Epistemic Scope)
 
