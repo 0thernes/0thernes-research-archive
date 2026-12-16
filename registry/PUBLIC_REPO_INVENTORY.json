@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-16T16:25:00Z",
+  "synced_utc": "2026-12-16T17:23:56Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -407,7 +407,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T09:45:20Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -418,7 +418,7 @@
       "description": "Interactive research atlas for Erd\u0151s #142. Explore the open asymptotic problem for progression-free sets, a computer-assisted prime-length mixed van der Waerden result, the bound register, Lean proofs and finite certificates. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:16:09Z",
+      "pushed_at": "2026-12-16T16:56:06Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -430,11 +430,11 @@
       "description": "Erdos #142: Eisenstein order-3 cubic-residue 3-AP classification, Witt W2 carry-coupled caps, Beal log windows, Vandermonde matroid duality - zero-Mathlib Lean 4.35.0, six-kernel audited (not peer reviewed; #142 remains open)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:15:33Z",
-      "homepage": null,
+      "pushed_at": "2026-12-16T17:10:50Z",
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-behrend-4c-multitier",
@@ -455,7 +455,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T09:27:26Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -491,7 +491,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T14:28:31Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -503,7 +503,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T09:38:34Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -515,7 +515,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T08:02:29Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -527,10 +527,10 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T15:17:19Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-fifty-omni-frontier-discoveries",
@@ -550,7 +550,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic, Rust and SAT checks. The fixed-length asymptotic question remains open. By Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:16:13Z",
+      "pushed_at": "2026-12-16T16:56:10Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -634,7 +634,7 @@
       "description": "Erd\u0151s #142 remains open. Compare 22 results, 31 public GitHub records and 28 project decisions in the 69-page report, interactive atlas, verification lab and 30-tier review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:16:17Z",
+      "pushed_at": "2026-12-16T16:56:22Z",
       "homepage": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -651,6 +651,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-tier3-periodic-lifts-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-tier3-periodic-lifts-lean4",
+      "description": "Six-kernel zero-Mathlib Lean 4.35.0 formalization of Tier-3 periodic lifts (C_5..C_8) & original structural barriers (Erdos #142)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T17:08:23Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-uniform-doubling-k",
@@ -679,11 +691,11 @@
     {
       "slug": "erdos-142-vandermonde-cyclotomic-and-atg-barriers",
       "repository": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
-      "description": "Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33<=k<=64), and ATG Euclidean Spectral-Width Barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, 6 Kernels)",
+      "description": "Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33<=k<=64), and ATG Euclidean Spectral-Width Barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, Build Standard v1.2.0)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:11:23Z",
-      "homepage": null,
+      "pushed_at": "2026-12-16T16:51:06Z",
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -695,10 +707,10 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-16T14:34:49Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos142-behrend-4c-record",
@@ -1865,6 +1877,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
