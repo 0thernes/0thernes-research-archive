@@ -653,6 +653,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-vandermonde-cyclotomic-and-atg-barriers",
+      "repository": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
+      "description": "Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33<=k<=64), and ATG Euclidean Spectral-Width Barriers for Erdos Problem #142 (Zero-Mathlib Lean 4.35.0, 6 Kernels)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-16T14:20:33Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-behrend-4c-record",
       "repository": "https://github.com/0thernes/erdos142-behrend-4c-record",
       "description": "Behrend constant 4c record C_4c < 2.505332361 (lambda = 72564801/125000000): sigma-asymmetric marked tower, support-restricted chi envelopes, dual zero-float Python verifiers, and constructive zero-Mathlib Lean 4.35.0 formalization",
