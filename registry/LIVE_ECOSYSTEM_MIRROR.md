@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-16T04:25:11Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 110 (`36` exact pin match, `70` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-16T04:25:11Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 110 (`35` exact pin match, `69` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -51,12 +51,12 @@
 | [`erdos142-composite-sqrt-exchange`](https://github.com/0thernes/erdos142-composite-sqrt-exchange) | `0TH-DISC-037` | Tier III | `9dfdda5490` | `9dfdda5490` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-composite-sqrt-exchange/actions/runs/49553334173) | `EXACT_PIN_MATCH` |
 | [`erdos142-cyclic-rigidity-degree5`](https://github.com/0thernes/erdos142-cyclic-rigidity-degree5) | `0TH-DISC-038` | Tier III | `433af354d8` | `433af354d8` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-cyclic-rigidity-degree5/actions/runs/49553360619) | `EXACT_PIN_MATCH` |
 | [`erdos142-dyadic-split-slope-decoupling`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling) | `0TH-DISC-033` | Tier III | `16fbd0c6ad` | `a7e19b9613` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling/actions/runs/49713230575) | `AHEAD_OF_PIN` |
-| [`erdos142-erdos160-upper-direct4ap`](https://github.com/0thernes/erdos142-erdos160-upper-direct4ap) | `0TH-2026-049` | Tier I | `6571068ca8` | `6571068ca8` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/49586600470) | `EXACT_PIN_MATCH` |
+| [`erdos142-erdos160-upper-direct4ap`](https://github.com/0thernes/erdos142-erdos160-upper-direct4ap) | `0TH-2026-049` | Tier I | `1330c4c795` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-exact-renyi-entanglement`](https://github.com/0thernes/erdos142-exact-renyi-entanglement) | `0TH-DISC-039` | Tier III | `079836a271` | `079836a271` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-exact-renyi-entanglement/actions/runs/49553284372) | `EXACT_PIN_MATCH` |
 | [`erdos142-ising-sign-terwilliger`](https://github.com/0thernes/erdos142-ising-sign-terwilliger) | `0TH-DISC-040` | Tier III | `02864008d5` | `02864008d5` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-ising-sign-terwilliger/actions/runs/49553348800) | `EXACT_PIN_MATCH` |
 | [`erdos142-logconcavity-leeyang-sector`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector) | `0TH-DISC-048` | Tier III | `f4caf60c7c` | `839d351e5a` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/49713254123) | `AHEAD_OF_PIN` |
 | [`erdos142-morq71-counting-bridge`](https://github.com/0thernes/erdos142-morq71-counting-bridge) | `0TH-DISC-030` | Tier III | `0aee227995` | `0aee227995` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-morq71-counting-bridge/actions/runs/49581590429) | `EXACT_PIN_MATCH` |
-| [`erdos142-mrst-all-prime`](https://github.com/0thernes/erdos142-mrst-all-prime) | `0TH-2026-048` | Tier I | `9cb05ccbd6` | `de517e626e` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/49710873726) | `AHEAD_OF_PIN` |
+| [`erdos142-mrst-all-prime`](https://github.com/0thernes/erdos142-mrst-all-prime) | `0TH-2026-048` | Tier I | `bc1decf57c` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-multistate-k4-k5-towers`](https://github.com/0thernes/erdos142-multistate-k4-k5-towers) | `0TH-DISC-054` | Tier III | `0fb5260e59` | `e556c0861c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-multistate-k4-k5-towers/actions/runs/49714952988) | `AHEAD_OF_PIN` |
 | [`erdos142-nilpotent-slice-rank-eg`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg) | `0TH-DISC-027` | Tier III | `26f18aa7ae` | `26f18aa7ae` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg/actions/runs/49581661679) | `EXACT_PIN_MATCH` |
 | [`erdos142-nonlinear-split-sa3`](https://github.com/0thernes/erdos142-nonlinear-split-sa3) | `0TH-DISC-047` | Tier III | `d864924a17` | `f2afb1890a` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/49713245392) | `AHEAD_OF_PIN` |

@@ -7772,7 +7772,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "9cb05ccbd6627efda442499a544c0402c5e702cd",
+      "audited_commit": "bc1decf57c303804575d6f3299f13d32f3135555",
       "audit": {
         "date": "2026-12-15",
         "rebuild": "PASS",
@@ -7824,7 +7824,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "6571068ca899ed9aea5c73f80324eb55e8c4f068",
+      "audited_commit": "1330c4c7952cf0501808457492aa514f5d0b4e10",
       "audit": {
         "date": "2026-12-15",
         "rebuild": "PASS",

@@ -156,9 +156,11 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-049"]["slug"] == "erdos142-erdos160-upper-direct4ap"
     assert papers["0TH-2026-049"]["version"] == "v1.0.0"
     assert papers["0TH-2026-049"]["lean_verification"]["audited_theorems"] == 8
+    assert papers["0TH-2026-049"]["preservation"]["doi"] == "10.5281/zenodo.25266997"
     assert papers["0TH-2026-048"]["slug"] == "erdos142-mrst-all-prime"
     assert papers["0TH-2026-048"]["version"] == "v1.0.0"
     assert papers["0TH-2026-048"]["lean_verification"]["audited_theorems"] == 7
+    assert papers["0TH-2026-048"]["preservation"]["doi"] == "10.5281/zenodo.25266974"
     assert papers["0TH-2026-047"]["slug"] == "erdos142-torus-reducibility-v3"
     assert papers["0TH-2026-047"]["version"] == "v1.1.1"
     assert papers["0TH-2026-047"]["lean_verification"]["audited_theorems"] == 8
