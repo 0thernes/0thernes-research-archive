@@ -2090,11 +2090,14 @@
         "axiom_audit_file": "VerifyAxioms.lean",
         "audited_theorems": 16
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49482664734",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49582175672",
       "preservation": {
-        "software_heritage": "swh:1:snp:251b2d986422d89f25126d527b4ad0b50df733e4",
+        "software_heritage": "swh:1:snp:27c5a1b8eba28f50d688017fde02c1bbe056a311",
         "wayback_machine": null,
-        "doi": "10.5281/zenodo.25226665"
+        "doi": "10.5281/zenodo.25226665",
+        "openaire_id": "od______2659::f2b2003ff48df6d769ff2ab87bec0591",
+        "openaire_url": "https://explore.openaire.eu/search/software?pid=10.5281%2Fzenodo.25226665",
+        "palomar_preflight_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49582177030"
       },
       "core_result": "Proves unconditionally for every constant Lasserre/SoS order r >= 1 and every progression length k >= 3 that the order-r Lasserre relaxation with full localizing matrices admits a non-negative PSD moment functional attaining linear value >= c_{r,k} N on cyclic prime groups Z/pZ, integer intervals {1..N}, and F_3^n cap sets, with sharpened exact constants c_{1,3} >= 1/2, c_{2,3} >= 1/4, c_{3,3} >= 1/8, c_{4,3} >= 1/16, and c_{5,3} >= 1/32, ruling out sublinear constant-order Lasserre refutations for Erdos Problem #142.",
       "verification_boundary": "Erdos Problem #142 remains strictly OPEN; this result is a structural barrier against constant-order Lasserre/SoS relaxations, not an upper or lower bound on r_k(N), and does not rule out super-constant order r = omega(1). Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
@@ -2131,11 +2134,14 @@
         "axiom_audit_file": "VerifyAxioms.lean",
         "audited_theorems": 22
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49551669973",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49586455075",
       "preservation": {
-        "software_heritage": "swh:1:snp:51a8b7991b02761bdeb1c7715a8614b59f1465ec",
+        "software_heritage": "swh:1:snp:37bcc4c33c2e69c2d0d55651b8aeabf642f1bcd6",
         "wayback_machine": null,
-        "doi": "10.5281/zenodo.25226958"
+        "doi": "10.5281/zenodo.25226958",
+        "openaire_id": "od______2659::919b50f751622d02b96610a7571b92f7",
+        "openaire_url": "https://explore.openaire.eu/search/software?pid=10.5281%2Fzenodo.25226958",
+        "palomar_preflight_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49586455822"
       },
       "core_result": "Formulates and machine-checks a K=16 multi-tier signed-displacement torus tower for Behrend's constant 4c, certifying all 272 discrete cuts and 272,033 exact rational cells without floating point to prove lambda >= 0.58051756, C_e < 2.08582882, and C_2 < 2.50533574 (strictly improving ZachL111's 2.50533581 at half the grid resolution N=16,000), while explicitly acknowledging Alex Gu's contemporaneous 14 Dec 2026 unformalized Python-checked row-state bound 2.505333822*.",
       "verification_boundary": "Erdos Problem #142 remains strictly OPEN. This result improves the formalized zero-Mathlib Lean 4.35.0 certificate for the Behrend 4c tower constant to C_2 < 2.50533574 (lambda >= 0.58051756), while contemporaneous unformalized row-state work by Alex Gu (FireflySentinel, 14 Dec 2026, 2.505333822*) reaches a tighter numerical bound using an h-memory DP architecture. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
@@ -2172,11 +2178,14 @@
         "axiom_audit_file": "VerifyAxioms.lean",
         "audited_theorems": 18
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49553217445",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49586475799",
       "preservation": {
-        "software_heritage": "swh:1:snp:44e0c01324290f295f84afe6c334ba882f028f6e",
+        "software_heritage": "swh:1:snp:572cd255368806f73a580ed38fe0f46fe941e94e",
         "wayback_machine": null,
-        "doi": "10.5281/zenodo.25240338"
+        "doi": "10.5281/zenodo.25240338",
+        "openaire_id": "od______2659::b8254b8ad883ba809b1fd674acfdd190",
+        "openaire_url": "https://explore.openaire.eu/search/software?pid=10.5281%2Fzenodo.25240338",
+        "palomar_preflight_url": "https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49586476839"
       },
       "core_result": "Formalizes why naive existential specifications for Erdos Problem #142 are vacuously satisfiable (by f = r_k or finite lookup tables), proves completeness of bounded-AST syntax enumeration allExprsLe and a pigeonhole anti-exploit barrier defeating infinite families, verifies tiny-AST representability of classical asymptotics, and proves an exact discrete-dimension resonance/anti-resonance oscillation dichotomy showing fixed-radix literal asymptotics fail while log-scale asymptotics succeed.",
       "verification_boundary": "Erdos Problem #142 remains strictly OPEN; this work proves metamathematical specification-hardening and fixed-radix oscillation theorems governing how formal asymptotic targets for r_k(N) must be stated, without computing r_k(N). Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
@@ -2341,8 +2350,8 @@
         "software_heritage": "swh:1:snp:492072c6939a00fc5e64d215158c340290e53d88",
         "wayback_machine": null,
         "doi": null,
-        "palomar_id": "0thernes/erdos-142-ten-frontiers",
-        "palomar_url": "https://github.com/PalomarRegistry/PalomarSubmission"
+        "palomar_id": "PALOMAR-2026-12-07-000031",
+        "palomar_url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000031"
       },
       "core_result": "Machine-checks 6 Palomar-contract theorems from 4 2026 additive-combinatorics preprints (Sabatini Lemma 2.1 & class-2 Baer transfer, Csajbok-Nagy Theorem 1.2 for all m >= 1, Karingula-Lovett Theorem 3 maximal slice rank, Elsholtz-Roth Theorem 3.5 block induction & T3 comparison) in zero-Mathlib Lean 4 across 6 independent kernels, alongside the companion 32-step cap-set capacity package (Lambda > 2.22965686417 conditional on Lu filling).",
       "verification_boundary": "The 6 Palomar targets formalize known 2026 preprint results rather than claiming new bounds; the companion capacity32 package lives outside lakefile.toml/comparator.json and depends on Lu alphabet/filling in written prose. Erdos Problem #142 remains strictly OPEN. Not peer reviewed; AI assistance disclosed.",

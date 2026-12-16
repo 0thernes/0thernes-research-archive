@@ -20,7 +20,7 @@
 | Software Heritage SWHID | `swh:1:snp:492072c6939a00fc5e64d215158c340290e53d88` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
-| Palomar Registry | [`0thernes/erdos-142-ten-frontiers`](https://github.com/PalomarRegistry/PalomarSubmission) |
+| Palomar Registry | [`PALOMAR-2026-12-07-000031`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000031) |
 
 ## Core Result
 

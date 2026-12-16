@@ -16,8 +16,8 @@
 | Frozen Archived PDF | `papers/0TH-2026-045_erdos-142-behrend-4c-multitier/MultiTier4c_WorldRecord_Erdos142.pdf` |
 | Frozen PDF SHA-256 | `1531c4c6216b010d162940f332d02570379c5549e8275f33f10b5e9b1f4bb5bf` |
 | arXiv / Source Bundle SHA-256 | `18dacc9e0750fd2f27e5e782ddb2232d7be2f2cf8c35302e56225738c9594f2e` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49551669973 |
-| Software Heritage SWHID | `swh:1:snp:51a8b7991b02761bdeb1c7715a8614b59f1465ec` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49586455075 |
+| Software Heritage SWHID | `swh:1:snp:37bcc4c33c2e69c2d0d55651b8aeabf642f1bcd6` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25226958 |
 

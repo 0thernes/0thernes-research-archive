@@ -29,11 +29,14 @@
     "axiom_audit_file": "VerifyAxioms.lean",
     "audited_theorems": 16
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49482664734",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49582175672",
   "preservation": {
-    "software_heritage": "swh:1:snp:251b2d986422d89f25126d527b4ad0b50df733e4",
+    "software_heritage": "swh:1:snp:27c5a1b8eba28f50d688017fde02c1bbe056a311",
     "wayback_machine": null,
-    "doi": "10.5281/zenodo.25226665"
+    "doi": "10.5281/zenodo.25226665",
+    "openaire_id": "od______2659::f2b2003ff48df6d769ff2ab87bec0591",
+    "openaire_url": "https://explore.openaire.eu/search/software?pid=10.5281%2Fzenodo.25226665",
+    "palomar_preflight_url": "https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49582177030"
   },
   "core_result": "Proves unconditionally for every constant Lasserre/SoS order r >= 1 and every progression length k >= 3 that the order-r Lasserre relaxation with full localizing matrices admits a non-negative PSD moment functional attaining linear value >= c_{r,k} N on cyclic prime groups Z/pZ, integer intervals {1..N}, and F_3^n cap sets, with sharpened exact constants c_{1,3} >= 1/2, c_{2,3} >= 1/4, c_{3,3} >= 1/8, c_{4,3} >= 1/16, and c_{5,3} >= 1/32, ruling out sublinear constant-order Lasserre refutations for Erdos Problem #142.",
   "verification_boundary": "Erdos Problem #142 remains strictly OPEN; this result is a structural barrier against constant-order Lasserre/SoS relaxations, not an upper or lower bound on r_k(N), and does not rule out super-constant order r = omega(1). Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",

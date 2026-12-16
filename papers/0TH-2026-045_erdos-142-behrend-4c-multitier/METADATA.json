@@ -29,11 +29,14 @@
     "axiom_audit_file": "VerifyAxioms.lean",
     "audited_theorems": 22
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49551669973",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49586455075",
   "preservation": {
-    "software_heritage": "swh:1:snp:51a8b7991b02761bdeb1c7715a8614b59f1465ec",
+    "software_heritage": "swh:1:snp:37bcc4c33c2e69c2d0d55651b8aeabf642f1bcd6",
     "wayback_machine": null,
-    "doi": "10.5281/zenodo.25226958"
+    "doi": "10.5281/zenodo.25226958",
+    "openaire_id": "od______2659::919b50f751622d02b96610a7571b92f7",
+    "openaire_url": "https://explore.openaire.eu/search/software?pid=10.5281%2Fzenodo.25226958",
+    "palomar_preflight_url": "https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49586455822"
   },
   "core_result": "Formulates and machine-checks a K=16 multi-tier signed-displacement torus tower for Behrend's constant 4c, certifying all 272 discrete cuts and 272,033 exact rational cells without floating point to prove lambda >= 0.58051756, C_e < 2.08582882, and C_2 < 2.50533574 (strictly improving ZachL111's 2.50533581 at half the grid resolution N=16,000), while explicitly acknowledging Alex Gu's contemporaneous 14 Dec 2026 unformalized Python-checked row-state bound 2.505333822*.",
   "verification_boundary": "Erdos Problem #142 remains strictly OPEN. This result improves the formalized zero-Mathlib Lean 4.35.0 certificate for the Behrend 4c tower constant to C_2 < 2.50533574 (lambda >= 0.58051756), while contemporaneous unformalized row-state work by Alex Gu (FireflySentinel, 14 Dec 2026, 2.505333822*) reaches a tighter numerical bound using an h-memory DP architecture. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",

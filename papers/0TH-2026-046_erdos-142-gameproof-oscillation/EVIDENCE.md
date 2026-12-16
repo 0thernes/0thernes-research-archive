@@ -16,8 +16,8 @@
 | Frozen Archived PDF | `papers/0TH-2026-046_erdos-142-gameproof-oscillation/GameProofSpec_Oscillation_Erdos142.pdf` |
 | Frozen PDF SHA-256 | `7d9f916863ff1ce9982d3e632cbe0a7e0bf9e5f8eba481927068220a781c5b18` |
 | arXiv / Source Bundle SHA-256 | `6ad59ed33ca1ec3ea72b2dedc2b5991b02f389bbb7499715127de3506feb219e` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49553217445 |
-| Software Heritage SWHID | `swh:1:snp:44e0c01324290f295f84afe6c334ba882f028f6e` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/49586475799 |
+| Software Heritage SWHID | `swh:1:snp:572cd255368806f73a580ed38fe0f46fe941e94e` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25240338 |
 

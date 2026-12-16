@@ -16,8 +16,8 @@
 | Frozen Archived PDF | `papers/0TH-2026-044_erdos-142-all-order-lasserre/AllOrderLasserre_Erdos142.pdf` |
 | Frozen PDF SHA-256 | `c99d35bcb87a3abf25fef06fc9ceba844608e62489579b4fd0244d705a45c8dd` |
 | arXiv / Source Bundle SHA-256 | `20f3073c7bab4b708beaf08c3d2225795eab093a0554cfc200bc2df2119da2ff` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49482664734 |
-| Software Heritage SWHID | `swh:1:snp:251b2d986422d89f25126d527b4ad0b50df733e4` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/49582175672 |
+| Software Heritage SWHID | `swh:1:snp:27c5a1b8eba28f50d688017fde02c1bbe056a311` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25226665 |
 
