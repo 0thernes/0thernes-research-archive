@@ -223,3 +223,9 @@
 [submodule "repos/erdos-142-behrend-4c-record-v3"]
 	path = repos/erdos-142-behrend-4c-record-v3
 	url = https://github.com/0thernes/erdos-142-behrend-4c-record-v3.git
+[submodule "repos/erdos-142-capset-deg6-unconditional-closure"]
+	path = repos/erdos-142-capset-deg6-unconditional-closure
+	url = https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure.git
+[submodule "repos/erdos-142-arithmetic-tensor-geometry"]
+	path = repos/erdos-142-arithmetic-tensor-geometry
+	url = https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry.git

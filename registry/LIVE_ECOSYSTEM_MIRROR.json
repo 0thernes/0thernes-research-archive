@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 59,
+    "tier1_papers": 61,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 133,
-    "unique_public_repositories": 113,
-    "pinned_submodules": 75,
+    "total_entries": 135,
+    "unique_public_repositories": 115,
+    "pinned_submodules": 77,
     "exact_pin_match": 37,
     "ahead_of_pin": 70,
     "historical_archived": 4,
@@ -594,6 +594,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-arithmetic-tensor-geometry",
+      "repository": "https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry",
+      "archive_ids": [
+        "0TH-2026-061"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "0ca93203d6c91f8384ebb943539c5ff48e5ca103",
+      "archived_version": "v1.0.1",
+      "submodule_path": "repos/erdos-142-arithmetic-tensor-geometry",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos-142-atlas",
       "repository": "https://github.com/0thernes/erdos-142-atlas",
       "archive_ids": [
@@ -743,6 +769,32 @@
       "pinned_commit": "d4e1266a28067de02cabaa0b4036a1ffa1481360",
       "archived_version": "v1.0.0",
       "submodule_path": "repos/erdos-142-bose-fermi-tensor-frontiers",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-capset-deg6-unconditional-closure",
+      "repository": "https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure",
+      "archive_ids": [
+        "0TH-2026-060"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "623a212bb146ff8b5e0284c12e366c2fc412c834",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-capset-deg6-unconditional-closure",
       "registered_pages_url": null,
       "default_branch": "main",
       "archived": false,

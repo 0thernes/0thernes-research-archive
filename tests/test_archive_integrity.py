@@ -128,7 +128,15 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 59
+    assert len(papers) == 61
+    assert papers["0TH-2026-061"]["slug"] == "erdos-142-arithmetic-tensor-geometry"
+    assert papers["0TH-2026-061"]["version"] == "v1.0.1"
+    assert papers["0TH-2026-061"]["lean_verification"]["audited_theorems"] == 54
+    assert papers["0TH-2026-061"]["preservation"]["software_heritage"] == "swh:1:snp:c2adfe7bab24c4bcf82fe4e419f047e94f34a0b2"
+    assert papers["0TH-2026-060"]["slug"] == "erdos-142-capset-deg6-unconditional-closure"
+    assert papers["0TH-2026-060"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-060"]["lean_verification"]["audited_theorems"] == 23
+    assert papers["0TH-2026-060"]["preservation"]["software_heritage"] == "swh:1:snp:07db9200306061e214238767ea6f5b2f0002cfd0"
     assert papers["0TH-2026-059"]["slug"] == "erdos-142-behrend-4c-record-v3"
     assert papers["0TH-2026-059"]["version"] == "v1.0.1"
     assert papers["0TH-2026-059"]["lean_verification"]["audited_theorems"] == 26
