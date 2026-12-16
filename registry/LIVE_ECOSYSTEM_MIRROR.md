@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-16T08:29:11Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 112 (`38` exact pin match, `69` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 112 (`37` exact pin match, `70` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -33,7 +33,7 @@
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `762609d5a9` | `v0.27.1` | [`in_progress`](https://github.com/0thernes/erdos-142-atlas/actions/runs/49753528207) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e3e0c6b040` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/49613823277) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-signed-asymmetric`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric) | `0TH-DISC-053` | Tier III | `febcccef2c` | `febcccef2c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric/actions/runs/49624849051) | `EXACT_PIN_MATCH` |
-| [`erdos-142-behrend-4c-world-record`](https://github.com/0thernes/erdos-142-behrend-4c-world-record) | `0TH-DISC-022` | Tier III | `b321de3d19` | `ec3620aeea` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/49593639663) | `AHEAD_OF_PIN` |
+| [`erdos-142-behrend-4c-world-record`](https://github.com/0thernes/erdos-142-behrend-4c-world-record) | `0TH-DISC-022` | Tier III | `b321de3d19` | `bd1c7751c3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/49753808334) | `AHEAD_OF_PIN` |
 | [`erdos-142-bose-fermi-tensor-frontiers`](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers) | `0TH-2026-058` | Tier I | `d4e1266a28` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `bcb9a94e41` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/49749307823) | `EXACT_PIN_MATCH` |
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `e0f913288d` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/49553256204) | `AHEAD_OF_PIN` |
