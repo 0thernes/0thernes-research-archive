@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 62,
+    "tier1_papers": 65,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 136,
-    "unique_public_repositories": 116,
-    "pinned_submodules": 78,
+    "total_entries": 139,
+    "unique_public_repositories": 119,
+    "pinned_submodules": 81,
     "exact_pin_match": 41,
     "ahead_of_pin": 70,
     "historical_archived": 4,
@@ -654,6 +654,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-beal-order3-jet-windows",
+      "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
+      "archive_ids": [
+        "0TH-2026-064"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "4b87566bdbed7e1bc5bb0f0b4c5db0b3ce15b166",
+      "archived_version": "v1.0.1",
+      "submodule_path": "repos/erdos-142-beal-order3-jet-windows",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos-142-behrend-4c-multitier",
       "repository": "https://github.com/0thernes/erdos-142-behrend-4c-multitier",
       "archive_ids": [
@@ -833,6 +859,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-direct-k4-signed-asymmetric-tower",
+      "repository": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower",
+      "archive_ids": [
+        "0TH-2026-065"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "43c44edf300d07d0b8b9856f6970a11a05b66903",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-direct-k4-signed-asymmetric-tower",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
@@ -1169,6 +1221,32 @@
       "pinned_commit": "7fce8965adde34505108741e610fa04467fd8c5d",
       "archived_version": "v1.0.1",
       "submodule_path": "repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-wave4-spectral-unequal-cascade",
+      "repository": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade",
+      "archive_ids": [
+        "0TH-2026-063"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "1c0d3f958e341e1589c8dab9e5596e41d455d1a4",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-wave4-spectral-unequal-cascade",
       "registered_pages_url": null,
       "default_branch": "main",
       "archived": false,

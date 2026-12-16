@@ -232,3 +232,12 @@
 [submodule "repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers"]
 	path = repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers
 	url = https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers.git
+[submodule "repos/erdos-142-wave4-spectral-unequal-cascade"]
+	path = repos/erdos-142-wave4-spectral-unequal-cascade
+	url = https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade.git
+[submodule "repos/erdos-142-beal-order3-jet-windows"]
+	path = repos/erdos-142-beal-order3-jet-windows
+	url = https://github.com/0thernes/erdos-142-beal-order3-jet-windows.git
+[submodule "repos/erdos-142-direct-k4-signed-asymmetric-tower"]
+	path = repos/erdos-142-direct-k4-signed-asymmetric-tower
+	url = https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower.git

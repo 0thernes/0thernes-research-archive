@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-16T14:30:41Z"
+    "updated_utc": "2026-12-16T16:49:53Z"
   },
   "papers": [
     {
@@ -2844,6 +2844,128 @@
       "core_result": "Establishes 6 zero-Mathlib Lean 4.35.0 pillars for Erdos Problem #142: (1) repeated-root cyclotomic SOS lifting, pure (z+1)^{floor(D/3)} (sqrt(3))^{-D} barrier, and Vandermonde-Hadamard tower F_m(z) yielding an elementary explicit constructive proof of C_k = O(k^{2/5}(log k)^2); (2) one-polynomial non-unimodular peeling & higher-power slicing certifying rho_8 >= 1/34 (k >= 46), rho_8 >= 1/26 (k >= 49, 25 duals), and exact period-3 ceiling rho_16 >= 1/6561 (k >= 50) via 1 universal dual H_16(z); (3) first complete sharpened Tier-6 world-record table for all 32 lengths 33 <= k <= 64 (C_33 < 21.090997 down to C_64 < 16.139458, -52.45% vs O'Bryant 33.941125) plus 189,847 Delta^33 rays; (4) ATG Rankin-code Gaussian spectral width, Reed-Solomon duality, universal pairwise-distance/order-statistic identity, convex quad/pentagon laws, and exact k >= 4 Euclidean no-go wall; (5) universal quadratic k-AP telescope, two-phase detour, and noisy cap-set slice-rank rigidity; (6) [SAC] I(2,8) enclosure, two-leaf T/3 conservation, and constructive Weak Nullstellensatz certificate.",
       "verification_boundary": "All 6 Palomar targets (39 audited declarations; Tier-6 world records zero-axiom []) kernel-verified across 6 ABI-compatible checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 2,382 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (12/12 controls, 189,847 Delta^33 rays, 408 Rankin cuts, 77-monomial Nullstellensatz). Analytic Rankin transfer and asymptotic C_k = O(k^{2/5}(log k)^2) are proved in main.tex; Erdos Problem #142 remains open worldwide.",
       "falsification_command": "cd repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers && python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+    },
+    {
+      "id": "0TH-2026-063",
+      "slug": "erdos-142-wave4-spectral-unequal-cascade",
+      "title": "Wave 4 Spectral Unequal-Interval Cascade for Erdos Problem #142: Twelve Certified Global World Records for k = 9 and 22 <= k <= 32",
+      "domain": "Additive Combinatorics / Cyclotomic Filtering / Formal Verification",
+      "date_released": "2026-12-16",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade",
+      "submodule_path": "repos/erdos-142-wave4-spectral-unequal-cascade",
+      "pinned_commit": "1c0d3f958e341e1589c8dab9e5596e41d455d1a4",
+      "release_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-063_erdos-142-wave4-spectral-unequal-cascade/main.pdf",
+      "pdf_sha256": "9127b1d732b6bcff4dcd64a2cfb33a01b065996bac4674ffa5c0d9d8956ad709",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "ce3e905b215953b6e8face518ffcb06876527604b85a8a2cc40c7ff93f9b2393",
+      "lean_verification": {
+        "framework": "Lean 4.35.0 (zero Mathlib, 6-kernel audited)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 35
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/actions/runs/49821335342",
+      "preservation": {
+        "software_heritage": "swh:1:snp:1ad64df6aae4d49bca929772aeb3540004b2c5da",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Establishes four zero-Mathlib Lean 4.35.0 theorems and twelve new world-record Rankin lower-bound constants for Erdos Problem #142: (1) universal D=2 quadratic 1/2-span dichotomy collapsing Lewis's quadratic threshold to linear k >= 2r (7.47x collapse at k=32, M=900 fixed); (2) Stage-1 D=1 unequal-interval all-kill laws (rho_1(9) = 23/30, rho_1(25..32) = 2033/2352..129141/148960); (3) exact octic (D=8) mod-16 SNF congruence breaking 1/256 below K(8,{2}) = 26 across k=22..25 (up to +11.87% at k=25); (4) shifted-endpoint [L_p, U_p) period-3 certificates (+5.99% vs 1/81 at k=32), yielding C_9 < 8.376154 (beating Lewis 8.544244) and C_22..C_32 from 12.136842 down to C_32 < 9.595394 (-52.02% vs O'Bryant 20.0).",
+      "verification_boundary": "All 6 Palomar targets (35 audited declarations) kernel-verified across 6 checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 2,434 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (4,194,304 mod-16 words + 295,245 mod-3 words, 12/12 controls) + Ubuntu CI #49821335342 GREEN. Analytic Rankin digit-transfer composition is proved in paper/main.tex; Erdos Problem #142 remains open worldwide.",
+      "falsification_command": "cd repos/erdos-142-wave4-spectral-unequal-cascade && python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+    },
+    {
+      "id": "0TH-2026-064",
+      "slug": "erdos-142-beal-order3-jet-windows",
+      "title": "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142",
+      "domain": "Additive Combinatorics / Algebraic Number Theory / Formal Verification",
+      "date_released": "2026-12-16",
+      "version": "v1.0.1",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
+      "submodule_path": "repos/erdos-142-beal-order3-jet-windows",
+      "pinned_commit": "4b87566bdbed7e1bc5bb0f0b4c5db0b3ce15b166",
+      "release_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.1",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-064_erdos-142-beal-order3-jet-windows/main.pdf",
+      "pdf_sha256": "6ff9b6f2466ae04294ad029559a9c563f5f902928aaf0302668ca1b0f04cc829",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/download/v1.0.1/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "d0e81adcd138f2e445542886612af0448e0579c769edf0a75b7050f11addb396",
+      "lean_verification": {
+        "framework": "Lean 4.35.0 (zero Mathlib, 6-kernel audited)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 33
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/49830207397",
+      "preservation": {
+        "software_heritage": "swh:1:snp:342252ce3040e1dcc5e4ffcbd4c5c672165e5d85",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Formalizes four algebraic-combinatorial bridges from OpenAI Dec 2026 [AT] and Beal Order-3 Prime preprints: (1) Beal Fig. 1.1 log circle window W(beta,R) scale invariance, additivity defect, 10^-8 bracket W(2,8) in (0.63629436, 0.63629437), and discrete harmonic sum H(2,8)=233911/352800; (2) order-2 jet ring Z[xi]/(xi^3), binomial lift, Beal Fig. 4.1 1/3-share transfer, universal Witt W_2(F_p) 3-AP carry law c in {-1,0,+1}, and strict carry supermultiplicativity (r_3(Z/9Z)=4=2^2 vs r_3(Z/25Z)=7>4 [+75%], r_3(Z/49Z)>=10>9); (3) constructive Eisenstein ring Z[omega], SoS Cauchy-Schwarz inequality proving H_3(p) is 3-AP-free iff p in {7,13,19} (sharp threshold p=19 vs 20) with H_3(13), H_3(19) extremal (21 primes 7<=p<=199 checked); (4) all-degree Vandermonde MDS cut-rank formula & duality U*_{D+1,k}=U_{k-D-1,k} across 9 regimes (1,024 cuts).",
+      "verification_boundary": "All 4 Palomar targets (33 audited declarations) kernel-verified across 6 checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 3,625 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (explicit Jacobi sums in Z[omega], exhaustive Z/19Z & Z/25Z branch-and-bound, 12/12 controls) + Ubuntu CI #49830207397 GREEN. Gauss cyclotomic eq. for p>199 cited from Berndt-Evans-Williams; Erdos Problem #142 remains open worldwide.",
+      "falsification_command": "cd repos/erdos-142-beal-order3-jet-windows && python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+    },
+    {
+      "id": "0TH-2026-065",
+      "slug": "erdos-142-direct-k4-signed-asymmetric-tower",
+      "title": "A Direct k=4-Native Signed-Memory Torus Tower: Matching C_4 < 2.505332346 with a Machine-Checked Algebraic Core",
+      "domain": "Additive Combinatorics / Formal Verification",
+      "date_released": "2026-12-16",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower",
+      "submodule_path": "repos/erdos-142-direct-k4-signed-asymmetric-tower",
+      "pinned_commit": "43c44edf300d07d0b8b9856f6970a11a05b66903",
+      "release_url": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-065_erdos-142-direct-k4-signed-asymmetric-tower/main.pdf",
+      "pdf_sha256": "89c81a60417fcda3613d1accdf7d10a1cc9e21819e87af81762cfda7ee3c236b",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "3bce1aaa480164c6331db45865cc0d8b8e4742c1847a0f434062d6cb477bdd50",
+      "lean_verification": {
+        "framework": "Lean 4.35.0 (zero Mathlib, 0 Classical.choice, 6-kernel audited)",
+        "axiom_allowlist": [
+          "propext",
+          "Quot.sound"
+        ],
+        "entry_point": "lean/PalomarSolution.lean",
+        "axiom_audit_file": "lean/VerifyAxioms.lean",
+        "audited_theorems": 25
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/49830588801",
+      "preservation": {
+        "software_heritage": "swh:1:snp:8f7d2b0d8da68855c82192cbcc6047ee9672dcb7",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Constructs a genuinely k=4-native 2D base block B_2^(4) = X_4 x (1/6, 1/2), X_4 = (0, 1/3) U (5/9, 7/9), with F_2(x,y) = f_4(x) + 20(y - 27/80)^2 < 1 admitting the odd-denominator 3-AP witness (1/9,2/9), (2/3,1/3), (2/9,4/9) on level set 89/320 while satisfying IsLatticeBlock4 2 + Property D_2, and lifts it via our signed-memory decoupled sigma-asymmetric tower to lambda_4 = 145,129,603/250,000,000 = 0.580518412 (C_4^direct < 2.505332346), matching inherited C_4 <= C_3 and beating Strijker's direct construction (2.50725).",
+      "verification_boundary": "The algebraic core (2D 5-pattern classification, IsLatticeBlock4 2, Property D_2, 3-AP witness, all 5 negative wrap pairs, 3 positive wrap gaps, signed-memory algebra, shifted-domain bound, 10-term atanh conversion) passes all 6 Lean 4.35.0 kernels strictly within [propext, Quot.sound] (0 Classical.choice, 2,061 Rust nanoda decls) + dual Python Fraction verifiers (14 controls). The lexicographic compactness lift (Theorem 3.2) and volume identity are paper proofs matching k=3; does not improve best known C_4; Erdos #142 remains open.",
+      "falsification_command": "cd repos/erdos-142-direct-k4-signed-asymmetric-tower && python3 -I -B verify.py witness_k4_n49152.json --controls && python3 -I -B verify_independent.py witness_k4_n49152.json --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
     }
   ],
   "updated_utc": "2026-12-15T16:51:26Z"
