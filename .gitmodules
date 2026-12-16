@@ -217,3 +217,6 @@
 [submodule "repos/erdos-142-cyclotomic-spectral-cascade"]
 	path = repos/erdos-142-cyclotomic-spectral-cascade
 	url = https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade.git
+[submodule "repos/erdos-142-bose-fermi-tensor-frontiers"]
+	path = repos/erdos-142-bose-fermi-tensor-frontiers
+	url = https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers.git
