@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-17T20:24:17Z` · **Public non-fork repositories:** `156` · **Registered:** `119` · **Unregistered candidates:** `37`
+**Synced (UTC):** `2026-12-17T21:24:30Z` · **Public non-fork repositories:** `156` · **Registered:** `119` · **Unregistered candidates:** `37`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -31,7 +31,7 @@
 | [`contextuality-tensor-lab`](https://github.com/0thernes/contextuality-tensor-lab) | `REGISTERED` | `main` | `2026-11-24T09:41:42Z` | [ARCHIVED -> 0thernes/pauli-contextuality-lab] Disjoint Mermin degrees consolidated into the unified Pauli Contextuality Lab (v2.0.0). |
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `REGISTERED` | `main` | `2026-11-27T23:08:29Z` | Experimental A-Life simulation in TypeScript/Bun, 26-kernel Zig 0.17.0 WASM, and C++20: seeded deterministic organisms, composite minds, catalytic workspaces, 150-entry A-Life catalog, and Lean 4.35.0 proofs of 11 discrete invariants (5 kernels; JS/WebGL runtime & consciousness proxies not formally verified). |
 | [`CQM2`](https://github.com/0thernes/CQM2) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-11-28T04:07:45Z` | Cosmogonic Quantum Mechalogodrom 2 (CQM2) — Local-first NPU+GPU+CPU accelerated 4K artificial life, embodied synthetic cognition, quantum contextuality, and procedural morphogenesis workstation. |
-| [`crystal-mountain-requiem`](https://github.com/0thernes/crystal-mountain-requiem) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-11T00:19:08Z` | Explore a procedural crystal mountain with generative orchestral music. three.js, Tone.js, Fastify, SQLite. |
+| [`crystal-mountain-requiem`](https://github.com/0thernes/crystal-mountain-requiem) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-17T21:07:13Z` | Explore a procedural crystal mountain with generative orchestral music. three.js, Tone.js, Fastify, SQLite. |
 | [`dales-zelazko-exterior-tower`](https://github.com/0thernes/dales-zelazko-exterior-tower) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:00:34Z` | An audit of the Dales–Żelazko counterexample, exact generator radii, and a positive finite-dimensionality theorem. |
 | [`Dales-Zelazko-Persistent-Products`](https://github.com/0thernes/Dales-Zelazko-Persistent-Products) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:23:52Z` | Persistent products in Banach algebras: a positive finite-codimensional division theorem, all-block projection bounds for the submitted exterior tower, and the stationary slicing law with word-frequency bounds. |
 | [`dales-zelazko-spectral-lab`](https://github.com/0thernes/dales-zelazko-spectral-lab) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-09T07:01:12Z` | Proofs and exact computations on the Dales–Żelazko exterior tower, finite matrix tests, and maximal left ideals |
