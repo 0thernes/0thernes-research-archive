@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-17T19:23:51Z",
+  "synced_utc": "2026-12-17T20:24:17Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -451,10 +451,10 @@
     {
       "slug": "erdos-142-behrend-4c-record-v3",
       "repository": "https://github.com/0thernes/erdos-142-behrend-4c-record-v3",
-      "description": "Behrend 4c v3 signed-memory witness with exact rational verification, Lean 4.35 proofs and two corrections. The fixed rate converts to 2.505332199 rounded up. The integer transfer remains under review.",
+      "description": "Behrend 4c signed-memory v3, two corrections and a separate two-regime study. Exact rational checks at 0.580518528000, Lean 4.35 bounds on restricted towers. Continuous comparison and integer extraction remain under review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-17T17:59:29Z",
+      "pushed_at": "2026-12-17T20:21:42Z",
       "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
@@ -550,7 +550,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Includes the exact five-term construction coefficient, prime-length mixed van der Waerden thresholds, local coefficient bounds, Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-17T18:50:11Z",
+      "pushed_at": "2026-12-17T19:33:33Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
