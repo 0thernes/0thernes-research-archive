@@ -713,6 +713,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-battlespace-dashboard",
+      "repository": "https://github.com/0thernes/erdos142-battlespace-dashboard",
+      "description": "Live academic interactive dashboard tracking Erdos Problem #142 (M01-M41, 14 frontiers, Section 4 Triple Crown 4a/4b/4c, and Zero-Mathlib Lean 4.36.0 M03/M04 explicit upper bounds)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T08:37:01Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-behrend-4c-record",
       "repository": "https://github.com/0thernes/erdos142-behrend-4c-record",
       "description": "Behrend constant 4c record C_4c < 2.505332361 (lambda = 72564801/125000000): sigma-asymmetric marked tower, support-restricted chi envelopes, dual zero-float Python verifiers, and constructive zero-Mathlib Lean 4.35.0 formalization",
@@ -891,6 +903,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-m03-m04-explicit-upper-bounds",
+      "repository": "https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds",
+      "description": "Machine-checked Zero-Mathlib Lean 4.36.0 explicit all-N and all-k upper bounds for r_4(N) (M03) and r_k(N) (k>=5, M04): universal anti-diagonal theorem r_k(k^2)<=k^2-k-1, universal even-k parity theorem r_k(3k-1)<=3k-4, and proved-sound pure-kernel branch-and-bound certificates r_4(29)=17, r_5(25)=18, r_6(21)=17, r_8(23)=20",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T08:35:12Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos142-m41-barriers-and-orbit-transfer",
