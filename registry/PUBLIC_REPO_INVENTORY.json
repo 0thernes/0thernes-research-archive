@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-18T06:31:07Z",
+  "synced_utc": "2026-12-18T07:24:57Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -106,7 +106,7 @@
       "description": "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 six-kernel formalization of odd-length Barker classification, order-16 circulant Hadamard exclusion, and kernel-checked reduction to Ryser's Conjecture (google-deepmind/formal-conjectures bridge)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-04T09:45:47Z",
+      "pushed_at": "2026-12-18T06:45:28Z",
       "homepage": "https://0thernes.github.io/barker-hadamard-frontier/",
       "latest_release": null,
       "archive_registered": true,
@@ -610,7 +610,7 @@
       "description": "Universal infinite-family odd-cycle Shannon-capacity beat (C_{16j+9}, j >= 1) and four 15-decimal records (C_25, C_41, C_57, C_73) in zero-Mathlib Lean 4.35.0",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T03:47:16Z",
+      "pushed_at": "2026-12-18T06:45:43Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -761,6 +761,18 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "erdos142-capset-4a-lu-v2-record",
+      "repository": "https://github.com/0thernes/erdos142-capset-4a-lu-v2-record",
+      "description": "Certified lower bound C_4a > 2.2304314751* for the ternary cap-set constant (refining ZeHua Lu arXiv:2611.30110v2; exact zero-float 1,108,665-histogram verifier + zero-Mathlib Lean 4.36.0 certification)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T07:05:41Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-composite-sqrt-exchange",
       "repository": "https://github.com/0thernes/erdos142-composite-sqrt-exchange",
       "description": "Zero-Mathlib Lean 4.35.0 primality dichotomy at sqrt(N), universal N=2k-1 parity fracture, and 9.7x exponential stride-29 anti-monotone 3-AP exchange amplification (Erdos #142 Frontier, Anomalies #04 & #24).",
@@ -881,6 +893,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-m41-barriers-and-orbit-transfer",
+      "repository": "https://github.com/0thernes/erdos142-m41-barriers-and-orbit-transfer",
+      "description": "Erdos 142 M41 public archive: unconditional Lean 4 interval packing r_3(17n+17)<=17r_3(n) & r_3(n^2)<=min((n-1)r_3(n), n r_3(n-1)), R21 H2 disproof, and RawCount_17 (37 Lean modules + 3 PDFs/TeX)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T07:20:53Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-morq71-counting-bridge",
       "repository": "https://github.com/0thernes/erdos142-morq71-counting-bridge",
       "description": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 formalization of Every-N Counting Bridge, Dyadic Defect Conservation, and Bad-Scale Barriers for Morris-Ortega-Rue Question 7.1 (Erdos Problem #142)",
@@ -989,6 +1013,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-row-memory-behrend-2505332611",
+      "repository": "https://github.com/0thernes/erdos142-row-memory-behrend-2505332611",
+      "description": "Palomar v0.4 end-to-end Lean 4.35.0 + Mathlib proof of C_2 = 2.505332611 (C_e = 2.085826218) on verbatim rothNumberNat & ThreeAPFree (0 sorry, 0 native_decide, standard axioms)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T07:05:44Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-sa3-50-over-131",
       "repository": "https://github.com/0thernes/erdos142-sa3-50-over-131",
       "description": "Zero-Mathlib Lean 4.35.0 Palomar v0.4 formalization of the Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free 3x3 Cramer Specialization Bridge for 3-AP Hypergraphs (Erdos Problem #142)",
@@ -1011,6 +1047,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos142-signed-tower-behrend-25053376",
+      "repository": "https://github.com/0thernes/erdos142-signed-tower-behrend-25053376",
+      "description": "End-to-end Mathlib Lean 4.34.1 Behrend lower bound C_4c < 2.5053376 on verbatim rothNumberNat (0 sorry, 0 native_decide, Palomar v0.4 ready)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T06:52:10Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos142-slicerank-behrend-keleti",
@@ -1126,7 +1174,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 exact closure alpha_4((Z/4Z)^4) = 128 via Clebsch rigidity and universal Hadamard-rank half-cube collapse m <= (n+1)^2 for all n >= 6 (Erdos #142 Frontier, Anomaly #17).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-17T18:33:08Z",
+      "pushed_at": "2026-12-18T06:45:22Z",
       "homepage": "https://orcid.org/0009-0006-8168-9648",
       "latest_release": null,
       "archive_registered": true,
