@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-18T07:24:57Z",
+  "synced_utc": "2026-12-18T08:25:19Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -526,7 +526,7 @@
       "description": "Direct k=4-native signed-memory torus tower (Erdos 142): 6-kernel Lean 4.35 algebraic core. Preprint, not peer reviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T15:17:19Z",
+      "pushed_at": "2026-12-18T07:38:27Z",
       "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
@@ -610,7 +610,7 @@
       "description": "Universal infinite-family odd-cycle Shannon-capacity beat (C_{16j+9}, j >= 1) and four 15-decimal records (C_25, C_41, C_57, C_73) in zero-Mathlib Lean 4.35.0",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-18T06:45:43Z",
+      "pushed_at": "2026-12-18T07:38:12Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -766,7 +766,7 @@
       "description": "Certified lower bound C_4a > 2.2304314751* for the ternary cap-set constant (refining ZeHua Lu arXiv:2611.30110v2; exact zero-float 1,108,665-histogram verifier + zero-Mathlib Lean 4.36.0 certification)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-18T07:05:41Z",
+      "pushed_at": "2026-12-18T07:37:04Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -898,7 +898,7 @@
       "description": "Erdos 142 M41 public archive: unconditional Lean 4 interval packing r_3(17n+17)<=17r_3(n) & r_3(n^2)<=min((n-1)r_3(n), n r_3(n-1)), R21 H2 disproof, and RawCount_17 (37 Lean modules + 3 PDFs/TeX)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-18T07:20:53Z",
+      "pushed_at": "2026-12-18T07:37:08Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -1037,6 +1037,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-sarkozy-4b-record",
+      "repository": "https://github.com/0thernes/erdos142-sarkozy-4b-record",
+      "description": "Certified Furstenberg-Sarkozy lower bound C_4b >= 0.7580764741243* via depth-6 (5,43) Kikuchi-Markov schedule (17^6 = 24,137,569 words), depth-28 binary first-return dictionary, AST-zero-float 2^160 verifier, and Zero-Mathlib Lean 4.36.0",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-18T08:20:50Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-sherali-adams-hierarchy",
       "repository": "https://github.com/0thernes/erdos142-sherali-adams-hierarchy",
       "description": "Sherali-Adams world records SA_4(H_3) <= 0.354668, SA_3(H_4) <= 49818634/91617835, and first SA_5(H_3)/SA_4(H_4) windows in Lean 4.35.0",
@@ -1054,7 +1066,7 @@
       "description": "End-to-end Mathlib Lean 4.34.1 Behrend lower bound C_4c < 2.5053376 on verbatim rothNumberNat (0 sorry, 0 native_decide, Palomar v0.4 ready)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-18T06:52:10Z",
+      "pushed_at": "2026-12-18T07:38:09Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
