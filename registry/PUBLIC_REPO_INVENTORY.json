@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-20T08:24:37Z",
+  "synced_utc": "2026-12-20T16:29:09Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -454,7 +454,7 @@
       "description": "Behrend 4c signed-memory v3, two corrections and a separate two-regime study. Exact rational checks at 0.580518528000, Lean 4.35 bounds on restricted towers. Continuous comparison and integer extraction remain under review.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-17T22:14:52Z",
+      "pushed_at": "2026-12-20T15:45:43Z",
       "homepage": "https://0thernes.github.io/0thernes-research-archive/",
       "latest_release": null,
       "archive_registered": true,
@@ -550,7 +550,7 @@
       "description": "Proofs and verification data for Erd\u0151s #142. Lean 4, exact arithmetic and SAT certificates cover sharp density loss on growing intervals, the 13-term threshold, residue bounds at 212 and 365 sites, slow variation, sharp counting and five-term constructions. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-17T22:17:16Z",
+      "pushed_at": "2026-12-20T15:44:39Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -1246,7 +1246,7 @@
       "description": "FTL: a compiled language built to top the Levenshtein benchmark chart. Faster than light.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T15:23:13Z",
+      "pushed_at": "2026-12-20T16:26:19Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
