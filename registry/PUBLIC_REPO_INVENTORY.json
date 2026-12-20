@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-20T17:25:24Z",
+  "synced_utc": "2026-12-20T18:25:38Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -1246,7 +1246,7 @@
       "description": "FTL: a compiled language built to top the Levenshtein benchmark chart. Faster than light.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T17:18:36Z",
+      "pushed_at": "2026-12-20T18:19:20Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -1258,7 +1258,7 @@
       "description": "FTL Substrate: a ground-up, non-binary-first computing stack for A-Life and AI. Number system, ISA, hardware core, and the FTL language on top.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T17:18:14Z",
+      "pushed_at": "2026-12-20T18:03:51Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
