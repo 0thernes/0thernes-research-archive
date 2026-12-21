@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-21T08:30:33Z",
+  "synced_utc": "2026-12-21T09:27:49Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -10,7 +10,7 @@
       "description": "Alexander Stephen Donahue (ORCID 0009-0006-8168-9648) \u2014 Independent Researcher | Zero-Mathlib Lean 4 Formalizations & Erdos Problem #142 Hub",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-16T04:51:38Z",
+      "pushed_at": "2026-12-21T09:22:52Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -418,7 +418,7 @@
       "description": "Erd\u0151s #142 research atlas. Includes a Lean proof that one infinite 3-AP-free set beats the quarter bound at every prefix, a counting bound for triples of maximum point degree two, adjacent-gap estimates, finite certificates and construction bounds. The fixed-length asymptotic remains open. Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-21T08:10:08Z",
+      "pushed_at": "2026-12-21T09:26:28Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
