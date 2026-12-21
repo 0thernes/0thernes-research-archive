@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-21T20:24:17Z",
+  "synced_utc": "2026-12-21T22:25:35Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -581,6 +581,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-iter136-audited-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "description": "Forensic audit and standalone zero-Mathlib Lean 4.36.0 verified suite (131/131 modules, 4,885 public theorems, 13 raw defects formally refuted) for the Erd\u0151s Problem #142 Iterations 1-136 corpus. Erd\u0151s #142 remains OPEN.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-21T22:02:32Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-mb5-minimax-lean4",
       "repository": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4",
       "description": "Lean 4 proof that Maker can force a five-term progression on 32 squares when Breaker starts. The guarded rule excludes final draws. Includes a direct game statement, proof of equivalence, certificate replay and paper. Upper bound only.",
@@ -718,7 +730,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T20:46:58Z",
+      "pushed_at": "2026-12-21T22:15:54Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1961,6 +1973,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
