@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-21T20:24:17Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 119 (`13` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-21T20:24:17Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 120 (`13` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -45,6 +45,7 @@
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `38cbb1ed47` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/50714785582) | `AHEAD_OF_PIN` |
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `4a22cd8bec` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/50678921568) | `AHEAD_OF_PIN` |
 | [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-2026-054`, `0TH-DISC-026` | Tier I / Tier III | `67e1d89c22` | `390e47a463` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/50677940568) | `AHEAD_OF_PIN` |
+| [`erdos-142-iter136-audited-lean4`](https://github.com/0thernes/erdos-142-iter136-audited-lean4) | `0TH-2026-066` | Tier I | `6f477499f0` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `d819798e97` | `v2.1.0` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/50679759463) | `AHEAD_OF_PIN` |
 | [`erdos-142-next-100-frontiers-and-sharper-bounds`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds) | `0TH-2026-056` | Tier I | `ae53805bbe` | `8b43ea88d5` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/50713817866) | `AHEAD_OF_PIN` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/50673234727) | `AHEAD_OF_PIN` |

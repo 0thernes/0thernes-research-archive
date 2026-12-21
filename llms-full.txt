@@ -20,17 +20,17 @@ The single public archive of the research of Alexander Stephen Donahue, an indep
 - **ORCID:** [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648) (`192` live work groups) · **OpenAIRE Explore:** [`190` indexed products](https://explore.openaire.eu/search/find/research-outcomes?fv0=Alexander%20Stephen%20Donahue&f0=author) · **Palomar:** [`PALOMAR-2026-12-07-000031`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000031)
 - **Live Portal & Profile Hub:** [`https://0thernes.github.io/0thernes-research-archive/`](https://0thernes.github.io/0thernes-research-archive/) · [`0thernes/0thernes`](https://github.com/0thernes/0thernes) · [Cross-Registry Index](docs/CROSS_REGISTRY_SCHOLARLY_INDEX.md)
 - **Contact:** `0_0@0thernes.art` · [0thernes.art](https://0thernes.art) · [github.com/0thernes](https://github.com/0thernes)
-- **Scope:** **139 public research entries** (`65 Tier I + 17 Tier II + 57 Tier III`) + **81 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
+- **Scope:** **140 public research entries** (`66 Tier I + 17 Tier II + 57 Tier III`) + **82 pinned public Git submodules** (strictly excluding private/proprietary repositories and third-party forks).
 
 <!-- LIVE_ECOSYSTEM_STATUS:START -->
-> **Live Canonical Hub Mirror (`2026-12-21T20:24:17Z`):** Tracking **139 public research entries** (65 Tier I preprints · 17 Tier II builds · 57 Tier III laws/discoveries/atlases) across **119 unique public repositories** and **81 pinned Git submodules** (`13` exact pin matches · `102` active upstream ahead of release pin · `4` archived historical snapshots).  
+> **Live Canonical Hub Mirror (`2026-12-21T20:24:17Z`):** Tracking **140 public research entries** (66 Tier I preprints · 17 Tier II builds · 57 Tier III laws/discoveries/atlases) across **120 unique public repositories** and **82 pinned Git submodules** (`13` exact pin matches · `102` active upstream ahead of release pin · `4` archived historical snapshots).  
 > **Mega-Atlas V2 Cross-Check:** **`0 / 2000` grand open problems retired by this work** · **4 open questions from published preprints answered in Lean 4.35.0** (none peer reviewed; statements and limits in [`RESULTS.md`](RESULTS.md) section A). Full tables: [`registry/LIVE_ECOSYSTEM_MIRROR.md`](registry/LIVE_ECOSYSTEM_MIRROR.md) · [`registry/SOLVED_AND_ATLAS_BRIDGE.md`](registry/SOLVED_AND_ATLAS_BRIDGE.md) · [Live Portal](https://0thernes.github.io/0thernes-research-archive/).
 <!-- LIVE_ECOSYSTEM_STATUS:END -->
 
 <!-- RESULTS_LEDGER:START -->
 ## Results at a glance
 
-**155 audited results.** 4 open questions from the literature answered · 62 new theorems · 16 bounded or partial cases · 1 refutation · 57 known results formalized · 15 engineering invariant suites. None is peer reviewed. 0 of 2,000 catalogued open problems in the Unsolved Problems Mega-Atlas are solved by this work.
+**157 audited results.** 4 open questions from the literature answered · 62 new theorems · 16 bounded or partial cases · 2 refutations · 58 known results formalized · 15 engineering invariant suites. None is peer reviewed. 0 of 2,000 catalogued open problems in the Unsolved Problems Mega-Atlas are solved by this work.
 
 Full numbered list with statements, evidence, limits and check commands: **[RESULTS.md](RESULTS.md)**.
 
@@ -128,8 +128,9 @@ Full numbered list with statements, evidence, limits and check commands: **[RESU
 **Refutations**
 
 - [R143](RESULTS.md#r143) All-beta in (1/12, 1/8] planar notched-domain midpoint-potential obstruction and outer-measure deletion bounds (`0TH-2026-053`)
+- [R156](RESULTS.md#r156) Thirteen Lean 4.36.0 refutations of defects in the Iterations 1-136 Erdos #142 draft corpus (`0TH-2026-066`)
 
-Also in the ledger: 57 known results formalized (section E); 15 engineering invariant suites (section F).
+Also in the ledger: 58 known results formalized (section E); 15 engineering invariant suites (section F).
 
 <!-- RESULTS_LEDGER:END -->
 
@@ -155,6 +156,7 @@ This repository is the **single authoritative public master hub** consolidating 
 
 | ID | Date | Domain | Paper & Frozen PDF | Version | Lean 4 Verification | Evidence & Source Repo |
 |---|---|---|---|---|---|---|
+| `0TH-2026-066` | 2026-12-21 | Additive Combinatorics / Formal Verification / Forensic Audit | [A Forensic Audit and Zero-Mathlib Lean 4.36.0 Verified Suite for the 131-Module Erdos Problem #142 Research Corpus (Iterations 1-136)](papers/0TH-2026-066_erdos-142-iter136-audited-lean4/main.pdf) | `v1.0.0` | **Zero-Mathlib Lean 4.36.0** (`131/131` standalone modules, `123,453` lines, `266` Lake jobs, `4,885` audited public theorems: `479` axiom-free, `2,444` constructive `[propext, Quot.sound]`, `1,962` `Classical.choice`, `0` forbidden axioms, `0` warnings; `lake env leanchecker --fresh Iter136Audited` EXIT 0 + 7 independent exact-integer Python oracles + live tamper controls + Ubuntu CI `50909785841` + intrinsic SWHID `swh:1:rev:6f477499f08b...`). Establishes root cause of raw `3/131` browser compile record, proves `111` sound modules verbatim, expands `3` templates (incl. newly verified **110-point** 5-AP-free witness in $\mathbb{F}_7^3$ beating 107), couples `4` conditional vaults, and **formally refutes 13 raw mathematical/witness/vacuous-oracle defects inside Lean 4** (`M023`, `M031`, `M033`, `M044`, `M049`, `M065`–`M067`, `M074`, `M082`, `M086`–`M087`, `M099`). **Erdős #142 remains OPEN.** | [Repo](https://github.com/0thernes/erdos-142-iter136-audited-lean4) · [Evidence](papers/0TH-2026-066_erdos-142-iter136-audited-lean4/EVIDENCE.md) · [Release](https://github.com/0thernes/erdos-142-iter136-audited-lean4/releases/tag/v1.0.0) · [CI](https://github.com/0thernes/erdos-142-iter136-audited-lean4/actions/runs/50909785841) |
 | `0TH-2026-065` | 2026-12-16 | Additive Combinatorics / Formal Verification | [A Direct k=4-Native Signed-Memory Torus Tower: Matching C_4 < 2.505332346 with a Machine-Checked Algebraic Core](papers/0TH-2026-065_erdos-142-direct-k4-signed-asymmetric-tower/main.pdf) | `v1.0.0` | **Zero-Mathlib, Zero-Choice Lean 4.35.0** (25 audited decls strictly `[propext, Quot.sound]`, 6 Palomar targets, 0 `sorry`, 0 `native_decide`; 6 checkers incl. `nanoda_bin` [2,061 decls] + live tamper rejection; dual zero-float Python `Fraction` verifiers [14 controls] + Ubuntu CI `49830588801` + SWHID `swh:1:snp:8f7d2b0d8da6...`). Constructs a genuinely $k=4$-native 2D base block admitting nontrivial 3-AP witness $(1/9,2/9), (2/3,1/3), (2/9,4/9)$ on level set $89/320$ while proving `IsLatticeBlock4 2`, Property $D_2$, all 9 wrap pairs, and $\lambda_4 = 0.580518412$ ($C_4^{\mathrm{direct}} < 2.505332346$, matching $C_4 \le C_3$). **Erdős #142 remains OPEN.** | [Repo](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) · [Evidence](papers/0TH-2026-065_erdos-142-direct-k4-signed-asymmetric-tower/EVIDENCE.md) · [Release](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/releases/tag/v1.0.0) · [CI](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/49830588801) |
 | `0TH-2026-064` | 2026-12-16 | Additive Combinatorics / Algebraic Number Theory / Formal Verification | [Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142](papers/0TH-2026-064_erdos-142-beal-order3-jet-windows/main.pdf) | `v1.0.1` | **Zero-Mathlib Lean 4.35.0** (19/19 build jobs, 33 audited decls, 4 Palomar targets, 0 `sorry`, 0 `native_decide`, `[propext, Classical.choice, Quot.sound]`; 6 checkers incl. `nanoda_bin` [3,625 decls] + live tamper rejection; dual zero-float Python verifiers [12 controls, Jacobi sums, branch-and-bound] + Ubuntu CI `49830207397` + SWHID `swh:1:snp:342252ce3040...`). Proves $10^{-8}$ enclosure of $\ln 4 - 3/4$, discrete $H(2,8) = 233911/352800$, Witt $W_2(\mathbb{F}_p)$ carry caps ($r_3(\mathbb{Z}/25\mathbb{Z})=7>4$), Eisenstein cubic-residue 3-AP classification ($p \in \{7,13,19\}$), and Vandermonde MDS cut-rank duality. **Erdős #142 & Beal remain OPEN.** | [Repo](https://github.com/0thernes/erdos-142-beal-order3-jet-windows) · [Evidence](papers/0TH-2026-064_erdos-142-beal-order3-jet-windows/EVIDENCE.md) · [Release](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.1) · [CI](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/49830207397) |
 | `0TH-2026-063` | 2026-12-16 | Additive Combinatorics / Harmonic Analysis / Formal Verification | [Universal Quadratic 1/2-Span Linear Collapse, Octic Mod-16 Smith Normal Form Recurrences, and Shifted-Endpoint Period-3 Bounds for Erdos Problem #142](papers/0TH-2026-063_erdos-142-wave4-spectral-unequal-cascade/main.pdf) | `v1.0.0` | **Zero-Mathlib Lean 4.35.0** (20/20 build jobs, 35 audited decls, 6 Palomar targets, 0 `sorry`, 0 `native_decide`, `[propext, Classical.choice, Quot.sound]`; 6 checkers incl. `nanoda_bin` [2,434 decls] + live tamper rejection; dual zero-float Python verifiers [12 controls, full 4.19M mod-16 & 295k mod-3 scans] + Ubuntu CI `49821335342` + SWHID `swh:1:snp:1ad64df6aae4...`). Proves $D=2$ quadratic $1/2$-span dichotomy ($q \in \{1,2,3,5\}$) collapsing $K(2,r)$ to linear $k = \max(26,2r)$, Stage-1 laws, octic SNF mod-16 recurrence breaking $1/256$ ($k=22..25$), and shifted period-3 breaking $1/81$ ($k=28..32$; $C_9 < 8.376154$, $C_{32} < 9.595394$). **Erdős #142 remains OPEN.** | [Repo](https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade) · [Evidence](papers/0TH-2026-063_erdos-142-wave4-spectral-unequal-cascade/EVIDENCE.md) · [Release](https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/releases/tag/v1.0.0) · [CI](https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/actions/runs/49821335342) |
@@ -410,17 +412,17 @@ Generated by `scripts/build_ledger.py` from `registry/RESULTS_LEDGER.json`; do n
 
 ## At a glance
 
-155 results from 74 archive entries.
+157 results from 75 archive entries.
 
-Source repositories at the last live sync (`2026-12-21T20:24:17Z`): 10 of 74 match the archived pin exactly, 64 have newer commits that this ledger does not cover.
+Source repositories at the last live sync (`2026-12-21T20:24:17Z`): 10 of 75 match the archived pin exactly, 64 have newer commits that this ledger does not cover.
 
 | Section | Kind | Results | Meaning |
 |---|---|---:|---|
 | [A](#section-a) | Open questions from the literature, answered | 4 | A question or conjecture that another author stated as open in a cited paper or preprint (the citation says which), answered here within the scope given. |
 | [B](#section-b) | New theorems | 62 | A statement first formulated in this work. No earlier statement of it was found in the literature search recorded for the result. |
 | [C](#section-c) | Bounded and partial cases | 16 | An exact answer inside a stated finite range or restricted setting. The unrestricted problem stays open. |
-| [D](#section-d) | Refutations | 1 | A counterexample or impossibility result against a stated claim or heuristic. |
-| [E](#section-e) | Known results formalized | 57 | Mathematics already in the literature, machine-checked here. The contribution is the formal proof. |
+| [D](#section-d) | Refutations | 2 | A counterexample or impossibility result against a stated claim or heuristic. |
+| [E](#section-e) | Known results formalized | 58 | Mathematics already in the literature, machine-checked here. The contribution is the formal proof. |
 | [F](#section-f) | Engineering invariant suites | 15 | Machine-checked properties of a software model or simulator. They say the model is internally consistent, not that it describes nature. |
 
 ## All results
@@ -582,6 +584,8 @@ Source repositories at the last live sync (`2026-12-21T20:24:17Z`): 10 of 74 mat
 | [R153](#r153) | Wave 4 spectral unequal-interval cascade: twelve sharpened Rankin lower-bound constants (k = 9, 22..32) | B | Lean kernel | `0TH-2026-063` v1.0.0 |
 | [R154](#r154) | Beal order-3 prime cubic-residue caps, Witt W_2 supermultiplicativity, log circle windows, and Vandermonde duality | B | Lean kernel | `0TH-2026-064` v1.0.1 |
 | [R155](#r155) | Direct k=4-native two-arc base block, wrap-pair algebra, and signed-memory C_4 < 2.505332346 bound | B | Lean kernel | `0TH-2026-065` v1.0.0 |
+| [R156](#r156) | Thirteen Lean 4.36.0 refutations of defects in the Iterations 1-136 Erdos #142 draft corpus | D | Lean kernel | `0TH-2026-066` v1.0.0 |
+| [R157](#r157) | 131-module zero-Mathlib Lean 4.36.0 additive-combinatorics suite (4,885 theorems and a 110-point 5-AP-free set in F_7^3) | E | Lean kernel | `0TH-2026-066` v1.0.0 |
 
 <a id="section-a"></a>
 ## A. Open questions from the literature, answered
@@ -1616,6 +1620,18 @@ Source repositories at the last live sync (`2026-12-21T20:24:17Z`): 10 of 74 mat
 - **Check it.** `lake build && lake env lean VerifyAxioms.lean && python3 -B scripts/verify_suite2.py`
 - **Source.** [erdos-142-planar-notch-obstruction](https://github.com/0thernes/erdos-142-planar-notch-obstruction) `v1.0.0` · archive entry `0TH-2026-053` · [paper](papers/0TH-2026-053_erdos-142-planar-notch-obstruction/Donahue_2026_planar_notch_obstruction.pdf)
 
+<a id="r156"></a>
+### R156. Thirteen Lean 4.36.0 refutations of defects in the Iterations 1-136 Erdos #142 draft corpus
+
+- **Statement.** Formally refutes in zero-Mathlib Lean 4.36.0 six direct algebraic/witness defects in raw Iterations 1-136 drafts (M023 false B1_0_line equations; M031 false f5_corrC5_hat; M033 unguarded eta sign; M044 false +chi_7 sign and trivial psi=0 existential; M049 false d=1 Ruzsa steps on Z/29Z and Z/23Z; M082 invalid 9-coloring and false r_4(9)=6 prose) plus seven impossible universal density-increment premises (M065-M067, M074, M086-M087, M099, each equivalent to p=0), pairing every refutation with a repaired theorem.
+- **Evidence.** Lean kernel; declarations [`Erdos142.F7SOSCollapse.defect_f7_4ap_B1_0_line_diag_refuted`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M023.lean#L436), [`Erdos142.F5LinearSymmetry.defect_f5_corrC5_hat_original_refuted`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M031.lean#L1118), [`Erdos142.F5Bogolyubov.defect_f5_bogolyubov_r4_lower_bound_refuted_all_n`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M033.lean#L837), [`Erdos142.F7GowersU4ShiftCoupling.defect_cubicChi7_conj_deriv2_of_symm_refuted`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M044.lean#L712), [`Erdos142.ZRuzsaK5Obstruction.defect_ruzsaA29_step1_popular_3ap_refuted`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M049.lean#L115), [`Erdos142.F5M03MultiRoundRecursion.defect_above_ceiling_no_mult_step`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M065.lean#L404), [`Erdos142.M29Erdos160CyclicWindow.defect_erdos160Col9_2color_4ap_0_1`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M082.lean#L306), [`Erdos142.M04NilBohrRuzsaBypassMajorant.defect_above_ceiling_no_mult_step`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M099.lean#L484); axioms: propext, Classical.choice, Quot.sound. Zero-Mathlib Lean 4.36.0 (autoImplicit=false, 0 sorry, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]), full lake build (266 jobs, 0 warnings), independent lake env leanchecker --fresh Iter136Audited (exit 0), exact-integer Python oracles, and live negative tamper controls.
+- **Audit (2026-12-21).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: no earlier proof found.
+- **Limit.** Refutes internal defects in the author's own AI-assisted Iterations 1-136 exploratory drafts; does not refute any external published theorem. Original raw extracts remain untouched at 3/131 clean compiles.
+- **Limit.** The universal density-increment impossibility finding in M065-M067/M074/M086-M087/M099 is consistent with the independent finite-model critique in erdos-142-frontier-dossier/lab/finite_transfer/DensitySteps.lean.
+- **Limit.** Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide.
+- **Check it.** `python3 -I -B scripts/verify_all.py && lake env leanchecker --fresh Iter136Audited`
+- **Source.** [erdos-142-iter136-audited-lean4](https://github.com/0thernes/erdos-142-iter136-audited-lean4) `v1.0.0` · archive entry `0TH-2026-066` · [paper](papers/0TH-2026-066_erdos-142-iter136-audited-lean4/main.pdf)
+
 <a id="section-e"></a>
 ## E. Known results formalized
 
@@ -2370,6 +2386,18 @@ Source repositories at the last live sync (`2026-12-21T20:24:17Z`): 10 of 74 mat
 - **Check it.** `lake build && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh PalomarSolution`
 - **Source.** [erdos-142-ten-frontiers](https://github.com/0thernes/erdos-142-ten-frontiers) `v1.2.0` · archive entry `0TH-2026-050` · [paper](papers/0TH-2026-050_erdos-142-ten-frontiers/TenFrontiers_Capacity32_Paper.pdf)
 
+<a id="r157"></a>
+### R157. 131-module zero-Mathlib Lean 4.36.0 additive-combinatorics suite (4,885 theorems and a 110-point 5-AP-free set in F_7^3)
+
+- **Statement.** Independently reconstructs and machine-checks all 131 standalone zero-Mathlib Lean 4.36.0 modules from Iterations 1-136 (123,453 lines, 4,885 public theorems: 479 axiom-free, 2,444 constructive, 1,962 with Classical.choice, 0 forbidden axioms) spanning Meshulam-Roth, universal odd-prime Ellenberg-Gijswijt, Z[zeta_5]/Z[zeta_7] harmonic analysis, Gowers U^3/U^4 von Neumann bridges, Bourgain Bohr sets, Behrend-Rankin bounds, and a newly verified 110-point 5-AP-free subset of F_7^3 meeting every affine line in at most 4 points.
+- **Evidence.** Lean kernel; declarations [`Erdos142.F7ThreeWitness.witness110_5ap_free`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M016.lean#L950), [`Erdos142.F7ThreeWitness.exists_f73_cap4_size_110`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M016.lean#L978), [`Erdos142.MeshulamF3.meshulam_capset_bound`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M019.lean#L1320), [`Erdos142.UniversalEllenbergGijswijt.universal_ellenberg_gijswijt_exponential`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M034.lean#L1778), [`Erdos142.F7GowersU4.f7_5ap_gvn_u4_bounded`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M037.lean#L1072), [`Erdos142.Iter136MasterVault.m03_coset_mass_to_rank_cap_bridge`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/Iter136Audited/M131.lean#L326); axioms: propext, Classical.choice, Quot.sound. Zero-Mathlib Lean 4.36.0 (266 Lake jobs, 0 warnings, VerifyAxioms.lean auditing exact 4,885/4,885 public declarations, lake env leanchecker --fresh Iter136Audited exit 0, 7 independent exact-integer Python oracles, live tamper rejection).
+- **Audit (2026-12-21).** Rebuilt from a clean clone at the audited commit: pass; the formal statement matches the stated claim; prior work: known mathematics.
+- **Limit.** 113 of 131 modules formalize known additive-combinatorics theorems (Behrend, Roth, Rankin, Meshulam, Bourgain, Gowers, Green-Tao, Ellenberg-Gijswijt, Kelley-Meka) in zero-Mathlib Lean 4; formalization establishes machine-checked verification rather than mathematical priority.
+- **Limit.** The 4 conditional master vault wrappers (M116, M121, M126, M131) verify explicit-hypothesis arithmetic/rank implications and do not discharge their external analytic hypotheses.
+- **Limit.** The 110-point 5-AP-free witness in F_7^3 (M016) is a finite lower-bound construction (beating the draft's 107-point target), not an optimality upper bound or a resolution of Erdos #142. Erdos Problem #142 remains open worldwide; not peer reviewed.
+- **Check it.** `python3 -I -B scripts/verify_all.py && lake env leanchecker --fresh Iter136Audited`
+- **Source.** [erdos-142-iter136-audited-lean4](https://github.com/0thernes/erdos-142-iter136-audited-lean4) `v1.0.0` · archive entry `0TH-2026-066` · [paper](papers/0TH-2026-066_erdos-142-iter136-audited-lean4/main.pdf)
+
 <a id="section-f"></a>
 ## F. Engineering invariant suites
 
@@ -2832,8 +2860,8 @@ just audit       # Score repo against Build Standard v1.2.0
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-21T20:24:17Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 119 (`13` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-21T20:24:17Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 120 (`13` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -2876,6 +2904,7 @@ just audit       # Score repo against Build Standard v1.2.0
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `38cbb1ed47` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/50714785582) | `AHEAD_OF_PIN` |
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `4a22cd8bec` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/50678921568) | `AHEAD_OF_PIN` |
 | [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-2026-054`, `0TH-DISC-026` | Tier I / Tier III | `67e1d89c22` | `390e47a463` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/50677940568) | `AHEAD_OF_PIN` |
+| [`erdos-142-iter136-audited-lean4`](https://github.com/0thernes/erdos-142-iter136-audited-lean4) | `0TH-2026-066` | Tier I | `6f477499f0` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `d819798e97` | `v2.1.0` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/50679759463) | `AHEAD_OF_PIN` |
 | [`erdos-142-next-100-frontiers-and-sharper-bounds`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds) | `0TH-2026-056` | Tier I | `ae53805bbe` | `8b43ea88d5` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/50713817866) | `AHEAD_OF_PIN` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/50673234727) | `AHEAD_OF_PIN` |
@@ -2976,12 +3005,12 @@ just audit       # Score repo against Build Standard v1.2.0
 
 # Archive Architecture (`docs/architecture.md`)
 
-`0thernes-research-archive` is the **single canonical public master hub** organizing all public scientific outputs authored by Alexander Stephen Donahue (`ORCID 0009-0006-8168-9648`) into **three strictly separated epistemic tiers** (**139 entries**: 65 Tier I + 17 Tier II + 57 Tier III), backed by **81 pinned public Git submodules** under `repos/`, a **155-result audited Results Ledger** (`RESULTS.md` generated from `registry/RESULTS_LEDGER.json`), a **42-row Solved Sub-Conjectures & Mega-Atlas V2 Bridge**, an **hourly-refreshed Upstream Ecosystem Mirror** (the current count is generated in `registry/LIVE_ECOSYSTEM_MIRROR.json` and `registry/PUBLIC_REPO_INVENTORY.json`), a unified SHA-256 integrity manifest (`CHECKSUMS.sha256` & `data/MANIFEST.sha256`), and an immutable DigiCert RFC 3161 TSA–sealed frozen release manifest (`data/RELEASE_FREEZE.sha256` + `data/RELEASE_FREEZE.sha256.tsr`).
+`0thernes-research-archive` is the **single canonical public master hub** organizing all public scientific outputs authored by Alexander Stephen Donahue (`ORCID 0009-0006-8168-9648`) into **three strictly separated epistemic tiers** (**140 entries**: 66 Tier I + 17 Tier II + 57 Tier III), backed by **82 pinned public Git submodules** under `repos/`, a **157-result audited Results Ledger** (`RESULTS.md` generated from `registry/RESULTS_LEDGER.json`), a **42-row Solved Sub-Conjectures & Mega-Atlas V2 Bridge**, an **hourly-refreshed Upstream Ecosystem Mirror** (the current count is generated in `registry/LIVE_ECOSYSTEM_MIRROR.json` and `registry/PUBLIC_REPO_INVENTORY.json`), a unified SHA-256 integrity manifest (`CHECKSUMS.sha256` & `data/MANIFEST.sha256`), and an immutable DigiCert RFC 3161 TSA–sealed frozen release manifest (`data/RELEASE_FREEZE.sha256` + `data/RELEASE_FREEZE.sha256.tsr`).
 
 ```mermaid
 flowchart LR
-    UP["Upstream Public 0thernes/* Repos (65 tracked)"] -->|hourly cron; repository_dispatch optional, not configured| LS["scripts/live_sync.py"]
-    R1["registry/PAPERS.json<br/>Tier I: 65 Standalone Preprints"] --> V["scripts/verify_archive.py"]
+    UP["Upstream Public 0thernes/* Repos (66 tracked)"] -->|hourly cron; repository_dispatch optional, not configured| LS["scripts/live_sync.py"]
+    R1["registry/PAPERS.json<br/>Tier I: 66 Standalone Preprints"] --> V["scripts/verify_archive.py"]
     R2["registry/BUILD_PAPERS.json<br/>Tier II: 17 Builds · 1,119 Lean Decls at pins"] --> V
     R3["registry/LAWS_AND_DISCOVERIES.json<br/>Tier III: 57 Laws, Claims & Atlases"] --> V
     RL["registry/RESULTS_LEDGER.json<br/>104 Audited Results"] --> BL["scripts/build_ledger.py -> RESULTS.md"]
@@ -2990,7 +3019,7 @@ flowchart LR
     LS --> LM["registry/LIVE_ECOSYSTEM_MIRROR.json/.md & PUBLIC_REPO_INVENTORY.json"]
     LM --> V
     PR["scripts/privacy.py<br/>Hashed Privacy Firewall"] --> V
-    S["repos/* (81 Pinned Public Submodules)"] --> V
+    S["repos/* (82 Pinned Public Submodules)"] --> V
     V --> C["CHECKSUMS.sha256 & data/MANIFEST.sha256"]
     V --> FZ["data/RELEASE_FREEZE.sha256 + DigiCert .tsr"]
     V --> D["Per-Entry METADATA.json + EVIDENCE.md"]

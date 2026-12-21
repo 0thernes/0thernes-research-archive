@@ -241,3 +241,6 @@
 [submodule "repos/erdos-142-direct-k4-signed-asymmetric-tower"]
 	path = repos/erdos-142-direct-k4-signed-asymmetric-tower
 	url = https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower.git
+[submodule "repos/erdos-142-iter136-audited-lean4"]
+	path = repos/erdos-142-iter136-audited-lean4
+	url = https://github.com/0thernes/erdos-142-iter136-audited-lean4.git

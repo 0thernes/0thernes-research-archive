@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-16T16:49:53Z"
+    "updated_utc": "2026-12-21T22:10:00Z"
   },
   "papers": [
     {
@@ -2966,7 +2966,48 @@
       "core_result": "Constructs a genuinely k=4-native 2D base block B_2^(4) = X_4 x (1/6, 1/2), X_4 = (0, 1/3) U (5/9, 7/9), with F_2(x,y) = f_4(x) + 20(y - 27/80)^2 < 1 admitting the odd-denominator 3-AP witness (1/9,2/9), (2/3,1/3), (2/9,4/9) on level set 89/320 while satisfying IsLatticeBlock4 2 + Property D_2, and lifts it via our signed-memory decoupled sigma-asymmetric tower to lambda_4 = 145,129,603/250,000,000 = 0.580518412 (C_4^direct < 2.505332346), matching inherited C_4 <= C_3 and beating Strijker's direct construction (2.50725).",
       "verification_boundary": "The algebraic core (2D 5-pattern classification, IsLatticeBlock4 2, Property D_2, 3-AP witness, all 5 negative wrap pairs, 3 positive wrap gaps, signed-memory algebra, shifted-domain bound, 10-term atanh conversion) passes all 6 Lean 4.35.0 kernels strictly within [propext, Quot.sound] (0 Classical.choice, 2,061 Rust nanoda decls) + dual Python Fraction verifiers (14 controls). The lexicographic compactness lift (Theorem 3.2) and volume identity are paper proofs matching k=3; does not improve best known C_4; Erdos #142 remains open.",
       "falsification_command": "cd repos/erdos-142-direct-k4-signed-asymmetric-tower && python3 -I -B verify.py witness_k4_n49152.json --controls && python3 -I -B verify_independent.py witness_k4_n49152.json --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+    },
+    {
+      "id": "0TH-2026-066",
+      "slug": "erdos-142-iter136-audited-lean4",
+      "title": "A Forensic Audit and Zero-Mathlib Lean 4.36.0 Verified Suite for the 131-Module Erdos Problem #142 Research Corpus (Iterations 1-136)",
+      "domain": "Additive Combinatorics / Formal Verification / Forensic Audit",
+      "date_released": "2026-12-21",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "submodule_path": "repos/erdos-142-iter136-audited-lean4",
+      "pinned_commit": "6f477499f08b581472e05918f49a92d528017006",
+      "release_url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-066_erdos-142-iter136-audited-lean4/main.pdf",
+      "pdf_sha256": "643302e81a0256a97cd27879f1f17b90d320c50dcf3a54043c53bac707e7ade9",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "044417bce039d2a9fa1d9acd1967dd852de88e1fb2abc61e687d0559f43adec6",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, leanchecker --fresh verified)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "Iter136Audited.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 4885
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4/actions/runs/50909785841",
+      "preservation": {
+        "software_heritage": "swh:1:rev:6f477499f08b581472e05918f49a92d528017006",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Line-by-line forensic audit and complete standalone zero-Mathlib Lean 4.36.0 reconstruction of all 131 modules from the Erdos Problem #142 Iterations 1-136 corpus (123,453 lines, 4,885 public theorems, 0 sorry, 0 native_decide, 0 warnings, independent leanchecker --fresh exit 0). Establishes why raw browser extracts compiled at 3/131 (Python string checks without invoking Lean), preserves the raw 3/131 record untouched, proves 111 sound modules verbatim, expands 3 generator templates (including a newly verified 110-point 5-AP-free witness in F_7^3 beating 107 across all 2,793 lines), couples 4 conditional vaults, and formally refutes 13 genuinely false raw statements, invalid finite witnesses, and impossible universal density-increment premises inside Lean 4.",
+      "verification_boundary": "All 131 standalone zero-Mathlib modules (4,885 public theorems: 479 axiom-free, 2,444 strictly in [propext, Quot.sound], 1,962 using Classical.choice, 0 forbidden axioms) pass Lean 4.36.0 lake build (266 jobs, 0 warnings), independent lake env leanchecker --fresh Iter136Audited (exit 0), 7 independent exact-integer Python oracles, and live negative tamper controls. Intrinsic revision SWHID recorded (live Software Heritage web ingestion pending manual Save Code Now). Formalizations of known theorems do not establish mathematical priority; conditional vaults do not discharge external hypotheses; raw unedited extracts remain 3/131; Erdos Problem #142 remains open worldwide.",
+      "falsification_command": "cd repos/erdos-142-iter136-audited-lean4 && python3 -I -B scripts/verify_all.py && lake env leanchecker --fresh Iter136Audited && sha256sum -c CHECKSUMS.sha256"
     }
   ],
-  "updated_utc": "2026-12-15T16:51:26Z"
+  "updated_utc": "2026-12-21T22:10:00Z"
 }

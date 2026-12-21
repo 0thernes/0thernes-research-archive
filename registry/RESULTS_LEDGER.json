@@ -8716,7 +8716,133 @@
         "Does not improve the best known C_4, since C_4 <= C_3 < 2.505332346 was already implied by k=3; improves only on Strijker's direct k=4 construction (C_4 < 2.50725). Erdos #142 remains open; not peer reviewed."
       ],
       "check": "python3 -I -B verify.py witness_k4_n49152.json --controls && python3 -I -B verify_independent.py witness_k4_n49152.json --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+    },
+    {
+      "n": 156,
+      "archive_id": "0TH-2026-066",
+      "key": "E142-ITER136-13-FORMAL-REFUTATIONS",
+      "status": "ACTIVE",
+      "title": "Thirteen Lean 4.36.0 refutations of defects in the Iterations 1-136 Erdos #142 draft corpus",
+      "statement": "Formally refutes in zero-Mathlib Lean 4.36.0 six direct algebraic/witness defects in raw Iterations 1-136 drafts (M023 false B1_0_line equations; M031 false f5_corrC5_hat; M033 unguarded eta sign; M044 false +chi_7 sign and trivial psi=0 existential; M049 false d=1 Ruzsa steps on Z/29Z and Z/23Z; M082 invalid 9-coloring and false r_4(9)=6 prose) plus seven impossible universal density-increment premises (M065-M067, M074, M086-M087, M099, each equivalent to p=0), pairing every refutation with a repaired theorem.",
+      "kind": "REFUTATION",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (autoImplicit=false, 0 sorry, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]), full lake build (266 jobs, 0 warnings), independent lake env leanchecker --fresh Iter136Audited (exit 0), exact-integer Python oracles, and live negative tamper controls.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Erdos142.F7SOSCollapse.defect_f7_4ap_B1_0_line_diag_refuted",
+          "file": "Iter136Audited/M023.lean",
+          "line": 436
+        },
+        {
+          "decl": "Erdos142.F5LinearSymmetry.defect_f5_corrC5_hat_original_refuted",
+          "file": "Iter136Audited/M031.lean",
+          "line": 1118
+        },
+        {
+          "decl": "Erdos142.F5Bogolyubov.defect_f5_bogolyubov_r4_lower_bound_refuted_all_n",
+          "file": "Iter136Audited/M033.lean",
+          "line": 837
+        },
+        {
+          "decl": "Erdos142.F7GowersU4ShiftCoupling.defect_cubicChi7_conj_deriv2_of_symm_refuted",
+          "file": "Iter136Audited/M044.lean",
+          "line": 712
+        },
+        {
+          "decl": "Erdos142.ZRuzsaK5Obstruction.defect_ruzsaA29_step1_popular_3ap_refuted",
+          "file": "Iter136Audited/M049.lean",
+          "line": 115
+        },
+        {
+          "decl": "Erdos142.F5M03MultiRoundRecursion.defect_above_ceiling_no_mult_step",
+          "file": "Iter136Audited/M065.lean",
+          "line": 404
+        },
+        {
+          "decl": "Erdos142.M29Erdos160CyclicWindow.defect_erdos160Col9_2color_4ap_0_1",
+          "file": "Iter136Audited/M082.lean",
+          "line": 306
+        },
+        {
+          "decl": "Erdos142.M04NilBohrRuzsaBypassMajorant.defect_above_ceiling_no_mult_step",
+          "file": "Iter136Audited/M099.lean",
+          "line": 484
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6f477499f08b581472e05918f49a92d528017006",
+      "audit": {
+        "date": "2026-12-21",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Refutes internal defects in the author's own AI-assisted Iterations 1-136 exploratory drafts; does not refute any external published theorem. Original raw extracts remain untouched at 3/131 clean compiles.",
+        "The universal density-increment impossibility finding in M065-M067/M074/M086-M087/M099 is consistent with the independent finite-model critique in erdos-142-frontier-dossier/lab/finite_transfer/DensitySteps.lean.",
+        "Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "python3 -I -B scripts/verify_all.py && lake env leanchecker --fresh Iter136Audited"
+    },
+    {
+      "n": 157,
+      "archive_id": "0TH-2026-066",
+      "key": "E142-ITER136-131-MODULE-SUITE",
+      "status": "ACTIVE",
+      "title": "131-module zero-Mathlib Lean 4.36.0 additive-combinatorics suite (4,885 theorems and a 110-point 5-AP-free set in F_7^3)",
+      "statement": "Independently reconstructs and machine-checks all 131 standalone zero-Mathlib Lean 4.36.0 modules from Iterations 1-136 (123,453 lines, 4,885 public theorems: 479 axiom-free, 2,444 constructive, 1,962 with Classical.choice, 0 forbidden axioms) spanning Meshulam-Roth, universal odd-prime Ellenberg-Gijswijt, Z[zeta_5]/Z[zeta_7] harmonic analysis, Gowers U^3/U^4 von Neumann bridges, Bourgain Bohr sets, Behrend-Rankin bounds, and a newly verified 110-point 5-AP-free subset of F_7^3 meeting every affine line in at most 4 points.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (266 Lake jobs, 0 warnings, VerifyAxioms.lean auditing exact 4,885/4,885 public declarations, lake env leanchecker --fresh Iter136Audited exit 0, 7 independent exact-integer Python oracles, live tamper rejection).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Erdos142.F7ThreeWitness.witness110_5ap_free",
+          "file": "Iter136Audited/M016.lean",
+          "line": 950
+        },
+        {
+          "decl": "Erdos142.F7ThreeWitness.exists_f73_cap4_size_110",
+          "file": "Iter136Audited/M016.lean",
+          "line": 978
+        },
+        {
+          "decl": "Erdos142.MeshulamF3.meshulam_capset_bound",
+          "file": "Iter136Audited/M019.lean",
+          "line": 1320
+        },
+        {
+          "decl": "Erdos142.UniversalEllenbergGijswijt.universal_ellenberg_gijswijt_exponential",
+          "file": "Iter136Audited/M034.lean",
+          "line": 1778
+        },
+        {
+          "decl": "Erdos142.F7GowersU4.f7_5ap_gvn_u4_bounded",
+          "file": "Iter136Audited/M037.lean",
+          "line": 1072
+        },
+        {
+          "decl": "Erdos142.Iter136MasterVault.m03_coset_mass_to_rank_cap_bridge",
+          "file": "Iter136Audited/M131.lean",
+          "line": 326
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6f477499f08b581472e05918f49a92d528017006",
+      "audit": {
+        "date": "2026-12-21",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "113 of 131 modules formalize known additive-combinatorics theorems (Behrend, Roth, Rankin, Meshulam, Bourgain, Gowers, Green-Tao, Ellenberg-Gijswijt, Kelley-Meka) in zero-Mathlib Lean 4; formalization establishes machine-checked verification rather than mathematical priority.",
+        "The 4 conditional master vault wrappers (M116, M121, M126, M131) verify explicit-hypothesis arithmetic/rank implications and do not discharge their external analytic hypotheses.",
+        "The 110-point 5-AP-free witness in F_7^3 (M016) is a finite lower-bound construction (beating the draft's 107-point target), not an optimality upper bound or a resolution of Erdos #142. Erdos Problem #142 remains open worldwide; not peer reviewed."
+      ],
+      "check": "python3 -I -B scripts/verify_all.py && lake env leanchecker --fresh Iter136Audited"
     }
   ],
-  "updated_utc": "2026-12-16T09:39:09Z"
+  "updated_utc": "2026-12-21T22:10:00Z"
 }
