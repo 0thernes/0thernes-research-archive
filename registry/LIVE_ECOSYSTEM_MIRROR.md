@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-21T19:24:43Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-21T20:24:17Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 119 (`13` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -50,7 +50,7 @@
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/50673234727) | `AHEAD_OF_PIN` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `80bff34dc3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/50679737423) | `AHEAD_OF_PIN` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `9a625eca13` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/50876651359) | `AHEAD_OF_PIN` |
-| [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | `59dbedc69d` | `v1.1.1` | [`in_progress`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/50878813134) | `AHEAD_OF_PIN` |
+| [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | `59dbedc69d` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/50878813134) | `AHEAD_OF_PIN` |
 | [`erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) | `0TH-2026-052`, `0TH-DISC-024` | Tier I / Tier III | `bd1b3c7433` | `47f5c52c01` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-uniform-doubling-k/actions/runs/50678348823) | `AHEAD_OF_PIN` |
 | [`erdos-142-uniform-prefix-k3-wall`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall) | `0TH-DISC-044` | Tier III | `21f5a4daa4` | `dbad66cedb` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall/actions/runs/50723594590) | `AHEAD_OF_PIN` |
 | [`erdos-142-vandermonde-cyclotomic-and-atg-barriers`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers) | `0TH-2026-062` | Tier I | `7fce8965ad` | `9ee0db4690` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/50679854182) | `AHEAD_OF_PIN` |
