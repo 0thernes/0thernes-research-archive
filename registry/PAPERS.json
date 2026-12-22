@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-22T16:50:51Z"
+    "updated_utc": "2026-12-22T19:15:07Z"
   },
   "papers": [
     {
@@ -3130,6 +3130,47 @@
       "core_result": "Zero-Mathlib Lean 4.36.0 sovereign formalization (7 modules, 9 Lean files, 5,798 lines, 148 public theorems, 42/42 audited crown declarations strictly in [propext, Classical.choice, Quot.sound] plus 1 zero-axiom sharp boundary parabola theorem, independent lake env leanchecker --fresh CampaignV59 exit 0, exact zero-float Python oracle, live negative sorry tamper rejection, and 6-page 0-warning AMS-LaTeX monograph) establishing: (1) 23 new higher-k Rankin lower-bound constant records beating ZachL111 across Tier 3 (k=7 sharp optimal A_7=1/15, C_7 < 3.879184 + zero-axiom boundary parabola; k=6 C_6 < 5.004353; k=5 C_5 < 5.014536), Tier 5 (9 records k=22..25, 28..32 incl. C_32 < 9.079611), and Tier 6 (11 records k=33..43 via 38 and 51 pure-kernel octic witnesses incl. sub-18.00 C_41 < 17.977546); (2) unconditional all-prime Furstenberg-Sarkozy |A|^2 <= p, all-prime Paley omega(P_p)*alpha(P_p) <= p, and universal pure-kernel exact r_sq(Z/pZ) = alpha(P_p) for all 10 primes p == 1 (mod 4) up to p = 89; (3) unconditional all-prime Cauchy-Davenport (Dyson e-transform), Freiman minimal doubling (|A+A| = 2|A| - 1 => AP), and Ruzsa triangle inequality on Z; (4) quantitative cyclic Varnavides k-AP supersaturation (forall k >= 2, forall p > M), Walsh-Hadamard Parseval, Bogolyubov-Ruzsa 4A subspace supersaturation, and Rudin-Chang 4th-moment spectrum bound on F_2^n; and (5) unconditional all-s Gowers monotonicity tower, exact U^2/U^3 Walsh inverse gateways, and 2D corners box-norm Cauchy-Schwarz control on F_2^n.",
       "verification_boundary": "All 7 modules (148 public theorems; 42 crown declarations audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound] with 0 sorry, 0 admit, 0 native_decide) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent lake env leanchecker --fresh CampaignV59 (exit 0), exact zero-float Python oracle verification (scripts/verify_v59.py), live negative sorry tamper rejection, and clean Ubuntu GitHub Actions CI run #51111307637. Rankin constant theorems credit Zachary J. Lewis (ZachL111) for upstream Stages 1,2,3,5,6, gamma, and remaining lengths (k=8..21, 26..27, 44..64); continuum sphere discretization follows the cited Rankin transfer. Erdos Problem #142 ($10K), Rankin's asymptotic 1/ceil(log_2 k) exponent, integer r_3(N)/r_4(N)/r_k(N), and asymptotic Singularities S1-S5 remain explicitly OPEN worldwide. Not peer reviewed; AI assistance disclosed.",
       "falsification_command": "cd repos/erdos-142-battlespace-campaign-v59 && sha256sum --strict -c CHECKSUMS.sha256 && lake build CampaignV59 VerifyAxioms && lake env leanchecker --fresh CampaignV59 && python3 -I -B scripts/verify_v59.py"
+    },
+    {
+      "id": "0TH-2026-070",
+      "slug": "erdos-142-battlespace-campaign-v61",
+      "title": "Behrend C_4c < 2.505331884313, Thirty Rankin Lifts (32/32 Tier-6 Sweep & C_32 < 8.919107), Odd-Cycle Shannon Capacity Records (C_29, C_37), and Zero-Mathlib Lean 4.36.0 Extremal Verification (Campaign v61.0)",
+      "domain": "Additive Combinatorics / Formal Verification / Information Theory",
+      "date_released": "2026-12-22",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "submodule_path": "repos/erdos-142-battlespace-campaign-v61",
+      "pinned_commit": "8de3ba5f9e200a4d14cecd888e2f7d0af29c6542",
+      "release_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61/releases/tag/v1.0.0",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
+      "pdf_archive_path": "papers/0TH-2026-070_erdos-142-battlespace-campaign-v61/main.pdf",
+      "pdf_sha256": "0e38db6a98bf3615ca80aaf7915ed564a112ddc6f4d8c77bf6c730429c50adea",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "1f48e01085c58b948c7298e56a838b3d2a7d99e6233537f317b27dddf98cfb8f",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, leanchecker --fresh verified)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "CampaignV61.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 49
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61/actions/runs/51145604969",
+      "preservation": {
+        "software_heritage": "swh:1:rev:8de3ba5f9e200a4d14cecd888e2f7d0af29c6542",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Zero-Mathlib Lean 4.36.0 sovereign formalization (7 modules, 9 Lean files, 2,798 lines, 79 public theorems, 49/49 audited crown declarations strictly in [propext, Classical.choice, Quot.sound], independent Ubuntu CI lake env leanchecker --fresh CampaignV61 exit 0, exact zero-float Python oracle, live negative sorry tamper rejection, and 6-page 0-warning AMS-LaTeX monograph) establishing: (1) Behrend C_4c < 2.505331884313 (mu = 290259264053/500000000000 = 0.580518528106 via 16-subdivision 465-sample mesh and RATE=6144 16,384-bin zero-float DP certificate with 6/6 tamper rejections, reclaiming #1 over both [Don2026-4c4] 2.505331884734 and ZachL111/tower-interpolation 2.505331884336507); (2) 30 new/improved higher-k Rankin lower-bound records (k=14..21, breakthrough C_32 < 8.919107 via pure-kernel 4/7 m=4 2,048-word 112-dual lift raising rho_2(32) to 299/560, and k=44..64 + D=16 Phi_2*Delta^17 separating half-space theorem, completing a 32/32 clean sweep of Tier-6 k=33..64 alongside Campaign v59); (3) two new D=8 odd-cycle Shannon capacity world records Theta(C_29) >= 14.34627189 (1,794,371,897) and Theta(C_37) >= 18.36655742 (12,948,578,349) plus Theta(C_33) >= 16.37355390 (5,165,871,876); and (4) exact 2-torsion product law, all-n dihedral reduction, r_3(F_3^2)=4, r_3(A_4)=8, AG(3,7)/AG(3,11) elliptic paraboloid caps, exact 2D corners c_2(Z/3..5Z)={6,8,12}, Erdos #160 exact thresholds h(12)=3, h(13)=4, h(22)=4 (Lean) and h(23)=5 (37,775-node oracle), integer Cauchy-Schwarz/Jensen/moments, box-norm square non-negativity, entropic Ruzsa triangle inequality, all-degree PET drop, all-s Gowers cube flips, and 5 formal disproofs.",
+      "verification_boundary": "All 7 modules (79 public theorems; 49 crown declarations audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound] with 0 sorry, 0 admit, 0 native_decide) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent Ubuntu lake env leanchecker --fresh CampaignV61 (exit 0), exact zero-float Python oracle verification (scripts/verify_v61.py), live negative sorry tamper rejection, and clean Ubuntu GitHub Actions CI run #51145604969. Behrend C_4c sharpens Zachary J. Lewis published two-regime baseline (SHA-256 pinned, not redistributed; full 16,384-bin DP verified in exact Python Fraction arithmetic, mu->C_4c conversion proved in Lean kernel); Rankin ceilings compose our sharpened stages with Lewis published companion stages and gamma. Erdos #142 ($10K), integer r_3(N)/r_4(N)/r_k(N), Rankin exponent 1/ceil(log_2 k), asymptotic Erdos #160 (Pokulevskii PALOMAR-2026-12-18-000083), and asymptotic S1-S5 remain OPEN. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-battlespace-campaign-v61 && sha256sum --strict -c CHECKSUMS.sha256 && lake build CampaignV61 && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh CampaignV61 && python3 -I -B scripts/verify_v61.py"
     }
   ],
   "updated_utc": "2026-12-22T11:46:00Z"
