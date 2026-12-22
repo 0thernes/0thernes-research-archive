@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-22T21:24:03Z",
+  "synced_utc": "2026-12-22T23:24:09Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -34,7 +34,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 model of an integer scoring and access-control scheme (36 core + 4 Palomar declarations, mostly bound and monotonicity facts and literal sums), a 748-run paired in-silico A-Life simulation, a white paper, and a 1,900-problem atlas crosswalk retiring none.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:15:05Z",
+      "pushed_at": "2026-12-22T22:38:04Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -418,7 +418,7 @@
       "description": "Erd\u0151s #142 research atlas. Includes a Lean proof that one infinite 3-AP-free set beats the quarter bound at every prefix, a counting bound for triples of maximum point degree two, adjacent-gap estimates, finite certificates and construction bounds. The fixed-length asymptotic remains open. Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T07:56:13Z",
+      "pushed_at": "2026-12-22T22:36:39Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -517,8 +517,8 @@
       "pushed_at": "2026-12-22T22:13:36Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-beal-order3-jet-windows",
@@ -838,7 +838,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T22:24:01Z",
+      "pushed_at": "2026-12-22T23:01:03Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1661,6 +1661,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "pauli-contextuality-atlas",
+      "repository": "https://github.com/0thernes/pauli-contextuality-atlas",
+      "description": "100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T23:17:50Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "pauli-contextuality-lab",
       "repository": "https://github.com/0thernes/pauli-contextuality-lab",
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
@@ -2081,6 +2093,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
