@@ -9026,6 +9026,259 @@
         "Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide."
       ],
       "check": "python3 -I -B scripts/autonomous_falsifier_loop.py"
+    },
+    {
+      "n": 161,
+      "archive_id": "0TH-2026-068",
+      "key": "E142-V58-ADDITIVE-GOWERS-MESHULAM",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib additive core (Ruzsa, Petridis, BSG), all-order Gowers GCS/GvN/poly-phase, and Z[omega] Meshulam-Roth",
+      "statement": "Unconditionally formalizes in zero-Mathlib Lean 4.36.0: Ruzsa triangle inequality, Ruzsa covering lemma, Petridis subset theorem, Plunnecke-Ruzsa, quantitative Balog-Szemeredi-Gowers (BSG), all-s Gowers-Cauchy-Schwarz, all-k Generalized von Neumann, all-s degree-(s-1) polynomial-phase invariance, F_2^n and exact Z[omega] F_3^n U^2 inverse theorems, Meshulam-Roth r_3(F_3^n) <= 2*3^n/n, and exact Lewis scalar cost obstruction 83/308 < 27/100.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV58 (exit 0), 16 exact-arithmetic Python oracles, live negative sorry tamper rejection, and Ubuntu CI run #51080314608.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV58.AdditiveCore.ruzsa_triangle_inequality",
+          "file": "CampaignV58/AdditiveCore.lean",
+          "line": 773
+        },
+        {
+          "decl": "CampaignV58.AdditiveCore.petridis_subset_theorem",
+          "file": "CampaignV58/AdditiveCore.lean",
+          "line": 1114
+        },
+        {
+          "decl": "CampaignV58.AdditiveCore.plunnecke_ruzsa_mixed",
+          "file": "CampaignV58/AdditiveCore.lean",
+          "line": 1269
+        },
+        {
+          "decl": "CampaignV58.AdditiveCore.balog_szemeredi_gowers_unconditional",
+          "file": "CampaignV58/AdditiveCore.lean",
+          "line": 1848
+        },
+        {
+          "decl": "CampaignV58.GowersComplete.gowers_cauchy_schwarz_all_s",
+          "file": "CampaignV58/GowersComplete.lean",
+          "line": 1120
+        },
+        {
+          "decl": "CampaignV58.GowersComplete.generalized_von_neumann_all_k",
+          "file": "CampaignV58/GowersComplete.lean",
+          "line": 1507
+        },
+        {
+          "decl": "CampaignV58.GowersComplete.gowersNormPow_poly_phase_invariant_all_s",
+          "file": "CampaignV58/GowersComplete.lean",
+          "line": 1743
+        },
+        {
+          "decl": "CampaignV58.GowersComplete.u2_inverse_f2_unconditional",
+          "file": "CampaignV58/GowersComplete.lean",
+          "line": 2263
+        },
+        {
+          "decl": "CampaignV58.M01RothAndBarriers.u2_inverse_f3_unconditional",
+          "file": "CampaignV58/M01RothAndBarriers.lean",
+          "line": 964
+        },
+        {
+          "decl": "CampaignV58.M01RothAndBarriers.meshulam_roth_f3_unconditional",
+          "file": "CampaignV58/M01RothAndBarriers.lean",
+          "line": 2007
+        },
+        {
+          "decl": "CampaignV58.M01RothAndBarriers.m01_pointwise_obstruction_83_308",
+          "file": "CampaignV58/M01RothAndBarriers.lean",
+          "line": 2159
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Formalizes classical theorems (Ruzsa, Petridis, BSG, Gowers, Meshulam) in zero-Mathlib Lean 4.36.0; does not improve integer r_3(N) over Kelley-Meka (2023) or Bloom-Sisask (2023).",
+        "Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "python3 -I -B scripts/verify_v58.py"
+    },
+    {
+      "n": 162,
+      "archive_id": "0TH-2026-068",
+      "key": "E142-V58-M03-M04-DEEP-EXACT17",
+      "status": "ACTIVE",
+      "title": "Pure-kernel exact r_4^proper((Z/6Z)^2) = 17, quadratic Gauss-sum rank decay, diagonal tensor arank < prank, and nil-Bohr vanishing",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact quadratic Gauss-sum identity ||S(M)||^2 = 3^n |ker(M+M^T)| over Z[omega]; pure-kernel exact r_4^proper((Z/6Z)^2) = 17 (both upper bound <= 17 via 7 AGL(2,3)-orbit tables with zero native_decide and 17-point witness); universal composite-torsion coset density cap in (Z/(3m)Z)^n; all-order/all-prime diagonal d-tensor zero count p^d - (p-1)^d separating analytic and partition rank; and s-step nil-Bohr safe-interior finite-difference vanishing.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV58 (exit 0), CRT Python oracle, and Ubuntu CI run #51080314608.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV58.M03M04Deep.m03_quadratic_gauss_sum_bias_decay",
+          "file": "CampaignV58/M03M04Deep.lean",
+          "line": 332
+        },
+        {
+          "decl": "CampaignV58.M03M04Deep.m03_r4_proper_z6_sq_exact",
+          "file": "CampaignV58/M03M04Deep.lean",
+          "line": 1486
+        },
+        {
+          "decl": "CampaignV58.M03M04Deep.m04_composite_torsion_meshulam_z3m",
+          "file": "CampaignV58/M03M04Deep.lean",
+          "line": 1897
+        },
+        {
+          "decl": "CampaignV58.M03M04Deep.m04_diagonal_tensor_arank_lt_prank_all_d_p",
+          "file": "CampaignV58/M03M04Deep.lean",
+          "line": 2008
+        },
+        {
+          "decl": "CampaignV58.M03M04Deep.m04_nilbohr_safe_interior_vanishing",
+          "file": "CampaignV58/M03M04Deep.lean",
+          "line": 2363
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Discharges the Lean kernel upper bound <= 17 for r_4^proper((Z/6Z)^2) previously checked only by Python BnB in R159, but does not resolve asymptotic integer r_4(N) vs Green-Tao (2017) or r_k(N) vs Leng-Sah-Sawhney (2024).",
+        "Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "python3 -I -B scripts/verify_v58.py"
+    },
+    {
+      "n": 163,
+      "archive_id": "0TH-2026-068",
+      "key": "E142-V58-B06-RANKIN-ALL-K",
+      "status": "ACTIVE",
+      "title": "Unconditional all-level m >= 1 Rankin nested-sphere (2^m+1)-AP-free theorem and 1/ceil(log_2 k) exponent lock",
+      "statement": "Unconditionally formalizes Rankin's (1961) general nested-sphere lower-bound construction in zero-Mathlib Lean 4.36.0 for EVERY level m >= 1: discrete Leibniz rule, exact Newton finite-difference interpolation, sum-of-squares degree doubling Delta^{2D}(f^2) = binom(2D,D) c_D^2 > 0, carry-free base-B lifting, all-level (2^m+1)-AP-freeness, exact sphere pigeonhole cardinality bound, and exact 1/ceil(log_2 k) exponent lock for all k >= 3.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV58 (exit 0), exact integer oracle check (m=1,2,3), and Ubuntu CI run #51080314608.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV58.B06RankinAllK.newton_interpolation_exact",
+          "file": "CampaignV58/B06RankinAllK.lean",
+          "line": 307
+        },
+        {
+          "decl": "CampaignV58.B06RankinAllK.b06_rankin_all_m_ap_free",
+          "file": "CampaignV58/B06RankinAllK.lean",
+          "line": 930
+        },
+        {
+          "decl": "CampaignV58.B06RankinAllK.b06_sphere_pigeonhole_exact",
+          "file": "CampaignV58/B06RankinAllK.lean",
+          "line": 995
+        },
+        {
+          "decl": "CampaignV58.B06RankinAllK.b06_exponent_lock_log2_k",
+          "file": "CampaignV58/B06RankinAllK.lean",
+          "line": 1053
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Formalizes Rankin's classical 1961 all-k nested-sphere theorem and its 1/ceil(log_2 k) exponent lock; does not break Rankin's asymptotic lower-bound exponent.",
+        "Not externally peer reviewed; AI assistance disclosed; Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "python3 -I -B scripts/verify_v58.py"
+    },
+    {
+      "n": 164,
+      "archive_id": "0TH-2026-068",
+      "key": "E142-V58-SINGULARITIES-S1-TO-S5",
+      "status": "ACTIVE",
+      "title": "Singularities S1-S5: all-d corners/NOF, exact c_2(Z/2..5Z) & c_3(Z/3Z)=18, all-d PET, infinite prime r_sq(Z/pZ)=1, and dyadic convergence",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 across Singularities S1-S5: all-d corners->(d+1)-AP projection, fiber density, Chandra-Furst-Lipton NOF equivalence, and pure-kernel exact c_2(Z/2..5Z)={2,6,8,12} and c_3(Z/3Z)=18 (S1); F_2^n PFR K=1 vs integer |A+A|>=2|A|-1 (S2); all-degree PET Delta_h^d P=d!a_d h^d, infinite prime theorem p==3(mod 4) => r_sq(Z/pZ)=1, and exact r_sq(Z/pZ)={2,1,1,3} for p in {5,7,11,13} (S3); U^2-vs-U^3 separation (S4); and dyadic reciprocal convergence (S5).",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV58 (exit 0), exact Python oracles, and Ubuntu CI run #51080314608.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s1_nof_cfl_corner_equivalence",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 329
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s1_c2_z5_exact",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 999
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s1_c3_z3_exact",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 1386
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s2_pfr_vs_freiman_separation",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 1649
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s3_poly_pet_all_d",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 1815
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s3_sarkozy_p_mod_3_eq_one",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 2127
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s3_rsq_z13_exact",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 2522
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s4_u2_vs_u3_quadratic_phase_separation",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 2687
+        },
+        {
+          "decl": "CampaignV58.SingularitiesS1toS5.s5_dyadic_reciprocal_convergence",
+          "file": "CampaignV58/SingularitiesS1toS5.lean",
+          "line": 2940
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Finite extremal corner/Sarkozy values and finite-group/algebraic separations do not resolve asymptotic 3D corners, torsion-free integer PFR, quantitative polynomial Szemeredi, polynomial U^{s+1} inverse, or Erdos Problem #142.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "python3 -I -B scripts/verify_v58.py"
     }
   ],
   "updated_utc": "2026-12-22T11:46:00Z"
