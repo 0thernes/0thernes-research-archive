@@ -11,13 +11,13 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos-142-battlespace-campaign-v60 |
-| Pinned Git Submodule | `repos/erdos-142-battlespace-campaign-v60` @ `382fd0301ceb55a334a4170b5c32a953f33cbcb2` |
+| Pinned Git Submodule | `repos/erdos-142-battlespace-campaign-v60` @ `b53271063634ad2e8f72dc31a79bada11b360acc` |
 | GitHub Release | https://github.com/0thernes/erdos-142-battlespace-campaign-v60/releases/tag/v1.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-071_erdos-142-battlespace-campaign-v60/main.pdf` |
 | Frozen PDF SHA-256 | `de92339cffbf4b01d957b5649a8c8ffa385f4f8ea1bcb1ee8ec5ee98a27fde89` |
 | arXiv / Source Bundle SHA-256 | `d968dd5bf4102616c88f2a68ea2eaeb76d698bb288c1e1fd81c3aaa2599169d0` |
-| CI Verification Run | https://github.com/0thernes/erdos-142-battlespace-campaign-v60/actions/runs/51148776137 |
-| Software Heritage SWHID | `swh:1:rev:382fd0301ceb55a334a4170b5c32a953f33cbcb2` |
+| CI Verification Run | https://github.com/0thernes/erdos-142-battlespace-campaign-v60/actions/runs/51151930084 |
+| Software Heritage SWHID | `swh:1:rev:b53271063634ad2e8f72dc31a79bada11b360acc` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | None claimed |
 
@@ -34,7 +34,7 @@ Zero-Mathlib Lean 4.36.0 sovereign formalization (8 core modules, 10 tracked Lea
 
 ## Verification Boundary (Honest Epistemic Scope)
 
-All 8 core modules (126 public theorems; 57 crown declarations audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound] with 0 sorry, 0 admit, 0 native_decide) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent Ubuntu lake env leanchecker --fresh CampaignV60 (exit 0), AST zero-float Python oracles (verify_4c_v60.py + verify_v60.py, 14 negative controls), live negative sorry tamper rejection, and Ubuntu CI run #51148776137. Entry 4c refines the pinned Don2026-4c4/Lewis two-regime base profile (full 16,384-bin DP verified in exact Python Fraction arithmetic, mu->C_4c atanh bracket proved in Lean kernel); Rankin ceilings compose newly certified stages with Lewis published companion stages and gamma. Erdos Problem #142 ($10K), integer r_3(N)/r_4(N)/r_k(N), Rankin asymptotic exponent 1/ceil(log_2 k), asymptotic Erdos #160, and asymptotic S1-S5 remain OPEN worldwide. Not peer reviewed; AI assistance disclosed.
+All 8 core modules (126 public theorems; 57 crown declarations audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound] with 0 sorry, 0 admit, 0 native_decide) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent Ubuntu lake env leanchecker --fresh CampaignV60 (exit 0), AST zero-float Python oracles (verify_4c_v60.py + verify_v60.py, 14 negative controls), live negative sorry tamper rejection, and Ubuntu CI run #51151930084. Entry 4c refines the pinned Don2026-4c4/Lewis two-regime base profile (full 16,384-bin DP verified in exact Python Fraction arithmetic, mu->C_4c atanh bracket proved in Lean kernel); Rankin ceilings compose newly certified stages with Lewis published companion stages and gamma. Erdos Problem #142 ($10K), integer r_3(N)/r_4(N)/r_k(N), Rankin asymptotic exponent 1/ceil(log_2 k), asymptotic Erdos #160, and asymptotic S1-S5 remain OPEN worldwide. Not peer reviewed; AI assistance disclosed.
 
 ## Independent Reproduction & Falsification Protocol
 

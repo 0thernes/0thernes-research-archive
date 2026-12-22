@@ -9695,7 +9695,7 @@
       "statement": "Certifies the two-regime torus-tower rate mu = 580518528104847/10^15 on a 16,384-bin grid (RATE=6144, COUNT=8192, min_slack >= 323*10^-18 > 0) over the pinned base profile (SHA-256 911e5b8f...86b), with pure-kernel Lean 4.36.0 atanh bracket proving 2.505331884317274 < C_4c < 2.505331884317275 and 2.085825612768750 < C_nat < 2.085825612768751, strictly beating both Don2026-4c4 (2.505331884734) and ZachL111/tower-interpolation (2.505331884336507).",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Lean 4.36.0 kernel verifies exact rational parameters and mu->C_4c/C_nat atanh bracket (Ubuntu CI #51148776137); AST zero-float Python Fraction oracle verify_4c_v60.py checks all 16,384 bins and rejects 6/6 adversarial negative controls.",
+      "evidence_note": "Lean 4.36.0 kernel verifies exact rational parameters and mu->C_4c/C_nat atanh bracket (Ubuntu CI #51151930084); AST zero-float Python Fraction oracle verify_4c_v60.py checks all 16,384 bins and rejects 6/6 adversarial negative controls.",
       "asked_in": null,
       "lean": [
         {
@@ -9705,7 +9705,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "382fd0301ceb55a334a4170b5c32a953f33cbcb2",
+      "audited_commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -9727,7 +9727,7 @@
       "statement": "Certifies in zero-Mathlib Lean 4.36.0: (i) tightened k=8 symmetric quadratic lift with C_0 - C > 1.5*10^-49 (>1.5e64x larger gap than Lewis 9.974e-114), completing 4/4 M13 (k=5..8); (ii) 8 pure-kernel D4_M3 records k=14..21; (iii) all 12/12 D8_MIXED duals + 22 minimal 10-point octic Lagrange witnesses at k=27 proving rho_8 = 15571/1215000 and C_27 < 9.473681 < 9.489872; and (iv) all 21 remaining Tier-6 records k=44..64 completing 32/32 Tier-6 (M39) and 56/62 cumulative Rankin lengths.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), AST zero-float verify_v60.py (8 negative controls), and Ubuntu CI #51148776137.",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), AST zero-float verify_v60.py (8 negative controls), and Ubuntu CI #51151930084.",
       "asked_in": null,
       "lean": [
         {
@@ -9757,7 +9757,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "382fd0301ceb55a334a4170b5c32a953f33cbcb2",
+      "audited_commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -9779,7 +9779,7 @@
       "statement": "Unconditionally proves in zero-Mathlib Lean 4.36.0 over pure integer arithmetic: all-odd-prime trilinear 3-AP bound (zero complex roots of unity), hyperplane density increment, and uniform Meshulam-Roth n*R(n) <= 4*p^n; F_2^n Walsh orthogonality, Parseval, U^2/U^3 derivative-Walsh peak, polar-quadratic phase identities, and bent F_2^2 separation; plus 2D corners box-norm C_2^4 <= L_2(h)^2 L_2(g)^2 Box_4(f), Chang-Parseval bound, and Bogolyubov 4A annihilator subspace.",
       "kind": "KNOWN_RESULT_FORMALIZED",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), and Ubuntu CI #51148776137.",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), and Ubuntu CI #51151930084.",
       "asked_in": null,
       "lean": [
         {
@@ -9814,7 +9814,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "382fd0301ceb55a334a4170b5c32a953f33cbcb2",
+      "audited_commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -9836,7 +9836,7 @@
       "statement": "Unconditionally proves in zero-Mathlib Lean 4.36.0 both lifting and parity-fiber directions of r_3((Z/2mZ)^n) = 2^n r_3((Z/mZ)^n) for every odd m >= 3 and n in N; certifies inside the pure Lean kernel all 25 Paley-Sarkozy primes p == 1 (mod 4) <= 257, c_2(Z/6Z) >= 15, r_3((Z/4Z)^2)=6, r_4((Z/4Z)^2)=10, and Erdos #160 exact M(3)=12 and M(4)=22.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), exact Python oracle verify_v60.py, and Ubuntu CI #51148776137.",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), exact Python oracle verify_v60.py, and Ubuntu CI #51151930084.",
       "asked_in": null,
       "lean": [
         {
@@ -9871,7 +9871,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "382fd0301ceb55a334a4170b5c32a953f33cbcb2",
+      "audited_commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -9893,7 +9893,7 @@
       "statement": "Unconditionally proves in zero-Mathlib Lean 4.36.0 Maker-Breaker 5-AP potential dynamics, Erdos-Selfridge Breaker-win soundness (Phi + top < 32 => not Win), immediate-win and double-threat fork Maker-win soundness, pure-kernel 31-cell certification (105 five-term APs, 82 live after center opening 15, concrete pruning witness), and non-vacuous adversarially sharp superlog_implies_erdos142 & density_increment_termination bridges.",
       "kind": "KNOWN_RESULT_FORMALIZED",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), and Ubuntu CI #51148776137.",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent lake env leanchecker --fresh CampaignV60 (exit 0), and Ubuntu CI #51151930084.",
       "asked_in": null,
       "lean": [
         {
@@ -9923,7 +9923,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "382fd0301ceb55a334a4170b5c32a953f33cbcb2",
+      "audited_commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",

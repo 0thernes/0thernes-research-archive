@@ -132,7 +132,7 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-071"]["slug"] == "erdos-142-battlespace-campaign-v60"
     assert papers["0TH-2026-071"]["version"] == "v1.0.0"
     assert papers["0TH-2026-071"]["lean_verification"]["audited_theorems"] == 57
-    assert papers["0TH-2026-071"]["preservation"]["software_heritage"] == "swh:1:rev:382fd0301ceb55a334a4170b5c32a953f33cbcb2"
+    assert papers["0TH-2026-071"]["preservation"]["software_heritage"] == "swh:1:rev:b53271063634ad2e8f72dc31a79bada11b360acc"
     assert papers["0TH-2026-070"]["slug"] == "erdos-142-battlespace-campaign-v61"
     assert papers["0TH-2026-070"]["version"] == "v1.0.0"
     assert papers["0TH-2026-070"]["lean_verification"]["audited_theorems"] == 49
