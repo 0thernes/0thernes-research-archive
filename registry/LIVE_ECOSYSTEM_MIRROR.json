@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 66,
+    "tier1_papers": 67,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 140,
-    "unique_public_repositories": 120,
-    "pinned_submodules": 82,
+    "total_entries": 141,
+    "unique_public_repositories": 121,
+    "pinned_submodules": 83,
     "exact_pin_match": 13,
     "ahead_of_pin": 102,
     "historical_archived": 4,
@@ -651,6 +651,32 @@
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-battlespace-campaign-v57",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "archive_ids": [
+        "0TH-2026-067"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "553551f1ac98ee1f777f0345c4d4c60b858f4491",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-battlespace-campaign-v57",
+      "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v57.html",
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v57.html",
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
