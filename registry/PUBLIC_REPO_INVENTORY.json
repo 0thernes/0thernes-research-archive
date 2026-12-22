@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-22T12:28:10Z",
+  "synced_utc": "2026-12-22T15:25:16Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -445,8 +445,8 @@
       "pushed_at": "2026-12-22T14:18:59Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-beal-order3-jet-windows",
@@ -766,7 +766,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T11:48:29Z",
+      "pushed_at": "2026-12-22T14:25:11Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2009,6 +2009,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
