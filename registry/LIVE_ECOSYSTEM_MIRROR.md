@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-22T15:25:16Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 123 (`16` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-22T17:23:31Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 123 (`18` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -34,7 +34,7 @@
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `31f4b76ecf` | `v0.27.1` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/51005138909) | `AHEAD_OF_PIN` |
 | [`erdos-142-battlespace-campaign-v57`](https://github.com/0thernes/erdos-142-battlespace-campaign-v57) | `0TH-2026-067` | Tier I | `553551f1ac` | `553551f1ac` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v57/actions/runs/51047773547) | `EXACT_PIN_MATCH` |
 | [`erdos-142-battlespace-campaign-v58`](https://github.com/0thernes/erdos-142-battlespace-campaign-v58) | `0TH-2026-068` | Tier I | `0f76ebce62` | `0f76ebce62` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v58/actions/runs/51080314608) | `EXACT_PIN_MATCH` |
-| [`erdos-142-battlespace-campaign-v59`](https://github.com/0thernes/erdos-142-battlespace-campaign-v59) | `0TH-2026-069` | Tier I | `4b1d8867e3` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-battlespace-campaign-v59`](https://github.com/0thernes/erdos-142-battlespace-campaign-v59) | `0TH-2026-069` | Tier I | `4b1d8867e3` | `4b1d8867e3` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v59/actions/runs/51111307637) | `EXACT_PIN_MATCH` |
 | [`erdos-142-beal-order3-jet-windows`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows) | `0TH-2026-064` | Tier I | `4b87566bdb` | `cd7322cc4f` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/50680036275) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e5c32be533` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/50676913986) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-record-v3`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3) | `0TH-2026-059` | Tier I | `eccc7982d3` | `452a11de25` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3/actions/runs/50724129379) | `AHEAD_OF_PIN` |
@@ -69,7 +69,7 @@
 | [`erdos142-ising-sign-terwilliger`](https://github.com/0thernes/erdos142-ising-sign-terwilliger) | `0TH-DISC-040` | Tier III | `02864008d5` | `946d93c851` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-ising-sign-terwilliger/actions/runs/50679470556) | `AHEAD_OF_PIN` |
 | [`erdos142-logconcavity-leeyang-sector`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector) | `0TH-DISC-048` | Tier III | `f4caf60c7c` | `e3a1db4e0e` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/50674593342) | `AHEAD_OF_PIN` |
 | [`erdos142-morq71-counting-bridge`](https://github.com/0thernes/erdos142-morq71-counting-bridge) | `0TH-DISC-030` | Tier III | `0aee227995` | `2cb054dbd9` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-morq71-counting-bridge/actions/runs/50677830959) | `AHEAD_OF_PIN` |
-| [`erdos142-mrst-all-prime`](https://github.com/0thernes/erdos142-mrst-all-prime) | `0TH-2026-048` | Tier I | `421a3e4a8e` | — | `v2.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos142-mrst-all-prime`](https://github.com/0thernes/erdos142-mrst-all-prime) | `0TH-2026-048` | Tier I | `421a3e4a8e` | `421a3e4a8e` | `v2.0.0` | [`success`](https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/51112775944) | `EXACT_PIN_MATCH` |
 | [`erdos142-multistate-k4-k5-towers`](https://github.com/0thernes/erdos142-multistate-k4-k5-towers) | `0TH-DISC-054` | Tier III | `0fb5260e59` | `34790b775e` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-multistate-k4-k5-towers/actions/runs/50677168085) | `AHEAD_OF_PIN` |
 | [`erdos142-nilpotent-slice-rank-eg`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg) | `0TH-DISC-027` | Tier III | `26f18aa7ae` | `2b1c4c8750` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg/actions/runs/50679759014) | `AHEAD_OF_PIN` |
 | [`erdos142-nonlinear-split-sa3`](https://github.com/0thernes/erdos142-nonlinear-split-sa3) | `0TH-DISC-047` | Tier III | `d864924a17` | `690b094b54` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/50674456411) | `AHEAD_OF_PIN` |

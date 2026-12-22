@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-22T15:25:16Z",
+  "synced_utc": "2026-12-22T17:23:31Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -449,6 +449,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-battlespace-campaign-v59",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "description": "23 new higher-k Rankin world records (k=5..7, 22..25, 28..43) and 148 zero-Mathlib Lean 4.36.0 additive-combinatorial theorems for Erdos Problem #142",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T16:35:08Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-beal-order3-jet-windows",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "description": "Cubic residues, Witt vectors, logarithmic windows and Vandermonde duality for Erd\u0151s #142. Lean 4 proofs and exact arithmetic checks distinguish 252 maximal minors from 1,024 cuts across nine regimes.",
@@ -766,7 +778,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T14:25:11Z",
+      "pushed_at": "2026-12-22T17:10:03Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -994,7 +1006,7 @@
       "description": "Mixed van der Waerden thresholds for primes. Lean 4.35.0 proofs at 5, 7 and all primes \u2265 29, with direct SAT checks at 11, 13, 17, 19 and 23. Includes proofs, paper, oracle and replication guide. Erd\u0151s #142 remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T16:23:56Z",
+      "pushed_at": "2026-12-22T16:41:50Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2009,6 +2021,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
