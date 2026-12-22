@@ -1,7 +1,7 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-22T20:25:32Z` · **Mode:** `live-github-api`  
+**Synced (UTC):** `2026-12-22T21:24:03Z` · **Mode:** `live-github-api`  
 **Tracked Public Repositories:** 127 (`21` exact pin match, `102` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
@@ -89,7 +89,7 @@
 | [`erdos142-subquarter-ghost-erdos160`](https://github.com/0thernes/erdos142-subquarter-ghost-erdos160) | `0TH-DISC-028` | Tier III | `a0279423a5` | `aabe4155f4` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-subquarter-ghost-erdos160/actions/runs/50677849152) | `AHEAD_OF_PIN` |
 | [`erdos142-superconst-sos-ag-blockers`](https://github.com/0thernes/erdos142-superconst-sos-ag-blockers) | `0TH-DISC-052` | Tier III | `67dedcbb72` | `901fca2f26` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/50674785603) | `AHEAD_OF_PIN` |
 | [`erdos142-torus-3fibre-m73-4d`](https://github.com/0thernes/erdos142-torus-3fibre-m73-4d) | `0TH-DISC-056` | Tier III | `a6fee9ed68` | `0efc75de73` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-torus-3fibre-m73-4d/actions/runs/50677235564) | `AHEAD_OF_PIN` |
-| [`erdos142-torus-reducibility-v3`](https://github.com/0thernes/erdos142-torus-reducibility-v3) | `0TH-2026-047`, `0TH-DISC-016` | Tier I / Tier III | `051d15abad` | `d9b41003fc` | `v1.1.2` | [`in_progress`](https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/51155061290) | `AHEAD_OF_PIN` |
+| [`erdos142-torus-reducibility-v3`](https://github.com/0thernes/erdos142-torus-reducibility-v3) | `0TH-2026-047`, `0TH-DISC-016` | Tier I / Tier III | `051d15abad` | `d9b41003fc` | `v2.0.0` | [`success`](https://github.com/0thernes/erdos142-torus-reducibility-v3/actions/runs/51155061290) | `AHEAD_OF_PIN` |
 | [`erdos142-universal-cut-split-sa3`](https://github.com/0thernes/erdos142-universal-cut-split-sa3) | `0TH-DISC-055` | Tier III | `ba6c59b5f2` | `b4baaaa6d7` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos142-universal-cut-split-sa3/actions/runs/50674429740) | `AHEAD_OF_PIN` |
 | [`erdos142-ut4f3-renyi64-frontier`](https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier) | `0TH-DISC-057` | Tier III | `8efa201d54` | `72fe435106` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier/actions/runs/50677195342) | `AHEAD_OF_PIN` |
 | [`erdos142-z4-4-exact128-hadamard`](https://github.com/0thernes/erdos142-z4-4-exact128-hadamard) | `0TH-DISC-043` | Tier III | `eb82663522` | `c180c0b09a` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-z4-4-exact128-hadamard/actions/runs/50678127459) | `AHEAD_OF_PIN` |
