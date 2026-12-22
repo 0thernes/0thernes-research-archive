@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-22T17:23:31Z",
+  "synced_utc": "2026-12-22T20:25:32Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -442,7 +442,7 @@
       "description": "Erdos 142 Battlespace Campaign v58: 13,049-line zero-Mathlib Lean 4.36.0 formalization (385 theorems, leanchecker --fresh) and research monograph",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T14:18:59Z",
+      "pushed_at": "2026-12-22T20:18:34Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -466,11 +466,11 @@
       "description": "Erdos Problem #142 Campaign v60.0: Entry 4c record (<2.505331884317275), 31 new Rankin records (k=8,14..21,27,44..64), all-odd-prime Meshulam-Roth, U3(F2^n), 2D corners, Chang-Bogolyubov, all-dim torsion, 25 Paley primes <=257, Erdos #160 M(4)=22, MB5 soundness in zero-Mathlib Lean 4.36.0",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T19:20:50Z",
+      "pushed_at": "2026-12-22T19:41:07Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-battlespace-campaign-v61",
@@ -481,8 +481,32 @@
       "pushed_at": "2026-12-22T19:11:32Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-battlespace-campaign-v62",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "description": "Erd\u0151s Problem #142 \u2014 Battlespace Campaign v62.0: Pure zero-Mathlib Lean 4.36.0 suite closing k=26 (16/16 Tier-5), 14 tighter Tier-4/5 records, 32/32 Tier-6, Behrend 4c, 15 Paley primes <=257, universal exact c_2(Z/6Z)=15, and all-N 3D box-norm / Croot-Sisask / Chang / U^4 kernels.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T19:44:22Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-battlespace-campaign-v63",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "description": "Erdos Problem #142 Campaign v63: Sharp k=8 Curvature Lift (+75 OOM over Lewis, +11 OOM over v60), Pure-Kernel 22,528-Case Stage-2 k=26..31 World Records, Exact Non-Abelian r_3(G), and Zero-Mathlib Lean 4.36.0 Foundations",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T20:04:50Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-beal-order3-jet-windows",
@@ -802,7 +826,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T19:24:31Z",
+      "pushed_at": "2026-12-22T20:23:37Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1258,7 +1282,7 @@
       "description": "3D midpoint-reducible torus bounds in Lean 4.35.0. NoLine27 is proved. The bounds M((Z/9Z)^3) <= 222 and v_3 <= 74/243 are conditional on NoPlane76.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T20:00:16Z",
+      "pushed_at": "2026-12-22T19:56:05Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2045,6 +2069,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
