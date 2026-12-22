@@ -1,9 +1,9 @@
 # Evidence & Falsification Dossier — `0TH-2026-048`
 
-**Title:** An End-to-End Zero-Mathlib Lean 4 Proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3) for All Primes p >= 29 and Kernel-Verified Small Primes p in {5, 7}  
-**Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
+**Title:** An End-to-End Zero-Mathlib Pure-Kernel Lean 4.36.0 Proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3) for All Primes p >= 5  
+**Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, Washington, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648))  
 **Domain:** Additive Combinatorics / Ramsey Theory / Formal Verification  
-**Version / Date:** `v1.0.0` (2026-12-15)  
+**Version / Date:** `v2.0.0` (2026-12-22)  
 **Status:** Research preprint (not peer reviewed; AI-assisted under human direction)
 
 ## Cryptographic Identity & Provenance
@@ -11,30 +11,30 @@
 | Field | Value |
 |---|---|
 | Source Repository | https://github.com/0thernes/erdos142-mrst-all-prime |
-| Pinned Git Submodule | `repos/erdos142-mrst-all-prime` @ `bc1decf57c303804575d6f3299f13d32f3135555` |
-| GitHub Release | https://github.com/0thernes/erdos142-mrst-all-prime/releases/tag/v1.0.2 |
+| Pinned Git Submodule | `repos/erdos142-mrst-all-prime` @ `421a3e4a8e0f25bded2e87e986206af2c06a62f7` |
+| GitHub Release | https://github.com/0thernes/erdos142-mrst-all-prime/releases/tag/v2.0.0 |
 | Frozen Archived PDF | `papers/0TH-2026-048_erdos142-mrst-all-prime/MRST_Conjecture_4_2_AllPrime.pdf` |
-| Frozen PDF SHA-256 | `83373d2dbd5b3d304178620f6b0d57115f7c79e689014f2a9a6ebfac429f5643` |
-| arXiv / Source Bundle SHA-256 | `ed89b28a13e6476c9744146dcbf0b50bc46e65be38bb18015e8bcc11c2ae3741` |
-| CI Verification Run | https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/49718530796 |
+| Frozen PDF SHA-256 | `3ef48f8a6471de0a729aa5d1d38e6ba1308176c9017977ffcc5298ebc1981af0` |
+| arXiv / Source Bundle SHA-256 | `fe00fe23183b27239dd5585b9bd766ad65a8f1c68913a7d3c9d9aaf614c002f1` |
+| CI Verification Run | https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/51112775944 |
 | Software Heritage SWHID | `swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a` |
 | Wayback Machine Snapshot | Not yet captured |
 | External DOI | 10.5281/zenodo.25266974 |
 
 ## Core Result
 
-End-to-end zero-Mathlib Lean 4.35.0 proof of complete residue-class rigidity, MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s, r_p(m+2) = r_p(m+3) = (p-1)^2), and exact extremal minimal transversal counts (p, 1+p(p-1), 2p+(p-2)p^2) for all primes p >= 29, together with pure-kernel BlockCert decision-tree refutations for p = 5 (854 DFS nodes) and p = 7 (4,906 DFS nodes) and explicit non-class witnesses at (5,1), (5,2), and (7,2).
+Complete end-to-end zero-Mathlib pure-kernel Lean 4.36.0 proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s for 0 <= s <= 3, r_p(m+2) = r_p(m+3) = (p-1)^2) for EVERY prime p >= 5 with zero external SAT gaps: 100% algebraic complete residue-class rigidity for all primes p >= 23 (closing p = 23 without search), algebraic run-pruning plus 34 sharded WordTrie pure-kernel certificates (decide +kernel, zero native_decide) for p in {11, 13, 17, 19}, BlockCert decision trees for p in {5, 7}, exact minimal transversal counts for p >= 29, and explicit non-class exceptions at (5,1), (5,2), and (7,2).
 
 ## Lean 4 Formal Verification & Axiom Allowlist
 
-- **Framework:** Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (10 Lean files, 7 Palomar targets in Solution.lean checked against Challenge.lean placeholders, 0 sorry in proofs, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; PASSED official Palomar Registry bubblewrap run 49585909545 [Lean default kernel, con-ron, nanoda], submission vz1n14clcse3; all 7 automated editorial items addressed at bc1decf57c30; local checks also ran leanchecker, leanchecker-paranoid, con-leche 59,389 decls, con-ron 59,389 decls, nanoda_bin 60,822 decls; 6/6 exact Python oracle; live GREEN Ubuntu CI 49718530796)
+- **Framework:** Pure zero-Mathlib Lean 4.36.0 Palomar formalization (48 Lean files, 7,904 lines, 9 Palomar targets in Solution.lean checked against Challenge.lean, 0 sorry, 0 custom axioms, 0 native_decide, 0 bv_decide, 0 SAT dependencies, strictly within [propext, Classical.choice, Quot.sound]; independent lake env leanchecker --fresh Solution exit 0; 6/6 exact Python oracle; live GREEN Ubuntu CI 51112775944; prior v1.0.0 also passed official Palomar Registry bubblewrap run 49585909545, submission vz1n14clcse3)
 - **Library Entry Point:** `Solution.lean`
 - **Primary Axiom Audit Script:** `VerifyAxioms.lean`
 - **Permitted Axioms:** `propext, Classical.choice, Quot.sound`
 
 ## Verification Boundary (Honest Epistemic Scope)
 
-Proves MRST Conjecture 4.2 inside Lean 4.35.0 unconditionally for all primes p >= 29 and p in {5, 7} (passed official Palomar Registry bubblewrap verification run 49585909545, submission vz1n14clcse3; all 7 editorial review items addressed in bc1decf57c30); the five intermediate primes {11, 13, 17, 19, 23} are certified externally by Deldor14 DRAT traces (https://github.com/Deldor14/open-math-agents/pull/1, not bundled here) rather than inside this Lean kernel. Live published Zenodo DOI 10.5281/zenodo.25266974 (Concept 10.5281/zenodo.25266973) verified on ORCID 0009-0006-8168-9648 and OpenAIRE (od______2659::40e25947f7c3f91db3572ecd5f70950c); permanent Software Heritage full snapshot swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a archived (request #2766143; refreshed 2026-12-16 snapshot swh:1:snp:27a9cbe7dc45072256da80d5252baa1818f9659a). Companion Zenodo Preprint DOI 10.5281/zenodo.25244204 (Concept 10.5281/zenodo.25244203) published live with ORCID 0009-0006-8168-9648. Erdos Problem #142 remains strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.
+Proves MRST Conjecture 4.2 unconditionally inside the pure zero-Mathlib Lean 4.36.0 kernel for EVERY prime p >= 5 (all 9 Palomar targets in Solution.lean match Challenge.lean byte-for-byte, axioms strictly within [propext, Classical.choice, Quot.sound], zero native_decide/bv_decide/SAT, independent lake env leanchecker --fresh Solution exit 0, 6/6 exact Python oracle, and live Ubuntu CI run 51112775944; independent CaDiCaL SAT scripts remain strictly as external cross-checks). Prior v1.0.0 (p >= 29 and p in {5, 7}) passed official Palomar Registry bubblewrap run 49585909545 (vz1n14clcse3) and holds Zenodo DOI 10.5281/zenodo.25266974 (Concept 10.5281/zenodo.25266973) and SWH snapshot swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a. Erdos Problem #142 remains strictly OPEN worldwide. Preprint not peer reviewed; AI assistance disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.
 
 ## Independent Reproduction & Falsification Protocol
 
@@ -43,5 +43,5 @@ To verify or attempt to falsify this paper from scratch:
 ```bash
 git clone --recursive https://github.com/0thernes/0thernes-research-archive.git
 cd 0thernes-research-archive
-cd repos/erdos142-mrst-all-prime && lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py
+cd repos/erdos142-mrst-all-prime && python3 scripts/check_targets.py && lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean > fresh.txt && python3 scripts/check_targets.py fresh.txt && lake env leanchecker --fresh Solution && python3 scripts/oracle_verify.py && sha256sum --strict -c CHECKSUMS.sha256
 ```

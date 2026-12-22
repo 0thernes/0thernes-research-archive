@@ -250,3 +250,6 @@
 [submodule "repos/erdos-142-battlespace-campaign-v58"]
 	path = repos/erdos-142-battlespace-campaign-v58
 	url = https://github.com/0thernes/erdos-142-battlespace-campaign-v58.git
+[submodule "repos/erdos-142-battlespace-campaign-v59"]
+	path = repos/erdos-142-battlespace-campaign-v59
+	url = https://github.com/0thernes/erdos-142-battlespace-campaign-v59.git

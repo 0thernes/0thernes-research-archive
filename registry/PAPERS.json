@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-22T14:26:24Z"
+    "updated_utc": "2026-12-22T16:50:51Z"
   },
   "papers": [
     {
@@ -2235,25 +2235,25 @@
     {
       "id": "0TH-2026-048",
       "slug": "erdos142-mrst-all-prime",
-      "title": "An End-to-End Zero-Mathlib Lean 4 Proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3) for All Primes p >= 29 and Kernel-Verified Small Primes p in {5, 7}",
+      "title": "An End-to-End Zero-Mathlib Pure-Kernel Lean 4.36.0 Proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3) for All Primes p >= 5",
       "domain": "Additive Combinatorics / Ramsey Theory / Formal Verification",
-      "date_released": "2026-12-15",
-      "version": "v1.0.0",
+      "date_released": "2026-12-22",
+      "version": "v2.0.0",
       "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
       "author": "Alexander Stephen Donahue",
       "orcid": "0009-0006-8168-9648",
-      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
       "repository": "https://github.com/0thernes/erdos142-mrst-all-prime",
       "submodule_path": "repos/erdos142-mrst-all-prime",
-      "pinned_commit": "bc1decf57c303804575d6f3299f13d32f3135555",
-      "release_url": "https://github.com/0thernes/erdos142-mrst-all-prime/releases/tag/v1.0.2",
+      "pinned_commit": "421a3e4a8e0f25bded2e87e986206af2c06a62f7",
+      "release_url": "https://github.com/0thernes/erdos142-mrst-all-prime/releases/tag/v2.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-048_erdos142-mrst-all-prime/MRST_Conjecture_4_2_AllPrime.pdf",
-      "pdf_sha256": "83373d2dbd5b3d304178620f6b0d57115f7c79e689014f2a9a6ebfac429f5643",
-      "arxiv_bundle_url": "https://github.com/0thernes/erdos142-mrst-all-prime/releases/download/v1.0.0/arxiv_submission.tar.gz",
-      "arxiv_bundle_sha256": "ed89b28a13e6476c9744146dcbf0b50bc46e65be38bb18015e8bcc11c2ae3741",
+      "pdf_sha256": "3ef48f8a6471de0a729aa5d1d38e6ba1308176c9017977ffcc5298ebc1981af0",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos142-mrst-all-prime/releases/download/v2.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "fe00fe23183b27239dd5585b9bd766ad65a8f1c68913a7d3c9d9aaf614c002f1",
       "lean_verification": {
-        "framework": "Pure Lean 4.35.0 zero-Mathlib zero-bv_decide Palomar v0.4 formalization (10 Lean files, 7 Palomar targets in Solution.lean checked against Challenge.lean placeholders, 0 sorry in proofs, 0 custom axioms, 0 native_decide, strictly within [propext, Classical.choice, Quot.sound]; PASSED official Palomar Registry bubblewrap run 49585909545 [Lean default kernel, con-ron, nanoda], submission vz1n14clcse3; all 7 automated editorial items addressed at bc1decf57c30; local checks also ran leanchecker, leanchecker-paranoid, con-leche 59,389 decls, con-ron 59,389 decls, nanoda_bin 60,822 decls; 6/6 exact Python oracle; live GREEN Ubuntu CI 49718530796)",
+        "framework": "Pure zero-Mathlib Lean 4.36.0 Palomar formalization (48 Lean files, 7,904 lines, 9 Palomar targets in Solution.lean checked against Challenge.lean, 0 sorry, 0 custom axioms, 0 native_decide, 0 bv_decide, 0 SAT dependencies, strictly within [propext, Classical.choice, Quot.sound]; independent lake env leanchecker --fresh Solution exit 0; 6/6 exact Python oracle; live GREEN Ubuntu CI 51112775944; prior v1.0.0 also passed official Palomar Registry bubblewrap run 49585909545, submission vz1n14clcse3)",
         "axiom_allowlist": [
           "propext",
           "Classical.choice",
@@ -2261,17 +2261,17 @@
         ],
         "entry_point": "Solution.lean",
         "axiom_audit_file": "VerifyAxioms.lean",
-        "audited_theorems": 7
+        "audited_theorems": 9
       },
-      "ci_run_url": "https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/49718530796",
+      "ci_run_url": "https://github.com/0thernes/erdos142-mrst-all-prime/actions/runs/51112775944",
       "preservation": {
         "software_heritage": "swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a",
         "wayback_machine": null,
         "doi": "10.5281/zenodo.25266974"
       },
-      "core_result": "End-to-end zero-Mathlib Lean 4.35.0 proof of complete residue-class rigidity, MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s, r_p(m+2) = r_p(m+3) = (p-1)^2), and exact extremal minimal transversal counts (p, 1+p(p-1), 2p+(p-2)p^2) for all primes p >= 29, together with pure-kernel BlockCert decision-tree refutations for p = 5 (854 DFS nodes) and p = 7 (4,906 DFS nodes) and explicit non-class witnesses at (5,1), (5,2), and (7,2).",
-      "verification_boundary": "Proves MRST Conjecture 4.2 inside Lean 4.35.0 unconditionally for all primes p >= 29 and p in {5, 7} (passed official Palomar Registry bubblewrap verification run 49585909545, submission vz1n14clcse3; all 7 editorial review items addressed in bc1decf57c30); the five intermediate primes {11, 13, 17, 19, 23} are certified externally by Deldor14 DRAT traces (https://github.com/Deldor14/open-math-agents/pull/1, not bundled here) rather than inside this Lean kernel. Live published Zenodo DOI 10.5281/zenodo.25266974 (Concept 10.5281/zenodo.25266973) verified on ORCID 0009-0006-8168-9648 and OpenAIRE (od______2659::40e25947f7c3f91db3572ecd5f70950c); permanent Software Heritage full snapshot swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a archived (request #2766143; refreshed 2026-12-16 snapshot swh:1:snp:27a9cbe7dc45072256da80d5252baa1818f9659a). Companion Zenodo Preprint DOI 10.5281/zenodo.25244204 (Concept 10.5281/zenodo.25244203) published live with ORCID 0009-0006-8168-9648. Erdos Problem #142 remains strictly OPEN. Preprint not peer reviewed; AI assistance transparently disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
-      "falsification_command": "cd repos/erdos142-mrst-all-prime && lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean && python3 scripts/oracle_verify.py"
+      "core_result": "Complete end-to-end zero-Mathlib pure-kernel Lean 4.36.0 proof of MRST Conjecture 4.2 (w_2(p; p+2) = p(p-1) + 3, tau_p(m+s) = p-1+s for 0 <= s <= 3, r_p(m+2) = r_p(m+3) = (p-1)^2) for EVERY prime p >= 5 with zero external SAT gaps: 100% algebraic complete residue-class rigidity for all primes p >= 23 (closing p = 23 without search), algebraic run-pruning plus 34 sharded WordTrie pure-kernel certificates (decide +kernel, zero native_decide) for p in {11, 13, 17, 19}, BlockCert decision trees for p in {5, 7}, exact minimal transversal counts for p >= 29, and explicit non-class exceptions at (5,1), (5,2), and (7,2).",
+      "verification_boundary": "Proves MRST Conjecture 4.2 unconditionally inside the pure zero-Mathlib Lean 4.36.0 kernel for EVERY prime p >= 5 (all 9 Palomar targets in Solution.lean match Challenge.lean byte-for-byte, axioms strictly within [propext, Classical.choice, Quot.sound], zero native_decide/bv_decide/SAT, independent lake env leanchecker --fresh Solution exit 0, 6/6 exact Python oracle, and live Ubuntu CI run 51112775944; independent CaDiCaL SAT scripts remain strictly as external cross-checks). Prior v1.0.0 (p >= 29 and p in {5, 7}) passed official Palomar Registry bubblewrap run 49585909545 (vz1n14clcse3) and holds Zenodo DOI 10.5281/zenodo.25266974 (Concept 10.5281/zenodo.25266973) and SWH snapshot swh:1:snp:cdd214c57e42237f5ed5fde5dc6d793e8c85207a. Erdos Problem #142 remains strictly OPEN worldwide. Preprint not peer reviewed; AI assistance disclosed. Claims 0/2,000 external Mega-Atlas grand problems retired.",
+      "falsification_command": "cd repos/erdos142-mrst-all-prime && python3 scripts/check_targets.py && lake build MRST Solution VerifyAxioms && lake env lean VerifyAxioms.lean > fresh.txt && python3 scripts/check_targets.py fresh.txt && lake env leanchecker --fresh Solution && python3 scripts/oracle_verify.py && sha256sum --strict -c CHECKSUMS.sha256"
     },
     {
       "id": "0TH-2026-049",
@@ -3089,6 +3089,47 @@
       "core_result": "Zero-Mathlib Lean 4.36.0 sovereign formalization (6 core modules, 8 Lean files, 13,049 lines, 385 public theorems, 68/68 audited headline theorems strictly in [propext, Classical.choice, Quot.sound], independent leanchecker --fresh exit 0, 16 independent exact-arithmetic Python oracles, live negative sorry tamper rejection, and 0-warning 9-page AMS-LaTeX monograph) establishing: (1) AdditiveCore (Ruzsa triangle/covering, Petridis, Plunnecke-Ruzsa, unconditional quantitative BSG on finite abelian groups); (2) GowersComplete (all-s Gowers-Cauchy-Schwarz, all-k Generalized von Neumann, all-s degree-(s-1) polynomial-phase invariance, unconditional F_2^n U^2 inverse); (3) M01RothAndBarriers (exact Z[omega] Fourier analysis on F_3^n, unconditional Meshulam-Roth r_3(F_3^n) <= 2*3^n/n, Lewis scalar cost & exact 83/308 < 27/100 obstruction); (4) M03M04Deep (quadratic Gauss sum ||S(M)||^2 = 3^n |ker(M)|, pure-kernel exact r_4^proper((Z/6Z)^2) = 17, universal composite-torsion coset density cap, all-d/all-p diagonal tensor arank < prank, s-step nil-Bohr safe-interior vanishing); (5) B06RankinAllK (unconditional all-level m >= 1 Rankin nested-sphere (2^m+1)-AP-free theorem via discrete Leibniz, exact Newton interpolation, sum-of-squares degree doubling, carry-free base-B lifting, exact sphere pigeonhole, and 1/ceil(log_2 k) exponent lock); and (6) SingularitiesS1toS5 (all-d corners->AP + Chandra-Furst-Lipton NOF equivalence + pure-kernel exact c_2(Z/2..5Z) = {2,6,8,12} & c_3(Z/3Z) = 18; F_2^n PFR vs integer |A+A| >= 2|A|-1; all-degree PET Delta_h^d P = d! a_d h^d + unconditional infinite prime theorem p == 3 (mod 4) => r_sq(Z/pZ) = 1 + exact r_sq(Z/pZ) = {2,1,1,3} for p in {5,7,11,13}; U^2-vs-U^3 separation; cleared-integer dyadic reciprocal convergence).",
       "verification_boundary": "All 6 core modules (385 public theorems; 68 headline theorems audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound]) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent lake env leanchecker --fresh CampaignV58 (exit 0), 16/16 exact-arithmetic Python oracles (zero floating point), AST-safe forbidden-token scan (0 violations), live negative sorry tamper rejection, and clean Ubuntu GitHub Actions CI run #51080314608. Erdos Problem #142 ($10K), integer r_3(N) vs Kelley-Meka/Bloom-Sisask, integer r_4(N) vs Green-Tao (2017), integer r_k(N) (k >= 5) vs Leng-Sah-Sawhney (2024), asymptotic breaking of Rankin's 1/ceil(log_2 k) exponent, and asymptotic Singularities S1-S5 remain explicitly OPEN worldwide. Not peer reviewed; AI assistance disclosed.",
       "falsification_command": "cd repos/erdos-142-battlespace-campaign-v58 && sha256sum --strict -c CHECKSUMS.sha256 && python3 -I -B scripts/verify_v58.py"
+    },
+    {
+      "id": "0TH-2026-069",
+      "slug": "erdos-142-battlespace-campaign-v59",
+      "title": "Twenty-Three New Higher-k Rankin Constant World Records, All-Prime Furstenberg-Sarkozy and Paley Exact Bounds, and Zero-Mathlib Lean 4.36.0 Additive-Combinatorial Infrastructure (Campaign v59.0)",
+      "domain": "Additive Combinatorics / Formal Verification / Extremal Combinatorics",
+      "date_released": "2026-12-22",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "submodule_path": "repos/erdos-142-battlespace-campaign-v59",
+      "pinned_commit": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e",
+      "release_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/releases/tag/v1.0.0",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
+      "pdf_archive_path": "papers/0TH-2026-069_erdos-142-battlespace-campaign-v59/main.pdf",
+      "pdf_sha256": "b0e9f9f2d18d4a3895cb2c1a97eb968e75402bc5af0b4480fbede28be25cb807",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "c688a86625e906c05f8d393a17533a3ce4e2c11871f541509c0a2ab576d16bf1",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, leanchecker --fresh verified)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "CampaignV59.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 42
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/actions/runs/51111307637",
+      "preservation": {
+        "software_heritage": "swh:1:rev:4b1d8867e3f98a4d8d13cd79548016b7eab0477e",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Zero-Mathlib Lean 4.36.0 sovereign formalization (7 modules, 9 Lean files, 5,798 lines, 148 public theorems, 42/42 audited crown declarations strictly in [propext, Classical.choice, Quot.sound] plus 1 zero-axiom sharp boundary parabola theorem, independent lake env leanchecker --fresh CampaignV59 exit 0, exact zero-float Python oracle, live negative sorry tamper rejection, and 6-page 0-warning AMS-LaTeX monograph) establishing: (1) 23 new higher-k Rankin lower-bound constant records beating ZachL111 across Tier 3 (k=7 sharp optimal A_7=1/15, C_7 < 3.879184 + zero-axiom boundary parabola; k=6 C_6 < 5.004353; k=5 C_5 < 5.014536), Tier 5 (9 records k=22..25, 28..32 incl. C_32 < 9.079611), and Tier 6 (11 records k=33..43 via 38 and 51 pure-kernel octic witnesses incl. sub-18.00 C_41 < 17.977546); (2) unconditional all-prime Furstenberg-Sarkozy |A|^2 <= p, all-prime Paley omega(P_p)*alpha(P_p) <= p, and universal pure-kernel exact r_sq(Z/pZ) = alpha(P_p) for all 10 primes p == 1 (mod 4) up to p = 89; (3) unconditional all-prime Cauchy-Davenport (Dyson e-transform), Freiman minimal doubling (|A+A| = 2|A| - 1 => AP), and Ruzsa triangle inequality on Z; (4) quantitative cyclic Varnavides k-AP supersaturation (forall k >= 2, forall p > M), Walsh-Hadamard Parseval, Bogolyubov-Ruzsa 4A subspace supersaturation, and Rudin-Chang 4th-moment spectrum bound on F_2^n; and (5) unconditional all-s Gowers monotonicity tower, exact U^2/U^3 Walsh inverse gateways, and 2D corners box-norm Cauchy-Schwarz control on F_2^n.",
+      "verification_boundary": "All 7 modules (148 public theorems; 42 crown declarations audited via VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound] with 0 sorry, 0 admit, 0 native_decide) pass Lean 4.36.0 lake build (0 warnings, autoImplicit=false, warningAsError=true), independent lake env leanchecker --fresh CampaignV59 (exit 0), exact zero-float Python oracle verification (scripts/verify_v59.py), live negative sorry tamper rejection, and clean Ubuntu GitHub Actions CI run #51111307637. Rankin constant theorems credit Zachary J. Lewis (ZachL111) for upstream Stages 1,2,3,5,6, gamma, and remaining lengths (k=8..21, 26..27, 44..64); continuum sphere discretization follows the cited Rankin transfer. Erdos Problem #142 ($10K), Rankin's asymptotic 1/ceil(log_2 k) exponent, integer r_3(N)/r_4(N)/r_k(N), and asymptotic Singularities S1-S5 remain explicitly OPEN worldwide. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-battlespace-campaign-v59 && sha256sum --strict -c CHECKSUMS.sha256 && lake build CampaignV59 VerifyAxioms && lake env leanchecker --fresh CampaignV59 && python3 -I -B scripts/verify_v59.py"
     }
   ],
   "updated_utc": "2026-12-22T11:46:00Z"

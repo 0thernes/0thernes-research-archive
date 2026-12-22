@@ -128,7 +128,11 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 68
+    assert len(papers) == 69
+    assert papers["0TH-2026-069"]["slug"] == "erdos-142-battlespace-campaign-v59"
+    assert papers["0TH-2026-069"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-069"]["lean_verification"]["audited_theorems"] == 42
+    assert papers["0TH-2026-069"]["preservation"]["software_heritage"] == "swh:1:rev:4b1d8867e3f98a4d8d13cd79548016b7eab0477e"
     assert papers["0TH-2026-068"]["slug"] == "erdos-142-battlespace-campaign-v58"
     assert papers["0TH-2026-068"]["version"] == "v1.0.0"
     assert papers["0TH-2026-068"]["lean_verification"]["audited_theorems"] == 68
@@ -207,8 +211,8 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-049"]["lean_verification"]["audited_theorems"] == 8
     assert papers["0TH-2026-049"]["preservation"]["doi"] == "10.5281/zenodo.25266997"
     assert papers["0TH-2026-048"]["slug"] == "erdos142-mrst-all-prime"
-    assert papers["0TH-2026-048"]["version"] == "v1.0.0"
-    assert papers["0TH-2026-048"]["lean_verification"]["audited_theorems"] == 7
+    assert papers["0TH-2026-048"]["version"] == "v2.0.0"
+    assert papers["0TH-2026-048"]["lean_verification"]["audited_theorems"] == 9
     assert papers["0TH-2026-048"]["preservation"]["doi"] == "10.5281/zenodo.25266974"
     assert papers["0TH-2026-047"]["slug"] == "erdos142-torus-reducibility-v3"
     assert papers["0TH-2026-047"]["version"] == "v1.1.1"
