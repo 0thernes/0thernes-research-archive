@@ -461,6 +461,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-battlespace-campaign-v60",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "description": "Erdos Problem #142 Campaign v60.0: Entry 4c record (<2.505331884317275), 31 new Rankin records (k=8,14..21,27,44..64), all-odd-prime Meshulam-Roth, U3(F2^n), 2D corners, Chang-Bogolyubov, all-dim torsion, 25 Paley primes <=257, Erdos #160 M(4)=22, MB5 soundness in zero-Mathlib Lean 4.36.0",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T19:20:50Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-142-battlespace-campaign-v61",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "description": "Erd\u0151s Problem #142 \u2014 Battlespace Campaign v61.0: Behrend C_4c world record, 30 Rankin lifts (32/32 Tier-6 sweep & C_32 < 8.919107), C_29/C_37 Shannon records, and zero-Mathlib Lean 4.36.0 formalization",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T19:11:32Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-beal-order3-jet-windows",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "description": "Cubic residues, Witt vectors, logarithmic windows and Vandermonde duality for Erd\u0151s #142. Lean 4 proofs and exact arithmetic checks distinguish 252 maximal minors from 1,024 cuts across nine regimes.",
@@ -778,7 +802,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T17:10:03Z",
+      "pushed_at": "2026-12-22T19:24:31Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
