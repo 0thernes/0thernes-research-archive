@@ -437,6 +437,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-battlespace-campaign-v58",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "description": "Erdos 142 Battlespace Campaign v58: 13,049-line zero-Mathlib Lean 4.36.0 formalization (385 theorems, leanchecker --fresh) and research monograph",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T14:18:59Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-beal-order3-jet-windows",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "description": "Cubic residues, Witt vectors, logarithmic windows and Vandermonde duality for Erd\u0151s #142. Lean 4 proofs and exact arithmetic checks distinguish 252 maximal minors from 1,024 cuts across nine regimes.",
