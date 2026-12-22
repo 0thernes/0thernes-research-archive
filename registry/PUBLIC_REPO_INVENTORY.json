@@ -509,6 +509,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-battlespace-campaign-v64",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "description": "288,312-word pure-kernel zero-Mathlib Lean 4.36.0 certification suite for Erdos Problem #142: 5 new fleet Tier-6 Stage-2 densities (k=44,48,52,56,62), 11 new all-time Tier-6 constants, and first pure-kernel m=27 Stage-4 Howell lift (177,147 words)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T22:13:36Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-beal-order3-jet-windows",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "description": "Cubic residues, Witt vectors, logarithmic windows and Vandermonde duality for Erd\u0151s #142. Lean 4 proofs and exact arithmetic checks distinguish 252 maximal minors from 1,024 cuts across nine regimes.",
@@ -826,7 +838,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T20:33:12Z",
+      "pushed_at": "2026-12-22T22:24:01Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
