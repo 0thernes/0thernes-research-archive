@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-22T17:23:31Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 126 (`18` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 127 (`18` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -38,6 +38,7 @@
 | [`erdos-142-battlespace-campaign-v60`](https://github.com/0thernes/erdos-142-battlespace-campaign-v60) | `0TH-2026-071` | Tier I | `b532710636` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-battlespace-campaign-v61`](https://github.com/0thernes/erdos-142-battlespace-campaign-v61) | `0TH-2026-070` | Tier I | `8de3ba5f9e` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-battlespace-campaign-v62`](https://github.com/0thernes/erdos-142-battlespace-campaign-v62) | `0TH-2026-072` | Tier I | `fb7fc12e58` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-battlespace-campaign-v63`](https://github.com/0thernes/erdos-142-battlespace-campaign-v63) | `0TH-2026-073` | Tier I | `e717b0c9ce` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-beal-order3-jet-windows`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows) | `0TH-2026-064` | Tier I | `4b87566bdb` | `cd7322cc4f` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/50680036275) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e5c32be533` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/50676913986) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-record-v3`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3) | `0TH-2026-059` | Tier I | `eccc7982d3` | `452a11de25` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3/actions/runs/50724129379) | `AHEAD_OF_PIN` |
