@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T11:24:47Z",
+  "synced_utc": "2026-12-23T13:24:36Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -713,12 +713,24 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "repository": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "description": "Zero-Mathlib Lean 4.36.0: Multivariate Combinatorial Nullstellensatz, Chevalley-Warning, EGZ, Pollard, Vosper, Kneser, Freiman 3k-4, Ruzsa all-s modeling, Katz-Koester & Schoen-Shkredov energy, all-odd-prime affine ovals, Qvist tangent parity, and pure-kernel positional-game phase inversions (0TH-2026-095)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T13:20:39Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-frontier-dossier",
       "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T11:08:35Z",
+      "pushed_at": "2026-12-23T13:16:01Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -790,11 +802,11 @@
       "description": "Zero-Mathlib Lean 4 (v4.36.0) proofs across 7 Erdos #142 frontiers: Lampert linear reverse rank, exact r_3^prog(Heis_3(F_5))=25, Tier-8 Rankin & >86x beat, 14 Paley primes to 709 (omega(P_613)=12), all-dim Shannon + C_69..C_101, Sherali-Adams R3 separation, Waiter-Client & Hilbert cubes.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T11:55:09Z",
+      "pushed_at": "2026-12-23T12:42:39Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-m03-f5-r4-effective",
@@ -1066,7 +1078,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T12:01:24Z",
+      "pushed_at": "2026-12-23T13:23:17Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2321,6 +2333,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
