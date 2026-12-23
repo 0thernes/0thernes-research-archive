@@ -307,3 +307,6 @@
 [submodule "repos/erdos-142-singularities-s1-s5-wave4"]
 	path = repos/erdos-142-singularities-s1-s5-wave4
 	url = https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4.git
+[submodule "repos/erdos-142-unexplored-frontiers"]
+	path = repos/erdos-142-unexplored-frontiers
+	url = https://github.com/0thernes/erdos-142-unexplored-frontiers.git

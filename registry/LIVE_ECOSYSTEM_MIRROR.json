@@ -2,17 +2,17 @@
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "synced_utc": "2026-12-23T07:41:17Z",
-  "sync_mode": "live-github-api",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 87,
+    "tier1_papers": 88,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 161,
-    "unique_public_repositories": 141,
-    "pinned_submodules": 103,
+    "total_entries": 162,
+    "unique_public_repositories": 142,
+    "pinned_submodules": 104,
     "exact_pin_match": 33,
-    "ahead_of_pin": 104,
+    "ahead_of_pin": 103,
     "historical_archived": 4,
     "api_errors": 0
   },
@@ -1702,6 +1702,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-unexplored-frontiers",
+      "repository": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "archive_ids": [
+        "0TH-2026-088"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "35630914cc4ee41d7a2fd4200d58b18fe34a3d39",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-unexplored-frontiers",
+      "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "sync_status": "OFFLINE_PIN_ONLY",
+      "error": null
+    },
+    {
       "slug": "erdos-142-uniform-doubling-k",
       "repository": "https://github.com/0thernes/erdos-142-uniform-doubling-k",
       "archive_ids": [
@@ -3021,21 +3047,21 @@
       "tiers": [
         "Tier I"
       ],
-      "pinned_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
-      "archived_version": "v3.0.0",
+      "pinned_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "archived_version": "v4.0.0",
       "submodule_path": "repos/pauli-contextuality-atlas",
       "registered_pages_url": "https://0thernes.github.io/pauli-contextuality-atlas/",
       "default_branch": "main",
       "archived": false,
-      "live_head_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
-      "latest_release_tag": "v4.0.0",
-      "pushed_at": "2026-12-23T07:21:57Z",
-      "ci_run_id": 51275134649,
-      "ci_conclusion": "success",
-      "ci_html_url": "https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51275134649",
-      "ci_status_reason": null,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
       "pages_url": "https://0thernes.github.io/pauli-contextuality-atlas/",
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

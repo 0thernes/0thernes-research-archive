@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T07:41:17Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 141 (`33` exact pin match, `104` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T07:41:17Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 142 (`33` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -72,6 +72,7 @@
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `29f1e64233` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/51005093845) | `AHEAD_OF_PIN` |
 | [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | `cd6e06f2d6` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/51005002322) | `AHEAD_OF_PIN` |
 | [`erdos-142-ten-frontiers-sweep`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep) | `0TH-2026-084` | Tier I | `350c62d9e1` | `350c62d9e1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep/actions/runs/51221684150) | `EXACT_PIN_MATCH` |
+| [`erdos-142-unexplored-frontiers`](https://github.com/0thernes/erdos-142-unexplored-frontiers) | `0TH-2026-088` | Tier I | `35630914cc` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) | `0TH-2026-052`, `0TH-DISC-024` | Tier I / Tier III | `bd1b3c7433` | `47f5c52c01` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-uniform-doubling-k/actions/runs/50678348823) | `AHEAD_OF_PIN` |
 | [`erdos-142-uniform-prefix-k3-wall`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall) | `0TH-DISC-044` | Tier III | `21f5a4daa4` | `dbad66cedb` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall/actions/runs/50723594590) | `AHEAD_OF_PIN` |
 | [`erdos-142-vandermonde-cyclotomic-and-atg-barriers`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers) | `0TH-2026-062` | Tier I | `7fce8965ad` | `9ee0db4690` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/50679854182) | `AHEAD_OF_PIN` |
@@ -122,7 +123,7 @@
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/50744269971) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
-| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `56f52f398d` | `ff10dc891d` | `v4.0.0` | [`success`](https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51275134649) | `AHEAD_OF_PIN` |
+| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `ff10dc891d` | — | `v4.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `5c4a55e411` | `80fbdd859a` | `v3.9.0` | [`failure`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/51217763594) | `AHEAD_OF_PIN` |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `47bd84811a` | `6aeae4da9d` | `v2.3.0` | [`failure`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/51217769804) | `AHEAD_OF_PIN` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
