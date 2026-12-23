@@ -14560,7 +14560,246 @@
         "Exact finite positional game threshold M_MF(4) = 13 (extending 0TH-2026-084's k=3 thresholds M_MF(3)=5, M_BF(3)=10; Breaker-first M_BF(4) and k >= 5 remain open). Independent cross-checks of c_3(Z/3Z)=18 (credit 0TH-2026-085), Paley 449..521 (credit 0TH-2026-086/088), and C_{4k+1} D=4 / C_69,C_73,C_77 D=8 (credit 0TH-2026-087/089) are not double-counted."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 281,
+      "archive_id": "0TH-2026-092",
+      "key": "E142-NORM-VARIETIES-GREEN13-ALPHA6-AND-PERMANENT-U3-5P3",
+      "status": "ACTIVE",
+      "title": "Deterministic cubic-norm varieties (Green #13 alpha^6 all 4-patterns), quartic N_4 anisotropy, and permanent U^3-decay 5p^3-6p^2+3p-1",
+      "statement": "Constructs in zero-Mathlib Lean 4.36.0 the deterministic cubic-norm variety A_4 = {x*y = N_{a,b}(u)} in F_p^3 x F_p^{2m} (p >= 5): exact |A_4| = p^m + p^3(p^m-1)p^{m-1}, U^2-uniformity |G|E(A_4) <= |A_4|^4 + 8p^{7m+10}, and simultaneous alpha^6 bounds across all 4-point patterns {0,s_1,s_2,s_3} (scaling via direct products); plus quartic N_4 anisotropy (p = 1 mod 4), 5-AP vanishing on M_3=N_4, exact permanent U^3 count 5p^3-6p^2+3p-1, and all-k vanishing.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution & NormVarieties exit 0 + AST zero-float oracle (CI #51309362931).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "NormVarieties.NormFormVarieties.exists_rootless_cubic_all_primes",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 48
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.cubicNormInt_anisotropic",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 278
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.variety4_u2_energy_bound",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 863
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.variety4_all_4patterns_count_bound",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 1361
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.green_problem_13_deterministic_alpha6",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 1721
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.quarticNormInt_anisotropic",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 1888
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.trilinear_permanent_u3_count_all_primes",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 2023
+        },
+        {
+          "decl": "NormVarieties.NormFormVarieties.all_k_norm_variety_forces_du_zero",
+          "file": "NormVarieties/NormFormVarieties.lean",
+          "line": 2387
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "266ada909e881142389eced0cf45a0b67ae81664",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Achieves deterministic alpha^6 (beating Gowers alpha^{4.01}); the optimal exponent of Ben Green Problem #13 / Ruzsa question (Deng-Tidor-Zhao 2025) and Erdos Problem #142 remain OPEN worldwide."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 282,
+      "archive_id": "0TH-2026-092",
+      "key": "E142-NONABELIAN-SCHOEN-K4-BSG-SHAO-ALMOST-ALL-AND-S3-GAP",
+      "status": "ACTIVE",
+      "title": "Non-abelian sharp K^4 Schoen BSG, Shao almost-all BSG, universal E_x <= E_R = E_L, and S_3 gap 44 < 48",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 for every finite group G (zero commutativity): (1) universal E_x(A) <= E_R(A) = E_L(A) with strict gap 44 = E_x(W) < E_R(W) = 48 on S_3; (2) non-abelian Shao (2019) almost-all BSG giving B = A cap A t_0^{-1} with 4K|B| > |A| and q*bad(B) < p|B|^2; and (3) non-abelian Schoen (2015) K^4-BSG giving 8K|A'| > |A| and |A'(A')^{-1}| <= 2048 K^3|A| <= 16384 K^4|A'|.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution & NormVarieties exit 0 + AST zero-float oracle across all 63 S_3 and 255 D_8 subsets (CI #51309362931).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.mulEnergy_left_eq_right",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 322
+        },
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.mulEnergy_prod_le_quot",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 409
+        },
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.shao_almost_all_bsg_nonabelian",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 516
+        },
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.schoen_sharp_k4_bsg_nonabelian",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 709
+        },
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.schoen_sharp_k4_bsg_of_prod_energy",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 1096
+        },
+        {
+          "decl": "NormVarieties.NonAbelianSchoenBSG.witnessSetS3_card_and_energy",
+          "file": "NormVarieties/NonAbelianSchoenBSG.lean",
+          "line": 1152
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "266ada909e881142389eced0cf45a0b67ae81664",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Credits Schoen (2015) and Shao (2019) for the abelian sharp K^4-BSG and almost-all BSG theorems and Tao (2008) for non-commutative product-set theory; explicit constants (8, 2048, 16384) are unoptimized while the K^4 exponent is sharp."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 283,
+      "archive_id": "0TH-2026-092",
+      "key": "E142-RUZSA-QC5-BEHREND-ALL-DEGREE-PC2D1-SPHERES-AND-5AP-BARRIER",
+      "status": "ACTIVE",
+      "title": "Universal all-degree PC_{2d+1} Behrend-sphere obstruction, literal Ruzsa (2005) QC_5-free interval set, and quadratic-pullback 5-AP barrier",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: (1) forward finite-difference power law Delta^m(x^k)=0 (k<m) and Delta^m(x^m)=m!; (2) universal all-degree PC_{2d+1} Euclidean-sphere polynomial-curve obstruction (every degree-d curve on a sphere in Z^D at j=0..2d is constant); (3) literal Ruzsa (2005 Invent. Math. Appendix) QC_5-free Behrend subset Lambda subset [0,(8M)^D) with (D(M-1)^2+1)|Lambda| >= M^D via zero-carry base-8M encoding; and (4) quadratic-pullback 5-AP obstruction Q^{-1}(Lambda) for every non-degenerate quadratic Q.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution & NormVarieties exit 0 + AST zero-float oracle (CI #51309362931).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "NormVarieties.RuzsaQC5AndPolyBehrend.behrend_sphere_pc_2d1_free",
+          "file": "NormVarieties/RuzsaQC5AndPolyBehrend.lean",
+          "line": 314
+        },
+        {
+          "decl": "NormVarieties.RuzsaQC5AndPolyBehrend.behrend_sphere_qc5_free",
+          "file": "NormVarieties/RuzsaQC5AndPolyBehrend.lean",
+          "line": 424
+        },
+        {
+          "decl": "NormVarieties.RuzsaQC5AndPolyBehrend.ruzsa_qc5_free_interval_behrend",
+          "file": "NormVarieties/RuzsaQC5AndPolyBehrend.lean",
+          "line": 633
+        },
+        {
+          "decl": "NormVarieties.RuzsaQC5AndPolyBehrend.quadratic_pullback_fiveAP_obstruction",
+          "file": "NormVarieties/RuzsaQC5AndPolyBehrend.lean",
+          "line": 710
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "266ada909e881142389eced0cf45a0b67ae81664",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Behrend (1946) and Ruzsa (2005 Appendix to Bergelson-Host-Kra, Invent. Math. 160) with an all-degree PC_{2d+1} generalization; asymptotic M optimization is in paper prose and Rankin/Behrend exponents remain OPEN."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 284,
+      "archive_id": "0TH-2026-092",
+      "key": "E142-SKEWED-0124-PRIME5-COLLAPSE-11-EXTREMALS-GVN-AND-OFFDIAG-BARRIERS",
+      "status": "ACTIVE",
+      "title": "Skewed {0,1,2,4} unique prime-5 collapse, 11 pure-kernel cyclic extremals (4<6, 7<8), skewed U^3 GvN, and off-diagonal barriers",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 (0 native_decide): (1) across all 24 permutations and primes p >= 5, {0,1,2,4} collapses to a 4-AP mod p iff p = 5; (2) 11 pure-kernel cyclic extremals giving r_{0,1,2,4}(Z/11Z)=4 < 6=r_4(Z/11Z), r_{0,1,2,4}(Z/17Z)=7 < 8=r_4(Z/17Z), and Z/8..12Z; (3) universal skewed {0,a,b,c} U^3 GvN; and (4) constant-density off-diagonal 4-AP counterexamples on (Z/6Z)^n (1/2) and F_p^n (floor(p/6)/p).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 pure-kernel (0 native_decide) + Ubuntu lake env leanchecker --fresh Solution & NormVarieties exit 0 + AST zero-float oracle (CI #51309362931).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.skewed_0124_unique_collapse_prime5",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 79
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.r_skew_z11_eq_4",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 717
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.r_4ap_z11_eq_6",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 727
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.r_skew_z17_eq_7",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 737
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.r_4ap_z17_eq_8",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 747
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.composite_cyclic_extremals_z8_to_z12",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 757
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.skewed_4term_gvn_all_patterns",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 1142
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.offdiag_z6n_half_density_zero_4ap",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 1848
+        },
+        {
+          "decl": "NormVarieties.SkewedAndOffDiagonal.offdiag_fpn_const_density_zero_4ap",
+          "file": "NormVarieties/SkewedAndOffDiagonal.lean",
+          "line": 1905
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "266ada909e881142389eced0cf45a0b67ae81664",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact cyclic extremals are finite instances (N in {8,9,10,11,12,17}); asymptotic integer r_{0,1,2,4}(N) vs r_4(N) and Erdos Problem #142 remain OPEN worldwide."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-23T02:06:00Z"
+  "updated_utc": "2026-12-23T10:35:12Z"
 }

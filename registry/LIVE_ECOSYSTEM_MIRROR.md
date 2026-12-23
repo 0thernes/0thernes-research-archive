@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T10:28:46Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 145 (`37` exact pin match, `104` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T10:28:46Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 146 (`37` exact pin match, `104` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -66,6 +66,7 @@
 | [`erdos-142-m04-higher-order-frontier`](https://github.com/0thernes/erdos-142-m04-higher-order-frontier) | `0TH-2026-078` | Tier I | `37f8afa70e` | `37f8afa70e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-m04-higher-order-frontier/actions/runs/51217047730) | `EXACT_PIN_MATCH` |
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `d819798e97` | `v2.1.0` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/50679759463) | `AHEAD_OF_PIN` |
 | [`erdos-142-next-100-frontiers-and-sharper-bounds`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds) | `0TH-2026-056` | Tier I | `ae53805bbe` | `8b43ea88d5` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/50713817866) | `AHEAD_OF_PIN` |
+| [`erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions`](https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions) | `0TH-2026-092` | Tier I | `266ada909e` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/50673234727) | `AHEAD_OF_PIN` |
 | [`erdos-142-ops10-to-21-campaign-v67`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67) | `0TH-2026-081` | Tier I | `deea5e2ec2` | `deea5e2ec2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67/actions/runs/51218787591) | `EXACT_PIN_MATCH` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `80bff34dc3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/50679737423) | `AHEAD_OF_PIN` |

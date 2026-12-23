@@ -319,3 +319,6 @@
 [submodule "repos/erdos-142-unconditional-analytic-crowns"]
 	path = repos/erdos-142-unconditional-analytic-crowns
 	url = https://github.com/0thernes/erdos-142-unconditional-analytic-crowns.git
+[submodule "repos/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions"]
+	path = repos/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions
+	url = https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions.git
