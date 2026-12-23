@@ -10512,17 +10512,17 @@
       "statement": "Over all 270 = 135 Latin + 135 Greek PG(3,2) solids and all 960 Latin + 960 Greek spreads of four-qubit Q+(7,2), every balanced 2+2 split satisfies (#Doily, #Hyperplane, #Product) = (2p, 9 - 3p, p) (p in {0,1,2,3}) with exact counts 72 : 216 : 648 : 1,944 = 1 : 3 : 9 : 27 and reproduces the Zero-Two Gap [760, 192, 0, 8] identically across ovoids, Latin spreads, and Greek spreads.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly in [propext] only (zero Classical.choice, zero sorry, zero native_decide), independent Ubuntu lake env leanchecker --fresh Solution (exit 0), live negative tamper rejection, exact Python solver, and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly in [propext] only (zero Classical.choice, zero sorry, zero native_decide), independent Ubuntu lake env leanchecker --fresh Solution (exit 0), live negative tamper rejection, exact Python solver, and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_spreads_960_triality_taxonomy",
           "file": "lean/Solution.lean",
-          "line": 59
+          "line": 63
         }
       ],
       "axioms": "propext",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -10544,27 +10544,27 @@
       "statement": "For any bipartition V = D u U where M, L_{1,2}, L_{3,0} intersect U in 1, 2, 3 points, V(L_9Q, f) + V(L_9Q, flip_U f) = 2*V(L_{1,2}, f) + |L_{3,0}| and minimizing over D decouples into closed-form star majority votes (2^255 -> 2^210). On canonical L_9Q(O*), flipping only code 17 (IIIY) of cssSign4 drops L_{1,2} from 483 to 476, yielding 1,358.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_one_bit_iiiy_flip_1358 strictly [propext], solve_nonad_flipU_sum_law [propext, Quot.sound], solve_exact_d_elimination [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_one_bit_iiiy_flip_1358 strictly [propext], solve_nonad_flipU_sum_law [propext, Quot.sound], solve_exact_d_elimination [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_nonad_flipU_sum_law",
           "file": "lean/Solution.lean",
-          "line": 42
+          "line": 46
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_exact_d_elimination",
           "file": "lean/Solution.lean",
-          "line": 45
+          "line": 49
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_one_bit_iiiy_flip_1358",
           "file": "lean/Solution.lean",
-          "line": 50
+          "line": 54
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -10586,22 +10586,22 @@
       "statement": "On Theorem 28's punctured elliptic quadric E'_{0,1,2} (119 points, 945 lines), all three Type-A intact W(5,2) poles {17, 35, 50} satisfy universal gauged 28x28 Kramers-Hermitian block symmetry across all 2^63 section masks while all seven Type-B poles break translation closure. On five-qubit Q-(9,2) (495 = 255 + 240), splitting by X_0 yields exact zero-gauge 120x120 Kramers-Hermitian symmetry across all 2^255 masks.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly within [propext, Classical.choice, Quot.sound], Ubuntu leanchecker --fresh Solution (exit 0), exact Python verifiers, and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly within [propext, Classical.choice, Quot.sound], Ubuntu leanchecker --fresh Solution (exit 0), exact Python verifiers, and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_ePrime_typeA_kramers28",
           "file": "lean/Solution.lean",
-          "line": 53
+          "line": 57
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_five_qubit_kramers120",
           "file": "lean/Solution.lean",
-          "line": 56
+          "line": 60
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -10623,27 +10623,27 @@
       "statement": "For any finite signed 3-uniform hypergraph G, twisting signs by any vertex coboundary delta^0(g) preserves exact violation spectra under f |-> f xor g. Any negative F_2 parity circuit (even vertex degrees, odd sign parity) is violated by every valuation, and any weighted packing of negative parity circuits with per-context coverage <= D yields sum(w_j) <= D * V(G, f).",
       "kind": "KNOWN_RESULT_FORMALIZED",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_coboundary_degree_transfer in [Quot.sound], soundness and packing duality in [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_coboundary_degree_transfer in [Quot.sound], soundness and packing duality in [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_coboundary_degree_transfer",
           "file": "lean/Solution.lean",
-          "line": 33
+          "line": 37
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_negative_parity_circuit_sound",
           "file": "lean/Solution.lean",
-          "line": 36
+          "line": 40
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_weighted_packing_duality",
           "file": "lean/Solution.lean",
-          "line": 39
+          "line": 43
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12426,22 +12426,22 @@
       "statement": "For every sign assignment s on GQ(2,2) obeying the universal multi-qubit Peres-Mermin grid odd-parity law (covering every linear and every quadratic N-qubit doily for all N >= 2) and every 5-line spread S_k, the complementary two-spread T_k = D \\ S_k (15 points, 10 lines) has exact contextuality degree 1, and D and S_k always carry opposite negative-line parity.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 via an explicit rank-10 F_2 coboundary pivot inverse on GQ(2,2), Ubuntu leanchecker --fresh Solution (exit 0), literal 2^N x 2^N matrix cross-check, and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 via an explicit rank-10 F_2 coboundary pivot inverse on GQ(2,2), Ubuntu leanchecker --fresh Solution (exit 0), literal 2^N x 2^N matrix cross-check, and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_two_spread_universal_degree_one",
           "file": "lean/Solution.lean",
-          "line": 67
+          "line": 71
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_doily_spread_parity_duality",
           "file": "lean/Solution.lean",
-          "line": 70
+          "line": 74
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12462,17 +12462,17 @@
       "statement": "The classical split Cayley hexagon H(2) in W(5,2) (63 points, 63 planar lines, 24 negative lines, F_2 rank 49/63) has exact degree 0 (witness 0xa0c8e669999ee), so the tensor-product valuation f_6(P_a tensor P_x) = f_H(a) xor f_H(x) satisfies all 23,814 solid-dot-dot lines, all 126 hexagon lines, and all 3,969 solid-solid-dot connecting lines (27,909 lines total) in W(11,2) with zero violations.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly choice-free ([propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), literal 64x64 matrix verification, and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly choice-free ([propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), literal 64x64 matrix verification, and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_six_qubit_double_hexagon_zero",
           "file": "lean/Solution.lean",
-          "line": 73
+          "line": 77
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12494,17 +12494,17 @@
       "statement": "For the Type-G ovoid entanglement witness H_O = sum_{j=1}^9 P_j tensor Q_j (H_O^2 = 9 I_16), transforming M_B(a) = sum (a^T P_j a) Q_j into polar coordinates (R, r, 3*alpha, 3*t) yields Tr(M_B)=0, Tr(M_B^2)=12(R^2+r^2)^2, an exact 3-term polynomial SOS proof that p(+/- 2*sqrt(2)(R^2+r^2)) >= 0 with all-positive discriminant 4*A_s*C_s - B_s^2 >= 0, strict positivity for all |lambda| > 2*sqrt(2)||a||^2, and an exact Z[sqrt(2)] sharpness witness attaining 128*sqrt(2).",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 algebraic SOS and Z[sqrt(2)] witness proof, Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 algebraic SOS and Z[sqrt(2)] witness proof, Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_ovoid_separable_ceiling",
           "file": "lean/Solution.lean",
-          "line": 76
+          "line": 80
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12526,22 +12526,22 @@
       "statement": "Machine-checks exact single-point deletion degrees d(W(3,2)\\{p}) = 2, d(Q+(5,2)\\{p}) = 18, d(W(5,2)\\{p}) = 60, and (from d(Q-(7,2)\\{p}) = 306 via external 61-orbit n<=93 census) exact d(W(7,2)\\{p}) = 1,554 (cssSign4 witness on 5,292 lines) and d(Q+(9,2)\\{p}) >= 6,930 (bracket [6,930, 6,932]).",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (Thm 15 strictly choice-free [propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), paired with external exact Python 61-orbit W(5,2) census (3,416 ellipsoid refutations + high-case 308 > 306) in CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (Thm 15 strictly choice-free [propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), paired with external exact Python 61-orbit W(5,2) census (3,416 ellipsoid refutations + high-case 308 > 306) in CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_point_deletion_small_n",
           "file": "lean/Solution.lean",
-          "line": 84
+          "line": 88
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_point_deletion_n4_n5_tower",
           "file": "lean/Solution.lean",
-          "line": 87
+          "line": 91
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12563,17 +12563,17 @@
       "statement": "Proves the universal a_u = a_0 (mod 4) Walsh congruence on totally singular K-spaces, exact integer transfers for 12 improved lower bounds at N=7..10 (up to +10,255 on Q+(21,2) >= 172,066,802,805), multiplicative trace-product upper bounds W(19,2) <= 43,457,010,784 (improving Wordson-Savith-Mahibha by 311,463,056), W(21,2) <= 708,102,473,824, and W(23,2) <= 11,466,450,204,256, plus the exact integer closure of WSM Open Problem 7.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 exact Walsh/transfer/upper-bound/OP7 theorems + Ubuntu leanchecker --fresh Solution (exit 0), paired with 100% zero-float fractions.Fraction / math.isqrt analytical-tail LP certification in solvers/prove_highdim_mod32_lp_bounds.py (CI #51262048012).",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 exact Walsh/transfer/upper-bound/OP7 theorems + Ubuntu leanchecker --fresh Solution (exit 0), paired with 100% zero-float fractions.Fraction / math.isqrt analytical-tail LP certification in solvers/prove_highdim_mod32_lp_bounds.py (CI #51275134649).",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_highdim_world_records_and_wsm_op7",
           "file": "lean/Solution.lean",
-          "line": 90
+          "line": 94
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12595,22 +12595,22 @@
       "statement": "Machine-checks that Levay-Saniga's (3,5) pentagon solid <XZZXI, IXZZX, XIXZZ, ZXIXZ> in Q+(9,2) satisfies q_L = q_R on the 2+3 split (6/15 odd-Y splits), that the explicit 2k-qubit disjoint doily stack (15k lines) has exact contextuality degree 3k for every k in N, and that any hypergram H = (P, L) has classical game bound 1 - d/(3|L|) and depolarizing visibility threshold 1 - 2d/|L| (3/5 on W(3,2)..Q+(7,2); 7/17 on Q-(7,2)..Q+(9,2)).",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_pentagon_real_solid_and_doily_stack",
           "file": "lean/Solution.lean",
-          "line": 100
+          "line": 104
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_hypergram_game_and_visibility",
           "file": "lean/Solution.lean",
-          "line": 103
+          "line": 107
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-22",
         "rebuild": "PASS",
@@ -12825,22 +12825,22 @@
       "statement": "Proves the all-even-N mod-8 obstruction |(2^m+a)^2 - k| >= 1 (m >= 3, odd a, 4|k), the mod-32 zero-shift Walsh law, the exact 4-orbit Fano and 30-vector XOR-invariant coset reductions at N=5, and integer transfers lifting Q-(9,2)>=6,512 to W(9,2)>=28,839 and Q+(11,2)>=121,124, Q-(23,2)>=2,838,356,828,440 to W(23,2)>=11,361,750,940,823 and Q+(25,2)>=45,463,655,083,675, plus PRB-11 triad lower bounds 6,511, 6,507, and 6,347.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), paired with zero-float Fraction/isqrt LP and exhaustive 4x135,623 finite-spectrum verification in CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), paired with zero-float Fraction/isqrt LP and exhaustive 4x135,623 finite-spectrum verification in CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_five_qubit_n12_records_and_even_n_obstruction",
           "file": "lean/Solution.lean",
-          "line": 106
+          "line": 110
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_five_qubit_fano_and_coset_reduction",
           "file": "lean/Solution.lean",
-          "line": 122
+          "line": 126
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -12862,17 +12862,17 @@
       "statement": "Verifies in Z[sqrt(6)] that the degree-4 polynomial (lambda+3)(lambda-21)(lambda^2-18*lambda-303) with multiplicities (28,182,2,28) satisfies Tr(M^2)=28,560, Tr(M^3)=288*(5,355-2*1,575), and forces V >= ceil(8,175-480*sqrt(6)) = 7,000 on 1,575-optimal W(7,2) sections of Q-(9,2), while exact Rayleigh bounds on N=6 Cholesky-certified section operators force V(Q-(11,2)|31,479) >= 133,668 > 131,700 and V(W(11,2)|132,391) >= 562,431 > 553,140.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 Z[sqrt(6)] and Rayleigh arithmetic + Ubuntu leanchecker --fresh Solution (exit 0), paired with exact integer matrix polynomial check and global Cholesky Frobenius bounds (<1e-11) in CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 Z[sqrt(6)] and Rayleigh arithmetic + Ubuntu leanchecker --fresh Solution (exit 0), paired with exact integer matrix polynomial check and global Cholesky Frobenius bounds (<1e-11) in CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_five_qubit_7000_floor_and_six_qubit_phase_transition",
           "file": "lean/Solution.lean",
-          "line": 109
+          "line": 113
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -12894,22 +12894,22 @@
       "statement": "Proves in zero-Mathlib Lean 4 that every pairwise anticommuting set in F_2^{2N} has size <= 2N+1 (ruling out ovoids of Q+(2N-1,2) for all N >= 5), |Q+(4k+1,2)| = 2 (mod 3) (no line-spreads for odd N), and opposite-family disjointness bounds maximal generators by <= 2 (no generator-spreads for odd N >= 3), plus exact (1,2)-type elimination on W(7,2)\\Q^+- ([857,1,260], [1,050,1,100]) and the 56-fold Q+(9,2)\\Q(8,2) bridge.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (Thm 22 strictly choice-free [propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), paired with exact 18,360-line cover check in CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (Thm 22 strictly choice-free [propext, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), paired with exact 18,360-line cover check in CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_hyperbolic_triple_infinite_nogo",
           "file": "lean/Solution.lean",
-          "line": 113
+          "line": 117
         },
         {
           "decl": "PauliContextualityAtlas.Solution.solve_parabolic_bridge_and_w72_elimination",
           "file": "lean/Solution.lean",
-          "line": 116
+          "line": 120
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -12931,17 +12931,17 @@
       "statement": "Constructs Q_ell(x) = Tr_5(x^33) = 0 (495 points) over GF(2^10) = F_2[x]/(x^10+x^3+1) and its regular 165-line spread S_165 generated by omega = 237, and proves with zero Lean axioms ([]) that every one of the 528 off-quadric poles splits S_165 uniformly into 45 section lines and 120 outside lines with 0 of 120 Kramers-120 invariant lines.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 depending on ZERO axioms (empty axiom list []), Ubuntu leanchecker --fresh Solution (exit 0), paired with PRB-11 triad witness verification in CI #51262048012.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 depending on ZERO axioms (empty axiom list []), Ubuntu leanchecker --fresh Solution (exit 0), paired with PRB-11 triad witness verification in CI #51275134649.",
       "asked_in": null,
       "lean": [
         {
           "decl": "PauliContextualityAtlas.Solution.solve_regular_gf1024_spread_theorem",
           "file": "lean/Solution.lean",
-          "line": 119
+          "line": 123
         }
       ],
       "axioms": "none (empty axiom list)",
-      "audited_commit": "56f52f398d98a9421a564e5016ddb42aa3e6285e",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -13398,6 +13398,171 @@
         "Exact SA_2 = 4N/7 and Lasserre PSD refutation for all N >= 8 are unconditional for the cyclic 3-AP relaxation; exact Lasserre Level-1 optimum, Erdos #142 ($10,000), and exact Theta(C_n) (n >= 7) remain OPEN WORLDWIDE."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 254,
+      "archive_id": "0TH-2026-075",
+      "key": "INFINITE-ALL-EVEN-N-EXPONENTIAL-KRAMERS-SEPARATION",
+      "status": "ACTIVE",
+      "title": "Infinite all-even-N exponential Kramers separation (m >= 4), N=14..20 bounds, and 14-qubit bracket",
+      "statement": "Proves universally for all m >= 4 (N = 2m >= 8) with zero linear programs or floats that Mod-8 mode separation on odd |a| < 2^m and discrete Markov force E_S >= 3/256, yielding via 97,409 > 86,016 the exponential bound d(Q-(4m-1,2)) >= v_Kramers(2m) + 2^(3m-11), certifying 12 lifted lower bounds at N=14,16,18,20 up to Q+(41,2) >= 201,094,394,292,209,208,001,050 and the 14-qubit bracket W(27,2) in [2,955,491,494,881,177, 2,964,401,629,465,856].",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), paired with exact integer/Fraction verification in solvers/prove_v4_infinite_doily_skew_cubic_steane.py (CI #51275134649).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_infinite_even_n_kramers_separation",
+          "file": "lean/Solution.lean",
+          "line": 129
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Rank-2 Walsh compression E_S <= K_comp * Delta and Kramers operator pairing are proved analytically in the monograph and cross-checked in Python; all discrete Mod-8, Markov, and universal exponential transfer steps are kernel-checked in Lean 4.",
+        "Independent-session statement fidelity audit not yet run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 255,
+      "archive_id": "0TH-2026-075",
+      "key": "PRB-08-ALL-N-DOILY-SPECTRUM-AND-LINEAR-ODD-PARITY",
+      "status": "ACTIVE",
+      "title": "Complete all-N doily negative-line spectrum [3..12], universal linear odd-parity, and N=4,5 Pauli realizations",
+      "statement": "Verifies exhaustively over all 1,024 valid GQ(2,2) doily sign vectors the exact palindrome [(3,20),(4,60),(5,72),(6,120),(7,240),(8,240),(9,120),(10,72),(11,60),(12,20)], forbidding n^- in {0,1,2,13,14,15} for all N >= 2; proves across all 256 single-qubit linear maps that Phi(pi) = 2(Omega_2 xor Omega_4) (mod 4), forcing strictly odd n^- in {3,5,7,9,11} for every linear doily in every dimension N >= 2; and realizes all 5 odd values at N=4 and all 10 values at N=5.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (Thm 27 strictly [propext]), Ubuntu leanchecker --fresh Solution (exit 0), and independent Python verifier in CI #51275134649.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_doily_cohomology_and_linear_odd_parity_all_N",
+          "file": "lean/Solution.lean",
+          "line": 139
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_doily_full_spectrum_realization",
+          "file": "lean/Solution.lean",
+          "line": 145
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "At N = 4, quadratic doilies hitting n^- in {10, 12} remain open (not observed in 250,000 random trials; fully realized at N >= 5).",
+        "Independent-session statement fidelity audit not yet run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 256,
+      "archive_id": "0TH-2026-075",
+      "key": "PRB-06-SKEW-HEXAGON-24-GRID-DICHOTOMY-AND-6Q-COLLAPSE",
+      "status": "ACTIVE",
+      "title": "Classical versus skew split Cayley hexagon 24-grid complement dichotomy and triple 6-qubit collapse",
+      "statement": "Constructs Coolsaet's skew split Cayley hexagon H_skew(2) in W(5,2) (63 lines, 15 planar and 48 non-planar points, 20 negative lines, d = 0) and proves the sharp complement dichotomy d(W(5,2)\\H_class(2)) = 0 versus exact d(W(5,2)\\H_skew(2)) = 24 via 24 pairwise line-disjoint Mermin grids and witness 0x240c000a440050c8, while all three 6-qubit W(11,2) pairings satisfy all 35,847 commuting lines with exact degree 0.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), and independent Python verifier in CI #51275134649.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_skew_hexagon_dichotomy_and_6q_collapse",
+          "file": "lean/Solution.lean",
+          "line": 148
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The 35,847-line 6Q collapse covers all hexagon, connecting, solid-dot-dot, and commuting H_L x H_R dot-dot-dot lines; ambient non-hexagon lines of full W(11,2) remain contextual.",
+        "Independent-session statement fidelity audit not yet run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 257,
+      "archive_id": "0TH-2026-075",
+      "key": "PRB-12-CUBIC-KRAMERS-TR-AB2-COMPLEMENT-BOUNDS",
+      "status": "ACTIVE",
+      "title": "Universal tangent-cubic Tr(A B^2) Kramers complement bounds and exact N=3,4 quadric complement degrees",
+      "statement": "Proves the universal tangent-cubic inequality sum (y_i - r)^2 (y_i + (k-1)r) >= 0 and pure-Kramers Tr(A B^2) complement ladder across N = 3..9, lifting W(7,2)\\Q-(7,2) from 857 to >= 1,184 (+327), Q+(9,2)\\Q(8,2) from 3,673 to >= 5,075 (+1,402 via 56-fold bridge), and W(9,2)\\Q-(9,2) to >= 22,298, while proving exact d(Q+(7,2)\\Q(6,2)) = 252 (witness cssSign4) and certifying d(W(5,2)\\Q+(5,2)) = 42.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0, Ubuntu leanchecker --fresh Solution (exit 0), paired with exact Fraction verification and exhaustive 2^28 check for W(5,2)\\Q+(5,2) in CI #51275134649.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_cubic_kramers_quadric_complement_bounds",
+          "file": "lean/Solution.lean",
+          "line": 152
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Hermitian trace identities Tr(A B^2) and Tr(A^3) and exhaustive 2^28 optimality of 42 on W(5,2)\\Q+(5,2) are verified externally; tangent-cubic inequalities, transfers, and cssSign4 = 252 witness are kernel-checked in Lean 4.",
+        "Independent-session statement fidelity audit not yet run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 258,
+      "archive_id": "0TH-2026-075",
+      "key": "BRG-07-STEANE-713-REAL-SOLID-3PLUS4-BRIDGE",
+      "status": "ACTIVE",
+      "title": "Choice-free kernel verification of the [[7,1,3]] Steane (4,7) heptagon real-solid and all 35 cuts",
+      "statement": "Constructs all 63 nontrivial [[7,1,3]] Steane stabilizer observables in W(13,2) and proves using strictly [propext] that they form a mutually commuting 651-line real-solid attaining exact degree 0 via f(x,z) = floor(popc(x and z)/2) mod 2, and that all 35 of 35 (3+4) bipartitions satisfy q_L = q_R identically across all 63 points, partitioning into 28 non-Fano bijections onto W(5,2) and 7 Fano collapses onto W(3,2).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 depending strictly on [propext], Ubuntu leanchecker --fresh Solution (exit 0), and independent Python verifier in CI #51275134649.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_steane_713_real_solid_3plus4_bridge",
+          "file": "lean/Solution.lean",
+          "line": 156
+        }
+      ],
+      "axioms": "propext",
+      "audited_commit": "ff10dc891d953d9d1ab62e4aeb7b4a810788fb16",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Formally verifies the [[7,1,3]] Steane (4,7) real-solid instance and its 35 (3+4) cuts; higher (k,n) Reed-Muller and quantum secret sharing families remain open targets.",
+        "Independent-session statement fidelity audit not yet run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
     }
   ],
   "updated_utc": "2026-12-23T02:06:00Z"
