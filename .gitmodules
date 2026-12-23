@@ -316,3 +316,6 @@
 [submodule "repos/erdos-142-coset-derangement-z6-and-allk-gvn"]
 	path = repos/erdos-142-coset-derangement-z6-and-allk-gvn
 	url = https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn.git
+[submodule "repos/erdos-142-unconditional-analytic-crowns"]
+	path = repos/erdos-142-unconditional-analytic-crowns
+	url = https://github.com/0thernes/erdos-142-unconditional-analytic-crowns.git
