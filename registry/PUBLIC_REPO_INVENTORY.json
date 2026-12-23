@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T22:25:39Z",
+  "synced_utc": "2026-12-23T23:24:59Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -629,6 +629,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "description": "0TH-2026-105 Wave-7 Apex (Zero-Mathlib Lean 4.36.0): Unconditional Bourgain (1999) over Z, BMS & Yang deferred containers, biased Beck M_MF^(1:2)(3)=13, Sabatini nilpotent/order-8 separation, Han F_p^5 quadrics & Shannon capacity C_103..C_113 past 102T",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T23:10:29Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-capset-deg6-unconditional-closure",
       "repository": "https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure",
       "description": "Degree-six cap-set bounds in Lean 4.35.0. Includes the dimension-three maximum, a fixed-degree integrality gap and strict separation in dimensions 16, 17 and all n \u2265 19. Reproducible finite checks and an unrefereed paper.",
@@ -742,7 +754,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T22:14:42Z",
+      "pushed_at": "2026-12-23T22:54:16Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -1049,6 +1061,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "repository": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "description": "Zero-Mathlib Lean 4 formalization: Erdos (1955) Multiplication Table, Super-Kovacs omega(p^{3/2}) & Baer Cones in AG(3,F_q), Two-Sided Pach-Palincza Sweep on (Z/6Z)^n (5.7084^n & 118>117), and All-N Composite Krachun-Naslund K17 Furstenberg-Sarkozy Lift (>0.7531)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T22:46:52Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-ten-frontiers",
       "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
       "description": "Lean 4.36.0 formalizations of six results from four additive combinatorics preprints, with six companion modules. No Mathlib dependency. The Palomar comparison covers the six stated theorems. Erd\u0151s #142 remains open.",
@@ -1174,7 +1198,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T22:25:22Z",
+      "pushed_at": "2026-12-23T23:01:59Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2429,6 +2453,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
