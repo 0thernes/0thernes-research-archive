@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T08:26:57Z",
+  "synced_utc": "2026-12-23T09:24:58Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -641,6 +641,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-coset-derangement-z6-and-allk-gvn",
+      "repository": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "description": "Coset-Derangement Asymmetric Slice Rank on (Z/6Z)^n (r_4 <= 5.62^n, r_5 <= 5.70^n, r_6 <= 5.75^n), exact composite extremals (r_5=19, r_6=25, r_4>=81), and All-k All-Slot Generalized von Neumann in zero-Mathlib Lean 4.36.0.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T08:33:12Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-cyclotomic-spectral-cascade",
       "repository": "https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade",
       "description": "Cyclotomic spectral cascade for arithmetic progression bounds. Central binomial estimates, unequal block sizes, computational certificates and Lean proof components.",
@@ -706,7 +718,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T08:01:05Z",
+      "pushed_at": "2026-12-23T08:36:18Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -767,6 +779,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T08:00:36Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-linear-reverse-rank-tier8-frontier",
+      "repository": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "description": "Zero-Mathlib Lean 4 (v4.36.0) proofs across 7 Erdos #142 frontiers: Lampert linear reverse rank, exact r_3^prog(Heis_3(F_5))=25, Tier-8 Rankin & >86x beat, 14 Paley primes to 709 (omega(P_613)=12), all-dim Shannon + C_69..C_101, Sherali-Adams R3 separation, Waiter-Client & Hilbert cubes.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T09:03:10Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -867,6 +891,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-roth-shidong-heisenberg-tier8",
+      "repository": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "description": "Zero-Mathlib Lean 4.36.0 Seven-Pillar Frontier: Roth (1953) over Z, all-p Kelley-Meka sifting, Shi-Dong quartic ABBA, pure-Nat Marton PFR, exact Heis_3(F_5)=25 & phase inversion, Tier-9/10 Rankin sweep (k=257..1024), saturation phase jumps, 13 Paley-Sarkozy closures (557..701, omega(P_613)=12), and 9 D=8 Shannon capacity records (C_85..C_101)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T09:08:56Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-seven-frontier-pillars",
@@ -1006,7 +1042,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T08:13:27Z",
+      "pushed_at": "2026-12-23T09:19:41Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2261,6 +2297,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
