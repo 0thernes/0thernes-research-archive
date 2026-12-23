@@ -13849,6 +13849,298 @@
         "Certifies lower bounds on odd-cycle Shannon capacities; exact asymptotic Theta(C_n) for all odd n >= 7 remain OPEN worldwide."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 265,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-KNESER-ALL-FINITE-ABELIAN-CAUCHY-DAVENPORT-FREIMAN32",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Kneser Addition Theorem on all finite abelian groups, all-prime Cauchy-Davenport, and Freiman 3/2",
+      "statement": "Proves Kneser's Addition Theorem |A+B| + |H(A+B)| >= |A+H| + |B+H| >= |A|+|B| on every finite abelian group (DeVos 2013 convergent method; absent from Mathlib4), yielding universal all-prime Cauchy-Davenport, an F_2^n stabilizer-subspace dichotomy, and Freiman's 3/2-threshold theorem, with Z/4Z stabilizer sharpness control.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.Kneser.kneser_finite_abelian",
+          "file": "Frontier85/P01_KneserAdditiveCore.lean",
+          "line": 1898
+        },
+        {
+          "decl": "Frontier85.Kneser.cauchy_davenport_prime",
+          "file": "Frontier85/P01_KneserAdditiveCore.lean",
+          "line": 1940
+        },
+        {
+          "decl": "Frontier85.Kneser.freiman_three_halves_finite_abelian",
+          "file": "Frontier85/P01_KneserAdditiveCore.lean",
+          "line": 2015
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical additive-combinatorics theorems (Kneser 1953, DeVos 2013, Davenport 1935, Freiman 1973) newly formalized in zero-Mathlib Lean 4."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 266,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-Z4-4-EXACT128-UNIFORM-EXTREMAL-FIBER-RIGIDITY",
+      "status": "ACTIVE",
+      "title": "Uniform extremal fiber rigidity (forall u, |A_u|=8) for r_4((Z/4Z)^4) = 128 and independent Karam exponential bound",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 that every extremal 128-point proper-4-AP-free subset A subset (Z/4Z)^4 has uniform fiber profile |A_u| = 8 for all 16 fibers u in F_2^4 (via F_2^4 Kneser stabilizer dichotomy + 923-node heavy-fiber <= 127 B&B), alongside independent proofs of Karam's 175^n |A| <= 3*696^n bound and r_4((Z/4Z)^4) = 128.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P02.r4_z4_4_extremal_rigidity",
+          "file": "Frontier85/P02_KaramZ4ExponentialAndExact128.lean",
+          "line": 3623
+        },
+        {
+          "decl": "Frontier85.P02.r4_z4_4_exact_128",
+          "file": "Frontier85/P02_KaramZ4ExponentialAndExact128.lean",
+          "line": 3615
+        },
+        {
+          "decl": "Frontier85.P02.karam_z4_sharper_exponential",
+          "file": "Frontier85/P02_KaramZ4ExponentialAndExact128.lean",
+          "line": 2168
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Credits Karam (arXiv:2612.27199), 0TH-2026-085 for sharper base 3.97652, and erdos142-z4-4-exact128-hadamard for initial exact 128; new theorem is uniform fiber rigidity forall u, |A_u|=8."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 267,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-ALL-PRIME-ELLENBERG-GIJSWIJT-TRICOLORED-ZERO-MATHLIB",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib All-Prime Ellenberg-Gijswijt & Tricolored Sum-Free Theorem with uniform < (0.986 p)^n decay",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 Tao's slice-rank diagonal lemma over every prime F_p without Gaussian elimination, the all-prime Tricolored Sum-Free and Ellenberg-Gijswijt Theorems |A| <= 3 N(p,n,floor((p-1)n/3)), uniform zero-float decay 78732^n |A|^3 <= 27*75449^n p^(3n) (< (0.986 p)^n) for all odd primes p >= 3, and sharp F_3 (2.756^n), F_5 (4.487^n), F_7 (6.224^n) certificates.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P03.tricolored_sumfree_all_prime",
+          "file": "Frontier85/P03_AllPrimeEllenbergGijswijt.lean",
+          "line": 1394
+        },
+        {
+          "decl": "Frontier85.P03.ellenberg_gijswijt_all_prime",
+          "file": "Frontier85/P03_AllPrimeEllenbergGijswijt.lean",
+          "line": 1646
+        },
+        {
+          "decl": "Frontier85.P03.ellenberg_gijswijt_uniform_exponential",
+          "file": "Frontier85/P03_AllPrimeEllenbergGijswijt.lean",
+          "line": 2252
+        },
+        {
+          "decl": "Frontier85.P03.capset_f3_2756",
+          "file": "Frontier85/P03_AllPrimeEllenbergGijswijt.lean",
+          "line": 2416
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Ellenberg-Gijswijt (2017), Tao (2016), and Blasiak et al. (2017) in zero-Mathlib Lean 4 for all primes p simultaneously; finite-field model does not resolve integer r_3(N)."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 268,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-UNIVERSAL-ALL-M-ALL-K-CROOT-SISASK-L2M-ALMOST-PERIODICITY",
+      "status": "ACTIVE",
+      "title": "Universal all-m all-k Croot-Sisask L^(2m) Almost-Periodicity and Kelley-Meka L^(2m) energy bridge on all finite abelian groups",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 Croot-Sisask (2010, GAFA) L^(2m) Almost-Periodicity on every finite abelian group G for ALL integers m >= 1 and k >= 1 (generalizing 0TH-2026-088's L^2/L^4 cases via exact multinomial zero-singleton moment bounds), plus the universal Kelley-Meka L^(2m) convolution energy Holder lower bound.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P04.croot_sisask_almost_periodicity_L2m",
+          "file": "Frontier85/P04_CrootSisaskAlmostPeriodicity.lean",
+          "line": 1417
+        },
+        {
+          "decl": "Frontier85.P04.kelley_meka_L2m_energy_bridge",
+          "file": "Frontier85/P04_CrootSisaskAlmostPeriodicity.lean",
+          "line": 1823
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Croot-Sisask (2010) and Kelley-Meka (2023) L^(2m) energy machinery for arbitrary finite abelian groups and all m, k >= 1; does not formalize the full Kelley-Meka global density-increment iteration for r_3(N)."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 269,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-TIER9-RANKIN-K257-TO-512-AND-ALL-TIER-INFINITE-HORIZON",
+      "status": "ACTIVE",
+      "title": "Tier-9 zero-float Rankin certificates (k=257..512 -> 510 consecutive lengths), 5-stage infinite-horizon domination (forall n>=6), and D=64/128 half-spaces",
+      "statement": "Certifies in choice-free zero-float Lean 4.36.0 ([propext, Quot.sound] / 0-axiom) all 256 new Tier-9 progression lengths k=257..512 (C_k < 87.7052 gamma=1, -39.09%; C_512 < 81.2041 gamma=1/2, -43.61% vs classic 144.000), extending the unbroken explicit certified sweep from 254 (0TH-2026-086) to 510 consecutive lengths k=3..512, plus unconditional 5-stage domination for all n>=6 (< 1/86 gamma=1, < 1/173 gamma=1/2) and exact D=64 (3^32) / D=128 (3^64) antipodal half-spaces.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 choice-free ([propext, Quot.sound] / 0-axiom) + Ubuntu lake env leanchecker --fresh Solution exit 0 + Python Fraction oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P05.all_tier_infinite_horizon_rankin_domination",
+          "file": "Frontier85/P05_AllTierRankinInfiniteHorizon.lean",
+          "line": 261
+        },
+        {
+          "decl": "Frontier85.P05.tier8_and_tier9_384_lengths_certified",
+          "file": "Frontier85/P05_AllTierRankinInfiniteHorizon.lean",
+          "line": 424
+        },
+        {
+          "decl": "Frontier85.P05.halfspace_D64_D128_specializations",
+          "file": "Frontier85/P05_AllTierRankinInfiniteHorizon.lean",
+          "line": 450
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Improves explicit multiplicative constant prefactors C_k over classic Rankin (1961) across k=3..512 and all n>=6 while leaving Rankin's asymptotic exponent 1/ceil(log_2 k) unchanged; credits 0TH-2026-086 for Tier-8 k=129..256."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 270,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-EXACT-C2-Z8-EQ-26-AND-48TH-PALEY-PRIME-557",
+      "status": "ACTIVE",
+      "title": "World-first pure-kernel exact 2D corners c_2(Z/8Z) = 26 and 48th consecutive Paley-Sarkozy closure alpha(P_557) = 11",
+      "statement": "Proves in pure zero-Mathlib Lean 4.36.0 (0 native_decide): exact 2D corners c_2(Z/8Z) = 26 via 26-point witness, involutive (Z/8Z)^x affine symmetry, and 15-orbit progressive orbit-rank B&B (3,273 nodes); plus exact Paley-Sarkozy independence number alpha(P_557) = 11 via depth-10 BoolTree greedy-peeling clique refuter, advancing unbroken pure-kernel coverage from 47 (0TH-2026-088) to 48 consecutive primes <= 557 alongside independent checks of 449..541.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 pure-kernel (0 native_decide) + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P06.exact_c2_z8_eq_26",
+          "file": "Frontier85/P06_ExactCornersZ8AndPaley557.lean",
+          "line": 1001
+        },
+        {
+          "decl": "Frontier85.P06.paley_557_exact",
+          "file": "Frontier85/P06a_PaleyCore10.lean",
+          "line": 1071
+        },
+        {
+          "decl": "Frontier85.P06.paley_sarkozy_449_to_557_exact",
+          "file": "Frontier85/P06b_PaleySummary.lean",
+          "line": 19
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Finite exact closures; asymptotic 2D corners and o(sqrt(p)) Paley-Sarkozy independence bounds remain OPEN. Credits 0TH-2026-085 for c_3(Z/4Z)=42, 0TH-2026-086 for Paley 449/457/461, and 0TH-2026-088 for Paley 509/521/541."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 271,
+      "archive_id": "0TH-2026-089",
+      "key": "E142-INFINITE-D8-C16J13-SHANNON-FAMILY-C85-RECORD-AND-FERMAT-EULER",
+      "status": "ACTIVE",
+      "title": "World-first unconditional infinite D=8 odd-cycle Shannon family C_{16j+13} strictly beating D=4^2, C_85 record, and zero-Mathlib Fermat-Euler 4-squares-in-AP",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: (1) unconditional forall j>=1 D=8 odd-cycle Shannon family alpha(C_{16j+13}^8) >= M*n^4 > (m*n^2)^2 with M = m^2 + 12j^2 + 18j + 6 strictly beating D=4^2 via 6-piece constant-quotient decomposition; (2) forall t>=4 D=4 C_{4t+1} family; (3) new D=8 record C_85 (Theta(C_85) >= 42.371463282478, past C_83, plus C_69/C_73/C_77); and (4) zero-Mathlib Nat Fermat-Euler Four-Squares-in-AP Impossibility Theorem.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu lake env leanchecker --fresh Solution exit 0 + AST zero-float oracle (CI #51281630364).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Frontier85.P07.shannon_c16j13_d8_infinite_family",
+          "file": "Frontier85/P07_AllCycleShannonD8AndRecords.lean",
+          "line": 533
+        },
+        {
+          "decl": "Frontier85.P07.shannon_c4t1_d4_all_t_infinite_family",
+          "file": "Frontier85/P07_AllCycleShannonD8AndRecords.lean",
+          "line": 342
+        },
+        {
+          "decl": "Frontier85.P07.c85_shannon_d8_record",
+          "file": "Frontier85/P07_AllCycleShannonD8AndRecords.lean",
+          "line": 846
+        },
+        {
+          "decl": "Frontier85.P07.no_four_squares_in_ap_fermat_euler",
+          "file": "Frontier85/P07_AllCycleShannonD8AndRecords.lean",
+          "line": 2353
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Certifies lower bounds on odd-cycle Shannon capacities (exact Theta(C_n) for odd n>=7 remain OPEN); Fermat-Euler 4-squares-in-AP is a classical Diophantine theorem (Fermat 1640, Euler 1780) newly formalized in zero-Mathlib Nat. Credits 0TH-2026-087 & 0TH-2026-088 for C_47..C_83."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
   "updated_utc": "2026-12-23T02:06:00Z"

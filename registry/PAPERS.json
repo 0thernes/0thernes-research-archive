@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-23T06:17:35Z"
+    "updated_utc": "2026-12-23T08:28:21Z"
   },
   "papers": [
     {
@@ -3909,6 +3909,47 @@
       "core_result": "Zero-Mathlib, zero-floating-point Lean 4.36.0 formalization (16 files, 13,989 lines, 706 decls / 481 theorems [431 public], 64/64 audited declarations strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh UnexploredFrontiers & Solution exit 0 in CI #51276608170, AST zero-float zero-ast.Div Python oracle 241/241 + live sorry/1=2 tamper rejection, 9-page 0-warning 0-overfull AMS-LaTeX monograph): (1) First zero-Mathlib Fourier-analytic integer Roth (1953) over exact Q(i) via Pythagorean rational unit-circle stepping (no Szemeredi Regularity Lemma!) with explicit double-exponential rothN0(D) <= 2^(2^(16384*D)) (r_3(N) = O(N/log log N), zero Classical.choice in bound!) + quantitative integer Varnavides supersaturation; (2) Combinatorial Croot-Sisask (2010, GAFA) L^2 & L^4 almost-periodicity + Fourier-free Kelley-Meka physical-space all-degree positivity, L^{2m}-sifting, and sharp 3-AP-free additive-energy excess over arbitrary finite abelian groups; (3) Strict 20->18 3D-corners LP integrality gap in (Z/3Z)^3, unconditional all-n 3*c_3(F_3^n) <= 2*27^n, brand-new infinite square-locking closed forms r_3^{eq}(D_{2m}) = m+1 (odd)/m+2 (even) (forall m>=3) & r_3^{eq}(Dic_{4m}) = 2m (odd)/2m+2 (even) (forall m>=2), and 7 brand-new exact order 26-30 non-abelian groups D_26(8,14), C_9 sdp C_3(8,8), D_28(12,16), Dic_28(8,14), D_30(8,16), C_3 x D_10(8,12), C_5 x S_3(8,10) completing 8/8 orders 26-30; (4) Unconditional all-N k=4 arithmetic-progression saturation 3(N-1) <= 2|A|^2 (zero linear error!) & 25(N-1) <= 18|A|^2; (5) Universal all-t Erdos #160 cyclic-lift theorem instantiated at h(43^t) <= 9^t (log_43 9 ~ 0.584182), h(41^t) <= 9^t, h(31^t) <= 8^t + 3 brand-new pure-kernel Paley-Sarkozy closures alpha(P_509)=9, alpha(P_521)=9, alpha(P_541)=11 extending unbroken formal coverage to 47 consecutive primes p=1 mod 4 <= 541; (6) Universal 2-parameter infinite odd-cycle Shannon tower alpha(C_n^{2b}) >= (j^2+1)n^{2b-2}, infinite Fermat tower alpha(C_{4^b+1}^{2b}) >= (4^b+1)^{2b-1} certifying Theta(C_65) >= 65^{5/6} > 32.416127400968 (beating 0TH-2026-084 & 0TH-2026-087) & Theta(C_257) >= 257^{7/8} > 128.437393344614, plus 8 zero-overlap D=8 records C_47, C_51, C_55, C_59, C_71, C_75, C_79, C_83.",
       "verification_boundary": "All 16 Lean files compile in zero-Mathlib Lean 4.36.0 with autoImplicit=false, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, pass VerifyAxioms.lean (64/64 declarations strictly within [propext, Classical.choice, Quot.sound]; rothN0_double_exp_upper uses [propext, Quot.sound]) and Ubuntu leanchecker --fresh UnexploredFrontiers & Solution (CI #51276608170 SUCCESS, Save Code Now request 2795055 accepted, swh:1:rev:35630914cc4ee41d7a2fd4200d58b18fe34a3d39), and pass AST-audited zero-float zero-ast.Div Python oracle (scripts/verify_unexplored.py --with-lean, 241/241 assertions + live sorry & 1=2 tamper rejection). Note on archive ID: the frozen v1.0.0 PDF/README carry the pre-registration draft tag 0TH-2026-087 prior to erdos-142-singularities-s1-s5-wave4 landing as 0TH-2026-087 during concurrent CI; 0TH-2026-088 is the authoritative archive ID. Sibling cross-checks are explicitly credited and never double-counted: c_3(Z/3Z)=18 & Heis_3(F_3)(9,10) to 0TH-2026-085, dihedral_prog_exact to 0TH-2026-084, Paley 449/457/461 to 0TH-2026-086, and simultaneous independent 3*c_3(F_3^n) <= 2*27^n alongside 0TH-2026-087; Erdos #160 explicitly notes Zach Hunter's sharper non-cyclic asymptotic bound N^{log 3/log 22 + o(1)}. Erdos Problem #142 ($10,000), asymptotic r_3/r_4/r_k, asymptotic Erdos #160, exact Theta(C_n) (n>=7), and Singularities S1-S5 remain OPEN WORLDWIDE. Not peer reviewed; AI assistance disclosed.",
       "falsification_command": "cd repos/erdos-142-unexplored-frontiers && sha256sum -c CHECKSUMS.sha256 && lake build UnexploredFrontiers Challenge Solution VerifyAxioms && lake env lean -DwarningAsError=true VerifyAxioms.lean && lake env leanchecker --fresh UnexploredFrontiers && lake env leanchecker --fresh Solution && python3 scripts/verify_unexplored.py --with-lean"
+    },
+    {
+      "id": "0TH-2026-089",
+      "slug": "erdos-142-kneser-eg-all-tier-frontier",
+      "title": "Zero-Mathlib Lean 4 Formalization of Kneser Addition, All-Prime Ellenberg-Gijswijt, Croot-Sisask L^(2m) Almost-Periodicity, Tier-9 Rankin Domination (k=3..512), Exact c_2(Z/8Z)=26, Paley-Sarkozy through p=557, and Infinite D=8 Odd-Cycle Shannon Families",
+      "domain": "Additive Combinatorics / Formal Verification",
+      "date_released": "2026-12-23",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "submodule_path": "repos/erdos-142-kneser-eg-all-tier-frontier",
+      "pinned_commit": "bf05a01fa29a0b7eb551cef33a040e6b6d0f0372",
+      "release_url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier/releases/tag/v1.0.0",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "pdf_archive_path": "papers/0TH-2026-089_erdos-142-kneser-eg-all-tier-frontier/Donahue_2026_erdos142_kneser_eg_all_tier_frontier.pdf",
+      "pdf_sha256": "a343568de6d1a59bc787a27804b705e8ae5e8269ad3cabb81de00e446ad83540",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "eebe485fb27672acc9c0076243e1fc6181066d0970f1208c6b69ac3b160e1e27",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, 14 Lean files [13 proof files], 16,439 lines [16,241 proof lines], 668 declarations / 489 theorems [447 public], 33/33 audited declarations [23 crowns + 10 non-vacuity/adversarial controls] strictly within [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh Solution exit 0)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "Frontier85.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 33
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier/actions/runs/51281630364",
+      "preservation": {
+        "software_heritage": "swh:1:snp:da7389363094139ec1dab36108f13ea7e08fffa4",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Zero-Mathlib, zero-floating-point Lean 4.36.0 formalization (14 files, 16,439 lines, 668 decls / 489 theorems [447 public], 33/33 audited declarations strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh Solution exit 0 in CI #51281630364, AST-audited zero-float zero-ast.Div Python oracle + live TamperFalse/TamperSorry rejection, 9-page 0-warning 0-overfull AMS-LaTeX paper): (1) First zero-Mathlib Kneser Addition Theorem on ALL finite abelian groups (DeVos 2013 convergent method; absent from Mathlib4), universal all-prime Cauchy-Davenport, F_2^n stabilizer dichotomy, and Freiman 3/2; (2) Independent Karam (Z/4Z)^n bound 175^n |A| <= 3*696^n, exact r_4((Z/4Z)^4) = 128, and NEW uniform extremal fiber rigidity forall u in F_2^4, |A_u| = 8; (3) All-Prime Ellenberg-Gijswijt & Tricolored Sum-Free via Gaussian-elimination-free Tao slice-rank over every prime F_p, uniform zero-float decay 78732^n |A|^3 <= 27*75449^n p^(3n) (< (0.986 p)^n), and sharp F_3 (2.756^n), F_5 (4.487^n), F_7 (6.224^n) bounds; (4) Universal all-m all-k Croot-Sisask L^(2m) Almost-Periodicity on every finite abelian group G + Kelley-Meka L^(2m) convolution energy Holder bridge; (5) NEW Tier-9 Rankin certificates (k=257..512, all 256 new lengths: C_k < 87.7052 gamma=1, C_512 < 81.2041 gamma=1/2 -> 510 consecutive explicit lengths k=3..512), unconditional 5-stage infinite-horizon n>=6 domination (< 1/86, < 1/173), and exact D=64/128 antipodal half-spaces; (6) WORLD-FIRST pure-kernel exact 2D corners c_2(Z/8Z) = 26 (involutive affine orbit-rank B&B, 3,273 nodes across 15 canonical orbits) + NEW 48th consecutive pure-kernel Paley-Sarkozy closure alpha(P_557) = 11 (first prime > 550, plus independent checks of 449..541 and c_3(Z/4Z) >= 42); (7) WORLD-FIRST unconditional forall j>=1->infty D=8 odd-cycle Shannon family C_{16j+13} strictly beating D=4^2 (M = m^2 + 12j^2 + 18j + 6), forall t>=4 D=4 C_{4t+1} family, NEW D=8 record C_85 (Theta(C_85) >= 42.371463282478, plus C_69, C_73, C_77), and complete zero-Mathlib Nat Fermat-Euler Four-Squares-in-AP Impossibility Theorem.",
+      "verification_boundary": "All 13 proof files compile cleanly in zero-Mathlib Lean 4.36.0 with autoImplicit=false, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, 0 floats; VerifyAxioms.lean audits all 33/33 declarations strictly within [propext, Classical.choice, Quot.sound] (2 zero-axiom, 4 choice-free); Ubuntu CI #51281630364 passes both lean-kernel-audit (including leanchecker --fresh Solution and live TamperFalse/TamperSorry rejection) and oracle-and-checksums (sha256sum -c CHECKSUMS.sha256); Software Heritage minted permanent snapshot swh:1:snp:da7389363094139ec1dab36108f13ea7e08fffa4. Sibling archive papers are credited explicitly and never double-counted: 0TH-2026-085 (sharper Karam 5/2*3.97652^n & exact c_3(Z/4Z)=42), erdos142-z4-4-exact128-hadamard (initial exact r_4((Z/4Z)^4)=128), 0TH-2026-086 (Tier-8 k=129..256 & Paley 449/457/461), 0TH-2026-087 (C_63..C_81), and 0TH-2026-088 (Paley 509/521/541, C_47..C_83, L^2/L^4 Croot-Sisask). Erdos Problem #142 ($10,000), asymptotic r_3/r_4/r_k(N), Rankin's 1/ceil(log_2 k) exponent, exact Theta(C_n) (n>=7), and Singularities S1-S8 remain OPEN WORLDWIDE. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-kneser-eg-all-tier-frontier && sha256sum -c CHECKSUMS.sha256 && lake build && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier85.py --tamper-test"
     }
   ],
   "updated_utc": "2026-12-23T02:05:00Z"

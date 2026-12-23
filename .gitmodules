@@ -310,3 +310,6 @@
 [submodule "repos/erdos-142-unexplored-frontiers"]
 	path = repos/erdos-142-unexplored-frontiers
 	url = https://github.com/0thernes/erdos-142-unexplored-frontiers.git
+[submodule "repos/erdos-142-kneser-eg-all-tier-frontier"]
+	path = repos/erdos-142-kneser-eg-all-tier-frontier
+	url = https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier.git

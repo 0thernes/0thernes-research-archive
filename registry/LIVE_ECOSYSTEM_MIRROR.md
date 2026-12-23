@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T08:26:57Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 142 (`35` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T08:26:57Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 143 (`35` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -60,6 +60,7 @@
 | [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-2026-054`, `0TH-DISC-026` | Tier I / Tier III | `67e1d89c22` | `390e47a463` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/50677940568) | `AHEAD_OF_PIN` |
 | [`erdos-142-iter136-audited-lean4`](https://github.com/0thernes/erdos-142-iter136-audited-lean4) | `0TH-2026-066` | Tier I | `6f477499f0` | `6f477499f0` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/actions/runs/50909785841) | `EXACT_PIN_MATCH` |
 | [`erdos-142-karam-z4-exponential-and-extremals`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals) | `0TH-2026-085` | Tier I | `bd3857391e` | `bd3857391e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals/actions/runs/51263813109) | `EXACT_PIN_MATCH` |
+| [`erdos-142-kneser-eg-all-tier-frontier`](https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier) | `0TH-2026-089` | Tier I | `bf05a01fa2` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-m03-f5-r4-effective`](https://github.com/0thernes/erdos-142-m03-f5-r4-effective) | `0TH-2026-083` | Tier I | `1a96242e30` | `1a96242e30` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-m03-f5-r4-effective/actions/runs/51221361866) | `EXACT_PIN_MATCH` |
 | [`erdos-142-m04-higher-order-frontier`](https://github.com/0thernes/erdos-142-m04-higher-order-frontier) | `0TH-2026-078` | Tier I | `37f8afa70e` | `37f8afa70e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-m04-higher-order-frontier/actions/runs/51217047730) | `EXACT_PIN_MATCH` |
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `d819798e97` | `v2.1.0` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/50679759463) | `AHEAD_OF_PIN` |
