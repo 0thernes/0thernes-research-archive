@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T04:26:26Z",
+  "synced_utc": "2026-12-23T06:32:39Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -749,6 +749,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-karam-z4-exponential-and-extremals",
+      "repository": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization & two strict improvements of Karam (arXiv:2612.27199) for 4-AP-free sets in (Z/4Z)^n, plus exact pure-kernel c3(Z/4Z)=42 and order-27 Heis3(F3) separation (10 > 9).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T06:14:31Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-m03-f5-r4-effective",
       "repository": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
       "description": "Zero-Mathlib Lean 4.36.0 effective r_4(F_5^n) sublinear bound, U^3 inverse theorem, Bilinear Schur norm, zero-Fourier spectral positivity, B18 catch, and sharp (Z/4Z)^n torsion threshold (Erdos #142 M03/M18)",
@@ -946,7 +958,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T04:57:54Z",
+      "pushed_at": "2026-12-23T06:31:11Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1774,7 +1786,7 @@
       "description": "100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T02:05:58Z",
+      "pushed_at": "2026-12-23T06:03:57Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2086,7 +2098,7 @@
       "description": "2,000 deduplicated open problems (8 Pillars x 28 Superdomains x 8 Substrates x 7 Layers, 6,108 biconnected edges), 103 Lean 4.35.0 software-model theorems, daily 26-front / 62,790-target Left to Solve mirror (291 crosswalk), offline Hybrid RAG (100% MRR@5), 13-tool MCP, 14/14 mutants, 117 tests & 11-page AMS-LaTeX white paper.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T06:24:41Z",
+      "pushed_at": "2026-12-23T06:23:37Z",
       "homepage": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -2201,6 +2213,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
