@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T09:24:58Z",
+  "synced_utc": "2026-12-23T10:28:46Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -646,7 +646,7 @@
       "description": "Coset-Derangement Asymmetric Slice Rank on (Z/6Z)^n (r_4 <= 5.62^n, r_5 <= 5.70^n, r_6 <= 5.75^n), exact composite extremals (r_5=19, r_6=25, r_4>=81), and All-k All-Slot Generalized von Neumann in zero-Mathlib Lean 4.36.0.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T08:33:12Z",
+      "pushed_at": "2026-12-23T10:19:33Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -718,7 +718,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T08:36:18Z",
+      "pushed_at": "2026-12-23T10:26:11Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -857,6 +857,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "repository": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "description": "Zero-Mathlib Lean 4.36.0: Anisotropic Norm Varieties (Green #13 alpha^6 & Permanent U^3-Decay), Non-Abelian Sharp K^4-BSG & Shao BSG, Ruzsa QC_5 Behrend Spheres, and Skewed/Off-Diagonal 4-AP Barriers",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T10:27:21Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-odd-cycle-infinite-family",
       "repository": "https://github.com/0thernes/erdos-142-odd-cycle-infinite-family",
       "description": "Shannon capacity lower bounds for odd cycles C_(16j+9), j \u2265 1. Lean 4.35.0 proofs of finite independent sets, exact arithmetic for eight constructions, and a reproducible LaTeX paper.",
@@ -898,7 +910,7 @@
       "description": "Zero-Mathlib Lean 4.36.0 Seven-Pillar Frontier: Roth (1953) over Z, all-p Kelley-Meka sifting, Shi-Dong quartic ABBA, pure-Nat Marton PFR, exact Heis_3(F_5)=25 & phase inversion, Tier-9/10 Rankin sweep (k=257..1024), saturation phase jumps, 13 Paley-Sarkozy closures (557..701, omega(P_613)=12), and 9 D=8 Shannon capacity records (C_85..C_101)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T09:08:56Z",
+      "pushed_at": "2026-12-23T10:17:52Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -975,6 +987,18 @@
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-142-unconditional-analytic-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "description": "Five-pillar zero-Mathlib Lean 4.36.0 unconditional analytic, preprint, sub-square-root (Erdos #160 h(N)<=N^(1/4+eps)), and exact extremal crowns (Heis_3(F_5)=25, c_3(Z/3Z)=18, M_MF(4)=13, Paley 449..521, C_{4k+1} D=4 & D=8 Shannon) for Erdos #142",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T09:53:32Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-unexplored-frontiers",
@@ -2297,6 +2321,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
