@@ -313,3 +313,6 @@
 [submodule "repos/erdos-142-kneser-eg-all-tier-frontier"]
 	path = repos/erdos-142-kneser-eg-all-tier-frontier
 	url = https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier.git
+[submodule "repos/erdos-142-coset-derangement-z6-and-allk-gvn"]
+	path = repos/erdos-142-coset-derangement-z6-and-allk-gvn
+	url = https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn.git

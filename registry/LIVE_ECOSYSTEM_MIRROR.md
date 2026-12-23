@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-23T08:26:57Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 143 (`35` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 144 (`35` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -50,6 +50,7 @@
 | [`erdos-142-behrend-4c-world-record`](https://github.com/0thernes/erdos-142-behrend-4c-world-record) | `0TH-DISC-022` | Tier III | `b321de3d19` | `52d3cfa9d9` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/50672642212) | `AHEAD_OF_PIN` |
 | [`erdos-142-bose-fermi-tensor-frontiers`](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers) | `0TH-2026-058` | Tier I | `d4e1266a28` | `cf8d6068aa` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers/actions/runs/50677277862) | `AHEAD_OF_PIN` |
 | [`erdos-142-capset-deg6-unconditional-closure`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure) | `0TH-2026-060` | Tier I | `623a212bb1` | `c8704ff012` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure/actions/runs/50679758253) | `AHEAD_OF_PIN` |
+| [`erdos-142-coset-derangement-z6-and-allk-gvn`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn) | `0TH-2026-090` | Tier I | `c6b1454041` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `2a0211d623` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/50677852003) | `AHEAD_OF_PIN` |
 | [`erdos-142-direct-k4-signed-asymmetric-tower`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) | `0TH-2026-065` | Tier I | `43c44edf30` | `f57c39e2b1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/50674378983) | `AHEAD_OF_PIN` |
 | [`erdos-142-eleven-blindspots`](https://github.com/0thernes/erdos-142-eleven-blindspots) | `0TH-2026-076` | Tier I | `eeb17d779e` | `eeb17d779e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-eleven-blindspots/actions/runs/51212470512) | `EXACT_PIN_MATCH` |
