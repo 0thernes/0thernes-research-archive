@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T00:40:46Z",
+  "synced_utc": "2026-12-23T01:23:59Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -389,6 +389,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-all-order-gowers-nilpotent-extremals",
+      "repository": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization: All-order Gowers separation U^s < U^{s+1}=1, exact UT_{s+1}(Z) nilpotency class = s, zero-complex quadratic equidistribution, all-order Gowers Dual OS, exact c_2(Z/7Z)=22, F_21, Paley 269..317, cubic Sarkozy, 6 D=8 Shannon records & saturation (Erdos #142 remains open).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:21:31Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-all-order-lasserre",
       "repository": "https://github.com/0thernes/erdos-142-all-order-lasserre",
       "description": "Lasserre and sum-of-squares relaxations for arithmetic progressions and cap sets. Lean 4 formalizations of linear barriers in the specified models.",
@@ -529,8 +541,8 @@
       "pushed_at": "2026-12-22T23:51:44Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-beal-order3-jet-windows",
@@ -641,6 +653,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-eleven-blindspots",
+      "repository": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "description": "Zero-Mathlib Lean 4.36.0 suite attacking all 11 Partial blindspots (B01, B03, B04, B06, B16-B21, B23) of Erd\u0151s #142: 64 audited theorems, Tier-7 (k=65..128) Rankin records, 5 exact order 12-16 non-abelian extremals, UT4(Z), 4-level Gowers chain, F_13 homometric 4-AP split, AG(2,5)/AG(2,7) SOS duals.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T00:51:21Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-fifty-omni-frontier-discoveries",
       "repository": "https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries",
       "description": "Erd\u0151s #142 studies D01\u2013D50. Lean 4 formalizations, exact arithmetic checks and a companion paper. The main asymptotic problem remains open.",
@@ -658,7 +682,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T07:55:33Z",
+      "pushed_at": "2026-12-23T01:07:49Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -707,6 +731,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-22T07:51:32Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-142-m04-higher-order-frontier",
+      "repository": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "description": "Target M04 Higher-Order Szemeredi Frontier for Erdos Problem #142: 7 zero-Mathlib Lean 4.36.0 modules (367 decls, 38 audited crown theorems, leanchecker --fresh PASS) + AMS-LaTeX monograph.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:18:27Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -850,7 +886,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T23:01:03Z",
+      "pushed_at": "2026-12-23T01:16:46Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1690,7 +1726,7 @@
       "description": "Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T06:36:36Z",
+      "pushed_at": "2026-12-23T01:22:44Z",
       "homepage": "https://0thernes.github.io/pauli-contextuality-lab/",
       "latest_release": null,
       "archive_registered": true,
@@ -1702,7 +1738,7 @@
       "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (31 decls strictly in [propext, Quot.sound]) & 5-engine bit-exact verification (2d6e76ef4b00f0e0) of Pauli-doily contextuality, 35 eight-qubit solid splits, and live Moonlab WASM 1.2.1.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-15T07:10:07Z",
+      "pushed_at": "2026-12-23T01:22:47Z",
       "homepage": "https://0thernes.github.io/pauli-doily-bridge/",
       "latest_release": null,
       "archive_registered": true,
@@ -2105,6 +2141,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
