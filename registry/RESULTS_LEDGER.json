@@ -15422,7 +15422,206 @@
         "Holds unconditionally for all N, k >= 3, and d >= 1; biased (1:b) Waiter-Client thresholds and asymptotic saturation constants s_k(N)/sqrt(N) remain open."
       ],
       "check": "lake env leanchecker --fresh LinearFrontier.P7WaiterClientAllKSatAndHilbertCube"
+    },
+    {
+      "n": 298,
+      "archive_id": "0TH-2026-095",
+      "key": "E142-NULLSTELLENSATZ-EH-CHEVALLEY-WARNING-EGZ-ZERO-MATHLIB",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Multivariate Combinatorial Nullstellensatz, Erdos-Heilbronn, Chevalley-Warning systems, and all-n Erdos-Ginzburg-Ziv",
+      "statement": "Formalizes from scratch in zero-Mathlib Lean 4.36.0: Alon's Multivariate Combinatorial Nullstellensatz for every prime p and dimension n, polynomial Cauchy-Davenport, Erdos-Heilbronn for distinct sets and restricted sumsets |A+^A| >= min(p, 2|A|-3), single- and multi-polynomial Chevalley-Warning divisibility p | |Z(f_1,...,f_m)|, and the all-n >= 1 Erdos-Ginzburg-Ziv theorem (with choice-free 2n-2 sharpness control).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51342389125 passing leanchecker --fresh InverseFrontier.NullstellensatzCW and 40/40 VerifyAxioms audit.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "InverseFrontier.NullstellensatzCW.multivariate_combinatorial_nullstellensatz",
+          "file": "InverseFrontier/NullstellensatzCW.lean",
+          "line": 1061
+        },
+        {
+          "decl": "InverseFrontier.NullstellensatzCW.erdos_heilbronn_restricted_sumset",
+          "file": "InverseFrontier/NullstellensatzCW.lean",
+          "line": 2071
+        },
+        {
+          "decl": "InverseFrontier.NullstellensatzCW.chevalley_warning_all_degree_system",
+          "file": "InverseFrontier/NullstellensatzCW.lean",
+          "line": 2496
+        },
+        {
+          "decl": "InverseFrontier.NullstellensatzCW.erdos_ginzburg_ziv_all_n",
+          "file": "InverseFrontier/NullstellensatzCW.lean",
+          "line": 2912
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a831b8ca5cf79b51d4f2024eb0645fd8c81528e6",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical polynomial-method theorems newly formalized in zero-Mathlib Lean 4 over prime fields F_p (EGZ over all n >= 1); non-prime-power fields and general abelian Davenport constants are out of scope."
+      ],
+      "check": "lake env leanchecker --fresh InverseFrontier.NullstellensatzCW"
+    },
+    {
+      "n": 299,
+      "archive_id": "0TH-2026-095",
+      "key": "E142-POLLARD-VOSPER-KNESER-FREIMAN-3K-MINUS-4",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Pollard t-fold sumsets, all-prime Vosper inverse Cauchy-Davenport, cyclic Kneser, and integer Freiman 3k-4",
+      "statement": "Formalizes from scratch in zero-Mathlib Lean 4.36.0: Pollard's t-fold sumset bound over Z/pZ, Vosper's inverse Cauchy-Davenport theorem for all primes p (classifying |A+B| = |A|+|B|-1 <= p-2 into arithmetic progressions), Kneser's cyclic sumset theorem for all m >= 1 via DeVos convergent descent, and Freiman's 3k-4 theorem over Z with sharp 3k-3 and p-1 negative controls.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51342389125 passing leanchecker --fresh InverseFrontier.FreimanVosperPollard and 40/40 VerifyAxioms audit.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "InverseFrontier.FreimanVosperPollard.pollard_t_fold_sumset",
+          "file": "InverseFrontier/FreimanVosperPollard.lean",
+          "line": 693
+        },
+        {
+          "decl": "InverseFrontier.FreimanVosperPollard.vosper_inverse_cauchy_davenport",
+          "file": "InverseFrontier/FreimanVosperPollard.lean",
+          "line": 1899
+        },
+        {
+          "decl": "InverseFrontier.FreimanVosperPollard.kneser_zmod",
+          "file": "InverseFrontier/FreimanVosperPollard.lean",
+          "line": 2482
+        },
+        {
+          "decl": "InverseFrontier.FreimanVosperPollard.freiman_3k_minus_4_integer",
+          "file": "InverseFrontier/FreimanVosperPollard.lean",
+          "line": 4644
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a831b8ca5cf79b51d4f2024eb0645fd8c81528e6",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical inverse sumset theorems newly formalized in zero-Mathlib Lean 4; Freiman-Ruzsa for arbitrary doubling K >= 3 over Z and Erd\u0151s #142 remain open."
+      ],
+      "check": "lake env leanchecker --fresh InverseFrontier.FreimanVosperPollard"
+    },
+    {
+      "n": 300,
+      "archive_id": "0TH-2026-095",
+      "key": "E142-RUZSA-ALL-S-MODELING-AND-SCHOEN-SHKREDOV-ENERGY",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Ruzsa all-s modeling, choice-free k-AP transfer, Katz-Koester boost, and Schoen-Shkredov energy hierarchy",
+      "statement": "Formalizes in zero-Mathlib Lean 4.36.0: Ruzsa's all-s >= 2 modeling lemma onto Z/NZ, universal choice-free k-AP-free preservation for all k >= 3 and s >= k-1 with zero coprimality side conditions, Katz-Koester inclusion and additive-energy boost, the Schoen-Shkredov higher-energy hierarchy (E_2, E_3, E_4, E_k), and an explicit REDUCTION_ONLY Ruzsa-KM bridge.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51342389125 passing leanchecker --fresh InverseFrontier.RuzsaModelingAndEnergy; ruzsa_model_preserves_kAP_free uses strictly [propext, Quot.sound].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "InverseFrontier.RuzsaModelingAndEnergy.ruzsa_modeling_lemma_all_s",
+          "file": "InverseFrontier/RuzsaModelingAndEnergy.lean",
+          "line": 206
+        },
+        {
+          "decl": "InverseFrontier.RuzsaModelingAndEnergy.ruzsa_model_preserves_kAP_free",
+          "file": "InverseFrontier/RuzsaModelingAndEnergy.lean",
+          "line": 659
+        },
+        {
+          "decl": "InverseFrontier.RuzsaModelingAndEnergy.katz_koester_inclusion_and_energy_boost",
+          "file": "InverseFrontier/RuzsaModelingAndEnergy.lean",
+          "line": 997
+        },
+        {
+          "decl": "InverseFrontier.RuzsaModelingAndEnergy.shkredov_higher_energy_hierarchy",
+          "file": "InverseFrontier/RuzsaModelingAndEnergy.lean",
+          "line": 1123
+        },
+        {
+          "decl": "InverseFrontier.RuzsaModelingAndEnergy.erdos142_ruzsa_km_bridge_reduction",
+          "file": "InverseFrontier/RuzsaModelingAndEnergy.lean",
+          "line": 1217
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a831b8ca5cf79b51d4f2024eb0645fd8c81528e6",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Ruzsa-KM bridge is explicitly REDUCTION_ONLY; unconditional analytic Kelley-Meka density amplification over Z and Erdos #142 remain open."
+      ],
+      "check": "lake env leanchecker --fresh InverseFrontier.RuzsaModelingAndEnergy"
+    },
+    {
+      "n": 301,
+      "archive_id": "0TH-2026-095",
+      "key": "E142-AFFINE-OVALS-AND-POSITIONAL-GAME-TRIPLE-PHASE-INVERSION",
+      "status": "ACTIVE",
+      "title": "All-odd-prime affine ovals, Qvist parity, Hales-Jewett pairing, M_BF(3)=10, and Fano-skewed Z/8Z positional-game density paradox",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact all-odd-prime arc(AG(2,p))=p+1 and Qvist tangent parity, AG(2,2) hyperoval contrast, zero-axiom Maker-Breaker exclusivity, Hales-Jewett/Beck Pairing Strategy Theorem, exact Breaker-First M_BF(3)=10, cyclic 4-AP non-monotonicity Z/7Z(Breaker)->Z/8Z(Maker)->Z/9Z(Breaker), and Fano-skewed {0,1,2,4} vs 4-AP triple phase inversion & Z/8Z density paradox (Breaker wins Maker-First on 32 skewed lines via antipodal pairing while Maker wins Breaker-First on 18 4-AP lines).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51342389125 passing leanchecker --fresh InverseFrontier.AffineOvalsAndPositionalGames; maker_breaker_exclusive uses 0 axioms.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "InverseFrontier.ag2p_exact_arc_number_all_odd_primes",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 1176
+        },
+        {
+          "decl": "InverseFrontier.qvist_tangent_parity_all_odd_primes",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 1185
+        },
+        {
+          "decl": "InverseFrontier.breakerWins_of_pairing",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 1409
+        },
+        {
+          "decl": "InverseFrontier.mb_3ap_breaker_first_exact_10",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 1984
+        },
+        {
+          "decl": "InverseFrontier.mb_4ap_cyclic_nonmonotonic_inversion_z7_z8_z9",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 2039
+        },
+        {
+          "decl": "InverseFrontier.mb_fano_skewed_vs_4ap_triple_phase_inversion",
+          "file": "InverseFrontier/AffineOvalsAndPositionalGames.lean",
+          "line": 2080
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a831b8ca5cf79b51d4f2024eb0645fd8c81528e6",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Affine ovals & Qvist hold for all odd primes p >= 3; positional-game phase inversions certify exact finite thresholds (M_BF(3)=10, Z/7Z..Z/9Z); M_BF(4) and asymptotic cyclic k-AP positional games remain open."
+      ],
+      "check": "lake env leanchecker --fresh InverseFrontier.AffineOvalsAndPositionalGames"
     }
   ],
-  "updated_utc": "2026-12-23T13:09:59Z"
+  "updated_utc": "2026-12-23T13:35:00Z"
 }

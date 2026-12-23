@@ -1,0 +1,41 @@
+{
+  "id": "0TH-2026-095",
+  "slug": "erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+  "title": "Multivariate Combinatorial Nullstellensatz, Chevalley-Warning, Erdos-Ginzburg-Ziv, Pollard-Vosper-Kneser-Freiman 3k-4, Ruzsa All-s Modeling, Katz-Koester-Shkredov Energy, All-Prime Affine Ovals, and Positional-Game Phase Inversions in Zero-Mathlib Lean 4",
+  "domain": "Additive Combinatorics / Formal Verification",
+  "date_released": "2026-12-23",
+  "version": "v1.0.0",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+  "submodule_path": "repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+  "pinned_commit": "a831b8ca5cf79b51d4f2024eb0645fd8c81528e6",
+  "release_url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling/releases/tag/v1.0.0",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-095_erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling/Donahue_2026_freiman3k4_vosper_nullstellensatz_and_ruzsa_modeling.pdf",
+  "pdf_sha256": "02a7fbae1d885a2b91680d116067d665eab3c44c8cf7806f6c4a9a8828d6e81f",
+  "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling/releases/download/v1.0.0/arxiv_submission.tar.gz",
+  "arxiv_bundle_sha256": "deb17f906fb659d6b136846d87be3eafd8a07d8cd1c42978cb4c2b1093ad7542",
+  "lean_verification": {
+    "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, 11 Lean files [9 proof + Challenge.lean + VerifyAxioms.lean], 12,619 lines [12,489 non-Challenge lines], 448 declarations / 314 theorems, 40/40 audited flagship & control declarations strictly within [propext, Classical.choice, Quot.sound] with ruzsa_model_preserves_kAP_free and control_egz_tight_2n_minus_2 strictly choice-free [propext, Quot.sound] and maker_breaker_exclusive using 0 axioms, Ubuntu CI #51342389125 SUCCESS passing sha256sum -c CHECKSUMS.sha256 + lake build + leanchecker --fresh across all modules + 40/40 axiom audit + AST zero-float zero-ast.Div Python oracle & live Lean tamper rejection)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "InverseFrontier.lean",
+    "axiom_audit_file": "VerifyAxioms.lean",
+    "audited_theorems": 40
+  },
+  "ci_run_url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling/actions/runs/51342389125",
+  "preservation": {
+    "software_heritage": "swh:1:snp:d7247a5eb9bf84bdb8d5b015ec32411135c2ec3a",
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Zero-Mathlib, zero-floating-point Lean 4.36.0 formalization (11 Lean files, 12,619 lines, 448 declarations / 314 theorems, 40/40 audited declarations strictly within [propext, Classical.choice, Quot.sound] with ruzsa_model_preserves_kAP_free & control_egz_tight_2n_minus_2 strictly choice-free and maker_breaker_exclusive 0-axiom, Ubuntu CI #51342389125 GREEN passing sha256sum -c CHECKSUMS.sha256, lake build, leanchecker --fresh across all modules, 40/40 axiom audit, and AST zero-float zero-ast.Div Python oracle + live Lean kernel tamper rejection, 8-page 0-warning 0-overfull AMS-LaTeX monograph) across four sovereign zero-overlap pillars surrounding Erdos Problem #142: (1) complete multivariate Combinatorial Nullstellensatz (Alon 1999) for all primes p and dimensions n, polynomial Cauchy-Davenport, Erdos-Heilbronn for distinct sets and restricted sumset A +^ A (|A +^ A| >= min(p, 2|A| - 3)), Chevalley-Warning (single polynomial and multi-polynomial system), and all-n Erdos-Ginzburg-Ziv (for all n >= 1 via prime + multiplicativity induction); (2) Pollard t-fold sumset theorem (all t, p), Vosper inverse Cauchy-Davenport theorem (all primes p, classifying |A + B| = |A| + |B| - 1 <= p - 2 into arithmetic progressions), Kneser cyclic sumset theorem (all m >= 1 via DeVos 2013 convergent descent), and Freiman's 3k - 4 theorem over Z (|A + A| = 2|A| - 1 + b with b <= |A| - 3 implies max(A) - min(A) <= |A| + b - 1, gcd-normalized); (3) Ruzsa all-s modeling lemma (all s >= 2, explicit modulus N > |sA - sA| yielding a Freiman s-isomorphism onto Z/NZ), universal choice-free k-AP-free transfer for all k >= 3 and s >= k - 1 with zero coprimality side conditions, Katz-Koester inclusion and sumset-difference energy boost, Schoen-Shkredov higher-energy hierarchy (E_2, E_3, E_4, E_k), and explicit REDUCTION_ONLY Ruzsa-KM bridge; and (4) all-odd-prime affine ovals arc(AG(2, p)) = p + 1 and Qvist tangent parity (all odd primes p >= 3), AG(2, 2) hyperoval contrast, zero-axiom Maker-Breaker exclusivity, universal Hales-Jewett/Beck Pairing Strategy Theorem, exact pure-kernel Breaker-First threshold M_BF(3) = 10, cyclic 4-AP non-monotonic phase inversion (Z/7Z Breaker 21 L -> Z/8Z Maker 18 L -> Z/9Z Breaker 27 L), and Fano-skewed {0,1,2,4} vs 4-AP triple phase inversion & Z/8Z density paradox (Breaker wins Maker-First on 32 skewed lines via 1-node antipodal pairing [(0,4),(1,5),(2,6),(3,7)] while Maker wins Breaker-First on 18 4-AP lines), together with six sharp negative controls and non-vacuity witnesses.",
+  "verification_boundary": "All 11 Lean files compile cleanly in zero-Mathlib Lean 4.36.0 with autoImplicit=false, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, 0 floats; VerifyAxioms.lean audits 40/40 flagship & control declarations strictly within [propext, Classical.choice, Quot.sound] (ruzsa_model_preserves_kAP_free and control_egz_tight_2n_minus_2 use strictly [propext, Quot.sound]; maker_breaker_exclusive uses 0 axioms); Ubuntu CI #51342389125 passes sha256sum -c CHECKSUMS.sha256, lake build, leanchecker --fresh on all modules, 40/40 axiom audit, and AST zero-float zero-ast.Div Python oracle with live Lean kernel tamper rejection; Software Heritage minted permanent snapshot swh:1:snp:d7247a5eb9bf84bdb8d5b015ec32411135c2ec3a. Classical authors credited explicitly: Alon (1999), Alon-Nathanson-Ruzsa (1995/1996), Chevalley (1935), Warning (1935), Erdos-Ginzburg-Ziv (1961), Pollard (1974), Vosper (1956), Kneser (1953), DeVos (2013), Freiman (1959), Ruzsa (1994), Katz-Koester (2010), Schoen-Shkredov (2013), Qvist (1952), Segre (1955), Hales-Jewett (1963), and Beck (2008). Erdos Problem #142 ($10,000), higher-doubling Freiman-Ruzsa (K >= 3) over Z, general Ruzsa-KM density bounds (marked REDUCTION_ONLY), exact M_BF(4), and external peer review remain OPEN WORLDWIDE. Not peer reviewed; AI assistance disclosed.",
+  "falsification_command": "cd repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling && sha256sum -c CHECKSUMS.sha256 && lake build InverseFrontier Challenge Solution && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh Solution && python3 scripts/verify_inverse_frontier.py --tamper-test"
+}

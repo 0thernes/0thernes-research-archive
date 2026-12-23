@@ -328,3 +328,6 @@
 [submodule "repos/erdos-142-linear-reverse-rank-tier8-frontier"]
 	path = repos/erdos-142-linear-reverse-rank-tier8-frontier
 	url = https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier.git
+[submodule "repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling"]
+	path = repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling
+	url = https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling.git
