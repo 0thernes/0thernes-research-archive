@@ -128,7 +128,11 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 84
+    assert len(papers) == 85
+    assert papers["0TH-2026-085"]["slug"] == "erdos-142-karam-z4-exponential-and-extremals"
+    assert papers["0TH-2026-085"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-085"]["lean_verification"]["audited_theorems"] == 46
+    assert papers["0TH-2026-085"]["preservation"]["software_heritage"] == "swh:1:snp:fc466a735976e33be50e35453710cbaaa6ae57e3"
     assert papers["0TH-2026-084"]["slug"] == "erdos-142-ten-frontiers-sweep"
     assert papers["0TH-2026-084"]["version"] == "v1.0.0"
     assert papers["0TH-2026-084"]["lean_verification"]["audited_theorems"] == 82
@@ -166,9 +170,9 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-076"]["lean_verification"]["audited_theorems"] == 64
     assert papers["0TH-2026-076"]["preservation"]["software_heritage"] == "swh:1:rev:eeb17d779e75be9c4c3d4d7823feea70e9c52983"
     assert papers["0TH-2026-075"]["slug"] == "pauli-contextuality-atlas"
-    assert papers["0TH-2026-075"]["version"] == "v2.0.0"
-    assert papers["0TH-2026-075"]["lean_verification"]["audited_theorems"] == 18
-    assert papers["0TH-2026-075"]["preservation"]["software_heritage"] == "swh:1:snp:6e6eeee46f1d0b3c54d6960c671edc2aa3184511"
+    assert papers["0TH-2026-075"]["version"] == "v3.0.0"
+    assert papers["0TH-2026-075"]["lean_verification"]["audited_theorems"] == 24
+    assert papers["0TH-2026-075"]["preservation"]["software_heritage"] == "swh:1:snp:9b13bfb15b74f778e550862db718e449309b516d"
     assert papers["0TH-2026-074"]["slug"] == "erdos-142-battlespace-campaign-v64"
     assert papers["0TH-2026-074"]["version"] == "v1.0.0"
     assert papers["0TH-2026-074"]["lean_verification"]["audited_theorems"] == 34

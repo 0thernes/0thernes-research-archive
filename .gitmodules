@@ -298,3 +298,6 @@
 [submodule "repos/erdos-142-ten-frontiers-sweep"]
 	path = repos/erdos-142-ten-frontiers-sweep
 	url = https://github.com/0thernes/erdos-142-ten-frontiers-sweep.git
+[submodule "repos/erdos-142-karam-z4-exponential-and-extremals"]
+	path = repos/erdos-142-karam-z4-exponential-and-extremals
+	url = https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals.git
