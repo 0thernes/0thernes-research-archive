@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-22T23:24:09Z",
+  "synced_utc": "2026-12-23T00:40:46Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -519,6 +519,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-battlespace-campaign-v65",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "description": "Erdos #142 Battlespace Campaign v65.0: zero-Mathlib Lean 4.36.0 (42 files, 17,830 lines, 101 crowns) \u2014 62/62 Rankin sweep (k=9..13 closed, k=8 +78 OOM), Behrend C_4c < 2.505331884269847, M01 CondCols 200000/742163, & 327 core theorems",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-22T23:51:44Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-beal-order3-jet-windows",
@@ -1666,11 +1678,11 @@
       "description": "100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-22T23:17:50Z",
+      "pushed_at": "2026-12-23T00:06:34Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "pauli-contextuality-lab",
@@ -2093,6 +2105,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
