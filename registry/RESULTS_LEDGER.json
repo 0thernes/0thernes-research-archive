@@ -10502,7 +10502,160 @@
         "Does not break Rankin's asymptotic 1/3 exponent for k=8 or solve Erdos #142. Not peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh CampaignV64"
+    },
+    {
+      "n": 189,
+      "archive_id": "0TH-2026-075",
+      "key": "PRB-03-SPREADS-960-TRIALITY",
+      "status": "ACTIVE",
+      "title": "D_4-triality preservation of 2+2 spread splits and Zero-Two Gap across all 1,920 spreads of Q+(7,2)",
+      "statement": "Over all 270 = 135 Latin + 135 Greek PG(3,2) solids and all 960 Latin + 960 Greek spreads of four-qubit Q+(7,2), every balanced 2+2 split satisfies (#Doily, #Hyperplane, #Product) = (2p, 9 - 3p, p) (p in {0,1,2,3}) with exact counts 72 : 216 : 648 : 1,944 = 1 : 3 : 9 : 27 and reproduces the Zero-Two Gap [760, 192, 0, 8] identically across ovoids, Latin spreads, and Greek spreads.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly in [propext] only (zero Classical.choice, zero sorry, zero native_decide), independent Ubuntu lake env leanchecker --fresh Solution (exit 0), live negative tamper rejection, exact Python solver, and Ubuntu CI #51204603505.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_spreads_960_triality_taxonomy",
+          "file": "lean/Solution.lean",
+          "line": 50
+        }
+      ],
+      "axioms": "propext",
+      "audited_commit": "37886c0706961c186fef6f9aa392809d3059960e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The 13 B_4^+-orbit sizes [192,192,96,96,96,64,64,48,48,24,24,8,8] are verified in exact Python (solvers/attack_q7plus_960_spreads_splits.py) rather than Lean 4.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 190,
+      "archive_id": "0TH-2026-075",
+      "key": "PRB-01-NONAD-D45-ELIM-AND-IIIY-FLIP",
+      "status": "ACTIVE",
+      "title": "Exact D(45)-variable elimination, U-flip conservation, and one-bit IIIY flip attaining 1,358 on L_9Q(O)",
+      "statement": "For any bipartition V = D u U where M, L_{1,2}, L_{3,0} intersect U in 1, 2, 3 points, V(L_9Q, f) + V(L_9Q, flip_U f) = 2*V(L_{1,2}, f) + |L_{3,0}| and minimizing over D decouples into closed-form star majority votes (2^255 -> 2^210). On canonical L_9Q(O*), flipping only code 17 (IIIY) of cssSign4 drops L_{1,2} from 483 to 476, yielding 1,358.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_one_bit_iiiy_flip_1358 strictly [propext], solve_nonad_flipU_sum_law [propext, Quot.sound], solve_exact_d_elimination [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51204603505.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_nonad_flipU_sum_law",
+          "file": "lean/Solution.lean",
+          "line": 33
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_exact_d_elimination",
+          "file": "lean/Solution.lean",
+          "line": 36
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_one_bit_iiiy_flip_1358",
+          "file": "lean/Solution.lean",
+          "line": 41
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "37886c0706961c186fef6f9aa392809d3059960e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The exact contextuality degree of L_9Q(O) inside [1,260, 1,358] remains OPEN; 6M reduced-210 SA steps did not beat 1,358.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 191,
+      "archive_id": "0TH-2026-075",
+      "key": "BRG-02-KRAMERS-28-AND-5Q-KRAMERS-120",
+      "status": "ACTIVE",
+      "title": "E'_{0,1,2} Type-A/Type-B Kramers-28 dichotomy and universal five-qubit Q-(9,2) Kramers-120 block halving",
+      "statement": "On Theorem 28's punctured elliptic quadric E'_{0,1,2} (119 points, 945 lines), all three Type-A intact W(5,2) poles {17, 35, 50} satisfy universal gauged 28x28 Kramers-Hermitian block symmetry across all 2^63 section masks while all seven Type-B poles break translation closure. On five-qubit Q-(9,2) (495 = 255 + 240), splitting by X_0 yields exact zero-gauge 120x120 Kramers-Hermitian symmetry across all 2^255 masks.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 strictly within [propext, Classical.choice, Quot.sound], Ubuntu leanchecker --fresh Solution (exit 0), exact Python verifiers, and Ubuntu CI #51204603505.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_ePrime_typeA_kramers28",
+          "file": "lean/Solution.lean",
+          "line": 44
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_five_qubit_kramers120",
+          "file": "lean/Solution.lean",
+          "line": 47
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "37886c0706961c186fef6f9aa392809d3059960e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Structural block halving only; full Lean internalization of the 19-orbit E' SDP (GAP-02) and exact degree of Q-(9,2) in [6,510, 7,087] (PRB-02) remain OPEN.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 192,
+      "archive_id": "0TH-2026-075",
+      "key": "BRG-01-HYPERGRAM-H1-PARITY-CIRCUIT-DUALITY",
+      "status": "ACTIVE",
+      "title": "General signed 3-uniform hypergraph H^1 coboundary invariance and fractional parity-circuit packing duality",
+      "statement": "For any finite signed 3-uniform hypergraph G, twisting signs by any vertex coboundary delta^0(g) preserves exact violation spectra under f |-> f xor g. Any negative F_2 parity circuit (even vertex degrees, odd sign parity) is violated by every valuation, and any weighted packing of negative parity circuits with per-context coverage <= D yields sum(w_j) <= D * V(G, f).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (solve_coboundary_degree_transfer in [Quot.sound], soundness and packing duality in [propext, Classical.choice, Quot.sound]), Ubuntu leanchecker --fresh Solution (exit 0), and Ubuntu CI #51204603505.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_coboundary_degree_transfer",
+          "file": "lean/Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_negative_parity_circuit_sound",
+          "file": "lean/Solution.lean",
+          "line": 27
+        },
+        {
+          "decl": "PauliContextualityAtlas.Solution.solve_weighted_packing_duality",
+          "file": "lean/Solution.lean",
+          "line": 30
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "37886c0706961c186fef6f9aa392809d3059960e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes coboundary-class invariance and weighted parity-circuit LP weak duality linking Abramsky-Raussendorf H^1 cohomology and Muller-Giorgetti hypergrams (arXiv:2410.14463).",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "cd lean && lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-22T20:05:00Z"
+  "updated_utc": "2026-12-23T00:19:09Z"
 }

@@ -268,3 +268,6 @@
 [submodule "repos/erdos-142-battlespace-campaign-v64"]
 	path = repos/erdos-142-battlespace-campaign-v64
 	url = https://github.com/0thernes/erdos-142-battlespace-campaign-v64.git
+[submodule "repos/pauli-contextuality-atlas"]
+	path = repos/pauli-contextuality-atlas
+	url = https://github.com/0thernes/pauli-contextuality-atlas.git
