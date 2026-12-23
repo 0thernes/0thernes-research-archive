@@ -90,15 +90,15 @@
       "archive_id": "0TH-2026-010",
       "slug": "catalytic-register-frontiers",
       "repository": "https://github.com/0thernes/catalytic-register-frontiers",
-      "version": "v1.0.1",
+      "version": "v2.0.0",
       "resolution_class": "NEW_THEOREM_SUITE",
       "grand_atlas_problem_retired": false,
       "related_mega_atlas_ids": [
         "CS-005"
       ],
-      "target_statement": "New machine-checked results extending Vinciguerra (arXiv:2609.18692); no question posed in that paper is resolved: (i) base-p digit-sum characterisation of 2-register passive catalytic programs with F_p constants under formal-polynomial cleanliness; (ii) explicit 3-register programs for x^(2t-3), t = 5..9, improving the 4-register powering exponent bound from log_5(4) ~ 0.8614 to log_13(8) ~ 0.8107 (not proved optimal).",
-      "lean_verification": "Zero-Mathlib Lean 4.35.0, 20 theorems / 22 audited decls, six kernel runs in CI (run 45504696131, at the pinned commit), Zenodo DOI 10.5281/zenodo.24517198.",
-      "honesty_boundary": "Gives lower bounds only on the Sec. 6 question of arXiv:2609.18692 whether additional input accesses increase D^pass; that question, optimality of any 3-register exponent, extension fields F_{p^e}, and the parent complexity separations in CS-005 (L vs P, P vs PSPACE, general catalytic space) remain OPEN."
+      "target_statement": "New machine-checked theorem families (T1-T9) extending Vinciguerra (arXiv:2609.18692) and bridging to Buhrman et al. (TQC 2025): (T1/T5) complete formal-polynomial characterization of 2-register passive programs over every finite field F_{p^e} with bi-directional formal-power-series soundness/completeness and subgroup DFT collapse (closing O3); (T3/T6) 3-register Pascal-row programs (log_13 8 ~ 0.8107) and 4-register 6-access Trotter program prog4r_6call_x13 for x^13 breaking 0.70 (log_13 6 ~ 0.6986 < 0.70 < log_7 4, 5-register powering < 39*N^{log_13 6}); (T7) quadratic-shear Trotter family and machine-checked Vinciguerra Sec. 4.4 symmetrization lift symLift over Mat m R achieving Theta(m^8) scalar-register collapse; (T8) char-p 3-register 3-access collapse D^{pass}_{3,F_p}(3) = infty + Ben-Or-Cleve 3-register NCRing product; (T9) reversible bijections, 0-axiom quantum catalytic phase kickback/mixed-state invariance, and F_2 Clifford-hierarchy separation.",
+      "lean_verification": "Zero-Mathlib Lean 4.35.0, 38 theorems / 40 audited decls across 19 core modules (14,160 lines) + 23 standalone Palomar Comparator theorems (15,597 total lines), verified across all 6 distinct Lean kernels on Ubuntu CI run 51415844882 (lean, leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche 61,886, con-ron 61,886) + Windows CI, Sigstore Rekor 4569917166, Zenodo Concept DOI 10.5281/zenodo.24517198, SWH swh:1:snp:823fd5f557ce76ea90d7ddf26891c52ae7060034.",
+      "honesty_boundary": "Closes the self-posed v1 finite-field extension question (O3), improves the 4-register powering exponent below 0.70 (log_13 6 ~ 0.6986), promotes matrix lifting (R3) to Tier-1, and shows char-p 3-access collapse; however, optimality of any r >= 3 passive exponent, uniform D^{pass}_{3,Q}(t) = 2t-3 (O1), r >= 4 upper bounds (O2 optimality), Boyar-Find (O4), general quantum active-output catalytic separations (O5), Morse Boolean questions, and the parent complexity separations in CS-005 (L vs P, P vs PSPACE, general catalytic space) remain OPEN."
     },
     {
       "archive_id": "0TH-2026-011",
