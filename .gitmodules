@@ -340,3 +340,6 @@
 [submodule "repos/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky"]
 	path = repos/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky
 	url = https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky.git
+[submodule "repos/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity"]
+	path = repos/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity
+	url = https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity.git
