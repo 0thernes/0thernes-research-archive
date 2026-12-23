@@ -358,3 +358,6 @@
 [submodule "repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift"]
 	path = repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift
 	url = https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift.git
+[submodule "repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns"]
+	path = repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns
+	url = https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns

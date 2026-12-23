@@ -18559,7 +18559,267 @@
         "Higher candidate exponents (~0.75807659 using depth-6 Kikuchi-Markov automata and doubled chords) are not yet formalized as all-N asymptotic Lean theorems; Erdos Problem #142 remains open worldwide."
       ],
       "check": "cd repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift && lake build CrownSweep.SarkozyCompositeLift"
+    },
+    {
+      "n": 360,
+      "archive_id": "0TH-2026-105",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Unconditional Zero-Mathlib Bourgain (1999) r_3(N) Bound over Z via Exact Q[i] Rational DFT and Regular Bohr Sets",
+      "statement": "Constructs an exact Q[i] Gaussian-rational harmonic-analysis engine and discrete regular Bohr sets without Mathlib's Real or Complex types, proving unconditionally that for every integer N >= 4 and every 3-AP-free subset A of [0, N), |A|^2 floor(log_2 N) <= 2^30 N^2 (floor(log_2(2N/max(|A|,1))) + 1) and |A|^3 floor(log_2 N) <= 2^31 N^3.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51460649747 + leanchecker --fresh Solution + zero-float exact-integer Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Apex.Bourgain1999.bourgain_density_increment_step",
+          "file": "Wave7Apex/Bourgain1999RothZ.lean",
+          "line": 1780
+        },
+        {
+          "decl": "Wave7Apex.Bourgain1999.bourgain_1999_r3_integers",
+          "file": "Wave7Apex/Bourgain1999RothZ.lean",
+          "line": 2352
+        },
+        {
+          "decl": "Wave7Apex.Bourgain1999.bourgain_1999_r3_cube_log_bound",
+          "file": "Wave7Apex/Bourgain1999RothZ.lean",
+          "line": 2548
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "1e73b10c2d7a7a2de42cbed327337ae2b77ea6d7",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Mechanizes Bourgain (1999, GAFA) asymptotic rate; stronger Kelley-Meka (2023) / Bloom-Sisask (2023) quasipolynomial r_3(N) bounds over Z remain unformalized in zero-Mathlib Lean 4."
+      ],
+      "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.Bourgain1999RothZ"
+    },
+    {
+      "n": 361,
+      "archive_id": "0TH-2026-105",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "BMS 3-Uniform Containers on Integer 3-APs, Yang Deferred Counting (42 < 48), Cameron-Erdos, and Pure-Kernel F_3(1..12)",
+      "statement": "Formalizes the deterministic Balogh-Morris-Samotij (2015) 3-uniform hypergraph container theorem instantiated on integer 3-APs with proved pair codegree D_2 <= 3, Tianchi Yang (2026, arXiv:2611.39808) deferred-constraint container counting with a strict pure-kernel improvement witness (42 < 48 around exact F_3(5)=23), the Cameron-Erdos odd-subset sum-free lower bound, and the exact pure-kernel enumeration table F_3(1..12) = (2,4,7,13,23,40,65,106,169,278,443,705).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51460649747 + 0-native_decide decide +kernel + exact Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Apex.Containers.bms_3uniform_container_theorem",
+          "file": "Wave7Apex/HypergraphContainersAndCounting.lean",
+          "line": 1284
+        },
+        {
+          "decl": "Wave7Apex.Containers.threeAP_bms_containers",
+          "file": "Wave7Apex/HypergraphContainersAndCounting.lean",
+          "line": 1730
+        },
+        {
+          "decl": "Wave7Apex.Containers.yang_deferred_container_counting",
+          "file": "Wave7Apex/HypergraphContainersAndCounting.lean",
+          "line": 1769
+        },
+        {
+          "decl": "Wave7Apex.Containers.yang_deferred_strict_improvement_witness",
+          "file": "Wave7Apex/HypergraphContainersAndCounting.lean",
+          "line": 1819
+        },
+        {
+          "decl": "Wave7Apex.Containers.exact_F3_table_1_to_12",
+          "file": "Wave7Apex/HypergraphContainersAndCounting.lean",
+          "line": 1888
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "1e73b10c2d7a7a2de42cbed327337ae2b77ea6d7",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Asymptotic enumeration of 3-AP-free subsets F_3(N) beyond exact small N remains open; BMS/Yang theorems are literature mechanizations paired with exact pure-kernel F_3(1..12) certificates."
+      ],
+      "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.HypergraphContainersAndCounting"
+    },
+    {
+      "n": 362,
+      "archive_id": "0TH-2026-105",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Two-Sided Biased (1:b) Beck Positional Games and Exact Pure-Kernel (1:2) 3-AP Maker-First Threshold M_MF^(1:2)(3) = 13",
+      "statement": "Formalizes biased (1:b) Maker-Breaker positional games with 0-axiom determinacy exclusivity, cleared-denominator biased Erdos-Selfridge BF/MF criteria, codegree-controlled Beck (1982) Maker-win criterion (recovering sharp 2^(k-3) at b=1), and all-k all-N biased k-AP scaling thresholds, and proves the new exact pure-kernel (1:2) 3-AP Maker-first threshold M_MF^(1:2)(3) = 13 via balanced-BST DAG certificates (120 states / 353 edges at N=12, 155 states at N=13).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51460649747 + 0-native_decide DAG certificates + exact minimax Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Apex.BiasedPositionalGames.biased_game_exclusivity",
+          "file": "Wave7Apex/BiasedPositionalGamesBeck.lean",
+          "line": 190
+        },
+        {
+          "decl": "Wave7Apex.BiasedPositionalGames.beck_biased_erdos_selfridge_MF",
+          "file": "Wave7Apex/BiasedPositionalGamesBeck.lean",
+          "line": 629
+        },
+        {
+          "decl": "Wave7Apex.BiasedPositionalGames.beck_biased_maker_win_theorem",
+          "file": "Wave7Apex/BiasedPositionalGamesBeck.lean",
+          "line": 1043
+        },
+        {
+          "decl": "Wave7Apex.BiasedPositionalGames.biased_kap_maker_win_all_k",
+          "file": "Wave7Apex/BiasedPositionalGamesBeck.lean",
+          "line": 1558
+        },
+        {
+          "decl": "Wave7Apex.BiasedPositionalGames.exact_biased_1_2_3ap_threshold_13",
+          "file": "Wave7Apex/BiasedPositionalGamesBeck.lean",
+          "line": 2414
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "1e73b10c2d7a7a2de42cbed327337ae2b77ea6d7",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact biased thresholds M_MF^(1:b)(k) for larger biases b >= 3 or lengths k >= 4 remain open."
+      ],
+      "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.BiasedPositionalGamesBeck"
+    },
+    {
+      "n": 363,
+      "archive_id": "0TH-2026-105",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Sabatini Non-Abelian Transfer, Finite Nilpotent Self-Centralizing Theorem C_G(A)=A, All-Modulus Heis_3(Z/mZ), and Complete Order-8 Three-Way r_3 Separation",
+      "statement": "Proves 0-axiom abelian prog/eq equivalence, Sabatini (arXiv:2611.14464) subgroup-coset & central-subgroup r_3 transfers, the universal finite nilpotent maximal-abelian-normal self-centralizing theorem C_G(A)=A with conjugation order bound |G| <= |A|*|A|^{|S|}, 0-axiom class-2 commutator bilinearity, all-modulus Heis_3(Z/mZ) transfer, and the new pure-kernel complete order-8 three-way separation r_3^{prog,all}(D_8)=2 < r_3^{prog,all}(Z/8Z)=3 < r_3^{prog,all}(Q_8)=4 alongside eq,dist excess 4 < 6 = 6, Q_8 convention collapse 2 < 4, and S_3 profile (2,4,2,4).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51460649747 + exhaustive 2^8/2^6 pure-kernel decide +kernel + Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.abelian_prog_eq_equiv",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 222
+        },
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.sabatini_subgroup_coset_prog_transfer",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 264
+        },
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.nilpotent_maximal_abelian_normal_self_centralizing",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 505
+        },
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.self_centralizing_order_bound",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 719
+        },
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.heisenberg3_prog_transfer_all_moduli",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 1146
+        },
+        {
+          "decl": "Wave7Apex.SabatiniNonAbelian.order8_three_way_r3_separation",
+          "file": "Wave7Apex/SabatiniNonAbelianTransfer.lean",
+          "line": 1523
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "1e73b10c2d7a7a2de42cbed327337ae2b77ea6d7",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Asymptotic progression-free bounds in general finite non-abelian groups remain open."
+      ],
+      "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.SabatiniNonAbelianTransfer"
+    },
+    {
+      "n": 364,
+      "archive_id": "0TH-2026-105",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "F_p^5 Hyperbolic Quadrics & Knapp Cap, Universal Hales Packing, Infinite 16t+5 Family, and Records C_103..C_113",
+      "statement": "Proves exact all-frequency Fourier flatness, 3-AP count p^4(p^3+p^2-p), additive energy p^11+p^8-p^7, hyperbolic cone quadric |Lambda_Q|=p^4, and Knapp deletion cap |A| <= p^4 - p^3 floor(p/3) on the F_p^5 hyperbolic paraboloid (Han, arXiv:2612.35167), plus universal all-odd Hales D=2/D=8 packings, a new infinite D=8 family n=16t+5 strictly beating Hales for all t>=1, and six pure-kernel D=8 records C_103..C_113 reaching 102,015,635,877,841 at C_113 (Theta >= 56.374583022458).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51460649747 + depth-15 pure-kernel decide +kernel + exact Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.fp5_paraboloid_optimal_fourier_flatness",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 466
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.fp5_paraboloid_3ap_and_energy",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 753
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.fp5_paraboloid_knapp_deletion_cap",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 1260
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.hales_odd_cycle_d8_all_odd",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 1647
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.infinite_d8_shannon_family_16t_plus_5",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 1877
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.c113_shannon_d8_record",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 2255
+        },
+        {
+          "decl": "Wave7Apex.PseudorandomQuadricsShannon.shannon_c103_to_c113_d8_records",
+          "file": "Wave7Apex/PseudorandomQuadricsAndAllOddShannon.lean",
+          "line": 2264
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "1e73b10c2d7a7a2de42cbed327337ae2b77ea6d7",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact Shannon capacities Theta(C_n) for all odd n >= 7 remain open worldwide; on C_103, C_107, C_111 (n = 3 mod 4), both cyclic-quotient and sharper Hales D=8 packings are certified honestly. Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.PseudorandomQuadricsAndAllOddShannon"
     }
   ],
-  "updated_utc": "2026-12-23T21:55:00Z"
+  "updated_utc": "2026-12-23T23:16:00Z"
 }

@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-23T22:25:39Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 158 (`47` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 159 (`47` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -49,6 +49,7 @@
 | [`erdos-142-behrend-4c-signed-asymmetric`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric) | `0TH-DISC-053` | Tier III | `febcccef2c` | `98925d2e57` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric/actions/runs/50679541501) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-world-record`](https://github.com/0thernes/erdos-142-behrend-4c-world-record) | `0TH-DISC-022` | Tier III | `b321de3d19` | `52d3cfa9d9` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-world-record/actions/runs/50672642212) | `AHEAD_OF_PIN` |
 | [`erdos-142-bose-fermi-tensor-frontiers`](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers) | `0TH-2026-058` | Tier I | `d4e1266a28` | `cf8d6068aa` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-bose-fermi-tensor-frontiers/actions/runs/50677277862) | `AHEAD_OF_PIN` |
+| [`erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns`](https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns) | `0TH-2026-105` | Tier I | `1e73b10c2d` | — | `v1.0.1` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-capset-deg6-unconditional-closure`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure) | `0TH-2026-060` | Tier I | `623a212bb1` | `c8704ff012` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure/actions/runs/50679758253) | `AHEAD_OF_PIN` |
 | [`erdos-142-containers-beck-sabatini-supersat-and-entropic-u3`](https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3) | `0TH-2026-102` | Tier I | `151fcee372` | `151fcee372` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3/actions/runs/51446102956) | `EXACT_PIN_MATCH` |
 | [`erdos-142-coset-derangement-z6-and-allk-gvn`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn) | `0TH-2026-090` | Tier I | `c6b1454041` | `fa9e1661b4` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn/actions/runs/51307844881) | `AHEAD_OF_PIN` |
