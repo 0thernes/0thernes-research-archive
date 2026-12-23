@@ -349,3 +349,6 @@
 [submodule "repos/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns"]
 	path = repos/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns
 	url = https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns
+[submodule "repos/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3"]
+	path = repos/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3
+	url = https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3.git

@@ -17885,7 +17885,257 @@
         "Requires D_8 = 2^23*3^8*5^8*7^7, 13!, and (ell+1)! invertible in R (satisfied in characteristic 0 and all primes p > max(13, ell+1)); lifting the sub-0.70 four-register program T6b to an arbitrary-catalyst all-N machine at O(m^6) scalars remains open."
       ],
       "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 346,
+      "archive_id": "0TH-2026-102",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Kleitman-Winston graph containers, Balogh-Morris-Samotij 3-uniform Scythe, and Yang deferred-constraint counting",
+      "statement": "Formalizes Kleitman-Winston (1982) graph containers with pure-fingerprint decoding kwDecode, Balogh-Morris-Samotij (2015) 3-uniform hypergraph container Scythe algorithm with pure-fingerprint decoder bms3Decode (bounds |F_2|(d_2+1)+|C| <= n and |F_3|*Delta_min <= n(d_2+Delta_2)), and a two-stage deferred-constraint counting framework inspired by Yang (arXiv:2611.39808), certifying a pure-kernel >2x contraction on Z/7Z (22 cyclic 3-AP- and C_7-free sets vs 43 cyclic 3-AP-free sets out of 128).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI run 51446102956 (lake build, leanchecker --fresh FrontierSplit & Solution, 69/69 VerifyAxioms) and 85 exact checks in verify_frontier_split.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierSplit.HypergraphContainers.kw_graph_container_theorem",
+          "file": "FrontierSplit/HypergraphContainers.lean",
+          "line": 334
+        },
+        {
+          "decl": "FrontierSplit.HypergraphContainers.bms3_hypergraph_container_theorem",
+          "file": "FrontierSplit/HypergraphContainers.lean",
+          "line": 1477
+        },
+        {
+          "decl": "FrontierSplit.HypergraphContainers.yang_deferred_constraint_container_counting",
+          "file": "FrontierSplit/HypergraphContainers.lean",
+          "line": 1534
+        },
+        {
+          "decl": "FrontierSplit.HypergraphContainers.yang_deferred_z7_ap3_c7_strict_gain",
+          "file": "FrontierSplit/HypergraphContainers.lean",
+          "line": 1639
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "151fcee3727425a71cb778849ab6f7a63e2a29f2",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes the deterministic finite-list 2-graph and 3-uniform Scythe container theorems and two-stage deferred-constraint framework; general r-uniform asymptotic container constants and sparse random transference bounds remain outside this module."
+      ],
+      "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
+    },
+    {
+      "n": 347,
+      "archive_id": "0TH-2026-102",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Cleared-integer biased (1:q) Beck Maker-Breaker criteria, Erdos-Selfridge, all-(n,k) k-AP thresholds, and exact b*(AP_3(5)) = 2",
+      "statement": "Proves zero-axiom mutual exclusivity ([propext]) for biased (1:q) Maker-Breaker games, cleared-integer Beck (1981) Breaker (|H| < (q+1)^(k-1)) and pair-degree Maker potential criteria, Erdos-Selfridge (1973) with sharp 2^(k-1) control, exact |AP_k(n)| closed form and n-independent pair-degree Delta_2(AP_k(n)) <= C(k,2), explicit all-(n,k) biased k-AP Breaker (q = Omega(n^(2/(k-1)))) and Maker (q = O(n^(1/(k-1)))) thresholds, and the exact pure-kernel transition b*(AP_3(5)) = 2.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI run 51446102956 (exclusivity and exact n=5 transition strictly choice-free) and 70 exact checks (including minimax solver) in verify_frontier_split.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierSplit.beck_uniform_biased_breaker_win",
+          "file": "FrontierSplit/BiasedMakerBreaker.lean",
+          "line": 596
+        },
+        {
+          "decl": "FrontierSplit.beck_uniform_biased_maker_win",
+          "file": "FrontierSplit/BiasedMakerBreaker.lean",
+          "line": 909
+        },
+        {
+          "decl": "FrontierSplit.kap_biased_breaker_win_all_nk",
+          "file": "FrontierSplit/BiasedMakerBreaker.lean",
+          "line": 1284
+        },
+        {
+          "decl": "FrontierSplit.kap_biased_maker_win_all_nk",
+          "file": "FrontierSplit/BiasedMakerBreaker.lean",
+          "line": 1298
+        },
+        {
+          "decl": "FrontierSplit.kap_biased_3ap_exact_transition_n5",
+          "file": "FrontierSplit/BiasedMakerBreaker.lean",
+          "line": 1318
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "151fcee3727425a71cb778849ab6f7a63e2a29f2",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Closes exact all-(n,k) potential-method thresholds and exact b*(AP_3(5)) = 2; closing the asymptotic exponent gap between n^(1/(k-1)) and n^(2/(k-1)) for general biased k-AP Maker-Breaker games remains open."
+      ],
+      "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
+    },
+    {
+      "n": 348,
+      "archive_id": "0TH-2026-102",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Universal non-abelian subgroup-coset transfer, Sabatini class-2 bound, all-moduli Heis_3(Z/pZ) & D_{2m} transfers, and S_3 left-coset separation",
+      "statement": "Proves universal finite-group subgroup-coset k-progression transfer |H||S| <= |G|R_H, Sabatini (arXiv:2611.14464) class-2 nilpotent commutator order bound |G| <= |A||D|^r and abelian-subgroup transfer, unconditional all-moduli transfers on Heis_3(Z/pZ) (all p >= 2) and dihedral groups D_{2m} (all m >= 1), and a pure-kernel S_3 refutation proving left-coset invariance holds for geometric 3-APs (6 vs 6) but fails for equation-style 3-APs (eq3AP(gH) = 0, |gH| = 3 > 2 = r_3^eq(H)).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI run 51446102956 (S_3 separation and ~IsClass2(S_3) control strictly choice-free) and 23 exact checks in verify_frontier_split.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierSplit.nonabelian_subgroup_coset_transfer",
+          "file": "FrontierSplit/SabatiniNonAbelianTransfer.lean",
+          "line": 161
+        },
+        {
+          "decl": "FrontierSplit.sabatini_class2_abelian_transfer",
+          "file": "FrontierSplit/SabatiniNonAbelianTransfer.lean",
+          "line": 556
+        },
+        {
+          "decl": "FrontierSplit.sabatini_heisenberg_all_moduli_transfer",
+          "file": "FrontierSplit/SabatiniNonAbelianTransfer.lean",
+          "line": 922
+        },
+        {
+          "decl": "FrontierSplit.sabatini_dihedral_all_m_transfer",
+          "file": "FrontierSplit/SabatiniNonAbelianTransfer.lean",
+          "line": 1178
+        },
+        {
+          "decl": "FrontierSplit.nonabelian_eq_vs_prog_left_coset_S3",
+          "file": "FrontierSplit/SabatiniNonAbelianTransfer.lean",
+          "line": 1218
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "151fcee3727425a71cb778849ab6f7a63e2a29f2",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Proves exact finite subgroup-coset and class-2 transfer bounds and the S_3 eq-vs-prog separation; general asymptotic progression-free phase boundaries in arbitrary non-abelian groups remain open."
+      ],
+      "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
+    },
+    {
+      "n": 349,
+      "archive_id": "0TH-2026-102",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "N=3..10 threshold-edge 3-AP supersaturation shockwave, all-k Varnavides, asymmetric 4-AP U^3 decoupling, and universal 1/196 off-diagonal avoidance",
+      "statement": "Certifies the exact pure-kernel N=3..10 threshold-edge 3-AP supersaturation shockwave f_3(N, r_3(N)+1) = (1,2,4,2,1,1,2,1) alongside exact linear and all-k Varnavides-Ruzsa quadratic supersaturation, proves exact asymmetric 4-AP U^3 decoupling T_4(f_0,f_1,f_2,f_3)^8 <= N^12 U^3(f_3)^8 for all gcd(6,N) = 1, certifies the first-prime Z/5Z off-diagonal 4-AP overtake (90 > 81 = 3^4), and constructs constant-density cyclic off-diagonal 4-AP-avoiding quadruples of density 1/8 (all even N) and >= 1/196 (all N >= 4).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI run 51446102956 (shockwave, Z/5Z overtake, and Z/6Z coprimality control strictly choice-free) and 51 exact checks in verify_frontier_split.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierSplit.supersat_edge_shockwave_N3_to_10",
+          "file": "FrontierSplit/SupersaturationAndOffDiag.lean",
+          "line": 257
+        },
+        {
+          "decl": "FrontierSplit.varnavides_all_k_quadratic_supersaturation",
+          "file": "FrontierSplit/SupersaturationAndOffDiag.lean",
+          "line": 504
+        },
+        {
+          "decl": "FrontierSplit.asymmetric_4ap_u3_decoupling",
+          "file": "FrontierSplit/SupersaturationAndOffDiag.lean",
+          "line": 772
+        },
+        {
+          "decl": "FrontierSplit.offdiag_4ap_overtake_z5",
+          "file": "FrontierSplit/SupersaturationAndOffDiag.lean",
+          "line": 1316
+        },
+        {
+          "decl": "FrontierSplit.offdiag_4ap_const_196th_all_N",
+          "file": "FrontierSplit/SupersaturationAndOffDiag.lean",
+          "line": 1381
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "151fcee3727425a71cb778849ab6f7a63e2a29f2",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Threshold-edge shockwave is exhaustively certified for N = 3..10 and asymmetric decoupling requires gcd(6,N) = 1 (explicit Z/6Z counterexample included); quasipolynomial r_4(N) over Z and Erdos #142 remain open."
+      ],
+      "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
+    },
+    {
+      "n": 350,
+      "archive_id": "0TH-2026-102",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "Zero-log entropic U^3/U^4 KL positivity vs Z/11Z linear spectral failure and Gauss-sum-free all-odd-prime Knapp paraboloid identities",
+      "statement": "Builds a zero-real zero-log pure-Nat exponentiated Shannon/Gibbs/CMI engine deriving 3D Loomis-Whitney (|S|^2 <= M_xy M_yz M_xz) and universal entropic U^3/U^4 KL positivity for all N >= 1, contrasted against pure-kernel Z/11Z linear spectral failure (T_4(chi_11) = -40, T_4(s_{Q11}) = -39), and proves via an elementary Gauss-sum-free two-case argument for every odd prime p >= 3 that Hiep Han discrete Knapp paraboloid Lambda_p in F_p^5 satisfies |Lambda_p| = p^4, E_2(Lambda_p) = p^11+p^8-p^7, and #3AP(Lambda_p) = p^7+p^6-p^5.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI run 51446102956 (Z/11Z spectral failure and p=2 negative control strictly choice-free) and 24 exact checks plus live kernel tamper test in verify_frontier_split.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierSplit.exact_loomis_whitney_3d",
+          "file": "FrontierSplit/EntropicGowersAndKnappCap.lean",
+          "line": 626
+        },
+        {
+          "decl": "FrontierSplit.entropic_u3_4ap_kl_nonneg",
+          "file": "FrontierSplit/EntropicGowersAndKnappCap.lean",
+          "line": 781
+        },
+        {
+          "decl": "FrontierSplit.linear_spectral_positivity_fails_4ap_z11",
+          "file": "FrontierSplit/EntropicGowersAndKnappCap.lean",
+          "line": 858
+        },
+        {
+          "decl": "FrontierSplit.knapp_paraboloid_energy_all_primes",
+          "file": "FrontierSplit/EntropicGowersAndKnappCap.lean",
+          "line": 1569
+        },
+        {
+          "decl": "FrontierSplit.knapp_paraboloid_ap3_all_primes",
+          "file": "FrontierSplit/EntropicGowersAndKnappCap.lean",
+          "line": 2410
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "151fcee3727425a71cb778849ab6f7a63e2a29f2",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Proves exact zero-log entropic U^3/U^4 KL positivity and all-odd-prime Knapp paraboloid moments (with p=2 failure N_4(2) = 8 != 10 certified); quantitative entropic inverse U^3/U^4 theorems over Z and asymptotic triangle-removal thresholds remain open."
+      ],
+      "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
     }
   ],
-  "updated_utc": "2026-12-23T20:20:04Z"
+  "updated_utc": "2026-12-23T21:55:00Z"
 }
