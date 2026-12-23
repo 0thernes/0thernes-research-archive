@@ -218,9 +218,9 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-076"]["lean_verification"]["audited_theorems"] == 64
     assert papers["0TH-2026-076"]["preservation"]["software_heritage"] == "swh:1:rev:eeb17d779e75be9c4c3d4d7823feea70e9c52983"
     assert papers["0TH-2026-075"]["slug"] == "pauli-contextuality-atlas"
-    assert papers["0TH-2026-075"]["version"] == "v4.0.0"
-    assert papers["0TH-2026-075"]["lean_verification"]["audited_theorems"] == 30
-    assert papers["0TH-2026-075"]["preservation"]["software_heritage"] == "swh:1:snp:0eb4b4619886763fbe40c76fceaac1a58545270d"
+    assert papers["0TH-2026-075"]["version"] == "v6.0.0"
+    assert papers["0TH-2026-075"]["lean_verification"]["audited_theorems"] == 38
+    assert papers["0TH-2026-075"]["preservation"]["software_heritage"] == "swh:1:snp:4c96d3e3d9a3621d419725a042d102cdf23e4d61"
     assert papers["0TH-2026-074"]["slug"] == "erdos-142-battlespace-campaign-v64"
     assert papers["0TH-2026-074"]["version"] == "v1.0.0"
     assert papers["0TH-2026-074"]["lean_verification"]["audited_theorems"] == 34

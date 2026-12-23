@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T17:24:42Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 151 (`39` exact pin match, `108` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T17:24:42Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 151 (`39` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -132,7 +132,7 @@
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/50744269971) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
-| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `ff10dc891d` | `fdb57b3520` | `v6.0.0` | [`in_progress`](https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51392655585) | `AHEAD_OF_PIN` |
+| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `fdb57b3520` | — | `v6.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `5c4a55e411` | `80fbdd859a` | `v3.9.0` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/51217763656) | `AHEAD_OF_PIN` |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `47bd84811a` | `6aeae4da9d` | `v2.3.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/51217769804) | `AHEAD_OF_PIN` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
