@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 100,
+    "tier1_papers": 101,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 174,
-    "unique_public_repositories": 154,
-    "pinned_submodules": 116,
+    "total_entries": 175,
+    "unique_public_repositories": 155,
+    "pinned_submodules": 117,
     "exact_pin_match": 41,
     "ahead_of_pin": 106,
     "historical_archived": 4,
@@ -1667,6 +1667,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "archive_ids": [
+        "0TH-2026-101"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

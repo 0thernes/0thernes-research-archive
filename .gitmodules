@@ -346,3 +346,6 @@
 [submodule "repos/erdos-142-pfr-bohr-skew-corners-and-paley-chains"]
 	path = repos/erdos-142-pfr-bohr-skew-corners-and-paley-chains
 	url = https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains.git
+[submodule "repos/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns"]
+	path = repos/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns
+	url = https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns

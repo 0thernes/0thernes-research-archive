@@ -17405,7 +17405,303 @@
         "Quasipolynomial skew-corner bounds are in Jaber-Lovett-Ostuni (2024); beating constant density for r_4(N) requires moving beyond bounded-round SA_R2 into quadratic/U^3 structure."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 336,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-HUBICKA-FINK-HJ-FOLKMAN-AND-SUMSET-EXTRACTION",
+      "status": "ACTIVE",
+      "title": "Constructive FIN_k tetris algebra, all-(A,r,d) Hales-Jewett, Folkman finite-sums, Hubicka (Dec 2026) ultrafilter-free FIN_k largeness, and quantitative finite sumset extraction",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 (0 ultrafilters): exact |FIN_k(n)| = (k+1)^n - k^n and disjoint-support tetris homomorphism, constructive all-(A,r,d) Hales-Jewett, off-diagonal & integer-sum Folkman for all (m,r), Hubicka (Dec 2026, arXiv:2612.25362) hereditary IsLarge finite partition regularity and lower-level shift insensitivity, and exact finite sumset extraction |A|^s <= N^(s-1)|B_2| over Z/NZ and |A|(|A|-1) <= 2(N-1)|B_2| over N.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution and exact-integer oracle scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.HubickaFinK.finK_cardinality_sub",
+          "file": "OmniFrontier/HubickaFinKAndProofMining.lean",
+          "line": 213
+        },
+        {
+          "decl": "OmniFrontier.HubickaFinK.hales_jewett_dim_d",
+          "file": "OmniFrontier/HubickaFinKAndProofMining.lean",
+          "line": 1111
+        },
+        {
+          "decl": "OmniFrontier.HubickaFinK.folkman_integer_finite_sums_all_m_r",
+          "file": "OmniFrontier/HubickaFinKAndProofMining.lean",
+          "line": 1815
+        },
+        {
+          "decl": "OmniFrontier.HubickaFinK.hubicka_fink_lower_level_insensitivity",
+          "file": "OmniFrontier/HubickaFinKAndProofMining.lean",
+          "line": 2210
+        },
+        {
+          "decl": "OmniFrontier.HubickaFinK.quantitative_finite_sumset_extraction_cyclic",
+          "file": "OmniFrontier/HubickaFinKAndProofMining.lean",
+          "line": 2577
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Full infinite Gowers FIN_k theorem and infinite positive-density sumset extraction B_1+B_2 (Moreira-Richter-Robertson) are downstream consumers not separately claimed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 337,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-BOCHNER-DELSARTE-PALEY-AND-15-EXACT-CUBIC-SARKOZY",
+      "status": "ACTIVE",
+      "title": "Bochner-Delsarte PSD duality, pure-integer Bose-Mesner and Paley |A|^2 <= p Sarkozy bounds, and 15 exact cubic-Sarkozy extremals",
+      "statement": "Proves purely in Int/Nat with zero complex numbers: cyclic Bochner-Delsarte LP duality |A| sum w <= N w(0), Bose-Mesner all-k-power bound |A|^2 |H|^2 <= (p-|H|)(p-|A|)^2, sharp Paley bound |A|^2 <= p for every symmetric index-2 subgroup via ||(2M_H+I)v||^2 = p||v||^2, |A|<=1 when -1 is a non-residue, constant-density pZ/p^kZ barrier, and pure-kernel (0 native_decide) exact cubic-Sarkozy extremals across 15 moduli N=7..19, 25, 31 (3,4,4,1,1,2,4,3,1,4,1,4,4, 5, and non-AP 6 at p=31).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution (0 native_decide across all 15 moduli) and exact-integer branch-and-bound cross-check in scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.BochnerDelsarte.bochner_delsarte_dual_bound",
+          "file": "OmniFrontier/BochnerDelsarteDualSarkozy.lean",
+          "line": 169
+        },
+        {
+          "decl": "OmniFrontier.BochnerDelsarte.all_k_power_sarkozy_fp_bound",
+          "file": "OmniFrontier/BochnerDelsarteDualSarkozy.lean",
+          "line": 1359
+        },
+        {
+          "decl": "OmniFrontier.BochnerDelsarte.paley_sarkozy_sharp_sqrt_p_bound",
+          "file": "OmniFrontier/BochnerDelsarteDualSarkozy.lean",
+          "line": 1624
+        },
+        {
+          "decl": "OmniFrontier.BochnerDelsarte.prime_power_ring_constant_density_kth_power_free",
+          "file": "OmniFrontier/BochnerDelsarteDualSarkozy.lean",
+          "line": 2442
+        },
+        {
+          "decl": "OmniFrontier.BochnerDelsarte.exact_cubic_sarkozy_15_moduli",
+          "file": "OmniFrontier/BochnerDelsarteDualSarkozy.lean",
+          "line": 2996
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact cyclic cubic-Sarkozy classification covers N in {7..19, 25, 31}; larger moduli N > 31 remain open computational targets."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 338,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-NOF-CFL-FOOTNOTE4-SEPARATION-AND-BNS-MIXING",
+      "status": "ACTIVE",
+      "title": "3-party & 4-party NOF Chandra-Furst-Lipton corners reductions, [0,4N] converse cylinder cover, all-(n,k) Footnote-4 exponential separation, and BNS mixing",
+      "statement": "Formalizes in zero-Mathlib Lean 4.36.0: deterministic 3-party and 4-party NOF protocol cylinder partitions yielding M^2 <= 2^c c_2 and M^3 <= 2^c c_3, exact converse lifting any 3-AP-free T-coloring of [0,4N] to an Exactly-N 3-cylinder cover, all-(n,k) exact exponential separation on the Kelley-Lyu (arXiv:2505.01587) Footnote-4 tensor (box3Norm8 = N^6 vs slice M_z M_z^T = N I and gridNormK2k = Schatten2k = N^(k+1)), and exact K_3/C_4/Babai-Nisan-Szegedy discrepancy T^8 <= N^18 box3Norm8.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution and exact-integer oracle scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.NOFGridNorm.nof3_exactly_N_corners_lower_bound",
+          "file": "OmniFrontier/NOFGridNormAndMatrixMixing.lean",
+          "line": 279
+        },
+        {
+          "decl": "OmniFrontier.NOFGridNorm.ap3_free_coloring_to_nof3_cylinder_cover",
+          "file": "OmniFrontier/NOFGridNormAndMatrixMixing.lean",
+          "line": 346
+        },
+        {
+          "decl": "OmniFrontier.NOFGridNorm.nof4_exactly_N_3d_corners_lower_bound",
+          "file": "OmniFrontier/NOFGridNormAndMatrixMixing.lean",
+          "line": 631
+        },
+        {
+          "decl": "OmniFrontier.NOFGridNorm.footnote4_u3_vs_u2k_exponential_separation",
+          "file": "OmniFrontier/NOFGridNormAndMatrixMixing.lean",
+          "line": 800
+        },
+        {
+          "decl": "OmniFrontier.NOFGridNorm.nof3_cylinder_discrepancy_box3_bound",
+          "file": "OmniFrontier/NOFGridNormAndMatrixMixing.lean",
+          "line": 1170
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes deterministic NOF protocol lower bounds, converse cylinder cover, Footnote-4 witness, and BNS mixing; full Kelley-Lyu sifting iteration for k >= 4 parties is out of scope."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 339,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-NONCLASSICAL-US-QUANTUM-STABILIZER-AND-4D-RANK",
+      "status": "ACTIVE",
+      "title": "All-k dyadic and ternary non-classical carry towers, quantum stabilizer U^3 rigidity (CCZ 11/32), and 4D PR_4=1 vs SR_4=N separation",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact dyadic carry differences (2^k | Delta^(k+1) wt_2, Delta_1^k wt_2(0) = (-2)^(k-1), 2^k nmid) and ternary tower (3^k | Delta^(2k) wt_3, 3^k nmid Delta_(e0)^(2k-1) wt_3(0)) for all n,k >= 1; exact all-n quantum identity stabMoment4 n psi = 2^n gowersU3Norm8 n psi, +/-1 stabilizer rigidity, 3-qubit CCZ magic gap 11264/32768 = 11/32; and all-N 4D separation PR_4(I_N tensor I_N) = 1 vs SR_4(I_N tensor I_N) = N.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution and exact-integer oracle scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.NonClassicalUs.dyadic_nonclassical_sharp_all_k",
+          "file": "OmniFrontier/NonClassicalUsAndStabilizerBridge.lean",
+          "line": 149
+        },
+        {
+          "decl": "OmniFrontier.NonClassicalUs.ternary_nonclassical_sharp_all_k",
+          "file": "OmniFrontier/NonClassicalUsAndStabilizerBridge.lean",
+          "line": 388
+        },
+        {
+          "decl": "OmniFrontier.NonClassicalUs.stabilizer_moment_eq_gowers_u3_all_n",
+          "file": "OmniFrontier/NonClassicalUsAndStabilizerBridge.lean",
+          "line": 695
+        },
+        {
+          "decl": "OmniFrontier.NonClassicalUs.ccz_magic_state_exact_gap_11_32",
+          "file": "OmniFrontier/NonClassicalUsAndStabilizerBridge.lean",
+          "line": 933
+        },
+        {
+          "decl": "OmniFrontier.NonClassicalUs.partition_rank_4d_vs_slice_rank_exact_N",
+          "file": "OmniFrontier/NonClassicalUsAndStabilizerBridge.lean",
+          "line": 1078
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Proves exact non-classical carry-phase towers, quantum stabilizer U^3 bridge, and 4D PR vs SR separation; full Tao-Ziegler U^s inverse theorem is not claimed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 340,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-ABELIAN-CODE-SUBMODULARITY-DCORNER-MATROID-ADELIC",
+      "status": "ACTIVE",
+      "title": "Abelian product-code projection submodularity, universal d-corner non-MDS cut-rank law, Rado-Edmonds matroid greedy optimality, and adelic v_p 3-AP scale lock",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact Lagrange identity |C| = |pi_S|*|K_S|, multiplicative projection submodularity |pi_(S U T)|*|pi_(S cap T)| <= |pi_S|*|pi_T|, and cut-rank divisibility for all finite abelian product codes; universal d-corner single-vertex surjectivity, two-vertex global rigidity, and strict non-MDS deficit m^(d+1) < m^(2d) for all d >= 3, m >= 2; Lovasz-extension Abel summation-by-parts and Rado-Edmonds matroid greedy optimality; and adelic v_p ultrametric & odd-prime 3-AP scale lock.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution and exact-integer oracle scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.ATGSubmodularity.abelian_code_projection_submodular",
+          "file": "OmniFrontier/ATGSubmodularityAndExteriorMatroids.lean",
+          "line": 641
+        },
+        {
+          "decl": "OmniFrontier.ATGSubmodularity.d_corner_code_cut_rank_law",
+          "file": "OmniFrontier/ATGSubmodularityAndExteriorMatroids.lean",
+          "line": 829
+        },
+        {
+          "decl": "OmniFrontier.ATGSubmodularity.rado_edmonds_matroid_greedy_optimal",
+          "file": "OmniFrontier/ATGSubmodularityAndExteriorMatroids.lean",
+          "line": 1048
+        },
+        {
+          "decl": "OmniFrontier.ATGSubmodularity.ultrametric_triangle_and_3ap_scale_lock",
+          "file": "OmniFrontier/ATGSubmodularityAndExteriorMatroids.lean",
+          "line": 1309
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Proves the finite exact algebraic-combinatorial cores of abelian-code submodularity, d-corner cut rank, matroid greedy optimality, and v_p scale lock; general exterior-algebra cohomology is out of scope."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 341,
+      "archive_id": "0TH-2026-101",
+      "key": "OMNIFRONTIER-SOVEREIGN-BEHREND-MULTIPLICATIVE-AND-PARABOLA-SHELLS",
+      "status": "ACTIVE",
+      "title": "Sovereign digit-curvature Behrend sets, multiplicative prime-encoding 3-AP/k-AP exports, and simultaneous parabola + 3-AP-free curved lattice shells",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 with zero external preprint dependencies: sovereign digit-curvature Behrend construction (d(B-1)^2+1)|S| >= B^d in [0,(2B-1)^d), prime-exponent multiplicative exports yielding geometric-3-AP-free and general geometric-k-AP-free sets in N_+ (with 0-axiom 6-element witness [12,18,20,45,50,75]), and curved lattice shells (d B(B-1)+1)|S_shell| >= B^(2d) simultaneously avoiding all c >= 0 generalized parabolas (x,y), (x+h, y+ch^2+k), (x+2h, y+4ch^2+2k) including linear 3-APs (c=0) and unit parabolas (c=1).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51428587467 passing leanchecker --fresh Solution and exact-integer oracle scripts/verify_omnifrontier.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "OmniFrontier.SovereignBehrend.sovereign_digit_curvature_behrend",
+          "file": "OmniFrontier/SovereignBehrendMultiplicativeAndExtremals.lean",
+          "line": 370
+        },
+        {
+          "decl": "OmniFrontier.SovereignBehrend.multiplicative_3ap_free_behrend_export",
+          "file": "OmniFrontier/SovereignBehrendMultiplicativeAndExtremals.lean",
+          "line": 596
+        },
+        {
+          "decl": "OmniFrontier.SovereignBehrend.multiplicative_kap_free_general_export",
+          "file": "OmniFrontier/SovereignBehrendMultiplicativeAndExtremals.lean",
+          "line": 727
+        },
+        {
+          "decl": "OmniFrontier.SovereignBehrend.parabola_and_3ap_free_curved_lattice_shell",
+          "file": "OmniFrontier/SovereignBehrendMultiplicativeAndExtremals.lean",
+          "line": 837
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "6fc024f65039c5024b865a7e189b9ada12672aa4",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Proves exact finite pigeonhole shell inequalities for all (B, d); real-analytic asymptotic optimization exp(-c sqrt(log N)) follows by standard parameter choice."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-23T19:28:00Z"
+  "updated_utc": "2026-12-23T20:20:04Z"
 }
