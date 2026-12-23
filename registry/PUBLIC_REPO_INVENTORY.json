@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T20:28:09Z",
+  "synced_utc": "2026-12-23T21:24:41Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -154,7 +154,7 @@
       "description": "Zero-Mathlib Lean 4 results extending Vinciguerra's register-program paper (arXiv:2609.18692): a prime-field digit-sum characterisation of two-register passive programs (formal-polynomial model) and explicit three-register programs improving a powering exponent bound. Not peer reviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T19:12:31Z",
+      "pushed_at": "2026-12-23T21:18:39Z",
       "homepage": "https://0thernes.github.io/catalytic-register-frontiers/",
       "latest_release": null,
       "archive_registered": true,

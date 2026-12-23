@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T20:28:09Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 155 (`45` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T21:24:41Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 155 (`44` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -16,8 +16,8 @@
 | [`autophage`](https://github.com/0thernes/autophage) | `0TH-BUILD-009` | Tier II | `1956c2cc54` | `0cc9a0cadf` | `v1.4.0` | [`success`](https://github.com/0thernes/autophage/actions/runs/47025449379) | `AHEAD_OF_PIN` |
 | [`barker-hadamard-frontier`](https://github.com/0thernes/barker-hadamard-frontier) | `0TH-2026-029` | Tier I | `28f7666947` | `1769864985` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/barker-hadamard-frontier/actions/runs/50242550167) | `AHEAD_OF_PIN` |
 | [`beast-civilization`](https://github.com/0thernes/beast-civilization) | `0TH-BUILD-017` | Tier II | `ccb67a8f60` | `52a239c18c` | `v1.0.0` | [`success`](https://github.com/0thernes/beast-civilization/actions/runs/47026350806) | `AHEAD_OF_PIN` |
-| [`black-hole-simulation-lab`](https://github.com/0thernes/black-hole-simulation-lab) | `0TH-BUILD-006` | Tier II | `050455db86` | `5e49e2ceaf` | `main+research-branch` | — | `AHEAD_OF_PIN` |
-| [`catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) | `0TH-2026-010` | Tier I | `db0b466851` | `db0b466851` | `v2.0.0` | [`success`](https://github.com/0thernes/catalytic-register-frontiers/actions/runs/51415844882) | `EXACT_PIN_MATCH` |
+| [`black-hole-simulation-lab`](https://github.com/0thernes/black-hole-simulation-lab) | `0TH-BUILD-006` | Tier II | `050455db86` | `5e49e2ceaf` | `main+research-branch` | [`success`](https://github.com/0thernes/black-hole-simulation-lab/actions/runs/46047521068) | `AHEAD_OF_PIN` |
+| [`catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) | `0TH-2026-010` | Tier I | `db0b466851` | `af3196d5b6` | `v3.0.0` | [`in_progress`](https://github.com/0thernes/catalytic-register-frontiers/actions/runs/51440443166) | `AHEAD_OF_PIN` |
 | [`cayley-dickson-terrace-frontier`](https://github.com/0thernes/cayley-dickson-terrace-frontier) | `0TH-2026-019` | Tier I | `0ea58439e9` | `7e2a03df34` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/cayley-dickson-terrace-frontier/actions/runs/47286289830) | `AHEAD_OF_PIN` |
 | [`cellular-engine-omega`](https://github.com/0thernes/cellular-engine-omega) | `0TH-BUILD-008` | Tier II | `4b257af5f2` | `bf7391d104` | `v5.3.0` | [`success`](https://github.com/0thernes/cellular-engine-omega/actions/runs/46044870801) | `AHEAD_OF_PIN` |
 | [`cellulogonic-mecha`](https://github.com/0thernes/cellulogonic-mecha) | `0TH-BUILD-001` | Tier II | `d033ab025e` | `da99b117f8` | `v1.6.0` | [`success`](https://github.com/0thernes/cellulogonic-mecha/actions/runs/46044888462) | `AHEAD_OF_PIN` |
