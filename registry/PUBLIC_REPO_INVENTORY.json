@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T18:27:26Z",
+  "synced_utc": "2026-12-23T19:25:53Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -154,7 +154,7 @@
       "description": "Zero-Mathlib Lean 4 results extending Vinciguerra's register-program paper (arXiv:2609.18692): a prime-field digit-sum characterisation of two-register passive programs (formal-polynomial model) and explicit three-register programs improving a powering exponent bound. Not peer reviewed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-11-28T04:43:01Z",
+      "pushed_at": "2026-12-23T19:12:31Z",
       "homepage": "https://0thernes.github.io/catalytic-register-frontiers/",
       "latest_release": null,
       "archive_registered": true,
@@ -730,7 +730,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T15:39:29Z",
+      "pushed_at": "2026-12-23T19:23:49Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -857,6 +857,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "repository": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization: Erdos #142 meta-barriers, U^{2,2r}/U^{3,2r} sifting & Yao Zhi energy, mixed VdW primality iff, additive flag-SOS multiplicity lifts, odd-k=5 A_5 & Rudin energy",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T19:22:08Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-next-100-frontiers-and-sharper-bounds",
       "repository": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds",
       "description": "Erd\u0151s #142 research collection M001\u2013M100. Lean 4 modules and two papers on progression-free sets, including lower and upper estimates for lengths 3 through 7.",
@@ -903,6 +915,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "repository": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "description": "Zero-Mathlib Lean 4 formalization of PFR over F_2^n (Marton's Conjecture), Bourgain Regular Bohr Sets & Kelley-Meka Spectral Positivity + Croot-Sisask on Z/NZ, Krachun (2026) Multi-Prime Paley Chains > 3/4, Skew-Corner Extremals, and 4-AP Sherali-Adams Round-2 Duals (0TH-2026-099)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T19:24:21Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-planar-notch-obstruction",
@@ -1025,6 +1049,18 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "repository": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "description": "Wave-6 Sovereign Additive Combinatorics Suite (0TH-2026-098, R317-R321): All-5-Pattern alpha^8 Anisotropic Varieties, Natural Barriers, Flag-Algebra PSD Duals, Rosa/Cameron-Erdos, Korsky-Zhi-Rudin in Zero-Mathlib Lean 4.36.0",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T19:01:52Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-unconditional-analytic-crowns",
       "repository": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
       "description": "Five-pillar zero-Mathlib Lean 4.36.0 unconditional analytic, preprint, sub-square-root (Erdos #160 h(N)<=N^(1/4+eps)), and exact extremal crowns (Heis_3(F_5)=25, c_3(Z/3Z)=18, M_MF(4)=13, Paley 449..521, C_{4k+1} D=4 & D=8 Shannon) for Erdos #142",
@@ -1102,7 +1138,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T18:03:43Z",
+      "pushed_at": "2026-12-23T19:15:29Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2357,6 +2393,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
