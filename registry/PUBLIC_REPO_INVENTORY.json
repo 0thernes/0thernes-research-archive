@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T01:23:59Z",
+  "synced_utc": "2026-12-23T02:26:54Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -397,8 +397,8 @@
       "pushed_at": "2026-12-23T01:21:31Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-all-order-lasserre",
@@ -545,6 +545,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-battlespace-campaign-v67",
+      "repository": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "description": "Seventeen-Metric Sovereign Zero-Mathlib Lean 4.36.0 Formalization Across the Erd\u0151s #142 Battlespace (Tier-5/6/7 Rankin, All-b Odd-Cycle Shannon Capacity C17..C45, Consecutive Paley-S\u00e1rk\u00f6zy Primes 269..401, 10 Non-Abelian Groups incl. F21, Mod-4 Saturation 800N<=1003m^2+800, 4-AP ILP Refutation, Erdos #160 h(23^t)<=7^t)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:35:18Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-beal-order3-jet-windows",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "description": "Cubic residues, Witt vectors, logarithmic windows and Vandermonde duality for Erd\u0151s #142. Lean 4 proofs and exact arithmetic checks distinguish 252 maximal minors from 1,024 cuts across nine regimes.",
@@ -677,12 +689,24 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-five-singularities-s1-s5",
+      "repository": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization across the Five Grand Singularities (S1-S5) for Erdos #142: exact c2(Z/7)=22 & c2(F2^3)=24, 20 cubic/quartic Sarkozy primes, Z[i] Gowers towers, UT4/UT5, QRat #142 bridge, and D=8 Shannon records C41/C45/C49.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:25:03Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-frontier-dossier",
       "repository": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T01:07:49Z",
+      "pushed_at": "2026-12-23T02:09:03Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -725,6 +749,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-m03-f5-r4-effective",
+      "repository": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "description": "Zero-Mathlib Lean 4.36.0 effective r_4(F_5^n) sublinear bound, U^3 inverse theorem, Bilinear Schur norm, zero-Fourier spectral positivity, B18 catch, and sharp (Z/4Z)^n torsion threshold (Erdos #142 M03/M18)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:45:02Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-m03-shared-shift-draft",
       "repository": "https://github.com/0thernes/erdos-142-m03-shared-shift-draft",
       "description": "M03 v6 fixed-finite-field working paper (What Three-Term Counts on Intersections Detect) with zero-Mathlib Lean 4.36.0 & exact Python companion checks. Unrefereed; Erd\u0151s #142 remains open.",
@@ -745,8 +781,8 @@
       "pushed_at": "2026-12-23T01:18:27Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-mb5-minimax-lean4",
@@ -785,6 +821,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-ops10-to-21-campaign-v67",
+      "repository": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization across 13 frontier operations (OP-10..OP-21) of Erdos Problem #142: Peluse PET U^3 control, pure-kernel c_2(Z/7Z)=22, golden-ratio F_5^n Fourier Prop 5.3, Lovett rank separation, Step-3 BCH, Tier-7 Rankin k=65..128, and pure-integer Shannon/GGMT entropy",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:32:18Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-planar-notch-obstruction",
       "repository": "https://github.com/0thernes/erdos-142-planar-notch-obstruction",
       "description": "Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential Lebesgue-outer-measure arbitrary-deletion lower bounds.",
@@ -815,6 +863,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-22T07:55:23Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-ten-frontiers-sweep",
+      "repository": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "description": "Zero-Mathlib Lean 4.36.0 Ten-Frontier Battlespace Formalization Sweep for Erd\u0151s Problem #142 (F1, F3, F4, F5, F7, F8, F9, F10, F11, F12) \u2014 82 audited crowns, leanchecker --fresh PASS, zero-float oracle, AMS-LaTeX white paper. Erd\u0151s #142 remains OPEN.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T01:47:00Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -886,7 +946,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T01:16:46Z",
+      "pushed_at": "2026-12-23T02:16:29Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1714,7 +1774,7 @@
       "description": "100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T00:06:34Z",
+      "pushed_at": "2026-12-23T02:05:58Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2141,6 +2201,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
