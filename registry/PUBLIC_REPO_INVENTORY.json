@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T14:26:03Z",
+  "synced_utc": "2026-12-23T15:24:35Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -730,7 +730,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T13:36:59Z",
+      "pushed_at": "2026-12-23T15:22:52Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -929,6 +929,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "repository": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "description": "0TH-2026-096: Zero-Mathlib Lean 4 formalization of Sanders quasipolynomial Bogolyubov-Ruzsa, Bonami-Beckner & KKL, Mann-Lindstrom-Dirac, cyclic B2[2] phase dip, 3-AP supersaturation, and Cauchy-Davenport off-diagonal overtake",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T15:16:25Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "description": "Five zero-Mathlib Lean 4.36.0 pillars for Erdos #142: Furstenberg-Sarkozy Z, Peluse-Bourgain-Chang F_p + 10 exact primes 3..31, #10614 Hardy-field AST, constructive RTTV transference, Rado-Brauer Ramsey & Complete Order-6/Order-8 Corner Classification (63/63 audited decls, 0 sorry, 0 native_decide).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T14:46:34Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-seven-frontier-pillars",
       "repository": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
       "description": "Seven zero-Mathlib Lean 4.36.0 frontier pillars for Erdos #142: Kelley-Meka, Croot-Lev-Pach, Regularity-Roth-Varnavides, Hanson-Petridis + Paley p<=461, Hales-Jewett + VdW W(4,2)=35 & W(3,3)=27, Vinh ST + Sum-Product, Tier-8 & All-Tier Rankin.",
@@ -1078,7 +1102,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T13:56:38Z",
+      "pushed_at": "2026-12-23T15:17:08Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2333,6 +2357,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }

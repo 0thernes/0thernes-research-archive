@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T14:26:03Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 150 (`38` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T15:24:35Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 150 (`39` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -73,7 +73,7 @@
 | [`erdos-142-ops10-to-21-campaign-v67`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67) | `0TH-2026-081` | Tier I | `deea5e2ec2` | `deea5e2ec2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67/actions/runs/51218787591) | `EXACT_PIN_MATCH` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `80bff34dc3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/50679737423) | `AHEAD_OF_PIN` |
 | [`erdos-142-roth-shidong-heisenberg-tier8`](https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8) | `0TH-2026-093` | Tier I | `f2f52a0e76` | `f2f52a0e76` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8/actions/runs/51312981083) | `EXACT_PIN_MATCH` |
-| [`erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals`](https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals) | `0TH-2026-096` | Tier I | `9df8ee7a76` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals`](https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals) | `0TH-2026-096` | Tier I | `9df8ee7a76` | `9df8ee7a76` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals/actions/runs/51365139520) | `EXACT_PIN_MATCH` |
 | [`erdos-142-seven-frontier-pillars`](https://github.com/0thernes/erdos-142-seven-frontier-pillars) | `0TH-2026-086` | Tier I | `81ae74bbec` | `81ae74bbec` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-seven-frontier-pillars/actions/runs/51268446719) | `EXACT_PIN_MATCH` |
 | [`erdos-142-singularities-s1-s5-wave4`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4) | `0TH-2026-087` | Tier I | `b31016cef5` | `b31016cef5` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/actions/runs/51274858771) | `EXACT_PIN_MATCH` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `29f1e64233` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/51005093845) | `AHEAD_OF_PIN` |
@@ -133,7 +133,7 @@
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
 | [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `ff10dc891d` | `ff10dc891d` | `v4.0.0` | [`success`](https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51275134649) | `EXACT_PIN_MATCH` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `5c4a55e411` | `80fbdd859a` | `v3.9.0` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/51217763656) | `AHEAD_OF_PIN` |
-| [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `47bd84811a` | `6aeae4da9d` | `v2.3.0` | [`in_progress`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/51217769804) | `AHEAD_OF_PIN` |
+| [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `47bd84811a` | `6aeae4da9d` | `v2.3.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/51217769804) | `AHEAD_OF_PIN` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
 | [`promislow-fracton-amoeba`](https://github.com/0thernes/promislow-fracton-amoeba) | `0TH-2026-015` | Tier I | `17dd42bda4` | `17dd42bda4` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/promislow-fracton-amoeba/actions/runs/47455373874) | `EXACT_PIN_MATCH` |
 | [`quadirectional-topological-conduit`](https://github.com/0thernes/quadirectional-topological-conduit) | `0TH-2026-033` | Tier I | `426bbc8163` | `fcc8698a91` | `v1.0.0` | [`success`](https://github.com/0thernes/quadirectional-topological-conduit/actions/runs/47296554549) | `AHEAD_OF_PIN` |
