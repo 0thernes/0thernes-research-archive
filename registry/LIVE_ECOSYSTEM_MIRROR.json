@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 82,
+    "tier1_papers": 83,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 156,
-    "unique_public_repositories": 136,
-    "pinned_submodules": 98,
+    "total_entries": 157,
+    "unique_public_repositories": 137,
+    "pinned_submodules": 99,
     "exact_pin_match": 24,
     "ahead_of_pin": 103,
     "historical_archived": 4,
@@ -1355,6 +1355,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-m03-f5-r4-effective",
+      "repository": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "archive_ids": [
+        "0TH-2026-083"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "1a96242e3076355162e8c8a36a5cefbeb871a871",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-m03-f5-r4-effective",
+      "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
