@@ -334,3 +334,6 @@
 [submodule "repos/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals"]
 	path = repos/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals
 	url = https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals.git
+[submodule "repos/erdos-142-sarkozy-peluse-hardy-rttv-crowns"]
+	path = repos/erdos-142-sarkozy-peluse-hardy-rttv-crowns
+	url = https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns.git
