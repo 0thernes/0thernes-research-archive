@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T06:32:39Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 139 (`32` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T06:32:39Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 140 (`32` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -67,6 +67,7 @@
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/50673234727) | `AHEAD_OF_PIN` |
 | [`erdos-142-ops10-to-21-campaign-v67`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67) | `0TH-2026-081` | Tier I | `deea5e2ec2` | `deea5e2ec2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67/actions/runs/51218787591) | `EXACT_PIN_MATCH` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `80bff34dc3` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/50679737423) | `AHEAD_OF_PIN` |
+| [`erdos-142-seven-frontier-pillars`](https://github.com/0thernes/erdos-142-seven-frontier-pillars) | `0TH-2026-086` | Tier I | `81ae74bbec` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `29f1e64233` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/51005093845) | `AHEAD_OF_PIN` |
 | [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | `cd6e06f2d6` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/51005002322) | `AHEAD_OF_PIN` |
 | [`erdos-142-ten-frontiers-sweep`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep) | `0TH-2026-084` | Tier I | `350c62d9e1` | `350c62d9e1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep/actions/runs/51221684150) | `EXACT_PIN_MATCH` |

@@ -301,3 +301,6 @@
 [submodule "repos/erdos-142-karam-z4-exponential-and-extremals"]
 	path = repos/erdos-142-karam-z4-exponential-and-extremals
 	url = https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals.git
+[submodule "repos/erdos-142-seven-frontier-pillars"]
+	path = repos/erdos-142-seven-frontier-pillars
+	url = https://github.com/0thernes/erdos-142-seven-frontier-pillars.git
