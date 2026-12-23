@@ -271,3 +271,6 @@
 [submodule "repos/pauli-contextuality-atlas"]
 	path = repos/pauli-contextuality-atlas
 	url = https://github.com/0thernes/pauli-contextuality-atlas.git
+[submodule "repos/erdos-142-eleven-blindspots"]
+	path = repos/erdos-142-eleven-blindspots
+	url = https://github.com/0thernes/erdos-142-eleven-blindspots.git

@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T00:40:46Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 129 (`24` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T00:40:46Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 130 (`24` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -49,6 +49,7 @@
 | [`erdos-142-capset-deg6-unconditional-closure`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure) | `0TH-2026-060` | Tier I | `623a212bb1` | `c8704ff012` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-capset-deg6-unconditional-closure/actions/runs/50679758253) | `AHEAD_OF_PIN` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `2a0211d623` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/50677852003) | `AHEAD_OF_PIN` |
 | [`erdos-142-direct-k4-signed-asymmetric-tower`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) | `0TH-2026-065` | Tier I | `43c44edf30` | `f57c39e2b1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/50674378983) | `AHEAD_OF_PIN` |
+| [`erdos-142-eleven-blindspots`](https://github.com/0thernes/erdos-142-eleven-blindspots) | `0TH-2026-076` | Tier I | `eeb17d779e` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `380717d181` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/50678511558) | `AHEAD_OF_PIN` |
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `dc15559024` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/51005027941) | `AHEAD_OF_PIN` |
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `4a22cd8bec` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/50678921568) | `AHEAD_OF_PIN` |

@@ -10655,7 +10655,185 @@
         "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
       ],
       "check": "cd lean && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 193,
+      "archive_id": "0TH-2026-076",
+      "key": "B06-TIER7-RANKIN-K65-128-AND-BEHREND-DM2-LOCK",
+      "status": "ACTIVE",
+      "title": "First pure-kernel Tier-7 Rankin records (k = 65..128, -47.1%) and unconditional dM^2 separable-norm x^p Behrend curvature lock",
+      "statement": "For every even D = 2m >= 2, the period-3 separating half-space Phi_2(E) Delta^{2m+1} yields k-AP-free lifts at scale 3^m. At Tier 7 (D=32, scale 3^16=43,046,721), pure-kernel Lean 4 certifies C_{65..127} < 29.599875 < 56.0 and C_{128} < 26.809307 < 50.720525 (-47.1% vs classical Rankin). Independently, for every integer p >= 2 and d, M >= 1, the separable-norm bucket ratio cancels M^p identically to d*2^p*M^2, locking convex-shell Behrend bounds at exponent 1/2.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (B06_HigherKBarrierAndRecords.lean, Solution.solve_B06), VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound], Ubuntu leanchecker --fresh ElevenBlindspots & Solution (CI #51212470512), and AST-audited zero-float Python exact-rational oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Solution.solve_B06",
+          "file": "Solution.lean",
+          "line": 32
+        },
+        {
+          "decl": "ElevenBlindspots.B06.tier7_all_64_lengths_k65_to_128_certified",
+          "file": "ElevenBlindspots/B06_HigherKBarrierAndRecords.lean",
+          "line": 420
+        },
+        {
+          "decl": "ElevenBlindspots.B06.separable_norm_dM2_behrend_curvature_lock",
+          "file": "ElevenBlindspots/B06_HigherKBarrierAndRecords.lean",
+          "line": 290
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Certifies Tier-7 Rankin constants C_{65..128} and the separable-norm dM^2 lock; breaking Rankin asymptotic exponent 1/ceil(log_2 k) remains OPEN.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 194,
+      "archive_id": "0TH-2026-076",
+      "key": "B01-ORDER12-16-NONABELIAN-EXTREMALS-AND-PHASE-SPLIT",
+      "status": "ACTIVE",
+      "title": "Five exact order 12-16 non-abelian 3-AP extremals, universal p<k collapse, and exact 2:1 D_12 vs Dic_12 involution phase split",
+      "statement": "Proves universal p < k collapse in (Z/pZ)^n, (Z/4Z)^n 2-torsion parity-fiber dichotomy, all-group involution collapse and direct-product supermultiplicativity, structurally recursive proved-sound independence upper bounds, and five exact non-abelian 3-AP extremals (r_3^{prog}, r_3^{eq}): D_12(8,3), Dic_12(4,3), D_14(6,4), D_16(8,3), Q_16(6,3), witnessing the exact 2:1 D_12 vs Dic_12 involution phase split (7 vs 1 involutions).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (B01_PhaseBoundary.lean, Solution.solve_B01, adversarial_negative_controls), VerifyAxioms.lean strictly within [propext, Classical.choice, Quot.sound], Ubuntu leanchecker --fresh (CI #51212470512), and exact Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Solution.solve_B01",
+          "file": "Solution.lean",
+          "line": 19
+        },
+        {
+          "decl": "ElevenBlindspots.B01.exact_5_order12_to_16_nonabelian_certified",
+          "file": "ElevenBlindspots/B01_PhaseBoundary.lean",
+          "line": 455
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite-group exact extremals and universal structural bounds; general asymptotic non-abelian bounds remain OPEN.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 195,
+      "archive_id": "0TH-2026-076",
+      "key": "B20-B21-UT4-FOUR-LEVEL-GOWERS-AND-F13-HOMOMETRIC-SPLIT",
+      "status": "ACTIVE",
+      "title": "Pure-kernel UT_4(Z) 3-step nilpotency, strict four-level Gowers hierarchy U^2<U^3=U^4<U^5=1 on F_2^4, and prime-field F_13 homometric 4-AP separation",
+      "statement": "Certifies exact 3-step nilpotency of UT_4(Z), all-depth Host-Kra tower Delta^s(t^s) = s!, 4-stage butterfly FWHT equivalence, unconditional F_2^4 5D-cube U^5 = 1 via pigeonhole dependence, and strict four-level Gowers separation U^2(31/256) < U^3(197/512) = U^4(197/512) < U^5(1) on F_2^4. Certifies the F_13 homometric pair A={0,1,2,3,6,10} vs B={0,1,2,4,5,8} with identical linear spectrum and Lambda_3*=12 yet Lambda_4*(A)=6 vs 0, integer Pinsker control, and theta_3 = 1/(a+b).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (B20_HostKraOracle.lean, B21_EntropicU3U4Sifting.lean, Solution.solve_B20/B21), Ubuntu leanchecker --fresh (CI #51212470512), and exact-rational Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Solution.solve_B20",
+          "file": "Solution.lean",
+          "line": 55
+        },
+        {
+          "decl": "Solution.solve_B21",
+          "file": "Solution.lean",
+          "line": 64
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite-group/prime-field separations and exact algebraic laws; ergodic Z_{k-2} oracles and asymptotic U^3/U^4 entropic sifting remain OPEN.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 196,
+      "archive_id": "0TH-2026-076",
+      "key": "B03-B04-B16-B17-B18-B19-B23-STRUCTURAL-BLINDSPOT-KERNELS",
+      "status": "ACTIVE",
+      "title": "Seven structural blindspot kernels: Nil-Bohr, off-diagonal 4-AP, Varnavides, transference, skewed (0,1,2,4), cubic rank, AG(2,p) SOS",
+      "statement": "Formalizes seven structural blindspot kernels in zero-Mathlib Lean 4.36.0: discrete Bourgain nil-Bohr regularity and Heisenberg cocycle annihilation (B03); all-m asymmetric 4-AP amplification and >=25x all-prime off-diagonal separation (B04); exact integer-interval Varnavides supersaturation (B16); ||nu||_infty-free L^2-majorant transference (B17); skewed (0,1,2,4) U^3 cube-dilation and strict separations at N in {4,7,12,14} (B18); single-atom conditioned cubic regularity and F_5^2/F_7^2 bias-to-slice-rank (B19); and all-prime AG(2,p) SOS_2 < LineLP_1 < HypLP_1 duals (B23).",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (B03, B04, B16, B17, B18, B19, B23 modules; Solution.solve_B03/B04/B16/B17/B18/B19/B23), Ubuntu leanchecker --fresh (CI #51212470512), 7 negative controls, and exact Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Solution.solve_B03",
+          "file": "Solution.lean",
+          "line": 24
+        },
+        {
+          "decl": "Solution.solve_B04",
+          "file": "Solution.lean",
+          "line": 28
+        },
+        {
+          "decl": "Solution.solve_B16",
+          "file": "Solution.lean",
+          "line": 38
+        },
+        {
+          "decl": "Solution.solve_B17",
+          "file": "Solution.lean",
+          "line": 42
+        },
+        {
+          "decl": "Solution.solve_B18",
+          "file": "Solution.lean",
+          "line": 47
+        },
+        {
+          "decl": "Solution.solve_B19",
+          "file": "Solution.lean",
+          "line": 51
+        },
+        {
+          "decl": "Solution.solve_B23",
+          "file": "Solution.lean",
+          "line": 69
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "NOT_AUDITED",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite/algebraic structural blindspot closures; full asymptotic integer r_4(N)/r_k(N), analytic nil-Bohr/sparse transference, and reverse partition-rank degree D remain OPEN.",
+        "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-23T00:19:09Z"
+  "updated_utc": "2026-12-23T01:03:32Z"
 }
