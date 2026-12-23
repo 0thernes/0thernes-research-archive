@@ -128,7 +128,11 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 92
+    assert len(papers) == 93
+    assert papers["0TH-2026-093"]["slug"] == "erdos-142-roth-shidong-heisenberg-tier8"
+    assert papers["0TH-2026-093"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-093"]["lean_verification"]["audited_theorems"] == 73
+    assert papers["0TH-2026-093"]["preservation"]["software_heritage"] == "swh:1:snp:d7fc5a358751396e41855134633f9c89cf6c0af2"
     assert papers["0TH-2026-092"]["slug"] == "erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions"
     assert papers["0TH-2026-092"]["version"] == "v1.0.0"
     assert papers["0TH-2026-092"]["lean_verification"]["audited_theorems"] == 67

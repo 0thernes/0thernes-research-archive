@@ -14799,7 +14799,344 @@
         "Exact cyclic extremals are finite instances (N in {8,9,10,11,12,17}); asymptotic integer r_{0,1,2,4}(N) vs r_4(N) and Erdos Problem #142 remain OPEN worldwide."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 285,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-ZERO-ML-ROTH-1953-DYADIC-AND-KM-SIFTING",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib unconditional integer Roth's theorem (1953) via dyadic-root Fourier engine and all-p Kelley-Meka sifting",
+      "statement": "Proves Roth's theorem (1953) unconditionally over the integers Z (density increment alpha -> alpha + alpha^2/2400 yielding explicit N_0(D) with r_3(N) < N/D for every D >= 1) via a zero-Mathlib pure-rational dyadic-root Fourier engine (QRat + QTrig), alongside universal all-p Kelley-Meka (2023) spectral positivity, convolution-autocorrelation bound, and dense-fiber sifting over finite abelian groups.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.RothIntegers1953AndKMSifting + AST zero-float oracle & tamper test.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.RothIntegers1953.roth_1953_density_increment",
+          "file": "RothFrontier/RothIntegers1953AndKMSifting.lean",
+          "line": 1840
+        },
+        {
+          "decl": "RothFrontier.RothIntegers1953.roth_1953_integers_effective",
+          "file": "RothFrontier/RothIntegers1953AndKMSifting.lean",
+          "line": 2138
+        },
+        {
+          "decl": "RothFrontier.RothIntegers1953.kelley_meka_spectral_positivity_all_p",
+          "file": "RothFrontier/RothIntegers1953AndKMSifting.lean",
+          "line": 2348
+        },
+        {
+          "decl": "RothFrontier.RothIntegers1953.kelley_meka_sifting_dense_fiber",
+          "file": "RothFrontier/RothIntegers1953AndKMSifting.lean",
+          "line": 2471
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Roth (1953) density increment and Kelley-Meka spectral positivity/sifting core; explicitly credits 0TH-2026-086/088/091 for parallel zero-Mathlib Regularity and Q(i) Fourier Roth formalizations. Full Kelley-Meka exp(-c(log N)^(1/12)) integer Bohr-set bound and Erdos #142 remain open."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.RothIntegers1953AndKMSifting"
+    },
+    {
+      "n": 286,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-SHIDONG-2026-QUARTIC-ABBA-AND-BASE13-OBSTRUCTIONS",
+      "status": "ACTIVE",
+      "title": "Shi-Dong (2026) cubic-norm quartic ABBA colorings on F_p^4 and Z, base-13 obstructions, and cyclic h(29^t) <= 8^t",
+      "statement": "Formalizes in zero-Mathlib Lean 4.36.0 for every prime p >= 5 the Shi-Dong (2026, arXiv:2607.20752) cubic-norm quartic ABBA p-coloring on F_p^4 and 125p-coloring on [0, p^4), the 3-bucket Behrend 5-pattern theorem, explicit base-13 sphere obstructions exhibiting AABB (129,491,853,1215) and ABAB (148,221,294,367) 4-APs, and all-t cyclic Erdos #160 towers h(29^t) <= 8^t and h(31^t) <= 8^t.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.ShiDongErdos160Quartic + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.ShiDongErdos160.shi_dong_2026_fp4_abba_p_colors",
+          "file": "RothFrontier/ShiDongErdos160Quartic.lean",
+          "line": 861
+        },
+        {
+          "decl": "RothFrontier.ShiDongErdos160.shi_dong_2026_int_p4_abba_125p_colors",
+          "file": "RothFrontier/ShiDongErdos160Quartic.lean",
+          "line": 1052
+        },
+        {
+          "decl": "RothFrontier.ShiDongErdos160.aabb_abab_base13_sphere_obstruction",
+          "file": "RothFrontier/ShiDongErdos160Quartic.lean",
+          "line": 1556
+        },
+        {
+          "decl": "RothFrontier.ShiDongErdos160.erdos160_cyclic_29_8_all_t",
+          "file": "RothFrontier/ShiDongErdos160Quartic.lean",
+          "line": 1740
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Explicitly credits Shi-Dong (2026, arXiv:2607.20752) for the cubic-norm ABBA construction, Zach Hunter for sharper non-cyclic Erdos #160 bounds, 0TH-2026-088 for h(43^t)<=9^t & parallel h(31^t)<=8^t, and 0TH-2026-091 for unconditional all-N h(N)<=N^(1/4+eps). Exact asymptotic order of Erdos #160 remains open."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.ShiDongErdos160Quartic"
+    },
+    {
+      "n": 287,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-PURE-NAT-MARTON-PFR-4VAR-FIBRING-F2",
+      "status": "ACTIVE",
+      "title": "Zero-log pure-Nat Shannon entropy, GGMT 4-variable Marton fibring on (F_2^n)^4, and sharp F_2^n Freiman 3/2",
+      "statement": "Proves without logarithms or Mathlib in Lean 4.36.0: cleared-integer Gibbs/KL non-negativity, Shannon subadditivity, strong submodularity, and data processing; the Tao (2010)/GGMT (2023) entropic Ruzsa triangle inequality on F_2^n; the 4-variable GGMT Marton fibring submodularity inequality on (F_2^n)^4; the combinatorial-to-entropic bridge; and sharp F_2^n Freiman 3/2 subgroup closure.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.MartonPFREntropicF2 + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.MartonPFREntropicF2.nat_gibbs_kl_nonneg",
+          "file": "RothFrontier/MartonPFREntropicF2.lean",
+          "line": 278
+        },
+        {
+          "decl": "RothFrontier.MartonPFREntropicF2.ruzsa_entropy_triangle_f2",
+          "file": "RothFrontier/MartonPFREntropicF2.lean",
+          "line": 680
+        },
+        {
+          "decl": "RothFrontier.MartonPFREntropicF2.ggmt_marton_4var_submodularity_f2",
+          "file": "RothFrontier/MartonPFREntropicF2.lean",
+          "line": 899
+        },
+        {
+          "decl": "RothFrontier.MartonPFREntropicF2.marton_f2_freiman_three_halves_subgroup",
+          "file": "RothFrontier/MartonPFREntropicF2.lean",
+          "line": 1158
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes the zero-log pure-Nat information-theoretic core and 4-variable GGMT Marton fibring submodularity on (F_2^n)^4 (explicitly crediting Tao 2010 and GGMT 2023); the full GGMT C<=12 PFR iteration loop and torsion-free Z-PFR remain open here."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.MartonPFREntropicF2"
+    },
+    {
+      "n": 288,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-HEISENBERG-PENCIL-F5-PHASE-INVERSION-AND-F7-BRACKET",
+      "status": "ACTIVE",
+      "title": "Odd-prime Heisenberg pencil bound, Heis_3(F_5) phase inversion r_3^eq <= 24 < 25 = r_3^prog, r_3(F_7^2)=10, and Heis_3(F_7) bracket",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: the universal odd-prime Heisenberg pencil upper bound r_3^prog(Heis_3(F_p)) <= max(p^2, (p+1)*r_3(F_p^2)-2p) and >= p^2 lower bound; exact r_3^prog(Heis_3(F_5)) = 25 (corroborating 0TH-2026-091); strict non-abelian phase inversion 16 <= r_3^eq(Heis_3(F_5)) <= 24 < 25 (reversing Heis_3(F_3) 9 < 10); exact r_3(F_7^2) = 10; and order-343 bracket 49 <= r_3^prog(Heis_3(F_7)) <= 66.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.HeisenbergExactF5AndPencil + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.Heisenberg.heis_prog_pencil_upper_all_odd_prime",
+          "file": "RothFrontier/HeisenbergExactF5AndPencil.lean",
+          "line": 922
+        },
+        {
+          "decl": "RothFrontier.Heisenberg.heis3_f5_prog_exact_25",
+          "file": "RothFrontier/HeisenbergExactF5AndPencil.lean",
+          "line": 2066
+        },
+        {
+          "decl": "RothFrontier.Heisenberg.heis3_f5_eq_le_24_phase_inversion",
+          "file": "RothFrontier/HeisenbergExactF5AndPencil.lean",
+          "line": 2937
+        },
+        {
+          "decl": "RothFrontier.Heisenberg.plane7_r3_exact_10",
+          "file": "RothFrontier/HeisenbergExactF5AndPencil.lean",
+          "line": 4185
+        },
+        {
+          "decl": "RothFrontier.Heisenberg.heis3_f7_prog_bracket_49_to_66",
+          "file": "RothFrontier/HeisenbergExactF5AndPencil.lean",
+          "line": 4582
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Explicitly credits 0TH-2026-084 for the [25,30] bracket, 0TH-2026-085 for Heis_3(F_3) 9<10, and 0TH-2026-091 for concurrent independent proof of r_3^prog(Heis_3(F_5))=25. Exact r_3^eq(Heis_3(F_5)) in [16,24], exact r_3^prog(Heis_3(F_7)) in [49,66], and general asymptotic non-abelian r_3(G) (Sabatini 2611.14464) remain open."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.HeisenbergExactF5AndPencil"
+    },
+    {
+      "n": 289,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-RANKIN-TIER10-K513-TO-1024-AND-SHARP-ALL-TIER",
+      "status": "ACTIVE",
+      "title": "Tier-10 Rankin domination (k=513..1024 -> 1,022 consecutive lengths), sharpened prod5Sharp < 11.810 (>86.71x), and D=128/256 half-spaces",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 via pure-integer log-brackets: sharpened prod5Sharp = 8260484960/699502230 < 11.810 (>86.71x over classical 1024 for all n >= 6); sharpened Tier-9 (C_k < 87.705, C_512 < 81.204, refining 0TH-2026-089); Tier-10 across all 512 lengths k = 513..1024 (C_k < 144.820, C_1024 < 135.122), extending explicit coverage to 1,022 consecutive lengths k = 3..1024; and explicit D = 128 (3^64) and D = 256 (3^128) separating half-spaces.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.Tier9RankinAndAllTierTower + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.Tier9Rankin.prod5Sharp_certified_dominance",
+          "file": "RothFrontier/Tier9RankinAndAllTierTower.lean",
+          "line": 109
+        },
+        {
+          "decl": "RothFrontier.Tier9Rankin.tier9_all_256_lengths_beat_rankin_and_obryant",
+          "file": "RothFrontier/Tier9RankinAndAllTierTower.lean",
+          "line": 214
+        },
+        {
+          "decl": "RothFrontier.Tier9Rankin.tier10_all_512_lengths_beat_rankin_and_obryant",
+          "file": "RothFrontier/Tier9RankinAndAllTierTower.lean",
+          "line": 257
+        },
+        {
+          "decl": "RothFrontier.Tier9Rankin.rankin_all_tiers_ge_6_sharpened_infinite_dominance",
+          "file": "RothFrontier/Tier9RankinAndAllTierTower.lean",
+          "line": 295
+        },
+        {
+          "decl": "RothFrontier.Tier9Rankin.tier9_d128_and_tier10_d256_separating_halfspaces",
+          "file": "RothFrontier/Tier9RankinAndAllTierTower.lean",
+          "line": 469
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Explicitly credits 0TH-2026-086 (Tier-8) and 0TH-2026-089 (initial Tier-9 < 87.7052). Improves leading Rankin constants across all tiers n >= 6 and explicitly through k = 1024; breaking Rankin's exponent 1/ceil(log_2 k) for k >= 4 remains open worldwide."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.Tier9RankinAndAllTierTower"
+    },
+    {
+      "n": 290,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-EXACT-SATURATION-15-CLOSURES-AND-PHASE-JUMPS",
+      "status": "ACTIVE",
+      "title": "Fifteen exact saturation closures s_3(17..24) and s_4(15..21) with strict phase jumps 5 -> 6 and 7 -> 8",
+      "statement": "Proves in zero-Mathlib pure-kernel Lean 4.36.0 (zero native_decide) fifteen exact arithmetic-progression saturation numbers via branch-and-bound certificates: s_3(17) = 5, s_3(18..24) = 6, s_4(15..16) = 7, and s_4(17..21) = 8, certifying both strict saturation phase jumps s_3(17) < s_3(18) and s_4(16) < s_4(17).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh RothFrontier.ExactSaturationJumps + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.ExactSaturation.sat_k3_n17_exact",
+          "file": "RothFrontier/ExactSaturationJumps.lean",
+          "line": 566
+        },
+        {
+          "decl": "RothFrontier.ExactSaturation.sat_k3_n24_exact",
+          "file": "RothFrontier/ExactSaturationJumps.lean",
+          "line": 608
+        },
+        {
+          "decl": "RothFrontier.ExactSaturation.sat_k4_n16_exact",
+          "file": "RothFrontier/ExactSaturationJumps.lean",
+          "line": 622
+        },
+        {
+          "decl": "RothFrontier.ExactSaturation.sat_k4_n21_exact",
+          "file": "RothFrontier/ExactSaturationJumps.lean",
+          "line": 652
+        },
+        {
+          "decl": "RothFrontier.ExactSaturation.exact_saturation_phase_jumps_master",
+          "file": "RothFrontier/ExactSaturationJumps.lean",
+          "line": 659
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite exact saturation closures extending 0TH-2026-080/084 (s_3 <= 17, s_4 <= 15); asymptotic saturation ratios s_k(N)/sqrt(N) remain open."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.ExactSaturationJumps"
+    },
+    {
+      "n": 291,
+      "archive_id": "0TH-2026-093",
+      "key": "E142-PALEY-60-PRIMES-P701-OMEGA12-AND-SHANNON-C101",
+      "status": "ACTIVE",
+      "title": "Twelve new Paley-Sarkozy primes 569..701 (60 unbroken, omega(P_613)=12) and eight D=8 Shannon records C_87..C_101 (39 total)",
+      "statement": "Proves in zero-Mathlib pure-kernel Lean 4.36.0 via depth-10 BoolTree and 4-way split slice peeling: 12 new consecutive exact Paley-Sarkozy closures 569..701 including omega(P_613) = 12 (plus cross-check of 0TH-2026-089 p=557:11, reaching 60 unbroken primes <= 701); and 8 new D = 8 odd-cycle Shannon records C_87..C_101 (plus cross-check of C_85, reaching 39 records) with alpha(C_101^8) >= 41,449,130,805,518 (Theta(C_101) >= 50.372027115450).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + 15-job Ubuntu CI #51312981083 passing leanchecker --fresh on every PaleyP557..PaleyP701 module + single-core leaf leanchecker on Paley701AndShannonC101/Solution.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "RothFrontier.Paley701Shannon.paley_sarkozy_613_exact",
+          "file": "RothFrontier/PaleyP613.lean",
+          "line": 17
+        },
+        {
+          "decl": "RothFrontier.Paley701Shannon.paley_sarkozy_701_exact",
+          "file": "RothFrontier/PaleyP701.lean",
+          "line": 25
+        },
+        {
+          "decl": "RothFrontier.Paley701Shannon.c101_shannon_d8_record",
+          "file": "RothFrontier/Paley701AndShannonC101.lean",
+          "line": 425
+        },
+        {
+          "decl": "RothFrontier.Paley701Shannon.pillar7_paley701_and_shannon_c101_master",
+          "file": "RothFrontier/Paley701AndShannonC101.lean",
+          "line": 431
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "f2f52a0e76ddd99511950b6b5d5bf5f5031d51c8",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Explicitly credits 0TH-2026-089 for p=557 (48th prime) and C_85 (31st Shannon record) so zero double-counting occurs. Exact Shannon capacity Theta(C_n) for all odd n >= 7 and asymptotic Paley clique order remain open worldwide."
+      ],
+      "check": "lake env leanchecker --fresh RothFrontier.PaleyP613 && lake env leanchecker --fresh RothFrontier.PaleyP701 && taskset -c 0 lake env leanchecker RothFrontier.Paley701AndShannonC101"
     }
   ],
-  "updated_utc": "2026-12-23T10:35:12Z"
+  "updated_utc": "2026-12-23T11:05:52Z"
 }

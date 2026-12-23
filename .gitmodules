@@ -322,3 +322,6 @@
 [submodule "repos/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions"]
 	path = repos/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions
 	url = https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions.git
+[submodule "repos/erdos-142-roth-shidong-heisenberg-tier8"]
+	path = repos/erdos-142-roth-shidong-heisenberg-tier8
+	url = https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8.git
