@@ -18135,6 +18135,246 @@
         "Proves exact zero-log entropic U^3/U^4 KL positivity and all-odd-prime Knapp paraboloid moments (with p=2 failure N_4(2) = 8 != 10 certified); quantitative entropic inverse U^3/U^4 theorems over Z and asymptotic triangle-removal thresholds remain open."
       ],
       "check": "lake build FrontierSplit Solution VerifyAxioms && lake env leanchecker --fresh Solution && python3 scripts/verify_frontier_split.py"
+    },
+    {
+      "n": 351,
+      "archive_id": "0TH-2026-103",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "All-s Hadamard Determinant, Frobenius-AM-GM, Tao Diagonal Slice Rank, Coppersmith-Winograd 3-Cut Separation, and Z[sqrt(2)] Trace Transfer",
+      "statement": "Proves unconditionally over exact QRat: (det A)^2 <= prod ||A_i||^2 and s^s (det A)^2 <= (||A||_F^2)^s for all s via constructive Gram-Schmidt and AM-GM, Tao diagonal slice rank d <= r1 + r2 + r3 for all d, all-d >= 2 Coppersmith-Winograd tensor slice rank <= 3 with all three d x d matricizations having det = 1, and exact Z[sqrt(2)] trace two-error transfer.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51447931604 (lake build + leanchecker --fresh Wave7Crowns + 80/80 VerifyAxioms audit + AST zero-float Python oracle).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Crowns.HadamardATG.hadamard_det_sq_le_prod_row_norms",
+          "file": "Wave7Crowns/HadamardATGAndCWBridge.lean",
+          "line": 1662
+        },
+        {
+          "decl": "Wave7Crowns.HadamardATG.hadamard_frob_amgm_all_s",
+          "file": "Wave7Crowns/HadamardATGAndCWBridge.lean",
+          "line": 1686
+        },
+        {
+          "decl": "Wave7Crowns.HadamardATG.tao_slice_rank_diag_exact",
+          "file": "Wave7Crowns/HadamardATGAndCWBridge.lean",
+          "line": 1954
+        },
+        {
+          "decl": "Wave7Crowns.HadamardATG.cwTensor3_all_three_cuts_full_rank",
+          "file": "Wave7Crowns/HadamardATGAndCWBridge.lean",
+          "line": 2130
+        },
+        {
+          "decl": "Wave7Crowns.HadamardATG.ZSqrt2.quad_trace_two_error_split",
+          "file": "Wave7Crowns/HadamardATGAndCWBridge.lean",
+          "line": 2270
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalized over exact QRat; asymptotic matrix-multiplication exponent omega remains open worldwide."
+      ],
+      "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.HadamardATGAndCWBridge"
+    },
+    {
+      "n": 352,
+      "archive_id": "0TH-2026-103",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Effective All-t Wigert-Ramanujan Divisor Bound, Unconditional Zero-abc All-d-th-Powers Additive Energy, and Rudin Bridge",
+      "statement": "Proves constructively for all t >= 1, n >= 1 that tau(n)^t <= ((2t)^t)^(2^t) * n, derives the all-degree d >= 2 difference-to-divisor injection r_{S-S}(h) <= tau(h) and unconditional zero-abc near-quadratic additive energy bound (E(S) - |S|^2)^t <= ((2t)^t)^(2^t) * M^d * |S|^(2t) for every S subset {0^d, ..., M^d}, plus Cauchy-Schwarz, congruum, finite square-AP witnesses, and Rudin energy-to-count bridge.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51447931604 (with 0-axiom finite square-AP witnesses and non-power AP adversarial control E([0..4]) = 85 > 25).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Crowns.AllPowersEnergy.wigert_ramanujan_all_t",
+          "file": "Wave7Crowns/AllPowersAdditiveEnergyAndRudin.lean",
+          "line": 465
+        },
+        {
+          "decl": "Wave7Crowns.AllPowersEnergy.all_powers_energy_near_quadratic",
+          "file": "Wave7Crowns/AllPowersAdditiveEnergyAndRudin.lean",
+          "line": 966
+        },
+        {
+          "decl": "Wave7Crowns.AllPowersEnergy.rudin_energy_to_count_bridge",
+          "file": "Wave7Crowns/AllPowersAdditiveEnergyAndRudin.lean",
+          "line": 1330
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Rudin square-AP conjecture Q(N) = O(sqrt(N)) and Erdos #142 remain open worldwide."
+      ],
+      "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.AllPowersAdditiveEnergyAndRudin"
+    },
+    {
+      "n": 353,
+      "archive_id": "0TH-2026-103",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "All-Odd-Prime Cyclotomic Gauss-Sum Analytic Rank Law, Cubic Hessian Bias-Kernel Bound, Renyi-2 Conditioning, and M03 Reduction",
+      "statement": "Proves over exact cyclotomic Z[zeta_p] for every odd prime p and matrix M in F_p^(n x n) that galoisEnergy(S_M) = (p-1) * p^n * |ker(M+M^T)|, proves the all-odd-prime cubic derivative Hessian bias-kernel inequality, Renyi-2 subspace conditioning, choice-free linear-vs-quadratic codimension collapse, and the explicitly tagged REDUCTION_ONLY M03 quadratic-spreadness bridge audited with non-vacuity and hypothesis-necessity controls.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51447931604 (linear_vs_quadratic_codim_* strictly choice-free [propext, Quot.sound]; m03_quadratic_spreadness_4ap_reduction_ONLY explicitly tagged REDUCTION_ONLY).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Crowns.GaussBiasRank.gauss_sum_sq_eq_card_kernel",
+          "file": "Wave7Crowns/GaussBiasRankAndLinearCodim.lean",
+          "line": 1028
+        },
+        {
+          "decl": "Wave7Crowns.GaussBiasRank.cubic_hessian_bias_kernel_bound",
+          "file": "Wave7Crowns/GaussBiasRankAndLinearCodim.lean",
+          "line": 1141
+        },
+        {
+          "decl": "Wave7Crowns.GaussBiasRank.m03_quadratic_spreadness_4ap_reduction_ONLY",
+          "file": "Wave7Crowns/GaussBiasRankAndLinearCodim.lean",
+          "line": 1437
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "m03_quadratic_spreadness_4ap_reduction_ONLY is strictly conditional (REDUCTION_ONLY); quantitative quasipolynomial r_4(N) and polynomial U^4(Z) inverse remain open worldwide."
+      ],
+      "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.GaussBiasRankAndLinearCodim"
+    },
+    {
+      "n": 354,
+      "archive_id": "0TH-2026-103",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "All-Odd-Prime (Z/p^2 Z)^n Petrov-Pohoata Slice Rank, Explicit All-n Chernoff Bases (7.847^n, 21.33^n, 41.53^n, 9t Lift), and Pure-Kernel 1D Extremals",
+      "statement": "Proves the all-prime Fermat-quotient carry polynomial identity, constructive RREF Tao diagonal slice rank over F_p, unconditional all-odd-prime Petrov-Pohoata/Speyer bound |A| <= 3 * N_{p^2}(n) on (Z/p^2 Z)^n, exact rational Chernoff crowns strictly beating Ellenberg-Gijswijt coset unions (7.847^n on (Z/9Z)^n, 21.33^n on (Z/25Z)^n, 41.53^n on (Z/49Z)^n, and universal (Z/(9t)Z)^n lift), plus 4 pure-kernel 0-axiom 1D extremals (r3(Z/9Z)=4, r3(Z/8Z)=4, r4^dist(Z/8Z)=5, r4^dist(Z/9Z)=6).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51447931604 (0 native_decide; 4 exact 1D extremals and carry3_explicit_formula verified 0-axiom).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.all_prime_carry_poly_identity",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 227
+        },
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.petrov_pohoata_all_prime_p2_slice_rank",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 1909
+        },
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.r3_z9_all_n_explicit",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 2603
+        },
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.r3_z25_all_n_explicit",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 2615
+        },
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.r3_z49_all_n_explicit",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 2627
+        },
+        {
+          "decl": "Wave7Crowns.AllPrimeP2SliceRank.r3_z9t_all_n_explicit",
+          "file": "Wave7Crowns/AllPrimeP2Z9SliceRank.lean",
+          "line": 2764
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic 3-AP-free bases over (Z/p^2 Z)^n remain open worldwide; 1D r4(Z/8Z)=5 and r4(Z/9Z)=6 forbid 4-APs of 4 pairwise distinct elements."
+      ],
+      "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.AllPrimeP2Z9SliceRank"
+    },
+    {
+      "n": 355,
+      "archive_id": "0TH-2026-103",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "Eigenvalue-Free Lovasz Kronecker-Telescoping Engine, Exact Theta(C_5) = sqrt(5), Universal Balanced-Binary Tower, and C_7..C_15 Two-Sided Sandwiches",
+      "statement": "Proves an eigenvalue-free SOS-kernel Lovasz Kronecker-telescoping upper-bound engine over QRat and QS5, first zero-Mathlib Lean 4 proof of Lovasz (1979) exact Theta(C_5) = sqrt(5) (alpha(C_5^d)^2 <= 5^d, alpha(C_5^(2m)) >= 5^m), universal balanced-binary lower bound alpha(C_n^D) >= n^(D-1) (D >= 1, n >= 2^D), and sparse cyclic-Cholesky all-d upper bounds plus pure-kernel lower bounds sandwiching C_7..C_15.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51447931604 (0 native_decide, 0 floats; cyclic-Cholesky upper bounds sit 0.001%-0.039% above irrational Lovasz theta).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave7Crowns.lovasz_upper_all_d_qrat",
+          "file": "Wave7Crowns/LovaszC5AndLowOddCycles.lean",
+          "line": 420
+        },
+        {
+          "decl": "Wave7Crowns.lovasz_c5_shannon_capacity_exact",
+          "file": "Wave7Crowns/LovaszC5AndLowOddCycles.lean",
+          "line": 1254
+        },
+        {
+          "decl": "Wave7Crowns.balanced_binary_cn_D_lower",
+          "file": "Wave7Crowns/LovaszC5AndLowOddCycles.lean",
+          "line": 1091
+        },
+        {
+          "decl": "Wave7Crowns.cyclic_cholesky_exact",
+          "file": "Wave7Crowns/LovaszC5AndLowOddCycles.lean",
+          "line": 1323
+        },
+        {
+          "decl": "Wave7Crowns.low_odd_cycles_complete_sandwich_C5_to_C15",
+          "file": "Wave7Crowns/LovaszC5AndLowOddCycles.lean",
+          "line": 2295
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact Shannon capacities Theta(C_n) for all odd n >= 7 remain open worldwide."
+      ],
+      "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.LovaszC5AndLowOddCycles"
     }
   ],
   "updated_utc": "2026-12-23T21:55:00Z"

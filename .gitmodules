@@ -352,3 +352,6 @@
 [submodule "repos/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3"]
 	path = repos/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3
 	url = https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3.git
+[submodule "repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles"]
+	path = repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles
+	url = https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles.git

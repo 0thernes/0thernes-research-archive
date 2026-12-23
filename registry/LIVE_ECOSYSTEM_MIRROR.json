@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 102,
+    "tier1_papers": 103,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 176,
-    "unique_public_repositories": 156,
-    "pinned_submodules": 118,
+    "total_entries": 177,
+    "unique_public_repositories": 157,
+    "pinned_submodules": 119,
     "exact_pin_match": 44,
     "ahead_of_pin": 106,
     "historical_archived": 4,
@@ -1407,6 +1407,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "repository": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "archive_ids": [
+        "0TH-2026-103"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "ab433ab5b6b31b8788f5aecf080b97fa429128bc",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

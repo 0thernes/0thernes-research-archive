@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-23T21:24:41Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 156 (`44` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 157 (`44` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -61,6 +61,7 @@
 | [`erdos-142-frontier-dossier`](https://github.com/0thernes/erdos-142-frontier-dossier) | `0TH-2026-030` | Tier I | `000051c7c0` | `d50859e750` | `v2.7.0` | [`success`](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/51422595284) | `AHEAD_OF_PIN` |
 | [`erdos-142-gameproof-oscillation`](https://github.com/0thernes/erdos-142-gameproof-oscillation) | `0TH-2026-046` | Tier I | `c1111ac180` | `4a22cd8bec` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-gameproof-oscillation/actions/runs/50678921568) | `AHEAD_OF_PIN` |
 | [`erdos-142-grand-attack-reductions-barriers`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers) | `0TH-2026-054`, `0TH-DISC-026` | Tier I / Tier III | `67e1d89c22` | `390e47a463` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/actions/runs/50677940568) | `AHEAD_OF_PIN` |
+| [`erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles`](https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles) | `0TH-2026-103` | Tier I | `ab433ab5b6` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-iter136-audited-lean4`](https://github.com/0thernes/erdos-142-iter136-audited-lean4) | `0TH-2026-066` | Tier I | `6f477499f0` | `6f477499f0` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/actions/runs/50909785841) | `EXACT_PIN_MATCH` |
 | [`erdos-142-karam-z4-exponential-and-extremals`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals) | `0TH-2026-085` | Tier I | `bd3857391e` | `bd3857391e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals/actions/runs/51263813109) | `EXACT_PIN_MATCH` |
 | [`erdos-142-kneser-eg-all-tier-frontier`](https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier) | `0TH-2026-089` | Tier I | `bf05a01fa2` | `bf05a01fa2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier/actions/runs/51281630364) | `EXACT_PIN_MATCH` |
