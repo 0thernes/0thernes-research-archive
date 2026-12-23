@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T16:25:03Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 151 (`40` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T17:24:42Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 151 (`39` exact pin match, `108` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -132,7 +132,7 @@
 | [`octonionica`](https://github.com/0thernes/octonionica) | `0TH-2026-017` | Tier I | `b485fd9f67` | `ca1c8d892a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/octonionica/actions/runs/50744269971) | `AHEAD_OF_PIN` |
 | [`omega-triscale-observatory`](https://github.com/0thernes/omega-triscale-observatory) | `0TH-BUILD-014`, `0TH-DISC-012` | Tier II / Tier III | `bbe4da96c5` | `a8252abf13` | `v6.7.0` | [`success`](https://github.com/0thernes/omega-triscale-observatory/actions/runs/46054905719) | `AHEAD_OF_PIN` |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `0TH-2026-013` | Tier I | `a70733fc38` | `1c61485a1a` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/p-vs-np-frontier-lab/actions/runs/47143025480) | `AHEAD_OF_PIN` |
-| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `ff10dc891d` | `ff10dc891d` | `v4.0.0` | [`success`](https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51275134649) | `EXACT_PIN_MATCH` |
+| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `0TH-2026-075` | Tier I | `ff10dc891d` | `fdb57b3520` | `v6.0.0` | [`in_progress`](https://github.com/0thernes/pauli-contextuality-atlas/actions/runs/51392655585) | `AHEAD_OF_PIN` |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `0TH-2026-009` | Tier I | `5c4a55e411` | `80fbdd859a` | `v3.9.0` | [`success`](https://github.com/0thernes/pauli-contextuality-lab/actions/runs/51217763656) | `AHEAD_OF_PIN` |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `0TH-2026-031` | Tier I | `47bd84811a` | `6aeae4da9d` | `v2.3.0` | [`success`](https://github.com/0thernes/pauli-doily-bridge/actions/runs/51217769804) | `AHEAD_OF_PIN` |
 | [`planaria`](https://github.com/0thernes/planaria) | `0TH-BUILD-002` | Tier II | `6979cc1be4` | `8a294282b8` | `v2.4.0` | [`success`](https://github.com/0thernes/planaria/actions/runs/46054926351) | `AHEAD_OF_PIN` |
@@ -155,7 +155,7 @@
 | [`weyl-magic-obstruction-frontier`](https://github.com/0thernes/weyl-magic-obstruction-frontier) | `0TH-2026-022` | Tier I | `fbfd12365d` | `0f13715997` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-obstruction-frontier/actions/runs/47778484520) | `AHEAD_OF_PIN` |
 | [`weyl-magic-stabilizer-frontier`](https://github.com/0thernes/weyl-magic-stabilizer-frontier) | `0TH-2026-021` | Tier I | `ab70ad2e7c` | `043620e8ef` | `zenodo-2026-11-28` | [`success`](https://github.com/0thernes/weyl-magic-stabilizer-frontier/actions/runs/47092057720) | `AHEAD_OF_PIN` |
 | [`xiaomi-17t-pro-lab`](https://github.com/0thernes/xiaomi-17t-pro-lab) | `0TH-BUILD-012` | Tier II | `f1da68b78e` | `01d5ead1bb` | `v3.1.0` | [`success`](https://github.com/0thernes/xiaomi-17t-pro-lab/actions/runs/46055029141) | `AHEAD_OF_PIN` |
-| [`yang-baxter-equational-frontier`](https://github.com/0thernes/yang-baxter-equational-frontier) | `0TH-2026-037` | Tier I | `0611c98528` | `96910d0556` | `v1.0.1` | [`success`](https://github.com/0thernes/yang-baxter-equational-frontier/actions/runs/51352971971) | `AHEAD_OF_PIN` |
+| [`yang-baxter-equational-frontier`](https://github.com/0thernes/yang-baxter-equational-frontier) | `0TH-2026-037` | Tier I | `0611c98528` | `96910d0556` | `v1.0.1` | [`success`](https://github.com/0thernes/yang-baxter-equational-frontier/actions/runs/51352971694) | `AHEAD_OF_PIN` |
 | [`ybe-perfect-tensor-atlas`](https://github.com/0thernes/ybe-perfect-tensor-atlas) | `0TH-2026-034` | Tier I | `87d1ea51e9` | `87d1ea51e9` | `v1.2.1` | — | `EXACT_PIN_MATCH` |
 | [`ybe-shelf-cycloid-atlas`](https://github.com/0thernes/ybe-shelf-cycloid-atlas) | `0TH-2026-035` | Tier I | `fbdfb0c1e6` | `4712d8c2d6` | `v1.0.1` | [`success`](https://github.com/0thernes/ybe-shelf-cycloid-atlas/actions/runs/51348654582) | `AHEAD_OF_PIN` |
 | [`zero-error-torus-frontier`](https://github.com/0thernes/zero-error-torus-frontier) | `0TH-2026-016` | Tier I | `af343aaa17` | `4b45e52d9c` | `v1.1.0` | [`success`](https://github.com/0thernes/zero-error-torus-frontier/actions/runs/49589091133) | `AHEAD_OF_PIN` |

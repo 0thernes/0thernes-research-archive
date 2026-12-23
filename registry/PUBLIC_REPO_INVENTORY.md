@@ -1,6 +1,6 @@
 # Public 0thernes Repository Inventory
 
-**Synced (UTC):** `2026-12-23T16:25:03Z` · **Public non-fork repositories:** `196` · **Registered:** `151` · **Unregistered candidates:** `45`
+**Synced (UTC):** `2026-12-23T17:24:42Z` · **Public non-fork repositories:** `196` · **Registered:** `151` · **Unregistered candidates:** `45`
 
 > This is a discovery inventory, not an epistemic registry. An unregistered repository is not asserted to contain a paper, proof, solved conjecture, or research result. Private repositories and third-party forks are excluded by the privacy firewall.
 
@@ -166,7 +166,7 @@
 | [`openai-family159-forensic-audit`](https://github.com/0thernes/openai-family159-forensic-audit) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-12-20T20:39:51Z` | Compare the Family 159 quantitative progression bounds with the selected Lean statements. Reproduce nine source excerpts, a 4,774-file static scan and four cycle calculations. No independent Lean kernel build is claimed. |
 | [`oppen-agent`](https://github.com/0thernes/oppen-agent) | `UNREGISTERED_PUBLIC_REPO` | `main` | `2026-11-27T18:21:06Z` | — |
 | [`p-vs-np-frontier-lab`](https://github.com/0thernes/p-vs-np-frontier-lab) | `REGISTERED` | `main` | `2026-12-03T18:38:57Z` | Zero-Mathlib Lean 4 formalization of the Baker-Gill-Solovay oracle theorem, the counting step of natural proofs, and 12 classical supporting lemmas, with exact SAT/arithmetic experiments and a survey paper. Known results only; P vs NP is not addressed. |
-| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `REGISTERED` | `main` | `2026-12-23T07:21:57Z` | 100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs |
+| [`pauli-contextuality-atlas`](https://github.com/0thernes/pauli-contextuality-atlas) | `REGISTERED` | `main` | `2026-12-23T17:19:12Z` | 100-item 10-class Pauli contextuality Atlas, 56x58 knowledge graph, interactive zero-CDN observatory, AMS-LaTeX monograph, and 9 leanchecker-verified zero-Mathlib Lean 4.35.0 breakthroughs |
 | [`pauli-contextuality-lab`](https://github.com/0thernes/pauli-contextuality-lab) | `REGISTERED` | `main` | `2026-12-23T01:22:44Z` | Lean 4 proofs and exact verifiers for Pauli contextuality: formalized spectral floors (Jonah), disjoint Peres-Mermin square and pentagram degrees (Muller-Saniga Sec. 6), strict-law failure for one representative per case of Jonah's Conjecture E, finite sequential bounds. Unreviewed. |
 | [`pauli-doily-bridge`](https://github.com/0thernes/pauli-doily-bridge) | `REGISTERED` | `main` | `2026-12-23T01:22:47Z` | Zero-Mathlib Lean 4.35.0 six-kernel formalization (31 decls strictly in [propext, Quot.sound]) & 5-engine bit-exact verification (2d6e76ef4b00f0e0) of Pauli-doily contextuality, 35 eight-qubit solid splits, and live Moonlab WASM 1.2.1. |
 | [`planaria`](https://github.com/0thernes/planaria) | `REGISTERED` | `main` | `2026-11-27T19:11:24Z` | Erasure-coded executable format (.hbin), Plang compiler, PVM-32 VM and WebGL2 studio, with 85 Lean 4.35.0 theorems about a model of its coding, placement, quorum and VM invariants (six kernel checks in CI); runtime recovery claims rest on tests. |
