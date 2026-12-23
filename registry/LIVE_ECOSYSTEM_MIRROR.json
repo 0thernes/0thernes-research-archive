@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 99,
+    "tier1_papers": 100,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 173,
-    "unique_public_repositories": 153,
-    "pinned_submodules": 115,
+    "total_entries": 174,
+    "unique_public_repositories": 154,
+    "pinned_submodules": 116,
     "exact_pin_match": 41,
     "ahead_of_pin": 106,
     "historical_archived": 4,
@@ -1693,6 +1693,32 @@
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "repository": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "archive_ids": [
+        "0TH-2026-100"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "ae4dc33c9559af6d021ddf1c521d1849deb890aa",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

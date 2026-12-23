@@ -343,3 +343,6 @@
 [submodule "repos/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity"]
 	path = repos/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity
 	url = https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity.git
+[submodule "repos/erdos-142-pfr-bohr-skew-corners-and-paley-chains"]
+	path = repos/erdos-142-pfr-bohr-skew-corners-and-paley-chains
+	url = https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains.git
