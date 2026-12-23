@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T19:25:53Z",
+  "synced_utc": "2026-12-23T20:28:09Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -730,7 +730,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T19:23:49Z",
+      "pushed_at": "2026-12-23T19:46:06Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -865,8 +865,8 @@
       "pushed_at": "2026-12-23T19:22:08Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-next-100-frontiers-and-sharper-bounds",
@@ -905,6 +905,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "description": "Zero-Mathlib Lean 4.36.0 6-pillar frontier crowns for Erdos #142: Hubicka FIN_k, Bochner-Delsarte/Paley/15 cubic Sarkozy, NOF Footnote-4/BNS, non-classical Us/stabilizer U^3/4D rank, abelian-code submodularity/matroid, sovereign curved Behrend",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T20:16:26Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-ops10-to-21-campaign-v67",
       "repository": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
       "description": "Zero-Mathlib Lean 4.36.0 formalization across 13 frontier operations (OP-10..OP-21) of Erdos Problem #142: Peluse PET U^3 control, pure-kernel c_2(Z/7Z)=22, golden-ratio F_5^n Fourier Prop 5.3, Lovett rank separation, Step-3 BCH, Tier-7 Rankin k=65..128, and pure-integer Shannon/GGMT entropy",
@@ -919,14 +931,14 @@
     {
       "slug": "erdos-142-pfr-bohr-skew-corners-and-paley-chains",
       "repository": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
-      "description": "Zero-Mathlib Lean 4 formalization of PFR over F_2^n (Marton's Conjecture), Bourgain Regular Bohr Sets & Kelley-Meka Spectral Positivity + Croot-Sisask on Z/NZ, Krachun (2026) Multi-Prime Paley Chains > 3/4, Skew-Corner Extremals, and 4-AP Sherali-Adams Round-2 Duals (0TH-2026-099)",
+      "description": "Zero-Mathlib Lean 4 formalization of PFR over F_2^n (Marton's Conjecture), Bourgain Regular Bohr Sets & Kelley-Meka Spectral Positivity + Croot-Sisask on Z/NZ, Krachun (2026) Multi-Prime Paley Chains > 3/4, Skew-Corner Extremals, and 4-AP Sherali-Adams Round-2 Duals (0TH-2026-100)",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T19:24:21Z",
+      "pushed_at": "2026-12-23T19:33:27Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-planar-notch-obstruction",
@@ -1138,7 +1150,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T19:15:29Z",
+      "pushed_at": "2026-12-23T20:02:40Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2393,6 +2405,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
