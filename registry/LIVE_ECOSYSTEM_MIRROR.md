@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T22:25:39Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 157 (`47` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T22:25:39Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 158 (`47` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -83,6 +83,7 @@
 | [`erdos-142-seven-frontier-pillars`](https://github.com/0thernes/erdos-142-seven-frontier-pillars) | `0TH-2026-086` | Tier I | `81ae74bbec` | `81ae74bbec` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-seven-frontier-pillars/actions/runs/51268446719) | `EXACT_PIN_MATCH` |
 | [`erdos-142-singularities-s1-s5-wave4`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4) | `0TH-2026-087` | Tier I | `b31016cef5` | `b31016cef5` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/actions/runs/51274858771) | `EXACT_PIN_MATCH` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `29f1e64233` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/51005093845) | `AHEAD_OF_PIN` |
+| [`erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift`](https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift) | `0TH-2026-104` | Tier I | `de16d47ae0` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-ten-frontiers`](https://github.com/0thernes/erdos-142-ten-frontiers) | `0TH-2026-050`, `0TH-DISC-021` | Tier I / Tier III | `f0c5ca6f2d` | `cd6e06f2d6` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/51005002322) | `AHEAD_OF_PIN` |
 | [`erdos-142-ten-frontiers-sweep`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep) | `0TH-2026-084` | Tier I | `350c62d9e1` | `350c62d9e1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ten-frontiers-sweep/actions/runs/51221684150) | `EXACT_PIN_MATCH` |
 | [`erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky`](https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky) | `0TH-2026-098` | Tier I | `d184cb273b` | `d184cb273b` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky/actions/runs/51412599280) | `EXACT_PIN_MATCH` |

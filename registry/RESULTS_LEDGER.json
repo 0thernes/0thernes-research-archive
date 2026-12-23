@@ -18375,6 +18375,190 @@
         "Exact Shannon capacities Theta(C_n) for all odd n >= 7 remain open worldwide."
       ],
       "check": "cd repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles && lake build Wave7Crowns.LovaszC5AndLowOddCycles"
+    },
+    {
+      "n": 356,
+      "archive_id": "0TH-2026-104",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Pure-Nat Zero-Mathlib Erdos (1955) Multiplication Table Theorem and Explicit 2-Sieve",
+      "statement": "Proves Erdos's (1955) Multiplication Table Theorem M(X,Y) = o(XY) purely over Nat without real numbers or logarithms (for all a,b > 0 there exists N_0 such that b*M(X,Y) <= a*X*Y for all X,Y >= N_0) via cleared-denominator Turan prime-factor variance and pure-Nat exponential tail bounds, together with the exact explicit 2-sieve M(X,Y) <= X*Y - (X/2)*(Y/2).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51456147383 (0 native_decide, 0 floats, leanchecker --fresh).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CrownSweep.ErdosMultiplicationTable.multTableSize_two_sieve",
+          "file": "CrownSweep/ErdosMultiplicationTable.lean",
+          "line": 65
+        },
+        {
+          "decl": "CrownSweep.ErdosMultiplicationTable.erdos_multiplication_table_zero_density",
+          "file": "CrownSweep/ErdosMultiplicationTable.lean",
+          "line": 1826
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "de16d47ae03878b9e031cb5e0716e93b516051b9",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Erdos (1955) qualitative o(XY) zero density; Ford (2008) exact polylogarithmic order is cited strictly as a paper-level analytic remark."
+      ],
+      "check": "cd repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift && lake build CrownSweep.ErdosMultiplicationTable"
+    },
+    {
+      "n": 357,
+      "archive_id": "0TH-2026-104",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "All-Prime Super-Kovacs omega(p^(3/2)) & Effective 1/7 Beat, plus All-q^2 Subfield and Disjoint Baer-Cone Crowns in AG(3, F_q)",
+      "statement": "Proves an unbounded all-prime Super-Kovacs lower bound |A| >= (p-1)^3 + C*p*sqrt(p) in AG(3, F_p) beating Kovacs (arXiv:2605.23437)'s (1/8)p^(3/2) by omega(1), plus an effective 1/7 > 1/8 beat for every prime p >= 9,000,000 (non-vacuous at prime 9,000,011); over every F_{q^2}/F_q proves exact zero-deletion subfield (2x Kovacs) and 2-disjoint-Baer cone |A| = q^6 - 2q^4 - 2q^3 + 2q + 1, instantiated on F_9 (516, 520) and F_25 (13846, 14136).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51456147383 + exhaustive 66,429-line Python oracle check on F_9 Baer cone.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CrownSweep.SuperKovacsAG3.super_kovacs_omega_p_three_halves",
+          "file": "CrownSweep/SuperKovacsAG3.lean",
+          "line": 1492
+        },
+        {
+          "decl": "CrownSweep.SuperKovacsAG3.super_kovacs_explicit_beats_one_eighth",
+          "file": "CrownSweep/SuperKovacsAG3.lean",
+          "line": 1684
+        },
+        {
+          "decl": "CrownSweep.SubfieldAndBaerAG3.QuadExtData.subfield_ag3_zero_deletion",
+          "file": "CrownSweep/SubfieldAndBaerAG3.lean",
+          "line": 1401
+        },
+        {
+          "decl": "CrownSweep.SubfieldAndBaerAG3.DisjointBaerCubic.baer_cone_ag3_bound",
+          "file": "CrownSweep/SubfieldAndBaerAG3.lean",
+          "line": 2826
+        },
+        {
+          "decl": "CrownSweep.SubfieldAndBaerAG3.ag3_f9_baer_ge_520",
+          "file": "CrownSweep/SubfieldAndBaerAG3.lean",
+          "line": 2921
+        },
+        {
+          "decl": "CrownSweep.SubfieldAndBaerAG3.ag3_f25_baer_ge_14136",
+          "file": "CrownSweep/SubfieldAndBaerAG3.lean",
+          "line": 2929
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "de16d47ae03878b9e031cb5e0716e93b516051b9",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The analytic polylogarithmic rate (log p)^(delta/2) via Ford (2008) is a paper-level remark only; exact extremal line-free sizes in AG(3, F_p) remain open."
+      ],
+      "check": "cd repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift && lake build CrownSweep.SuperKovacsAG3 CrownSweep.SubfieldAndBaerAG3"
+    },
+    {
+      "n": 358,
+      "archive_id": "0TH-2026-104",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Complete Two-Sided Sweep of Pach-Palincza (2022) on (Z/6Z)^n: Exact Affine-Subspace Supersaturation (5.7084^n All-n) and Pure-Kernel 118 > 117",
+      "statement": "Proves self-contained zero-Mathlib F_3^n Ellenberg-Gijswijt slice rank and a new exact affine m-subspace 3-AP supersaturation identity (avoiding Fox-Lovasz and every removal lemma), deriving the all-n explicit upper bound |A|*2500^n <= 4*14271^n (base 5.7084 < 5.709) for every n >= 1, alongside a pure-kernel CRT-certified 118-element proper 6-AP-free subset of (Z/6Z)^3 strictly beating Pach-Palincza (2022)'s 117.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51456147383 + exhaustive 46,440-progression Python oracle check on wit118.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CrownSweep.Fp3SliceRank.ellenberg_gijswijt_f3",
+          "file": "CrownSweep/Fp3SliceRank.lean",
+          "line": 951
+        },
+        {
+          "decl": "CrownSweep.PachPalinczaZ6Sweep.affine_subspace_3ap_supersat",
+          "file": "CrownSweep/PachPalinczaZ6Sweep.lean",
+          "line": 762
+        },
+        {
+          "decl": "CrownSweep.PachPalinczaZ6Sweep.universal_fiber_6ap_bound",
+          "file": "CrownSweep/PachPalinczaZ6Sweep.lean",
+          "line": 1006
+        },
+        {
+          "decl": "CrownSweep.PachPalinczaZ6Sweep.r6_z6_beats_pach_palincza_all_n",
+          "file": "CrownSweep/PachPalinczaZ6Sweep.lean",
+          "line": 1383
+        },
+        {
+          "decl": "CrownSweep.PachPalinczaZ6Sweep.r6_z6_cube_ge_118",
+          "file": "CrownSweep/PachPalinczaZ6Sweep.lean",
+          "line": 1739
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "de16d47ae03878b9e031cb5e0716e93b516051b9",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact exponential base of r_6((Z/6Z)^n) and exact value of r_6((Z/6Z)^3) remain open."
+      ],
+      "check": "cd repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift && lake build CrownSweep.Fp3SliceRank CrownSweep.PachPalinczaZ6Sweep"
+    },
+    {
+      "n": 359,
+      "archive_id": "0TH-2026-104",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "All-Integer Composite Krachun-Naslund K_17 Furstenberg-Sarkozy Lift Exceeding 0.7531 for Every N >= N_0",
+      "statement": "Generalizes Krachun's multi-prime Paley-chain engine to arbitrary pairwise-coprime squarefree moduli, embeds Naslund's composite 215 = 5*43 17-point non-square acyclic digraph K_17 with 9 Paley primes, certifies 2^10 = 1024-th powers via a verified 24-bit binary-shift interval engine, and applies constructive geometric bracketing to prove that for EVERY integer N >= scaleOf(33095) there exists a square-difference-free A subset [0,N) with N^7531 < |A|^10000 (> 0.7531 > Krachun's 10-prime limit 0.75279646 > Ruzsa's 3/4).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51456147383 + exact big-integer 1024-th power Python oracle verifying sharp threshold m_0 = 33,095.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CrownSweep.SarkozyCompositeLift.composite_glued_set_square_diff_free",
+          "file": "CrownSweep/SarkozyCompositeLift.lean",
+          "line": 862
+        },
+        {
+          "decl": "CrownSweep.SarkozyCompositeLift.composite_next_scale_lt_card_7531",
+          "file": "CrownSweep/SarkozyCompositeLift.lean",
+          "line": 1235
+        },
+        {
+          "decl": "CrownSweep.SarkozyCompositeLift.sarkozy_all_N_beats_krachun_07531",
+          "file": "CrownSweep/SarkozyCompositeLift.lean",
+          "line": 1418
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "de16d47ae03878b9e031cb5e0716e93b516051b9",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Higher candidate exponents (~0.75807659 using depth-6 Kikuchi-Markov automata and doubled chords) are not yet formalized as all-N asymptotic Lean theorems; Erdos Problem #142 remains open worldwide."
+      ],
+      "check": "cd repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift && lake build CrownSweep.SarkozyCompositeLift"
     }
   ],
   "updated_utc": "2026-12-23T21:55:00Z"

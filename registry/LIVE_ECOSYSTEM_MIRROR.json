@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "synced_utc": "2026-12-23T22:25:39Z",
-  "sync_mode": "live-github-api",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 103,
+    "tier1_papers": 104,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 177,
-    "unique_public_repositories": 157,
-    "pinned_submodules": 119,
+    "total_entries": 178,
+    "unique_public_repositories": 158,
+    "pinned_submodules": 120,
     "exact_pin_match": 47,
     "ahead_of_pin": 106,
     "historical_archived": 4,
@@ -1983,6 +1983,32 @@
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos-142-state-of-the-frontier/",
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "repository": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "archive_ids": [
+        "0TH-2026-104"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "de16d47ae03878b9e031cb5e0716e93b516051b9",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

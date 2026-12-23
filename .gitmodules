@@ -355,3 +355,6 @@
 [submodule "repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles"]
 	path = repos/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles
 	url = https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles.git
+[submodule "repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift"]
+	path = repos/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift
+	url = https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift.git
