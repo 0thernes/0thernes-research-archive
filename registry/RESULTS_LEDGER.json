@@ -11523,6 +11523,189 @@
         "Not externally peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh AllOrderFrontier"
+    },
+    {
+      "n": 211,
+      "archive_id": "0TH-2026-081",
+      "key": "E142-V67-ALL-SLOPE-GVN-AND-ZTAU-F5-PROP53-2DR",
+      "status": "ACTIVE",
+      "title": "All-slope all-order GvN over Z/NZ + pure-Z[tau] golden-ratio F_5^n Gowers (1998) Prop 5.3 U^3 energy & exact 2dR rank regularization",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact integer m-th order Generalized von Neumann over Z/NZ for arbitrary coprime slope tuples (gvn_general_slopes_all_m), Gowers 1998 U^3 4-AP and 2001 all-k U^{k-1} bounds, unconditional U^3 4-AP deviation control; plus a float-free ordered ring Z[tau] (tau=(1+sqrt(5))/2) cyclotomic Fourier engine over F_5^n proving Parseval, fourth-moment = U^2, Gowers (1998) Proposition 5.3 U^3-energy inequality (gowers_1998_prop53_u3_energy_f5), odd-prime quadratic integration, exact 2dR quadratic-rank regularization, and a non-vacuous M03 REDUCTION_ONLY bridge.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CampaignV66, 65/65 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh CampaignV66 & Solution (exit 0), verify_campaign_v67.py --with-lean, and Ubuntu CI #51218787591.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV66.GowersAllKAndGvN.gvn_general_slopes_all_m",
+          "file": "CampaignV66/GowersAllKAndGvN.lean",
+          "line": 421
+        },
+        {
+          "decl": "CampaignV66.GowersAllKAndGvN.ap4_deviation_controlled_by_u3",
+          "file": "CampaignV66/GowersAllKAndGvN.lean",
+          "line": 790
+        },
+        {
+          "decl": "CampaignV66.F5GoldenFourierAndM03.gowers_1998_prop53_u3_energy_f5",
+          "file": "CampaignV66/F5GoldenFourierAndM03.lean",
+          "line": 1635
+        },
+        {
+          "decl": "CampaignV66.F5GoldenFourierAndM03.quadratic_rank_regularization_2dR_codim",
+          "file": "CampaignV66/F5GoldenFourierAndM03.lean",
+          "line": 2178
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Formalizes Gowers (1998, 2001) classical inequalities and exact algebraic Z[tau] F_5^n Fourier engine; M03 density-increment closure is explicitly REDUCTION_ONLY. Quasipolynomial r_4(F_5^n) and integer r_4(N) past Green-Tao (2017) remain OPEN worldwide.",
+        "Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CampaignV66 && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 212,
+      "archive_id": "0TH-2026-081",
+      "key": "E142-V67-LOVETT-ARANK-PRANK-SEP-ZEROWRAP-UT4-BCH",
+      "status": "ACTIVE",
+      "title": "Lovett (2019) order-3 arank<=prank + infinite strict separation arank<2=prank (all p>=2), sharp all-k zero-wrap P>=2N-1, & Step-3 UT_4(Z) BCH",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: Lovett (2019) order-3 tensor inequality p^{2n} <= Z(T) p^{r1+r2+r3} over every (Z/pZ)^n (p>=2), explicit infinite family proving strict separation arank(T_p) < 2 = prank(T_p) for every p>=2, symmetric cubic polarization, single-atom conditioned cubic rank avoiding exponential d_3 cascade, sharp all-k zero-wrap P>=2N-1 (counterexample P=2N-2), two-sided Bourgain regular Bohr shells, and exact integer-scaled Step-3 BCH in UT_4(Z).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CampaignV66, 65/65 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh CampaignV66 & Solution (exit 0), verify_campaign_v67.py --with-lean, and Ubuntu CI #51218787591.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV66.TensorRankAndCubicM04.lovett_2019_arank_le_prank_order3",
+          "file": "CampaignV66/TensorRankAndCubicM04.lean",
+          "line": 273
+        },
+        {
+          "decl": "CampaignV66.TensorRankAndCubicM04.infinite_strict_arank_lt_prank_separation",
+          "file": "CampaignV66/TensorRankAndCubicM04.lean",
+          "line": 496
+        },
+        {
+          "decl": "CampaignV66.NilBohrAndUT4KillerABC.exact_all_k_zero_wrap_equivalence",
+          "file": "CampaignV66/NilBohrAndUT4KillerABC.lean",
+          "line": 31
+        },
+        {
+          "decl": "CampaignV66.NilBohrAndUT4KillerABC.UT4.step3_bch_exact_integer_identity",
+          "file": "CampaignV66/NilBohrAndUT4KillerABC.lean",
+          "line": 482
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Lovett (2019) is a formalized literature theorem; infinite strict separation arank<2=prank holds for all p>=2; M04 closure is explicitly REDUCTION_ONLY. Quasipolynomial r_5(F_7^n) and integer r_k(N) remain OPEN worldwide.",
+        "Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CampaignV66 && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 213,
+      "archive_id": "0TH-2026-081",
+      "key": "E142-V67-CORNERS-Z7-321NODE-BOXD-NOF-TIER7-ABEL",
+      "status": "ACTIVE",
+      "title": "Pure-kernel 321-node exact c_2(Z/7Z)=22, 3D corners, all-dim box^d norm, 4-player NOF, Tier-7 Rankin k=65..128, & exact Abel vs Harmonic threshold",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: exact c_2(Z/7Z)=22 via 22-pt witness + proved-sound 321-node incremental domain-propagation B&B across all 3 Aff(F_7) orbits (zero native_decide), c_3(Z/4Z)>=41, exact c_3(Z/2Z)=6, all-dimension box-norm square^d Cauchy-Schwarz (all d>=1), Ajtai-Szemeredi d-corner projection, 4-player NOF bound N^3<=2^c M; plus pure-kernel rational atanh Tier-7 Rankin constants across all 64 lengths k=65..128 (C_k<29.602331, C_128<26.811531), all-p>=2 dM^2 curvature lock, and exact QRat dyadic Abel sum_{j=1}^K 1/j^2 <= 2-1/K vs harmonic divergence H(2^m) >= 1+m/2.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CampaignV66, 65/65 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh CampaignV66 & Solution (exit 0), verify_campaign_v67.py --with-lean, and Ubuntu CI #51218787591.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV66.CornersZ7AndNOFBoxD.corners_z7_exact_22",
+          "file": "CampaignV66/CornersZ7AndNOFBoxD.lean",
+          "line": 756
+        },
+        {
+          "decl": "CampaignV66.CornersZ7AndNOFBoxD.all_dim_box_norm_ineq",
+          "file": "CampaignV66/CornersZ7AndNOFBoxD.lean",
+          "line": 986
+        },
+        {
+          "decl": "CampaignV66.Tier7RankinAndErdos142Crown.tier7_all_64_lengths_k65_to_128_certified",
+          "file": "CampaignV66/Tier7RankinAndErdos142Crown.lean",
+          "line": 147
+        },
+        {
+          "decl": "CampaignV66.Tier7RankinAndErdos142Crown.dyadic_abel_inv_sq_converges",
+          "file": "CampaignV66/Tier7RankinAndErdos142Crown.lean",
+          "line": 424
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "c_2(Z/7Z)=22 and c_3(Z/2Z)=6 are exact finite extremals; Tier-7 Rankin constants improve multiplicative constants only. Non-Ackermann 3D corners (S1), Rankin's asymptotic exponent 1/ceil(log2 k), and Erdos #142/$10K remain OPEN worldwide.",
+        "Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CampaignV66 && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 214,
+      "archive_id": "0TH-2026-081",
+      "key": "E142-V67-PELUSE-2019-PET-U3-FP-AND-INTEGER-SHANNON-GGMT",
+      "status": "ACTIVE",
+      "title": "Pure-kernel Peluse (2019) quantitative PET U^3-control over every prime p>=5 + pure-integer Shannon mutual information, submodularity & GGMT fibring",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: Peluse (2019, Duke Math. J.) quantitative PET U^3-control theorem for (x, x+y, x+y^2) over EVERY prime p>=5 in exact integer form Lambda_poly^{32} <= 128 p^{32} M^{64} ((4 p^3 M^4)^8 + p^{28} M^{24} U^3_sum(p, f_2)) (peluse_2019_annals_pet_u3_control_fp); zero-logarithm natural-number Shannon mutual information I(X;Y)>=0, strong subadditivity I(X;Y|Z)>=0, GGMT sumset-entropy fibring, Z-Freiman doubling chain |A+A|>=2|A|-1, and all-order Gowers self-dual pairing, phase gauge invariance, and ut_4(Z) Jacobi identity.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CampaignV66, 65/65 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh CampaignV66 & Solution (exit 0), verify_campaign_v67.py --with-lean, and Ubuntu CI #51218787591.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV66.IntegerEntropyPFRAndPeluseDuality.peluse_2019_annals_pet_u3_control_fp",
+          "file": "CampaignV66/IntegerEntropyPFRAndPeluseDuality.lean",
+          "line": 400
+        },
+        {
+          "decl": "CampaignV66.IntegerEntropyPFRAndPeluseDuality.shannon_submodularity_conditional_mi_nonneg",
+          "file": "CampaignV66/IntegerEntropyPFRAndPeluseDuality.lean",
+          "line": 303
+        },
+        {
+          "decl": "Solution.solve_all_13_ops",
+          "file": "Solution.lean",
+          "line": 67
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Peluse (2019) PET U^3-control is formalized over all primes p>=5 for (x, x+y, x+y^2); general zero-constant polynomial progressions over Z (S3) and torsion-free Z-PFR (S2) remain OPEN worldwide.",
+        "Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CampaignV66 && lake env leanchecker --fresh Solution"
     }
   ],
   "updated_utc": "2026-12-23T01:36:11Z"

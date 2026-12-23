@@ -286,3 +286,6 @@
 [submodule "repos/erdos-142-all-order-gowers-nilpotent-extremals"]
 	path = repos/erdos-142-all-order-gowers-nilpotent-extremals
 	url = https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals.git
+[submodule "repos/erdos-142-ops10-to-21-campaign-v67"]
+	path = repos/erdos-142-ops10-to-21-campaign-v67
+	url = https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67.git
