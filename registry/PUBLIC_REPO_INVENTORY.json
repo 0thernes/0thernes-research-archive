@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T21:24:41Z",
+  "synced_utc": "2026-12-23T22:25:39Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -641,6 +641,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "repository": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization: BMS 3-uniform hypergraph containers & Yang deferred constraints, biased (1:q) Beck Maker-Breaker & k-AP thresholds, Sabatini class-2 non-abelian transfer, supersaturation shockwaves & asymmetric 4-AP U^3 decoupling, and zero-log entropic U^3/U^4 + all-odd-prime Knapp paraboloid identities",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T21:52:41Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-coset-derangement-z6-and-allk-gvn",
       "repository": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
       "description": "Coset-Derangement Asymmetric Slice Rank on (Z/6Z)^n (r_4 <= 5.62^n, r_5 <= 5.70^n, r_6 <= 5.75^n), exact composite extremals (r_5=19, r_6=25, r_4>=81), and All-k All-Slot Generalized von Neumann in zero-Mathlib Lean 4.36.0.",
@@ -730,7 +742,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T19:46:06Z",
+      "pushed_at": "2026-12-23T22:14:42Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -756,6 +768,18 @@
       "archived": false,
       "pushed_at": "2026-12-20T20:47:15Z",
       "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "repository": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "description": "Zero-Mathlib Lean 4.36.0 five-pillar suite: Hadamard-ATG & CW separation, Wigert-Ramanujan & all-powers additive energy, cyclotomic Gauss bias-rank, all-prime (Z/p^2 Z)^n slice rank, and Lovasz C5..C15 Shannon capacity sandwiches",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T22:01:19Z",
+      "homepage": null,
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -1150,7 +1174,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T20:02:40Z",
+      "pushed_at": "2026-12-23T22:25:22Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2405,6 +2429,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
