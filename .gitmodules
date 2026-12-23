@@ -325,3 +325,6 @@
 [submodule "repos/erdos-142-roth-shidong-heisenberg-tier8"]
 	path = repos/erdos-142-roth-shidong-heisenberg-tier8
 	url = https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8.git
+[submodule "repos/erdos-142-linear-reverse-rank-tier8-frontier"]
+	path = repos/erdos-142-linear-reverse-rank-tier8-frontier
+	url = https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier.git
