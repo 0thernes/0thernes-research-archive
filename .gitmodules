@@ -304,3 +304,6 @@
 [submodule "repos/erdos-142-seven-frontier-pillars"]
 	path = repos/erdos-142-seven-frontier-pillars
 	url = https://github.com/0thernes/erdos-142-seven-frontier-pillars.git
+[submodule "repos/erdos-142-singularities-s1-s5-wave4"]
+	path = repos/erdos-142-singularities-s1-s5-wave4
+	url = https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4.git

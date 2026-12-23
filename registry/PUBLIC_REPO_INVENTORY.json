@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T07:26:13Z",
+  "synced_utc": "2026-12-23T07:41:17Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -877,8 +877,8 @@
       "pushed_at": "2026-12-23T07:20:19Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-state-of-the-frontier",
@@ -923,6 +923,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-21T02:31:59Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-142-unexplored-frontiers",
+      "repository": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "description": "Six unexplored additive-combinatorics frontiers around Erdos #142 in zero-Mathlib Lean 4.36.0: double-exp Fourier Roth & Varnavides, Croot-Sisask L2/L4 & Kelley-Meka, 3D corners & order 26-30 non-abelian atlas, all-N k=4 saturation, Erdos #160 towers & Paley-Sarkozy to p=541, infinite Fermat odd-cycle Shannon tower.",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-23T07:30:33Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,

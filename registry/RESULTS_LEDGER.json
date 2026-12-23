@@ -13188,6 +13188,216 @@
         "Certifies strict leading-constant dominance over Rankin (1961) and O'Bryant (2011) across all tiers n >= 6 (k >= 33 to infinity) and exact Tier-8 k=129..256; retains Rankin's asymptotic exponent 1/ceil(log_2 k) (breaking Rankin's exponent for k>=4 and Erdos #142 remain OPEN)."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 249,
+      "archive_id": "0TH-2026-087",
+      "key": "E142-S1-BOX3-FLAT-BOX-BLINDSPOT-AND-EXACT-CYCLIC-SQUARES",
+      "status": "ACTIVE",
+      "title": "All-n exponential box^3 flat-box blindspot via integer Walsh-Parseval, all-n 3D corners in F_3^n, and exact cyclic axis-aligned squares sq_2(Z/2..5Z)",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 that f_n(x,y,z) = (-1)^{<x,y>+<y,z>+<z,x>} attains maximal box^3 norm identically (0 axioms) yet has squared correlation <= (2^n)^5 against every bounded flat-box product u(x)v(y)w(z) for all n >= 0 (normalized decay <= 2^{-n/2}); proves 3*c_3(F_3^n) <= 2*27^n for all n >= 1, 4*sq_2(F_2^n) <= 3*4^n (exact 3,12 for n=1,2), and pure-kernel exact cyclic squares sq_2(Z/N Z) = 3, 6, 10, 16 for N = 2, 3, 4, 5.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh Wave4Singularities & Solution exit 0 + AST zero-float oracle (CI #51274858771).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave4Singularities.S1.box3_flat_box_exponential_blindspot_all_n",
+          "file": "Wave4Singularities/S1CornersSquaresNOF.lean",
+          "line": 272
+        },
+        {
+          "decl": "Wave4Singularities.S1.sq2_cyclic_exact_N2_to_N5",
+          "file": "Wave4Singularities/S1CornersSquaresNOF.lean",
+          "line": 1651
+        },
+        {
+          "decl": "PalomarSolution.solution_s1_corners_squares_and_flat_box",
+          "file": "Solution.lean",
+          "line": 25
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Self-contained cross-check c_3(Z/3Z)=18 is credited to 0TH-2026-085 and not double-counted; asymptotic 3D corners and 2D axis-aligned squares over [N]^d remain OPEN WORLDWIDE."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 250,
+      "archive_id": "0TH-2026-087",
+      "key": "E142-S2-ZERO-LOG-NONABELIAN-GGMT-AND-Z-BOUNDARY-LEAKAGE",
+      "status": "ACTIVE",
+      "title": "Zero-log pure-integer non-abelian finite-group GGMT entropic Ruzsa triangle inequality and universal Z-boundary Shannon entropy leakage",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 without real numbers or logarithms the non-abelian finite-group GGMT entropic Ruzsa triangle inequality for EVERY finite group G alongside exact subgroup zero-distance; contrasts this over Z via sharp additive energy 3*E(A) <= 2|A|^3+|A| (attained by every AP), universal Z-boundary Shannon entropy leakage 4^(k^2)*N(U_A-U_A') <= (3k)^(k^2) (>= log_2(4/3) bits for all k>=2), and a constructive Ruzsa Covering Lemma on Z.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh Wave4Singularities & Solution exit 0 + non-abelian S_3 Python oracle check (CI #51274858771).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave4Singularities.S2.FinGroup.ggmt_entropic_ruzsa_triangle_zero_log",
+          "file": "Wave4Singularities/S2EntropicPFRBoundary.lean",
+          "line": 365
+        },
+        {
+          "decl": "Wave4Singularities.S2.z_boundary_shannon_entropy_leakage_all_sets",
+          "file": "Wave4Singularities/S2EntropicPFRBoundary.lean",
+          "line": 1501
+        },
+        {
+          "decl": "PalomarSolution.solution_s2_ggmt_and_z_boundary_leakage",
+          "file": "Solution.lean",
+          "line": 48
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Quantifies the exact zero-subgroup torsion-free entropy leakage floor over Z and extends zero-log GGMT to arbitrary non-abelian finite groups; asymptotic Integer PFR over Z remains OPEN WORLDWIDE."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 251,
+      "archive_id": "0TH-2026-087",
+      "key": "E142-S3-ALL-MODULUS-INTERSECTIVE-Q-AND-MULTIPOLY-QUINTIC-EXTREMALS",
+      "status": "ACTIVE",
+      "title": "Berend-Bilu mod-8 refutation, all-modulus rootless intersective Q(y), all-prime quadratic Sarkozy, 4-term PET, and multi-poly/quintic F_p extremals",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 that (y^2-2)(y^2-3)(y^2-6) is never divisible by 8, whereas Q(y) = (y^2-13)(y^2-17)(y^2-221) has zero rational roots yet a root modulo EVERY m >= 1 via CRT and odd-prime/2-adic Hensel lifting; proves all-odd-prime quadratic Sarkozy |A|^2 <= p, 4-term PET {0,y,2y,y^2} over F_p (p>=5), exact {0,y,y^2} (p=3..23), exact {0,y,2y,y^3} (p=5..17), and quintic Sarkozy extremals including the p=101 20-pt resonance spike.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh Wave4Singularities & Solution exit 0 + AST zero-float oracle (CI #51274858771).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave4Singularities.S3.all_modulus_rootless_intersective_Q",
+          "file": "Wave4Singularities/S3MultiPolySzemeredi.lean",
+          "line": 635
+        },
+        {
+          "decl": "Wave4Singularities.S3.quintic_sarkozy_extremals_and_p101_resonance",
+          "file": "Wave4Singularities/S3MultiPolySzemeredi.lean",
+          "line": 1695
+        },
+        {
+          "decl": "PalomarSolution.solution_s3_intersectivity_and_sarkozy",
+          "file": "Solution.lean",
+          "line": 68
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "All-modulus rootless intersectivity of Q(y) and quadratic Sarkozy |A|^2 <= p are classical arithmetic results formalized from scratch without Mathlib; multi-poly & quintic F_p extremals/witnesses are exact on the stated primes, while asymptotic polynomial Szemeredi bounds over Z remain OPEN WORLDWIDE."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 252,
+      "archive_id": "0TH-2026-087",
+      "key": "E142-S4-CHAR3-NONCLASSICAL-CUBIC-AND-STEP4-BCH-UT5",
+      "status": "ACTIVE",
+      "title": "All-prime cubic integration, char-3 classical/Tao-Ziegler Z/9Z dichotomy, alternating det_3 obstruction, and zero-division 20-variable Step-4 BCH on UT_5(Z)",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 all-prime p>=5 symmetric trilinear integration, exact char-3 classical cubic integrability iff 3 | c_iii, Tao-Ziegler non-classical Z/9Z cubic phase phi(x) = 2*(x%3), global Freiman 2-homomorphism affineness, alternating det_3 integration obstruction over F_p^3 (all odd p), and the zero-division 20-variable pure-integer Step-4 Baker-Campbell-Hausdorff identity on UT_5(Z) (scale 1,327,104) with 0-axiom nontrivial degree-4 bracket = 2.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh Wave4Singularities & Solution exit 0 + 20-matrix UT_5(Z) BCH oracle (CI #51274858771).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave4Singularities.S4.tao_ziegler_nonclassical_cubic_phase_mod9",
+          "file": "Wave4Singularities/S4CubicInverseStep4BCH.lean",
+          "line": 735
+        },
+        {
+          "decl": "Wave4Singularities.S4.UT5.step4_bch_ut5_exact_integer",
+          "file": "Wave4Singularities/S4CubicInverseStep4BCH.lean",
+          "line": 965
+        },
+        {
+          "decl": "PalomarSolution.solution_s4_cubic_inverse_and_step4_bch",
+          "file": "Solution.lean",
+          "line": 81
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes cubic integration, Tao-Ziegler non-classical Z/9Z phase, alternating det_3 obstruction, and exact 20-variable Step-4 BCH on UT_5(Z) in zero-Mathlib Lean 4; asymptotic Gowers U^s inverse bounds over Z (s >= 4) remain OPEN WORLDWIDE."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 253,
+      "archive_id": "0TH-2026-087",
+      "key": "E142-S5-SA2-LASSERRE-BOUNDARY-AND-SHANNON-D8-C63-TO-C81",
+      "status": "ACTIVE",
+      "title": "Exact SA_2 = 4N/7 vs Lasserre PSD refutation (N >= 8) and seven new D=8 Shannon records (C_63..C_81)",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 exact cyclic 3-AP LP_1 = Local_2 = 2N/3 and lifted SA_2 = 4N/7 (all odd N >= 5; strict gap r_3(Z/7Z) = 3 < 4), while Lasserre Level-1 Schur form 2N(7-N) vanishes at N=7 and is strictly negative for all N >= 8; proves all-p Kelley-Meka L^p boost, 4-factor collapse, p-adic sphere refutation, carry-coupled gains, and seven new D=8 Shannon records (C_63..C_81).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh Wave4Singularities & Solution exit 0 + AST zero-float oracle verifying all 7 D=8 records (CI #51274858771).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave4Singularities.S5.sa2_lifted_exact_four_sevenths_all_odd_N",
+          "file": "Wave4Singularities/S5Erdos142Stage1AndShannon.lean",
+          "line": 165
+        },
+        {
+          "decl": "Wave4Singularities.S5.lasserre_psd_refutes_sa2_all_N_ge_8",
+          "file": "Wave4Singularities/S5Erdos142Stage1AndShannon.lean",
+          "line": 300
+        },
+        {
+          "decl": "Wave4Singularities.S5.wave4_seven_shannon_d8_records_c63_to_c81",
+          "file": "Wave4Singularities/S5Erdos142Stage1AndShannon.lean",
+          "line": 872
+        },
+        {
+          "decl": "PalomarSolution.solution_s5_sa2_lasserre_and_shannon_c63_to_c81",
+          "file": "Solution.lean",
+          "line": 94
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact SA_2 = 4N/7 and Lasserre PSD refutation for all N >= 8 are unconditional for the cyclic 3-AP relaxation; exact Lasserre Level-1 optimum, Erdos #142 ($10,000), and exact Theta(C_n) (n >= 7) remain OPEN WORLDWIDE."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
   "updated_utc": "2026-12-23T02:06:00Z"

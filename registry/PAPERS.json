@@ -3827,6 +3827,47 @@
       "core_result": "Zero-Mathlib, zero-floating-point Lean 4.36.0 formalization (13 files, 12,594 lines, 1,375 decls / 391 theorems, 42/42 audited crown declarations strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh SevenPillars & Solution exit 0, AST-audited zero-float zero-ast.Div Python oracle 11/11 + live Lean 4.36.0 tamper rejection, 8-page 0-warning 0-overfull AMS-LaTeX monograph): (1) Kelley-Meka (2023) / Bloom-Sisask k-fold sifting engine on arbitrary finite abelian groups G (convolution-difference decoupling, sifted fiber extraction, and all-even-moment 3-AP unbalancing); (2) Croot-Lev-Pach (2017) exponential 3-AP decay on (Z/4Z)^n via F_2 polynomial rank and rational Chernoff (<= 3.611^n, explicit n=3 witness 54 < 64); (3) Zero-real Szemeredi weighted regularity -> Triangle Removal -> unconditional integer Roth r_3(N)=o(N) & Varnavides supersaturation; (4) Hanson-Petridis (2021) all-prime generalized Paley clique bound d|A|(|A|-1)<=p-1, sqrt(p/2) bound, p=3 mod 4 collapse, PLUS 3 new pure-kernel Paley-Sarkozy clique records alpha(P_449)=9, alpha(P_457)=11, alpha(P_461)=11 via GMP-bitmask BitCliqueCert + S_3 orbit reduction (0 native_decide, extending unbroken chain to 44 primes <= 461); (5) General all-m, all-r Hales-Jewett, general all-k, all-r Van der Waerden, Szemeredi-to-VdW bridge, and pure-kernel exact W(3,2)=9, W(4,2)=35, W(3,3)=27 via chunked bitmask trees (0 native_decide); (6) Spectral-free Vinh (2011) finite-field Szemeredi-Trotter incidence bound (p*I - |P||L|)^2 <= p|P||L|(p^2 - |P|) and Garaev-Vinh unconditional F_p sum-product theorem; (7) Pure-integer powering log-bracket certificates (zero floats, zero atanh, zero set_option) establishing first-ever Tier-8 (k=129..256, all 128 new lengths -> 254/254 Tiers 2-8, C_{129..255} < 51.816 [-42.75%], C_{256} < 47.515 [-47.50%] vs Rankin), Tier-8 D=64 (3^{32} scale) separating half-space, and unconditional infinite all-tier (forall n >= 6, all k >= 33 to infinity) Rankin dominance (>86.67x vs classical 1024).",
       "verification_boundary": "All 13 Lean files compile in zero-Mathlib Lean 4.36.0 with autoImplicit=false, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, pass VerifyAxioms.lean (42/42 crown theorems strictly within [propext, Classical.choice, Quot.sound]) and Ubuntu leanchecker --fresh SevenPillars & Solution (CI #51268446719 SUCCESS, Save Code Now request 2794939 accepted), and pass AST-audited zero-float zero-ast.Div Python oracle (scripts/verify_seven_pillars.py, 11/11 gates + live Lean tamper test). Pillar 1 formalizes the combinatorial Kelley-Meka/BS sifting engine (full analytic Bohr-set exponent theta_3 = 1/12 remains separate); Pillars 2-6 formalize classical/known theorems plus 3 new pure-kernel Paley records (449, 457, 461) and exact W(3,2)/W(4,2)/W(3,3); Pillar 7 certifies Tier-8 & infinite all-tier Rankin constant dominance (retaining Rankin's exponent 1/ceil(log_2 k)). Erdos Problem #142 ($10,000), integer Behrend exponent 1/2, and Rankin exponent improvement for k>=4 remain OPEN. Not peer reviewed; AI assistance disclosed.",
       "falsification_command": "cd repos/erdos-142-seven-frontier-pillars && sha256sum -c CHECKSUMS.sha256 && lake build SevenPillars Challenge Solution VerifyAxioms && lake env leanchecker --fresh SevenPillars && lake env leanchecker --fresh Solution && python3 scripts/verify_seven_pillars.py"
+    },
+    {
+      "id": "0TH-2026-087",
+      "slug": "erdos-142-singularities-s1-s5-wave4",
+      "title": "A Zero-Mathlib Lean 4 Formalization Across the Five Grand Singularities (S1-S5) of the Erdos Problem #142 Battlespace",
+      "domain": "Additive Combinatorics / Formal Verification",
+      "date_released": "2026-12-23",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "submodule_path": "repos/erdos-142-singularities-s1-s5-wave4",
+      "pinned_commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "release_url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/releases/tag/v1.0.0",
+      "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "pdf_archive_path": "papers/0TH-2026-087_erdos-142-singularities-s1-s5-wave4/Donahue_2026_erdos142_singularities_s1_s5_wave4.pdf",
+      "pdf_sha256": "5a043e94de41100365ee10e91778756bee7ec28ffbb1fe58aec6efa8565968ab",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "3af74e382abade81df6f3b0199754f81940ee30b3a1adb025951ea8a89a3c65c",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, 11 Lean files, 8,617 lines, 390 declarations / 278 theorems, 64/64 audited crown declarations strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh Wave4Singularities & Solution exit 0)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "Wave4Singularities.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 64
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/actions/runs/51274858771",
+      "preservation": {
+        "software_heritage": "swh:1:snp:2f607a309fb66fa4fa4be8235a94863f8fecdc2e",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Zero-Mathlib, zero-floating-point Lean 4.36.0 formalization (11 files, 8,617 lines, 390 decls / 278 theorems, 64/64 audited crowns strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh Wave4Singularities & Solution exit 0, AST-audited zero-float zero-ast.Div Python oracle + live sorry/1=2 tamper rejection, 10-page 0-warning 0-overfull AMS-LaTeX monograph): (S1) all-n exponential box^3 flat-box blindspot (N^6 vs <= N^5, decay <= 2^{-n/2}, 0-axiom maximality) + NOF discrepancy lb + all-n 3*c_3(F_3^n) <= 2*27^n + all-n 4*sq_2(F_2^n) <= 3*4^n (exact 3,12) + exact cyclic squares sq_2(Z/2..5Z) = 3,6,10,16; (S2) zero-log pure-integer non-abelian finite-group GGMT entropic Ruzsa triangle inequality (valid for EVERY finite group G without commutativity) + subgroup zero-distance + sharp additive energy 3*E(A) <= 2|A|^3+|A| (attained by every AP) + universal Z-boundary Shannon entropy leakage 4^(k^2)*N(U_A-U_A') <= (3k)^(k^2) (>= log_2(4/3) bits for all k>=2) + constructive Ruzsa Covering Lemma on Z; (S3) universal mod-8 refutation of Berend-Bilu (y^2-2)(y^2-3)(y^2-6), constructive CRT + odd-prime/2-adic Hensel proof that Q(y)=(y^2-13)(y^2-17)(y^2-221) has zero rational roots yet a root mod EVERY m>=1, all-odd-prime quadratic Sarkozy |A|^2 <= p, 4-term PET {0,y,2y,y^2} over F_p (p>=5), exact {0,y,y^2} (p=3..23, witness 29), exact {0,y,2y,y^3} (p=5..17, witness 19), and quintic Sarkozy (p=11,31,41 exact; witnesses 61,71; 20-pt resonance spike at p=101); (S4) all-prime p>=5 symmetric trilinear integration, exact char-3 classical cubic integrability iff 3|c_iii, Tao-Ziegler non-classical Z/9Z cubic phase phi(x)=2*(x%3), Freiman 2-hom affineness & alternating det_3 obstruction, and zero-division 20-variable Step-4 BCH on UT_5(Z) (scale 1,327,104) with 0-axiom nontrivial step-4 bracket [Y',[X',[X',Y']]]_{0,4}=2; (S5) exact all-odd-N LP_1 = Local_2 = 2N/3 and lifted SA_2 = 4N/7 (N>=5, 7*r_3(Z/NZ)<=4N, strict gap r_3(Z/7Z)=3<4), exact Lasserre Level-1 Schur form 49*1^T(Y-xx^T)1 = 2N(7-N) < 0 refuting the uniform SA_2 optimum for ALL N>=8 (sharp threshold N=7), all-p Kelley-Meka L^p boost & 4-factor log-loss collapse, p-adic valuation sphere k-AP refutation, carry-coupled gains (M=4,5,6), and 7 new D=8 odd-cycle Shannon capacity records (C_63, C_65, C_67, C_69, C_73, C_77, C_81).",
+      "verification_boundary": "All 10 production Lean files compile in zero-Mathlib Lean 4.36.0 with autoImplicit=false, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, pass VerifyAxioms.lean (64/64 crowns strictly in [propext, Classical.choice, Quot.sound]) and Ubuntu leanchecker --fresh Wave4Singularities & Solution (CI #51274858771 SUCCESS, SWH full snapshot swh:1:snp:2f607a309fb66fa4fa4be8235a94863f8fecdc2e, DigiCert TSA 0xCCC8702D6BBEA4725BAF2E73A820319B), and pass AST-audited zero-float Python oracle (scripts/verify_wave4_s1_s5.py --with-lean + live sorry & 1=2 tamper rejection). Self-contained cross-check c_3(Z/3Z)=18 is credited to 0TH-2026-085 and not double-counted as new; cross-pillar couplings in GrandBridgeAndControls.lean are explicitly tagged REDUCTION_ONLY. Erdos Problem #142 ($10,000), asymptotic S1-S5 frontiers, integer r_k(N), Rankin exponent 1/ceil(log_2 k), and exact Theta(C_n) (n>=7) remain OPEN WORLDWIDE. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-singularities-s1-s5-wave4 && sha256sum -c CHECKSUMS.sha256 && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean && lake env leanchecker --fresh Wave4Singularities && lake env leanchecker --fresh Solution && python3 scripts/verify_wave4_s1_s5.py --with-lean"
     }
   ],
   "updated_utc": "2026-12-23T02:05:00Z"
