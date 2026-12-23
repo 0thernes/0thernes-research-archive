@@ -283,3 +283,6 @@
 [submodule "repos/erdos-142-five-singularities-s1-s5"]
 	path = repos/erdos-142-five-singularities-s1-s5
 	url = https://github.com/0thernes/erdos-142-five-singularities-s1-s5
+[submodule "repos/erdos-142-all-order-gowers-nilpotent-extremals"]
+	path = repos/erdos-142-all-order-gowers-nilpotent-extremals
+	url = https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals.git

@@ -11298,7 +11298,232 @@
         "GrandReductions.s5_erdos142_contrapositive_bridge is strictly REDUCTION_ONLY; Erdos Problem #142 ($10K) and exact asymptotic Theta(C_n) (n>=7) remain OPEN worldwide. Not peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 206,
+      "archive_id": "0TH-2026-080",
+      "key": "E142-ALL-ORDER-UT-NILPOTENCY-AND-GOWERS-SEPARATION",
+      "status": "ACTIVE",
+      "title": "All-s exact nilpotency class s of UT_{s+1}(Z) and all-s strict Gowers separation on F_2^s",
+      "statement": "Proves unconditionally in zero-Mathlib Lean 4.36.0 for every s >= 1: explicit Neumann-series inversion, filtration closure [F_{r1}, F_{r2}] <= F_{r1+r2}, vanishing of all (s+1)-fold commutators in UT_{s+1}(Z), sharpness via transvection witness E_{0,s} != I (exact class s for all s >= 1), and strict all-order Gowers separation ||phi_s||_{U^s(F_2^s)} < ||phi_s||_{U^{s+1}(F_2^s)} = 1 via 2^{s+1} > 2^s pigeonhole.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (erdos-142-all-order-gowers-nilpotent-extremals), VerifyAxioms strictly in [propext, Classical.choice, Quot.sound], Ubuntu lake env leanchecker --fresh exit 0 (CI #51217560803).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderFrontier.P4NilBohrAndAllSNilpotent.ut_all_s_is_s_step_nilpotent",
+          "file": "AllOrderFrontier/P4NilBohrCarryAndHeisenbergM04.lean",
+          "line": 773
+        },
+        {
+          "decl": "AllOrderFrontier.P4NilBohrAndAllSNilpotent.ut_all_s_exact_class_witness",
+          "file": "AllOrderFrontier/P4NilBohrCarryAndHeisenbergM04.lean",
+          "line": 953
+        },
+        {
+          "decl": "AllOrderFrontier.P5SingularitiesDeep.all_order_gowers_strict_separation",
+          "file": "AllOrderFrontier/P5SingularitiesS1toS5Deep.lean",
+          "line": 442
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Algebraic all-s unitriangular nilpotency and finite-field F_2^s Gowers separation; polynomial U^{s+1} inverse (S4) and asymptotic integer r_k(N) remain OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh AllOrderFrontier"
+    },
+    {
+      "n": 207,
+      "archive_id": "0TH-2026-080",
+      "key": "E142-P3-P4-ODD-PRIME-U3-ZERO-COMPLEX-GT-KZ",
+      "status": "ACTIVE",
+      "title": "All-odd-prime U^3 quadratic integration, sharp all-k modular/Freiman thresholds, and zero-complex Green-Tao & Kazhdan-Ziegler equidistribution",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: discrete Bourgain regular Bohr radius, universal all-k no-wrap k-AP transfer at P >= 2N-1 contrasted sharply with Freiman k-sumset isomorphism P >= k(N-1)+1, all-odd-prime U^3 cocycle symmetry and exact global quadratic integration, zero-complex exact-integer Green-Tao single- and multi-quadratic factor equidistribution, Kazhdan-Ziegler cubic-bias-to-derivative identity, linear-cost rank regularization (<= d_1 + 2 d_2 R), adversarial unit-density refutation, and a non-vacuous REDUCTION_ONLY M03 halting bridge.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (erdos-142-all-order-gowers-nilpotent-extremals), Ubuntu lake env leanchecker --fresh exit 0 (CI #51217560803) + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderFrontier.P3BourgainOddPrimeU3.all_k_modular_ap_is_integer_ap",
+          "file": "AllOrderFrontier/P3BourgainBohrAndOddPrimeU3.lean",
+          "line": 225
+        },
+        {
+          "decl": "AllOrderFrontier.P3BourgainOddPrimeU3.odd_prime_exact_quadratic_integration",
+          "file": "AllOrderFrontier/P3BourgainBohrAndOddPrimeU3.lean",
+          "line": 473
+        },
+        {
+          "decl": "AllOrderFrontier.P4QuadraticEquidistributionM03.green_tao_quadratic_equidistribution_zero_complex",
+          "file": "AllOrderFrontier/P4QuadraticFactorEquidistributionM03.lean",
+          "line": 495
+        },
+        {
+          "decl": "AllOrderFrontier.P4QuadraticEquidistributionM03.kazhdan_ziegler_cubic_bias_to_derivative_identity",
+          "file": "AllOrderFrontier/P4QuadraticFactorEquidistributionM03.lean",
+          "line": 812
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Exact algebraic and finite-group equidistribution foundations; m03_multiplicative_halting_reduction is REDUCTION_ONLY; asymptotic integer r_4(N) remains OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh AllOrderFrontier"
+    },
+    {
+      "n": 208,
+      "archive_id": "0TH-2026-080",
+      "key": "E142-P5-P6-FREIMAN-PET-BEHREND-GOWERS-DUAL-OS",
+      "status": "ACTIVE",
+      "title": "Exact Freiman 2n-1, PET termination, all-p dM^2 Behrend lock, and all-order Gowers Dual OS",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: all-dimension d >= 1 corner-to-(d+1)-AP lift, Freiman's exact biconditional |A+A| = 2|A|-1 iff A is an arithmetic progression, well-founded termination of Bergelson-Leibman PET induction, the unconditional all-p >= 2 dM^2 Behrend curvature lock, Kelley-Meka log-loss accounting law theta_3 = 1/(a+b), Portal I definability separation, canonical all-order Gowers dual pairing <f, D_s f> = U_s^{2^s}(f), division-free integer Pythagorean orthogonal projection, and Koopman-von Neumann energy-increment halting.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (erdos-142-all-order-gowers-nilpotent-extremals), Ubuntu lake env leanchecker --fresh exit 0 (CI #51217560803) + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderFrontier.P5SingularitiesDeep.freiman_exact_2n_minus_1_iff_ap",
+          "file": "AllOrderFrontier/P5SingularitiesS1toS5Deep.lean",
+          "line": 875
+        },
+        {
+          "decl": "AllOrderFrontier.P5SingularitiesDeep.pet_induction_well_founded_termination",
+          "file": "AllOrderFrontier/P5SingularitiesS1toS5Deep.lean",
+          "line": 1242
+        },
+        {
+          "decl": "AllOrderFrontier.P5SingularitiesDeep.integer_lp_convexity_gap_all_p",
+          "file": "AllOrderFrontier/P5SingularitiesS1toS5Deep.lean",
+          "line": 1284
+        },
+        {
+          "decl": "AllOrderFrontier.P6HigherOrderDualityOS.gowers_dual_pairing_identity_all_s",
+          "file": "AllOrderFrontier/P6HigherOrderDualityOS.lean",
+          "line": 285
+        },
+        {
+          "decl": "AllOrderFrontier.P6HigherOrderDualityOS.exact_integer_orthogonal_projection",
+          "file": "AllOrderFrontier/P6HigherOrderDualityOS.lean",
+          "line": 388
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Structural algebraic and discrete energy foundations; asymptotic S1-S5, Rankin exponent 1/ceil(log_2 k), and Erdos #142 remain OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh AllOrderFrontier"
+    },
+    {
+      "n": 209,
+      "archive_id": "0TH-2026-080",
+      "key": "E142-P0-EXACT-CORNERS-Z7-22-PALEY-317-CUBIC-SARKOZY",
+      "status": "ACTIVE",
+      "title": "Pure-kernel exact c_2(Z/7Z) = 22, 6 new Paley-Sarkozy primes 269..317 (all 31 <= 317), and cubic-residue Sarkozy dichotomy",
+      "statement": "Certifies in pure-kernel zero-Mathlib Lean 4.36.0: exact 2D corners c_2(Z/7Z) = 22 (22-point witness + 5 affine reps + 11,940-node B&B), 6 new Paley-Sarkozy primes 269..317 (all 31 primes <= 317), unconditional zero-Mathlib Fermat Little Theorem proving r_cube(Z/pZ) = 1 for all p = 2 (mod 3), and all 9 exact primes p = 1 (mod 3) <= 73.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Pure-kernel zero-Mathlib Lean 4.36.0 (erdos-142-all-order-gowers-nilpotent-extremals, strictly [propext] on finite crowns + [propext, Quot.sound] on FLT/infinite p=2 mod 3), Ubuntu leanchecker --fresh exit 0 (CI #51217560803).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderFrontier.P0Extremals.corners_Z7_exact_eq_22",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 1193
+        },
+        {
+          "decl": "AllOrderFrontier.P0Extremals.paley_exact_269_to_317",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 309
+        },
+        {
+          "decl": "AllOrderFrontier.P0Extremals.cubic_sarkozy_p_mod3_eq2_exact_one",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 563
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Exact finite extremals and infinite p = 2 (mod 3) cubic-residue dichotomy; asymptotic 2D/3D corners and Sarkozy upper bounds remain external/OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh AllOrderFrontier"
+    },
+    {
+      "n": 210,
+      "archive_id": "0TH-2026-080",
+      "key": "E142-P0-NONABELIAN-F21-SHANNON-D8-C31-C45-SATURATION-17",
+      "status": "ACTIVE",
+      "title": "8 exact non-abelian groups incl. F_21 (7,7), 6 new D=8 Shannon records C_31..C_45, and exact saturation jump s_3(17) = 5",
+      "statement": "Certifies in pure-kernel zero-Mathlib Lean 4.36.0: exact (r_3^{prog}, r_3^{eq}) for 8 non-abelian groups D_12(8,3), Dic_3(4,3), D_14(6,4), D_16(8,3), Q_16(6,3), SD_16(6,3), M_16(8,4), and the smallest odd-order non-abelian group F_21 = C_7 x| C_3 with (7,7); 6 new D=8 odd-cycle Shannon capacity lower bounds for C_31 (>=15.0664376283), C_35 (>=17.0504125368), C_39 (>=19.0375080897), C_41 (>=20.3613904960), C_43 (>=21.0275877128), and C_45 (>=22.3569036480); and exact progression saturation s_3(13..16)=4, sharp jump s_3(17)=5 (witness [0,6,7,10,11]), and s_4(13..15)=7.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Pure-kernel zero-Mathlib Lean 4.36.0 (erdos-142-all-order-gowers-nilpotent-extremals), Ubuntu lake env leanchecker --fresh exit 0 (CI #51217560803) + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "AllOrderFrontier.P0Extremals.nonabelian_exact_F21",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 1069
+        },
+        {
+          "decl": "AllOrderFrontier.P0Extremals.shannon_six_new_odd_cycles_d8",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 1477
+        },
+        {
+          "decl": "AllOrderFrontier.P0Extremals.exact_saturation_s3_13_to_17",
+          "file": "AllOrderFrontier/P0NewExtremalsNonAbelianAndShannon.lean",
+          "line": 1550
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Finite group extremals, D=8 Shannon lower bounds, and finite saturation thresholds; asymptotic non-abelian r_3(G) and Tao 9a C_7 remain external/OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh AllOrderFrontier"
     }
   ],
-  "updated_utc": "2026-12-23T01:31:49Z"
+  "updated_utc": "2026-12-23T01:36:11Z"
 }

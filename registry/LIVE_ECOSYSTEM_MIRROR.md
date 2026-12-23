@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-23T01:23:59Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 133 (`24` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 134 (`24` exact pin match, `103` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -29,6 +29,7 @@
 | [`cosmogonic-quantum-mechalogodrom`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom) | `0TH-BUILD-005`, `0TH-DISC-001` | Tier II / Tier III | `b0dcf153b9` | `cbfcca867a` | `v0.23.0` | [`success`](https://github.com/0thernes/cosmogonic-quantum-mechalogodrom/actions/runs/50735426658) | `AHEAD_OF_PIN` |
 | [`dimension-omega-singularity`](https://github.com/0thernes/dimension-omega-singularity) | `0TH-DISC-008` | Tier III | `c9a35f0a0b` | `d839bc1d18` | `main` | [`success`](https://github.com/0thernes/dimension-omega-singularity/actions/runs/46105975761) | `AHEAD_OF_PIN` |
 | [`erdos-142-100-new-frontier-discoveries`](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries) | `0TH-2026-055` | Tier I | `a35721932c` | `2180a9d3ed` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/actions/runs/50727843285) | `AHEAD_OF_PIN` |
+| [`erdos-142-all-order-gowers-nilpotent-extremals`](https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals) | `0TH-2026-080` | Tier I | `992ed610bd` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-all-order-lasserre`](https://github.com/0thernes/erdos-142-all-order-lasserre) | `0TH-2026-044` | Tier I | `dc6b31cf3b` | `4c7f9c650d` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-all-order-lasserre/actions/runs/50677335467) | `AHEAD_OF_PIN` |
 | [`erdos-142-arithmetic-tensor-geometry`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry) | `0TH-2026-061` | Tier I | `0ca93203d6` | `adcba23a2c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry/actions/runs/50724178905) | `AHEAD_OF_PIN` |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `31f4b76ecf` | `v0.27.1` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/51005138909) | `AHEAD_OF_PIN` |
