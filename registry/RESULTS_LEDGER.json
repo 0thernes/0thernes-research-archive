@@ -11706,7 +11706,212 @@
         "Not peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh CampaignV66 && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 215,
+      "archive_id": "0TH-2026-082",
+      "key": "E142-V67-TIER5-K26-32-WRS-TIER6-TIER7-DM2-LOCK",
+      "status": "ACTIVE",
+      "title": "Seven new all-time Tier-5 Rankin WRs k=26..32 (C_32<8.908207), 10 sharpened Tier-6, 64 Tier-7, & all-p dM^2 lock",
+      "statement": "Certifies in pure zero-Mathlib Lean 4.36.0 rational logarithmic arithmetic seven new all-time Tier-5 Rankin leading-constant records k=26..32 (C_26<9.603735, C_27..28<9.440839, C_29..30<9.301943, C_31<9.249681, C_32<8.908207 cutting Lewis 9.098392 by 0.190185), ten sharpened Tier-6 constants k=52..61 (C_61<16.059882), 64 Tier-7 constants k=65..128 (C_k<29.599875<56.0, C_128<26.809986), the all-tier O'Bryant baseline identity, and the unconditional all-p>=2 separable-norm dM^2 Behrend curvature lock.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (VerifyAxioms + Ubuntu leanchecker --fresh exit 0, CI #51219801895).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV67.RankinM14Tier7.tier5_k26_to_32_seven_new_all_time_world_records",
+          "file": "CampaignV67/RankinM14AndTier7M40.lean",
+          "line": 60
+        },
+        {
+          "decl": "CampaignV67.RankinM14Tier7.tier7_k65_to_128_first_certified_records",
+          "file": "CampaignV67/RankinM14AndTier7M40.lean",
+          "line": 101
+        },
+        {
+          "decl": "CampaignV67.RankinM14Tier7.behrend_dM2_curvature_lock_all_p",
+          "file": "CampaignV67/RankinM14AndTier7M40.lean",
+          "line": 330
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Improves leading constants within Rankin's classical exponent 1/ceil(log_2 k); breaking Rankin's exponent (M40) remains OPEN worldwide."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 216,
+      "archive_id": "0TH-2026-082",
+      "key": "E142-V67-PALEY-SARKOZY-CONSECUTIVE-269-TO-401-38-PRIMES",
+      "status": "ACTIVE",
+      "title": "All 13 consecutive Paley-Sarkozy primes 269..401 (unbroken formal coverage to 38 primes <= 401)",
+      "statement": "Proves via affine QR-transitivity paired with a proved-sound zero-bitwise GMP Tomita-MCQ clique-cover solver the exact modular Sarkozy independence numbers alpha(Paley(p)) for all 13 consecutive primes p=1(mod 4) in [269, 401]: 269->8, 277->8, 281->7, 293->8, 313->8, 317->9, 337->9, 349->9, 353->9, 373->8, 389->9, 397->9, 401->9 \u2014 extending unbroken pure-kernel coverage by 7 brand-new primes beyond 317 to all 38 consecutive primes <= 401.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 pure-kernel GMP decide+kernel + Ubuntu leanchecker --fresh exit 0 (CI #51219801895).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV67.PaleyErdos160Shannon.paley_sarkozy_337_to_373",
+          "file": "CampaignV67/PaleyM19M30Erdos160M29ShannonM31.lean",
+          "line": 1432
+        },
+        {
+          "decl": "CampaignV67.PaleyErdos160Shannon.paley_sarkozy_389_to_401",
+          "file": "CampaignV67/PaleyM19M30Erdos160M29ShannonM31.lean",
+          "line": 1440
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Exact finite determinations for 13 consecutive primes 269..401; asymptotic Paley clique/Sarkozy growth remains OPEN."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 217,
+      "archive_id": "0TH-2026-082",
+      "key": "E142-V67-ALL-B-SHANNON-10-RECORDS-AND-ERDOS160-ALL-T",
+      "status": "ACTIVE",
+      "title": "Universal all-b, all-r binary-syndrome Shannon engine (10 records C_17..C_45 incl. b=3 D=12) & all-t Erdos #160 h(23^t)<=7^t",
+      "statement": "Proves the universal all-b>=2, all-r>=1 binary-syndrome cyclic quotient Shannon capacity soundness theorem certifying 10 pure-kernel odd-cycle lower bounds (C_17>8.372144, C_21>10.359354, C_25>12.351780 beating MathWorld, b=3 D=12 records C_27>13.221152, C_35>17.196566, C_43>21.181998, C_45>22.053265, plus C_31>15.066437, C_39>19.065443, C_41>20.361390), and proves unconditionally for every t in N the constructive Erdos #160 upper bound h(23^t) <= 7^t with exact exponent bounds 0.620 < log_23(7) < 0.621.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh exit 0 (CI #51219801895).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV67.PaleyErdos160Shannon.binary_syndrome_shannon_capacity_sound",
+          "file": "CampaignV67/PaleyM19M30Erdos160M29ShannonM31.lean",
+          "line": 378
+        },
+        {
+          "decl": "CampaignV67.PaleyErdos160Shannon.shannon_ten_new_odd_cycle_records",
+          "file": "CampaignV67/PaleyM19M30Erdos160M29ShannonM31.lean",
+          "line": 546
+        },
+        {
+          "decl": "CampaignV67.PaleyErdos160Shannon.erdos160_product_upper_all_t",
+          "file": "CampaignV67/PaleyM19M30Erdos160M29ShannonM31.lean",
+          "line": 1545
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Exact Shannon capacities Theta(C_n) for odd n>=7 and asymptotic Erdos #160 exponent remain OPEN worldwide."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 218,
+      "archive_id": "0TH-2026-082",
+      "key": "E142-V67-MOD4-SATURATION-800N-1003M2-AND-4AP-ILP-REFUTATION",
+      "status": "ACTIVE",
+      "title": "New all-N mod-4 parity 3-AP saturation bound 800*N <= 1003*|A|^2 + 800 (+9.38%) & natural 4-AP ILP binary-optimality refutation",
+      "statement": "Proves unconditionally for EVERY N in N and EVERY maximal 3-AP-free subset A of {0,...,N-1} that 800*N <= 1003*|A|^2 + 800 (s_3(N) >= sqrt(800/1003)*sqrt(N-1) ~ 0.8931*sqrt(N-1), improving the classical sqrt(2/3)*sqrt(N) bound by +9.38% for all N), and formally refutes binary optimality for the natural 4-AP ILP at n=5 (sum 6>4) and n=12 (sum 9>8) while proving the unconditional all-n support-gap law 5(j-i) >= n.",
+      "kind": "REFUTATION",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh exit 0 (CI #51219801895).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV67.SatGamesContainersILP.mod4_parity_saturation_all_N",
+          "file": "CampaignV67/SaturationM24GamesM25ContainersM26ILPM27.lean",
+          "line": 307
+        },
+        {
+          "decl": "CampaignV67.SatGamesContainersILP.goutam_pal_4ap_ilp_refutation_and_gap_law",
+          "file": "CampaignV67/SaturationM24GamesM25ContainersM26ILPM27.lean",
+          "line": 809
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic saturation order s_3(N) remains OPEN; refutation applies to the natural 4-AP ILP (whereas Pal's 3-AP ILP is binary-optimal for n>=9)."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 219,
+      "archive_id": "0TH-2026-082",
+      "key": "E142-V67-NONABELIAN-10-GROUPS-D18-F20-F21-GAMES-CONTAINERS-LIFTS",
+      "status": "ACTIVE",
+      "title": "10 non-abelian Roth groups (incl. D_18, F_20, F_21), biased ES, containers, CRT/digital lifts & all-d U^{d+1}=1",
+      "statement": "Certifies exact (r_3^prog(G), r_3^eq(G)) (true x*z=y^2) for 10 non-abelian groups of orders 12-21 (D_12(8,8), Dic_3(4,6), D_14(6,8), D_16(8,10), Q_16(6,10), QD_16(6,6), M_16(8,8), D_18(8,10), F_20(6,8), F_21(7,7)), all-q Bose AG(3,q) cap bound |C|<=q^2+1, biased (1:b) Erdos-Selfridge round invariance + exact AE3 N=4..8 & MB4 [11], deterministic 3-uniform hypergraph container soundness + Shearer-Scott-Sokal, universal coprime CRT & sharp half-base carry-free digital lifts, and all-d F_2^d Gowers U^{d+1}=1 + strict U^2<U^3<U^4<U^5=1 on F_2^4.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu leanchecker --fresh exit 0 (CI #51219801895).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV67.NonAbelianAndAG3q.exact_order18_20_21_D18_F20_F21",
+          "file": "CampaignV67/NonAbelianM18AndAG3qM17.lean",
+          "line": 731
+        },
+        {
+          "decl": "CampaignV67.SatGamesContainersILP.biased_erdos_selfridge_round_invariant",
+          "file": "CampaignV67/SaturationM24GamesM25ContainersM26ILPM27.lean",
+          "line": 654
+        },
+        {
+          "decl": "CampaignV67.SatGamesContainersILP.hypergraph_container_soundness",
+          "file": "CampaignV67/SaturationM24GamesM25ContainersM26ILPM27.lean",
+          "line": 742
+        },
+        {
+          "decl": "CampaignV67.SatGamesContainersILP.carry_free_base_b_digital_lift",
+          "file": "CampaignV67/SaturationM24GamesM25ContainersM26ILPM27.lean",
+          "line": 904
+        },
+        {
+          "decl": "CampaignV67.GowersCharPAndRoth.gowers_u_succ_dim_eq_one_all_f2",
+          "file": "CampaignV67/GowersCharPAndRothM01M03M04M07.lean",
+          "line": 794
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 ($10K) and asymptotic non-abelian r_3(G) remain OPEN worldwide. Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-23T01:36:11Z"
+  "updated_utc": "2026-12-23T01:47:51Z"
 }
