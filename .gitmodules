@@ -295,3 +295,6 @@
 [submodule "repos/erdos-142-m03-f5-r4-effective"]
 	path = repos/erdos-142-m03-f5-r4-effective
 	url = https://github.com/0thernes/erdos-142-m03-f5-r4-effective.git
+[submodule "repos/erdos-142-ten-frontiers-sweep"]
+	path = repos/erdos-142-ten-frontiers-sweep
+	url = https://github.com/0thernes/erdos-142-ten-frontiers-sweep.git
