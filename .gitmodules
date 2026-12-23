@@ -280,3 +280,6 @@
 [submodule "repos/erdos-142-m04-higher-order-frontier"]
 	path = repos/erdos-142-m04-higher-order-frontier
 	url = https://github.com/0thernes/erdos-142-m04-higher-order-frontier.git
+[submodule "repos/erdos-142-five-singularities-s1-s5"]
+	path = repos/erdos-142-five-singularities-s1-s5
+	url = https://github.com/0thernes/erdos-142-five-singularities-s1-s5
