@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-23T00:40:46Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 130 (`24` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 131 (`24` exact pin match, `101` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -40,6 +40,7 @@
 | [`erdos-142-battlespace-campaign-v62`](https://github.com/0thernes/erdos-142-battlespace-campaign-v62) | `0TH-2026-072` | Tier I | `fb7fc12e58` | `fb7fc12e58` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v62/actions/runs/51152606734) | `EXACT_PIN_MATCH` |
 | [`erdos-142-battlespace-campaign-v63`](https://github.com/0thernes/erdos-142-battlespace-campaign-v63) | `0TH-2026-073` | Tier I | `e717b0c9ce` | `e717b0c9ce` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v63/actions/runs/51155851164) | `EXACT_PIN_MATCH` |
 | [`erdos-142-battlespace-campaign-v64`](https://github.com/0thernes/erdos-142-battlespace-campaign-v64) | `0TH-2026-074` | Tier I | `35bf7c3d00` | `35bf7c3d00` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v64/actions/runs/51183626721) | `EXACT_PIN_MATCH` |
+| [`erdos-142-battlespace-campaign-v65`](https://github.com/0thernes/erdos-142-battlespace-campaign-v65) | `0TH-2026-077` | Tier I | `67b940d126` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-beal-order3-jet-windows`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows) | `0TH-2026-064` | Tier I | `4b87566bdb` | `cd7322cc4f` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/50680036275) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-multitier`](https://github.com/0thernes/erdos-142-behrend-4c-multitier) | `0TH-2026-045` | Tier I | `058898eaf1` | `e5c32be533` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-multitier/actions/runs/50676913986) | `AHEAD_OF_PIN` |
 | [`erdos-142-behrend-4c-record-v3`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3) | `0TH-2026-059` | Tier I | `eccc7982d3` | `452a11de25` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-behrend-4c-record-v3/actions/runs/50724129379) | `AHEAD_OF_PIN` |

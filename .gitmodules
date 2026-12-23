@@ -274,3 +274,6 @@
 [submodule "repos/erdos-142-eleven-blindspots"]
 	path = repos/erdos-142-eleven-blindspots
 	url = https://github.com/0thernes/erdos-142-eleven-blindspots.git
+[submodule "repos/erdos-142-battlespace-campaign-v65"]
+	path = repos/erdos-142-battlespace-campaign-v65
+	url = https://github.com/0thernes/erdos-142-battlespace-campaign-v65.git

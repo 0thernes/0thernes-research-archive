@@ -10833,7 +10833,200 @@
         "Independent-session statement fidelity audit has not yet been run; not peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 197,
+      "archive_id": "0TH-2026-077",
+      "key": "E142-V65-RANKIN-62-OF-62-SWEEP-AND-K8-78-OOM",
+      "status": "ACTIVE",
+      "title": "Complete 62/62 higher-k Rankin sweep (closing k=9..13 via M=16 paired quartic transfer) and k=8 +78 OOM lift",
+      "statement": "Certifies inside pure zero-Mathlib Lean 4.36.0 all 37 remaining higher-k Rankin lengths (k=8, k=9..21, k=26..27, k=44..64) strictly beating ZachL111, including closing the final 5 Tier-4 holdouts k=9..13 via the M=16 common paired quartic digit transfer (C_9<8.351681, C_10<7.962758, C_11<7.461739, C_12<7.399251, C_13<6.678388) to complete 62/62 (100.0%) cumulative fleet coverage of k=3..64, plus tightened k=8 curvature lift C_0 - C_8 > 10^{-35} (>10^{77}x / +78 OOM over Lewis and >137x sharper than Campaign v63).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 sorry, 0 native_decide, strictly in [propext, Classical.choice, Quot.sound]), independent Ubuntu lake env leanchecker --fresh Rankin60 (exit 0), AST-audited zero-float verify_rankin60.py, and Ubuntu CI #51201978785.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Rankin60.K8Tightened.k8_strictly_beats_lewis_by_78_orders",
+          "file": "Rankin60/K8Tightened.lean",
+          "line": 354
+        },
+        {
+          "decl": "Rankin60.Tier4K9Paired.k9_paired_quartic_certified",
+          "file": "Rankin60/Tier4K9Paired.lean",
+          "line": 687
+        },
+        {
+          "decl": "Rankin60.Tier4K10to13Paired.k10_paired_mod_shift_certified",
+          "file": "Rankin60/Tier4K10to13Paired.lean",
+          "line": 194
+        },
+        {
+          "decl": "Rankin60.Tier4K10to13Paired.k13_paired_mod_shift_certified",
+          "file": "Rankin60/Tier4K10to13Paired.lean",
+          "line": 351
+        },
+        {
+          "decl": "Rankin60.MasterSweep60.all_37_remaining_lengths_strictly_beat_lewis",
+          "file": "Rankin60/MasterSweep60.lean",
+          "line": 37
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Continuum multi-stage Rankin tower reductions credit Zachary J. Lewis (2026); Campaign v63 holds tighter m=8 constants at k=26..31 and Campaign v64 holds tighter Tier-6 constants at k=44..51, 62..64; asymptotic Rankin exponent 1/ceil(log_2 k) remains OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Rankin60"
+    },
+    {
+      "n": 198,
+      "archive_id": "0TH-2026-077",
+      "key": "E142-V65-BEHREND-4C-RECORD-12288",
+      "status": "ACTIVE",
+      "title": "Behrend 4c constant C_4c < 2.505331884269847 via 32,768-bin RATE=12288 tower certificate",
+      "statement": "Certifies inside pure zero-Mathlib Lean 4.36.0 (RATE=12288, COUNT=16384, 32,768 exact integer bins, SCALE=10^24) mu = 362824080073/625000000000 = 0.5805185281168 and C_4c in (2.505331884269846, 2.505331884269847), C_nat in (2.085825612729264, 2.085825612729265), beating ZachL111/two-regime-tower (-6.67e-11), Campaign v61 (-4.29e-11), mrsoarer-rgb/c4c-behrend-lean4, and live Tao 4c #1* [Don2026-4c4].",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (Tower4c, 15 files, strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh Tower4c (exit 0), zero-float verify_4c_refined.py with 7/7 upstream Stage-2 controls, and Ubuntu CI #51201978785.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Tower4c.c4c_conversion_proved",
+          "file": "Tower4c/ScalarAndLog.lean",
+          "line": 102
+        },
+        {
+          "decl": "Tower4c.all_4c_checks_proved",
+          "file": "Tower4c.lean",
+          "line": 17
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Builds on Zachary J. Lewis two-regime split-class torus tower analytic reduction (pinned commit 98fc9854, SHA-256 84c664f2...); unrefereed candidate constant.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh Tower4c"
+    },
+    {
+      "n": 199,
+      "archive_id": "0TH-2026-077",
+      "key": "E142-V65-M01-CONDCOLS-LP-200000-742163",
+      "status": "ACTIVE",
+      "title": "Conditional-columns LP record A = 1.710815 (threshold 200000/742163 > 10000/37109)",
+      "statement": "Certifies inside pure zero-Mathlib Lean 4.36.0 an 82-scale, 83-label exact rational LP witness (4,228 low-label + 167 high-label knot inequalities) achieving A = 342163/200000 = 1.710815 and threshold 200000/742163 approx 0.269482580 > 10000/37109 strictly inside Zachary J. Lewis conditional-columns analytic framework.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CondCols, 3 files, high_label_proved depends on ZERO axioms), Ubuntu lake env leanchecker --fresh CondCols (exit 0), verify_m01_refined.py 12/12 controls, and Ubuntu CI #51201978785.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CondCols.threshold_and_signs_proved",
+          "file": "CondCols/Gains.lean",
+          "line": 20
+        },
+        {
+          "decl": "CondCols.all_m01_gains_proved",
+          "file": "CondCols.lean",
+          "line": 8
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Strictly conditional inside Zachary J. Lewis conditional-columns analytic inequality framework; unconditional integer Roth exponent theta_3 (M01) remains led by Raghavan/Kelley-Meka and OPEN.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CondCols"
+    },
+    {
+      "n": 200,
+      "archive_id": "0TH-2026-077",
+      "key": "E142-V65-CORE-327-THEOREMS-PAL-ILP-ES-HEIS5-GHOST4096",
+      "status": "ACTIVE",
+      "title": "CampaignV65 core suite (327 theorems): Goutam Pal ILP all n>=9, Erdos-Selfridge, Ghost [3,4096], h(22..23), s_3/s_4(12), Heis_3(F_5), U^3 energy",
+      "statement": "Proves in pure zero-Mathlib Lean 4.36.0 (5 files, 12,167 lines, 327 theorems): Goutam Pal (arXiv:2612.30629v1) 3-AP ILP binary optimality for all n>=9 and n=8 sharpness, unconditional Erdos-Selfridge Potential Theorem, Rankin ghost windows [3,16]/[3,64]/[3,4096], exact Erdos #160 h(22)=4, h(23)=5, h(35)<=5, exact s_3(12)=4 and s_4(12)=7, 18 Paley primes p<=173, c_2(Z/6Z)=15, all-odd-prime AG(3,p) p^2-caps, (Z/mpZ)^n exponential decay, 25<=r_3(Heis_3(F_5))<=50, sharp U^3(F_2^n) phase-graph energy, Lee-Yang bounds, and primorial (Q-1)/Q divisor-cover.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (CampaignV65, 58 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh CampaignV65 (exit 0), verify_v65_core.py, and Ubuntu CI #51201978785.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CampaignV65.GameAndMetrics.goutam_pal_ilp_binary_optimality_all_n_ge_9",
+          "file": "CampaignV65/GamePotentialAndSplitMetrics.lean",
+          "line": 2686
+        },
+        {
+          "decl": "CampaignV65.GameAndMetrics.erdos_selfridge_breaker_first",
+          "file": "CampaignV65/GamePotentialAndSplitMetrics.lean",
+          "line": 243
+        },
+        {
+          "decl": "CampaignV65.GameAndMetrics.ghost_window_3_to_4096_kelley_meka",
+          "file": "CampaignV65/GamePotentialAndSplitMetrics.lean",
+          "line": 2094
+        },
+        {
+          "decl": "CampaignV65.GameAndMetrics.exact_saturation_s3_12_and_s4_12",
+          "file": "CampaignV65/GamePotentialAndSplitMetrics.lean",
+          "line": 2379
+        },
+        {
+          "decl": "CampaignV65.PaleyExtremals.erdos160_exact_h22_eq_4_and_h23_eq_5_and_ub35",
+          "file": "CampaignV65/PaleySarkozyAndExtremals.lean",
+          "line": 2633
+        },
+        {
+          "decl": "CampaignV65.CompositeHeisenberg.composite_mp_3ap_unconditional_exp_decay",
+          "file": "CampaignV65/CompositeTorsionAndHeisenberg.lean",
+          "line": 1835
+        },
+        {
+          "decl": "CampaignV65.CompositeHeisenberg.heis3_F5_bounds_25_to_50",
+          "file": "CampaignV65/CompositeTorsionAndHeisenberg.lean",
+          "line": 2388
+        },
+        {
+          "decl": "CampaignV65.CornersU3.u3_phase_graph_additive_energy_exact",
+          "file": "CampaignV65/QuantitativeCornersAndU3Inverse.lean",
+          "line": 1585
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+      "audit": {
+        "date": "2026-12-22",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Finite exact extremals and unconditional finite-field/game/ILP/nilpotent foundations; Erdos #142 ($10K), integer r_3/r_4/r_k, asymptotic Erdos #160 (Pokulevskii / Shi-Dong), asymptotic non-abelian r_3 (Sabatini), and asymptotic S1-S5 remain OPEN worldwide.",
+        "Not externally peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh CampaignV65"
     }
   ],
-  "updated_utc": "2026-12-23T01:03:32Z"
+  "updated_utc": "2026-12-23T01:14:46Z"
 }
