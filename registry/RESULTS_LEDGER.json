@@ -11026,7 +11026,90 @@
         "Not externally peer reviewed; AI assistance disclosed."
       ],
       "check": "lake env leanchecker --fresh CampaignV65"
+    },
+    {
+      "n": 201,
+      "archive_id": "0TH-2026-078",
+      "key": "E142-M04-HIGHER-ORDER-FRONTIER-7MOD-U4-PRANK4-JBS-GAPSLACK",
+      "status": "ACTIVE",
+      "title": "Target M04 Higher-Order Frontier: all-s nilgroups/BCH, constant-1 U^4 energy, order-4 prank/srank, all-prime JBS, and universal Gap-Slack bounds",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0 (7 modules, 7,235 lines, 38 audited crowns): U_4(Z) step-3 nilpotency and exact BCH, all-s U_{s+1}(Z) filtration, Leng cubic bracket Delta^4=0, Bourgain regular nil-Bohr radius, all-order F_2^d Gowers separation, constant-1 U^3 and U^4 bilinear energy, unbounded prank_4(T_n)=1 < n=srank_4(T_n) (all primes p, n>=1), conditioned cubic elimination, all-prime r_p(F_p^2)=(p-1)^2, 5-tier rate ladder, and universal Gap-Slack r_k(k^2)<=k^2-k-Omega(sqrt k).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (M04Frontier & Solution, 38/38 audited crowns strictly in [propext, Classical.choice, Quot.sound]), Ubuntu lake env leanchecker --fresh M04Frontier & Solution (exit 0), verify_m04_frontier.py, m04_adversarial_arena.py, and Ubuntu CI #51217047730.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "M04Frontier.AllStepNilgroupsBCH.Lie4.unitri4_exact_step3_bch_identity",
+          "file": "M04Frontier/AllStepNilgroupsBCH.lean",
+          "line": 212
+        },
+        {
+          "decl": "M04Frontier.AllStepNilgroupsBCH.unipotent_all_s_nilpotent",
+          "file": "M04Frontier/AllStepNilgroupsBCH.lean",
+          "line": 650
+        },
+        {
+          "decl": "M04Frontier.GowersU4AndAllOrder.all_order_gowers_strict_separation_f2",
+          "file": "M04Frontier/GowersU4AndAllOrderHierarchy.lean",
+          "line": 944
+        },
+        {
+          "decl": "M04Frontier.GowersU4AndAllOrder.u4_bilinear_phase_graph_energy_exact",
+          "file": "M04Frontier/GowersU4AndAllOrderHierarchy.lean",
+          "line": 1702
+        },
+        {
+          "decl": "M04Frontier.Order4TensorRankB19.order4_prank_eq_one_srank_eq_n",
+          "file": "M04Frontier/Order4TensorRankB19.lean",
+          "line": 701
+        },
+        {
+          "decl": "M04Frontier.ConditionedCubicVarietyF7.conditioned_severs_exp_cascade_and_trap5_witness",
+          "file": "M04Frontier/ConditionedCubicVarietyF7.lean",
+          "line": 306
+        },
+        {
+          "decl": "M04Frontier.JamisonBrouwerSchrijver.p_ap_free_f2_exact_all_primes",
+          "file": "M04Frontier/JamisonBrouwerSchrijverFp.lean",
+          "line": 1116
+        },
+        {
+          "decl": "M04Frontier.FiveTierRegimeAndReductions.five_tier_strict_separation_tower",
+          "file": "M04Frontier/M04FiveTierRegimeAndReductions.lean",
+          "line": 169
+        },
+        {
+          "decl": "M04Frontier.UniversalGapSlack.gap_slack_quadratic_threshold",
+          "file": "M04Frontier/UniversalGapSlackAllK.lean",
+          "line": 608
+        },
+        {
+          "decl": "M04Frontier.UniversalGapSlack.all_k_ge_4_two_scale_double_sub",
+          "file": "M04Frontier/UniversalGapSlackAllK.lean",
+          "line": 1426
+        },
+        {
+          "decl": "M04Frontier.UniversalGapSlack.prime_square_block_sandwich",
+          "file": "M04Frontier/UniversalGapSlackAllK.lean",
+          "line": 1455
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "37f8afa70ebc0f93fa1d171680aac8aa4e2433ce",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "The 3-Killer quasipolynomial density-increment closure in Module 6 is strictly REDUCTION_ONLY (paired with non-vacuity and 3 adversarial necessity counterexamples); Killers A, B, and C are not proved unconditionally over Z or F_7^n.",
+        "Module 7 Gap-Slack bounds are exact non-asymptotic finite-block / two-scale bounds (O(1/k) density loss), not o(N) Szemeredi improvements.",
+        "Erdos Problem #142 ($10K), integer r_4(N) past Green-Tao (2017), and integer r_k(N) (k>=5) past Leng-Sah-Sawhney (2024) remain OPEN worldwide. Not peer reviewed; AI assistance disclosed."
+      ],
+      "check": "lake env leanchecker --fresh M04Frontier && lake env leanchecker --fresh Solution"
     }
   ],
-  "updated_utc": "2026-12-23T01:14:46Z"
+  "updated_utc": "2026-12-23T01:26:40Z"
 }
