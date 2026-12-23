@@ -15621,7 +15621,226 @@
         "Affine ovals & Qvist hold for all odd primes p >= 3; positional-game phase inversions certify exact finite thresholds (M_BF(3)=10, Z/7Z..Z/9Z); M_BF(4) and asymptotic cyclic k-AP positional games remain open."
       ],
       "check": "lake env leanchecker --fresh InverseFrontier.AffineOvalsAndPositionalGames"
+    },
+    {
+      "n": 302,
+      "archive_id": "0TH-2026-096",
+      "key": "E142-SANDERS-QUASIPOLYNOMIAL-BOGOLYUBOV-RUZSA",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Khintchine-Rudin, Chang spectral structure, Croot-Sisask almost-periodicity, and Sanders quasipolynomial Bogolyubov-Ruzsa",
+      "statement": "Formalizes from scratch in zero-Mathlib Lean 4.36.0 over F_2^n: all-r even Khintchine-Rudin moments, Chang's spectral structure theorem, Croot-Sisask L^{2p} almost-periodicity, Tom Sanders's (2012) quasipolynomial Bogolyubov-Ruzsa theorem (4A contains a subspace of codimension O((log(2/alpha))^4)), classical Bogolyubov's quadratic codimension bound, and the zero-axiom separation sanders_beats_classical_bogolyubov_at_R20 showing Sanders beats classical Bogolyubov from R = 20.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51365139520 passing leanchecker --fresh SandersFrontier & Solution and 57/57 VerifyAxioms audit; sanders_beats_classical_bogolyubov_at_R20 uses 0 axioms.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SandersFrontier.khintchine_rudin_f2_all_r",
+          "file": "SandersFrontier/QuasiBogolyubov.lean",
+          "line": 945
+        },
+        {
+          "decl": "SandersFrontier.chang_spectral_theorem_f2",
+          "file": "SandersFrontier/QuasiBogolyubov.lean",
+          "line": 1021
+        },
+        {
+          "decl": "SandersFrontier.croot_sisask_l2p_almost_periods_f2",
+          "file": "SandersFrontier/QuasiBogolyubov.lean",
+          "line": 1708
+        },
+        {
+          "decl": "SandersFrontier.sanders_quasipolynomial_bogolyubov_ruzsa_f2",
+          "file": "SandersFrontier/QuasiBogolyubov.lean",
+          "line": 2212
+        },
+        {
+          "decl": "SandersFrontier.sanders_beats_classical_bogolyubov_at_R20",
+          "file": "SandersFrontier/QuasiBogolyubov.lean",
+          "line": 2907
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9df8ee7a761013b2d71b45feca3956e37f83f593",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical quasipolynomial Bogolyubov-Ruzsa machinery newly formalized over F_2^n in zero-Mathlib Lean 4; integer Kelley-Meka / Bloom-Sisask iteration and Erdos #142 remain open."
+      ],
+      "check": "lake env leanchecker --fresh SandersFrontier"
+    },
+    {
+      "n": 303,
+      "archive_id": "0TH-2026-096",
+      "key": "E142-BONAMI-BECKNER-HYPERCONTRACTIVITY-AND-KKL",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib exact Bonami-Beckner (4,2) and (4/3,2) hypercontractivity, hypercube expansion, Poincare, and KKL",
+      "statement": "Formalizes from scratch in zero-Mathlib Lean 4.36.0 on {-1,+1}^n: exact (4,2) and dual (4/3,2) Bonami-Beckner hypercontractivity, degree-d L^4/L^2 bounds, hypercube small-set expansion, level-k Fourier weight bounds, Poincare influence inequality, and Kahn-Kalai-Linial (1988) max-influence theorem with exact tightness controls.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51365139520 passing leanchecker --fresh SandersFrontier & Solution and 57/57 VerifyAxioms audit; control_pillar2_bonami_and_poincare_tightness uses strictly [propext].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SandersFrontier.bonami_beckner_exact_f2",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 97
+        },
+        {
+          "decl": "SandersFrontier.bonami_43_2_for_pm1",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 316
+        },
+        {
+          "decl": "SandersFrontier.hypercube_small_set_expansion",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 494
+        },
+        {
+          "decl": "SandersFrontier.level_k_fourier_weight_bound",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 506
+        },
+        {
+          "decl": "SandersFrontier.poincare_influence_f2",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 676
+        },
+        {
+          "decl": "SandersFrontier.kkl_max_influence_lower_bound",
+          "file": "SandersFrontier/BonamiHypercontractivityAndKKL.lean",
+          "line": 725
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9df8ee7a761013b2d71b45feca3956e37f83f593",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical Boolean hypercontractivity and KKL theorems newly formalized in zero-Mathlib Lean 4 over {-1,+1}^n; non-uniform p-biased and global-hypercontractivity extensions are out of scope."
+      ],
+      "check": "lake env leanchecker --fresh SandersFrontier"
+    },
+    {
+      "n": 304,
+      "archive_id": "0TH-2026-096",
+      "key": "E142-MANN-SCHNIRELMANN-LINDSTROM-SIDON-AND-DIRAC",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Mann (1942), Schnirelmann density, Lindstrom sharp Sidon, Erdos-Turan parabola, B_h, and Dirac",
+      "statement": "Formalizes from scratch in zero-Mathlib Lean 4.36.0: Henry Mann's (1942) finite-prefix theorem, Schnirelmann density and choice-free cover when alpha+beta >= 1, Bernt Lindstrom's (1969) fourth-root Sidon upper bound, choice-free Erdos-Turan (1941) parabola Sidon sets for all odd primes, choice-free all-h B_h upper bound, and Dirac's (1951) additive-basis non-constancy theorem.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51365139520 passing leanchecker --fresh SandersFrontier & Solution; 4 headline theorems strictly choice-free [propext, Quot.sound] and Mann zero-membership control 0-axiom.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SandersFrontier.mann_theorem_finite_prefix",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 255
+        },
+        {
+          "decl": "SandersFrontier.schnirelmann_cover_when_sum_ge_one",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 483
+        },
+        {
+          "decl": "SandersFrontier.lindstrom_sidon_fourth_root_bound",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 901
+        },
+        {
+          "decl": "SandersFrontier.erdos_turan_parabola_sidon_all_odd_primes",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 992
+        },
+        {
+          "decl": "SandersFrontier.bh_set_upper_bound",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 1223
+        },
+        {
+          "decl": "SandersFrontier.dirac_no_constant_unordered_rep",
+          "file": "SandersFrontier/MannSchnirelmannAndSidon.lean",
+          "line": 1462
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9df8ee7a761013b2d71b45feca3956e37f83f593",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Classical additive-density, Sidon, B_h, and additive-basis theorems newly formalized in zero-Mathlib Lean 4; the Erdos-Turan conjecture on additive bases remains open."
+      ],
+      "check": "lake env leanchecker --fresh SandersFrontier"
+    },
+    {
+      "n": 305,
+      "archive_id": "0TH-2026-096",
+      "key": "E142-CYCLIC-B22-DIP-SUPERSAT-SHOCKWAVES-AND-OFFDIAG-3AP-OVERTAKE",
+      "status": "ACTIVE",
+      "title": "Cyclic B_2[2] non-monotonic phase dip (11->12->13), 3-AP supersaturation shockwaves, and all-prime off-diagonal 3-AP overtake at p=13",
+      "statement": "Proves in zero-Mathlib Lean 4.36.0: universal k-uniform and 3-AP hypergeometric supersaturation amplification, exact cyclic B_2[2] on Z/NZ table for N=5..13 establishing the non-monotonic phase dip 7->6->7 at N=11->12->13 via even-modulus 2-torsion doubling collision, pure-kernel integer/cyclic 3-AP supersaturation shockwaves (14x amplification), zero-Mathlib prime Cauchy-Davenport, and all-odd-prime off-diagonal 3-AP sharp bounds with exact phase overtake over symmetric 3-AP sets at p=13.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + Ubuntu CI #51365139520 passing leanchecker --fresh SandersFrontier & Solution, 57/57 VerifyAxioms audit, and 90-check zero-float Python oracle + tamper rejection.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SandersFrontier.supersat_int3AP_hypergeometric_amplification",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 688
+        },
+        {
+          "decl": "SandersFrontier.cyclic_B2_2_nonmonotonic_11_12_13",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 1666
+        },
+        {
+          "decl": "SandersFrontier.supersat_shockwave_amplification_14",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 2437
+        },
+        {
+          "decl": "SandersFrontier.cauchy_davenport_zp",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 2689
+        },
+        {
+          "decl": "SandersFrontier.offdiag_3ap_sharp_attainment_all_primes",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 3076
+        },
+        {
+          "decl": "SandersFrontier.offdiag_vs_symmetric_3ap_crossover_p3_to_p13",
+          "file": "SandersFrontier/SidonCrossoversSupersatAndOffDiag.lean",
+          "line": 3382
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "9df8ee7a761013b2d71b45feca3956e37f83f593",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Hypergeometric supersaturation, prime Cauchy-Davenport, and off-diagonal 3-AP attainment hold universally; cyclic B_2[2] table covers N=5..13 and off-diagonal crossover certifies p=3..13; asymptotic B_2[2] and Erdos #142 remain open."
+      ],
+      "check": "lake env leanchecker --fresh SandersFrontier"
     }
   ],
-  "updated_utc": "2026-12-23T13:35:00Z"
+  "updated_utc": "2026-12-23T15:25:00Z"
 }

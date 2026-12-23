@@ -331,3 +331,6 @@
 [submodule "repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling"]
 	path = repos/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling
 	url = https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling.git
+[submodule "repos/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals"]
+	path = repos/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals
+	url = https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals.git
