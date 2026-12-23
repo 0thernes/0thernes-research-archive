@@ -337,3 +337,6 @@
 [submodule "repos/erdos-142-sarkozy-peluse-hardy-rttv-crowns"]
 	path = repos/erdos-142-sarkozy-peluse-hardy-rttv-crowns
 	url = https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns.git
+[submodule "repos/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky"]
+	path = repos/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky
+	url = https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky.git
