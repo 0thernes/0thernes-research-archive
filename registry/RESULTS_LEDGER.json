@@ -143,7 +143,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -199,7 +199,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -253,7 +253,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -518,7 +518,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -580,7 +580,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -905,7 +905,7 @@
         }
       ],
       "axioms": "propext, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17011,7 +17011,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17063,7 +17063,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17110,7 +17110,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17157,7 +17157,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17204,7 +17204,7 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "db0b466851fced0349456fdc66bb83829d0ad7ae",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "audit": {
         "date": "2026-12-23",
         "rebuild": "PASS",
@@ -17701,6 +17701,190 @@
         "Proves exact finite pigeonhole shell inequalities for all (B, d); real-analytic asymptotic optimization exp(-c sqrt(log N)) follows by standard parameter choice."
       ],
       "check": "lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 342,
+      "archive_id": "0TH-2026-010",
+      "key": "T10",
+      "status": "ACTIVE",
+      "title": "Exact characteristic-0 two-register dichotomy and K-algebra formal-power-series completeness",
+      "statement": "Formalizes fields FieldK, characteristic-0 fields Char0Field (instantiated by zero-Mathlib RatQ = Q), and passive two-register programs over K, proving f in RP^{pass}_K(2, t) iff every d >= 2 with nonzero coefficient satisfies d <= t - 1 (T10a, literal Vinciguerra Theorem 3.5), bi-directional K-algebra soundness and completeness via FPS (FPS K) (T10b), and the direct literal-K-algebra statement without symbolic intermediates (T10c).",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified across 6 kernels on Ubuntu CI run 51440443166 and exact Q[u, x] replay in exp6_v3_frontiers.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Catalytic.Solution.t10a_char0_two_reg_dichotomy",
+          "file": "lean/Solution.lean",
+          "line": 164
+        },
+        {
+          "decl": "Catalytic.Solution.t10b_pass2k_alg_equiv",
+          "file": "lean/Solution.lean",
+          "line": 167
+        },
+        {
+          "decl": "Catalytic.Solution.t10c_char0_two_reg_literal_alg",
+          "file": "lean/Solution.lean",
+          "line": 170
+        },
+        {
+          "decl": "Catalytic.Challenge.T10a_Char0TwoRegDichotomy",
+          "file": "lean/Challenge.lean",
+          "line": 508
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Formalizes Vinciguerra Theorem 3.5 in characteristic 0 and adds the bivariate formal-power-series K-algebra completeness equivalence; positive-characteristic fields are covered separately by T1 and T5."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 343,
+      "archive_id": "0TH-2026-010",
+      "key": "T11",
+      "status": "ACTIVE",
+      "title": "Uniform infinite all-t three-register passive powering and separation over characteristic-0 fields",
+      "statement": "Using localized quadratic shears and Bombieri-Weyl harmonic-number apolarity, constructs a uniform three-register passive program uniformProg3 K t computing x^t in exactly t input accesses for every characteristic-0 field K and every integer t >= 5 (T11a). Combined with prog4_x5 (D = 54) at t = 4 and T10a, proves D^{pass}_{3,K}(t) >= t > t - 1 = D^{pass}_{2,K}(t) unconditionally for all t >= 4 (T11b).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified across 6 kernels on Ubuntu CI run 51440443166 and exact Q[x, u, v] replay for t = 5..12 in exp6_v3_frontiers.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Catalytic.Solution.t11a_uniform_three_reg_all_t",
+          "file": "lean/Solution.lean",
+          "line": 173
+        },
+        {
+          "decl": "Catalytic.Solution.t11b_three_beats_two_all_t",
+          "file": "lean/Solution.lean",
+          "line": 176
+        },
+        {
+          "decl": "Catalytic.Challenge.T11a_UniformThreeRegAllT",
+          "file": "lean/Challenge.lean",
+          "line": 535
+        },
+        {
+          "decl": "Catalytic.Challenge.T11b_ThreeBeatsTwoAllT",
+          "file": "lean/Challenge.lean",
+          "line": 544
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Achieves slope-1 degree D >= t uniformly for all t >= 5 in characteristic 0 (partially resolving self-posed frontier O1); uniform slope-2+ lower bounds D^{pass}_{3,Q}(t) >= 2t - 3 for all t >= 10 and characteristic-0 upper bounds remain open."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 344,
+      "archive_id": "0TH-2026-010",
+      "key": "T12",
+      "status": "ACTIVE",
+      "title": "Sharpened F_5/F_7 four-register x^7, simplex-centroid weighted-homogeneous barrier, and all-r >= 5 Trotter optimality",
+      "statement": "Constructs a 4-register 4-access integer program prog4_r4_x7 computing 486*x^7 (486 = 2*3^5, valid over F_5 and F_7; T12a), proves a simplex-centroid ceiling D <= (r-1)(t-1) confining weighted-homogeneous r = 4 improvements over log_7 4 to t <= 12 (T12b, zero Classical.choice), and proves log_{(r-1)t-(2r-3)} t > log_{2r-1} 4 for all r >= 5, t >= 6 so r in {3, 4} are unique improvers on this curve (T12c).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified across 6 kernels on Ubuntu CI run 51440443166 (T12b uses zero Classical.choice) and exact Z/F_5/F_7/Nat checks in exp6_v3_frontiers.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Catalytic.Solution.t12a_four_reg_4call_x7_char_ne_2_3",
+          "file": "lean/Solution.lean",
+          "line": 179
+        },
+        {
+          "decl": "Catalytic.Solution.t12b_weighted_simplex_barrier",
+          "file": "lean/Solution.lean",
+          "line": 182
+        },
+        {
+          "decl": "Catalytic.Solution.t12c_trotter_optimality_all_r_ge_5",
+          "file": "lean/Solution.lean",
+          "line": 186
+        },
+        {
+          "decl": "Catalytic.Challenge.T12b_WeightedSimplexBarrier",
+          "file": "lean/Challenge.lean",
+          "line": 567
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "T12b applies to weighted-homogeneous dimension-counting ansatze and T12c applies to the multi-step Trotter degree curve D(r,t) = (r-1)t - (2r-3); general register-program upper bounds and Vinciguerra Sec. 6 Question 1 remain open."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
+    },
+    {
+      "n": 345,
+      "archive_id": "0TH-2026-010",
+      "key": "T13",
+      "status": "ACTIVE",
+      "title": "Non-commutative Cook-Mertz finite differences and arbitrary-catalyst O(m^4)-scalar matrix powering A^N",
+      "statement": "Proves the non-commutative Cook-Mertz finite-difference identity over every associative unital ring NCRing M for pairwise-commuting increments ys and any non-commuting catalytic element u (T13a, zero Classical.choice), and builds a 4-slot passive matrix machine (O, U, W, V) on 3m^2 + C(m^2+1, 2) = O(m^4) scalars computing O <- O + A^N in < (104/3)*8^ell accesses for all m, N >= 1 and arbitrary non-commuting catalysts (T13b).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified across 6 kernels on Ubuntu CI run 51440443166 (T13a uses zero Classical.choice) and literal M_2(F_17) 22-scalar execution in exp6_v3_frontiers.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Catalytic.Solution.t13a_noncomm_cook_mertz_diff",
+          "file": "lean/Solution.lean",
+          "line": 189
+        },
+        {
+          "decl": "Catalytic.Solution.t13b_true_noncomm_mat_powN_quad",
+          "file": "lean/Solution.lean",
+          "line": 194
+        },
+        {
+          "decl": "Catalytic.Challenge.T13a_NoncommCookMertzDiff",
+          "file": "lean/Challenge.lean",
+          "line": 591
+        },
+        {
+          "decl": "Catalytic.Challenge.T13b_TrueNoncommMatPowNQuad",
+          "file": "lean/Challenge.lean",
+          "line": 605
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
+      "audit": {
+        "date": "2026-12-23",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Requires D_8 = 2^23*3^8*5^8*7^7, 13!, and (ell+1)! invertible in R (satisfied in characteristic 0 and all primes p > max(13, ell+1)); lifting the sub-0.70 four-register program T6b to an arbitrary-catalyst all-N machine at O(m^6) scalars remains open."
+      ],
+      "check": "cd lean && lake build && lake env lean VerifyAxioms.lean"
     }
   ],
   "updated_utc": "2026-12-23T20:20:04Z"
