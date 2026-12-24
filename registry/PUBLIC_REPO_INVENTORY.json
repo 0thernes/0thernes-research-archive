@@ -1282,7 +1282,7 @@
       "description": "Ternary cap-set constant 4a v2.0.0: zero-Mathlib Lean 4.36.0 + leanchecker --fresh certificate proving z > 2.230432347 (+2.20e-8 over Tir2026-4a-v2). Unrefereed candidate; Erdos #142 remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-24T10:13:33Z",
+      "pushed_at": "2026-12-24T23:00:15Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
