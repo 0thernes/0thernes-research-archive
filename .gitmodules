@@ -364,3 +364,6 @@
 [submodule "repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals"]
 	path = repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals
 	url = https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals.git
+[submodule "repos/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"]
+	path = repos/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4
+	url = https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4
