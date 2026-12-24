@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-24T02:28:17Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 161 (`50` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-24T03:26:27Z` · **Mode:** `live-github-api`  
+**Tracked Public Repositories:** 161 (`51` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -66,7 +66,7 @@
 | [`erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles`](https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles) | `0TH-2026-103` | Tier I | `ab433ab5b6` | `ab433ab5b6` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles/actions/runs/51447931604) | `EXACT_PIN_MATCH` |
 | [`erdos-142-iter136-audited-lean4`](https://github.com/0thernes/erdos-142-iter136-audited-lean4) | `0TH-2026-066` | Tier I | `6f477499f0` | `6f477499f0` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-iter136-audited-lean4/actions/runs/50909785841) | `EXACT_PIN_MATCH` |
 | [`erdos-142-karam-z4-exponential-and-extremals`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals) | `0TH-2026-085` | Tier I | `bd3857391e` | `bd3857391e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals/actions/runs/51263813109) | `EXACT_PIN_MATCH` |
-| [`erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4`](https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4) | `0TH-2026-107` | Tier I | `6cce9ab002` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4`](https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4) | `0TH-2026-107` | Tier I | `6cce9ab002` | `6cce9ab002` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4/actions/runs/51496792929) | `EXACT_PIN_MATCH` |
 | [`erdos-142-kneser-eg-all-tier-frontier`](https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier) | `0TH-2026-089` | Tier I | `bf05a01fa2` | `bf05a01fa2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier/actions/runs/51281630364) | `EXACT_PIN_MATCH` |
 | [`erdos-142-linear-reverse-rank-tier8-frontier`](https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier) | `0TH-2026-094` | Tier I | `925a6ed0ec` | `925a6ed0ec` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier/actions/runs/51335005263) | `EXACT_PIN_MATCH` |
 | [`erdos-142-m03-f5-r4-effective`](https://github.com/0thernes/erdos-142-m03-f5-r4-effective) | `0TH-2026-083` | Tier I | `1a96242e30` | `1a96242e30` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-m03-f5-r4-effective/actions/runs/51221361866) | `EXACT_PIN_MATCH` |

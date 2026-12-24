@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-24T02:28:17Z",
+  "synced_utc": "2026-12-24T03:26:27Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -827,6 +827,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T06:14:31Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4",
+      "repository": "https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4",
+      "description": "Zero-Mathlib Lean 4.36.0 Wave-8 Apex: Kelley-Meka & Sanders F_5^n, Green-Tao (2012) Quadratic Factors, Higher Gowers & Heisenberg Obstructions, Universal All-k SA(2)/Lasserre Separation, Unified 1 mod 4 Shannon Capacity (C_115..C_129), and Erdos #160",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-24T03:08:51Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2465,6 +2477,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
