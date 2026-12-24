@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-23T23:24:59Z",
+  "synced_utc": "2026-12-24T02:28:17Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -701,6 +701,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "repository": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "description": "0TH-2026-106 (R365-R368): Zero-Mathlib Lean 4.36.0 M09 DP1 Behrend crown (C2<2.584595), M30 Interval-Moment CRT, M17 AG(3,p) AGL(3,7) non-isomorphism & Two-Apex Cones, B23 SA vs Lasserre-1",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-24T01:41:10Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-eleven-blindspots",
       "repository": "https://github.com/0thernes/erdos-142-eleven-blindspots",
       "description": "Zero-Mathlib Lean 4.36.0 suite attacking all 11 Partial blindspots (B01, B03, B04, B06, B16-B21, B23) of Erd\u0151s #142: 64 audited theorems, Tier-7 (k=65..128) Rankin records, 5 exact order 12-16 non-abelian extremals, UT4(Z), 4-level Gowers chain, F_13 homometric 4-AP split, AG(2,5)/AG(2,7) SOS duals.",
@@ -754,7 +766,7 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T22:54:16Z",
+      "pushed_at": "2026-12-24T01:51:33Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -1198,7 +1210,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-23T23:57:23Z",
+      "pushed_at": "2026-12-24T01:58:43Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -2453,6 +2465,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
