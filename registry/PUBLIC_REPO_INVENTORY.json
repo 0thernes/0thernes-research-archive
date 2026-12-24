@@ -1570,7 +1570,7 @@
       "description": "Furstenberg-Sarkozy constant 4b v2.0.0: zero-Mathlib Lean 4.36.0 + leanchecker --fresh certificate proving alpha >= 0.7580765968129 (+8.58e-9 over Tir2026-4b-v2). Unrefereed candidate; Erdos #142 remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-24T10:10:36Z",
+      "pushed_at": "2026-12-24T21:14:17Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
