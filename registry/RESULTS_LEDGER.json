@@ -18819,7 +18819,266 @@
         "Exact Shannon capacities Theta(C_n) for all odd n >= 7 remain open worldwide; on C_103, C_107, C_111 (n = 3 mod 4), both cyclic-quotient and sharper Hales D=8 packings are certified honestly. Erdos Problem #142 remains open worldwide."
       ],
       "check": "cd repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns && lake build Wave7Apex.PseudorandomQuadricsAndAllOddShannon"
+    },
+    {
+      "n": 365,
+      "archive_id": "0TH-2026-106",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Curvature-Sound 453-Knot DP1 Drop-Affine Behrend Crown (C_2 < 2.584595*)",
+      "statement": "Certifies in pure-kernel zero-Mathlib Lean 4 (0 native_decide) a 453-knot curvature-sound DP1 sub-eigenvector (K=320, K_aux=640; 530x smaller than [Cir2026]'s 240,000-bin DP0) achieving lambda_cert = 5605769/10^7 and C_2 = sqrt(8 log_2(1/lambda_cert)) < 2.584595* < 2.584613* < C_2([Cir2026]) < 2.585685* ([SB2026]), alongside exact QRat secant/trapezoidal curvature bounds, notch hyperbola tangent dominance, convex rational drop-state potentials, and Behrend Euclidean-sphere 3-AP-free extraction.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 native_decide) verified on Ubuntu CI #51483708506 + leanchecker --fresh + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.quadratic_secant_curvature_bound",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 64
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.trapezoidal_quadratic_curvature_bound",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 130
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.notch_hyperbola_tangent_dominates",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 158
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.pRatPot_convex",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 419
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.behrend_shell_3ap_free_extraction",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 462
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.m09_log2_strictly_beats_cir2026_and_sb2026",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 604
+        },
+        {
+          "decl": "Wave8Crowns.DropAffineDP1.m09_sovereign_crown_takeover",
+          "file": "Wave8Crowns/DropAffineDP1Behrend.lean",
+          "line": 612
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "416486b01fa50e87ffe1b598c9950ddb176c395f",
+      "audit": {
+        "date": "2026-12-24",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Continuum passage from continuous drop-state sub-eigenfunction to asymptotic r_3(N) follows the published Elkin-Green-Wolf continuous-limit reduction; true asymptotic C_2 and Erdos Problem #142 remain OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals && lake build Wave8Crowns.DropAffineDP1Behrend"
+    },
+    {
+      "n": 366,
+      "archive_id": "0TH-2026-106",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib End-to-End Interval-Moment CRT Sarkozy Amplification Framework & Pure-Kernel Instantiations",
+      "statement": "Formalizes end-to-end in zero-Mathlib Lean 4 the Interval-Moment CRT amplification pipeline for Furstenberg-Sarkozy square-difference-free sets (rank reversal, interval rounding, additive-height CRT gluing via custom extGcd, square-base word powers, all-prime Paley free-digit lifts, pure-Nat Bernoulli exponential-beats-polynomial domination, and unconditional amplification to every N >= 1), plus pure-kernel verification of 6 Paley prime chains (3,7,11,31,59,103), 32-leaf depth-4 binary first-return dictionary (193 2-adic edges; alpha = 0.75336 > 0.7531 > 0.7528), and 9-component 0.7580765968129* rational budget surplus.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51483708506 + leanchecker --fresh + concrete 126-pt CRT witness & mod-5 negative control.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.reverse_rank_sqdiff_free",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 110
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.crt_glue_ranked",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 306
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.ranked_word_power",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 634
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.amplify_to_every_N",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 662
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.paley_chain_free_digit_lift",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 735
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.exp_beats_poly_nat",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 864
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.interval_moment_crt_theorem",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 947
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.binary_d4_32_leaves_precedence_valid",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 1048
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.seven_component_surplus_beats_krachun_and_07531",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 1053
+        },
+        {
+          "decl": "Wave8Crowns.SarkozyCRT.nine_component_4b_record_surplus",
+          "file": "Wave8Crowns/SarkozyIntervalMomentCRT.lean",
+          "line": 1068
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "416486b01fa50e87ffe1b598c9950ddb176c395f",
+      "audit": {
+        "date": "2026-12-24",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "The 9-component theorem certifies exact rational budget surplus only (not full multi-million-state stopping-tree precedence). M30 remains honestly SPLIT vs external [Tir2026-4b-v2] / [Nas2026b] and Furstenberg-Sarkozy upper bounds."
+      ],
+      "check": "cd repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals && lake build Wave8Crowns.SarkozyIntervalMomentCRT"
+    },
+    {
+      "n": 367,
+      "archive_id": "0TH-2026-106",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "All-Prime Redei & Two-Apex Cones, AGL(3,7) 228-pt Non-Isomorphism, and Pure-Kernel AG(3,11/13) & PG(2,13) Witnesses",
+      "statement": "Proves unconditionally for all odd primes p the QNR product law and Redei projective triangle blocking theorem (3(p+1)/2), and for all primes p the Single-Apex 2-Blocker Cone and Two-Apex Disjoint Cone blocking theorems in AG(3,p). Proves in pure kernel that AG(3,7) Elliptic(8) (228 pts, every plane >= 26) and Torus(1,2,-1) (228 pts, z=0 plane = 18) are non-isomorphic under AGL(3,7), and certifies AG(3,11)=1,020, AG(3,13)=1,744, and PG(2,13) 38-pt 2-blocker.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 native_decide, 3 zero-axiom AG(3,7) certs) verified on Ubuntu CI #51483708506 + brute-force all-line Python oracle (2,793 + 16,093 + 30,927 + 183 lines).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave8Crowns.AG3Geometry.qnr_mul_qnr_is_qr",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 229
+        },
+        {
+          "decl": "Wave8Crowns.AG3Geometry.redei_projective_triangle_blocks_all_lines",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 391
+        },
+        {
+          "decl": "Wave8Crowns.AG3Geometry.single_cone_of_2blocker_blocks_all_affine_lines",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 554
+        },
+        {
+          "decl": "Wave8Crowns.AG3Geometry.two_apex_cone_blocks_all_affine_lines",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 627
+        },
+        {
+          "decl": "Wave8Crowns.AG3Geometry.ag3_7_elliptic_nonisomorphic_torus_agl37",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 871
+        },
+        {
+          "decl": "Wave8Crowns.AG3Geometry.m17_ag3_and_pg2_master_summary",
+          "file": "Wave8Crowns/AG3EllipticAndTwoApexCones.lean",
+          "line": 998
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "416486b01fa50e87ffe1b598c9950ddb176c395f",
+      "audit": {
+        "date": "2026-12-24",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "M17 remains honestly SPLIT because external go6602 holds AG(3,13) = 1,752 > 1,744; exact maximum line-free sets in AG(3,p) for p >= 7 remain OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals && lake build Wave8Crowns.AG3EllipticAndTwoApexCones"
+    },
+    {
+      "n": 368,
+      "archive_id": "0TH-2026-106",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Exact All-k 2-Design Sherali-Adams vs. Lasserre-1 Hierarchy, Universal Numerator-1 Gap, and Constant-Density Barrier",
+      "statement": "Determines exact primal and dual optima of SA_1 = ((k-1)/k)N, SA_2 = ((k-1)^2/(k^2-k+1))N, and Lasserre_1 = ((k-2)/(k-1))N + 1/(k-1) (with exact Cauchy-Schwarz SOS PSD moment matrix) on every 2-(N,k,lambda) design; proves the universal numerator-1 density gap 1/((k-1)(k^2-k+1)), strict three-level separation Lasserre_1 < SA_2 < SA_1 iff N > k^2-k+1 (exact threshold sharpness at Fano N=7, k=3 and reversal at N=6), constant-density integrality-gap barrier, explicit F_3^2/F_5^2/F_7^2 chains, and all-prime p >= 5 F_p^2 (p-1)-AP strict separation.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51483708506 + Fano threshold & reversal controls + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.sa1_exact_upper",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 361
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.sa2_exact_upper",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 447
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.lasserre1_exact_upper",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 731
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.lasserre1_primal_psd_exact",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 814
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.universal_numerator_one_gap_identity",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 990
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.strict_three_level_separation",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 1008
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.constant_density_integrality_gap_barrier",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 1034
+        },
+        {
+          "decl": "Wave8Crowns.SheraliAdamsLasserre.all_prime_fp2_pm1_ap_strict_gap",
+          "file": "Wave8Crowns/SheraliAdamsLasserreHierarchyFp.lean",
+          "line": 1093
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "416486b01fa50e87ffe1b598c9950ddb176c395f",
+      "audit": {
+        "date": "2026-12-24",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Covers SA_1, SA_2, and Lasserre_1 on 2-(N,k,lambda) designs; higher-round SOS_r (r >= 2) tightness on k-AP hypergraphs remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals && lake build Wave8Crowns.SheraliAdamsLasserreHierarchyFp"
     }
   ],
-  "updated_utc": "2026-12-23T23:16:00Z"
+  "updated_utc": "2026-12-24T01:45:00Z"
 }

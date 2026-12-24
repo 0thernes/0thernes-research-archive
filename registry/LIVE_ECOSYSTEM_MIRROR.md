@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-23T23:24:59Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 159 (`49` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-23T23:24:59Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 160 (`49` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -55,6 +55,7 @@
 | [`erdos-142-coset-derangement-z6-and-allk-gvn`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn) | `0TH-2026-090` | Tier I | `c6b1454041` | `fa9e1661b4` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn/actions/runs/51307844881) | `AHEAD_OF_PIN` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `2a0211d623` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/50677852003) | `AHEAD_OF_PIN` |
 | [`erdos-142-direct-k4-signed-asymmetric-tower`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) | `0TH-2026-065` | Tier I | `43c44edf30` | `f57c39e2b1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/50674378983) | `AHEAD_OF_PIN` |
+| [`erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals`](https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals) | `0TH-2026-106` | Tier I | `416486b01f` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-eleven-blindspots`](https://github.com/0thernes/erdos-142-eleven-blindspots) | `0TH-2026-076` | Tier I | `eeb17d779e` | `eeb17d779e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-eleven-blindspots/actions/runs/51212470512) | `EXACT_PIN_MATCH` |
 | [`erdos-142-fifty-omni-frontier-discoveries`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries) | `0TH-2026-043` | Tier I | `4f02e4fefd` | `380717d181` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-fifty-omni-frontier-discoveries/actions/runs/50678511558) | `AHEAD_OF_PIN` |
 | [`erdos-142-five-singularities-s1-s5`](https://github.com/0thernes/erdos-142-five-singularities-s1-s5) | `0TH-2026-079` | Tier I | `7420b882da` | `7420b882da` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-five-singularities-s1-s5/actions/runs/51218143492) | `EXACT_PIN_MATCH` |

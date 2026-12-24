@@ -361,3 +361,6 @@
 [submodule "repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns"]
 	path = repos/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns
 	url = https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns
+[submodule "repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals"]
+	path = repos/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals
+	url = https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals.git
