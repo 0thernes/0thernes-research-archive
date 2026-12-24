@@ -1546,7 +1546,7 @@
       "description": "Behrend lower bounds with row memory. Lean 4.35.0 and Mathlib formalization for rothNumberNat and ThreeAPFree with base-two coefficient 2.505332611.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T20:39:34Z",
+      "pushed_at": "2026-12-24T11:55:40Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
