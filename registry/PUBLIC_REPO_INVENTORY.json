@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-24T11:24:03Z",
+  "synced_utc": "2026-12-24T16:24:54Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -538,7 +538,7 @@
       "description": "Erdos #142 Battlespace Campaign v65.0: zero-Mathlib Lean 4.36.0 (42 files, 17,830 lines, 101 crowns) \u2014 62/62 Rankin sweep (k=9..13 closed, k=8 +78 OOM), Behrend C_4c < 2.505331884269847, M01 CondCols 200000/742163, & 327 core theorems",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-24T10:09:43Z",
+      "pushed_at": "2026-12-24T16:05:29Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -1474,7 +1474,7 @@
       "description": "Graded slice-rank bounds for unitriangular groups and Ellenberg\u2013Gijswijt estimates over finite fields. Lean 4.35 checks the finite statements. The paper distinguishes numerical projections from proved inequalities.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T21:04:40Z",
+      "pushed_at": "2026-12-24T16:09:10Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -1546,7 +1546,7 @@
       "description": "Behrend lower bounds with row memory. Lean 4.35.0 and Mathlib formalization for rothNumberNat and ThreeAPFree with base-two coefficient 2.505332611.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-24T11:55:40Z",
+      "pushed_at": "2026-12-24T16:03:05Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
