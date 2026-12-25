@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-25T21:24:50Z",
+  "synced_utc": "2026-12-25T22:24:29Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -430,7 +430,7 @@
       "description": "Erd\u0151s #142 research atlas. Includes a Lean proof that one infinite 3-AP-free set beats the quarter bound at every prefix, a counting bound for triples of maximum point degree two, adjacent-gap estimates, finite certificates and construction bounds. The fixed-length asymptotic remains open. Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-25T20:50:40Z",
+      "pushed_at": "2026-12-25T22:09:30Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -1739,30 +1739,6 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-13T15:11:00Z",
-      "homepage": null,
-      "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
-    },
-    {
-      "slug": "ftl-lang",
-      "repository": "https://github.com/0thernes/ftl-lang",
-      "description": "FTL: a compiled language built to top the Levenshtein benchmark chart. Faster than light.",
-      "default_branch": "main",
-      "archived": false,
-      "pushed_at": "2026-12-21T12:23:06Z",
-      "homepage": null,
-      "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
-    },
-    {
-      "slug": "ftl-substrate",
-      "repository": "https://github.com/0thernes/ftl-substrate",
-      "description": "FTL Substrate: a ground-up, non-binary-first computing stack for A-Life and AI. Number system, ISA, hardware core, and the FTL language on top.",
-      "default_branch": "main",
-      "archived": false,
-      "pushed_at": "2026-12-21T12:23:08Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
