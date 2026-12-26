@@ -367,3 +367,6 @@
 [submodule "repos/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"]
 	path = repos/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4
 	url = https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4
+[submodule "repos/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners"]
+	path = repos/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners
+	url = https://github.com/0thernes/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners.git
