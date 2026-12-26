@@ -16,9 +16,9 @@
 
 ## Epistemic Status & Verification
 - Grand Mega-Atlas V2 open problems retired: 0 / 2000
-- Audited results in the Results Ledger: 382 (4 open questions from the literature answered; 207 new theorems; 34 bounded or partial cases; 4 refutations; 118 known results formalized; 15 engineering invariant suites); none is peer reviewed
+- Audited results in the Results Ledger: 387 (4 open questions from the literature answered; 211 new theorems; 34 bounded or partial cases; 4 refutations; 119 known results formalized; 15 engineering invariant suites); none is peer reviewed
 - Open questions from published preprints answered in Lean 4.35.0 (not peer reviewed): 4 (RESULTS.md section A)
-- Tracked unique public repositories: 164
+- Tracked unique public repositories: 165
 - Primary verifier: `python3 scripts/verify_archive.py` and `python3 -m pytest -v tests/`
 
 ## Governance & Documentation
