@@ -403,3 +403,6 @@
 [submodule "repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex"]
 	path = repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex
 	url = https://github.com/0thernes/erdos-142-period6-cyclotomic-rankin-and-m01-apex.git
+[submodule "repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine"]
+	path = repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine
+	url = https://github.com/0thernes/erdos-142-triple-crown-dflow-cube-and-obstruction-engine

@@ -21946,6 +21946,227 @@
         "Asymptotic 3-AP upper bound r_3(N) <= N exp(-c_beta (log N)^beta) for beta < 200/727 is CONDITIONAL on the five analytic weighted-sampling inequalities of Lewis (recorded-products, Dec 2026); Erdos Problem #142 remains OPEN."
       ],
       "check": "cd repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex && python3 -I -B scripts/verify_m01_apex.py && lake build Wave9Apex.M01WeightedSampling"
+    },
+    {
+      "n": 423,
+      "archive_id": "0TH-2026-120",
+      "key": "T1",
+      "status": "ACTIVE",
+      "title": "All-k D-Flow Zero-Padding, Byte-Packed GMP Duals for beta_3(1..8) and beta_4(1..3), and Erdos #3 Bridge",
+      "statement": "For all k >= 3 and N >= 1, D-zero-padding obeys (k-1)(N + floor((N-1)/(k-1))) <= k*N; byte-packed GMP potential duals and periodic witnesses establish exact periodic optima beta_3(1)=2/3, beta_3(2..3)=1/2, beta_3(4..8)=4/9, beta_4(1)=3/4, beta_4(2..3)=2/3 without native_decide, alongside a zero-Mathlib dyadic reciprocal-sum bridge to Erdos #3.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (zero Mathlib, leanchecker --fresh PASS, Ubuntu CI #51987660636 SUCCESS) proves dflow_zero_padding_all_k, dflow_exact_atlas_k3_D1_to_8_and_k4_D1_to_3, and erdos3_dflow_dyadic_summability_bridge; independently verified by AST zero-float scripts/verify_triple_crown.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.DFlowAllK.dflow_exact_atlas_k3_D1_to_8_and_k4_D1_to_3",
+          "file": "TripleCrown/DFlowAllKAndExactAtlas.lean",
+          "line": 620
+        }
+      ],
+      "limits": [
+        "Certifies finite (k,D) regimes (3,1..8) and (4,1..3) and finite dyadic bridges; C07 all-state closure, Erdos #142, and Erdos #3 remain OPEN."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
+    },
+    {
+      "n": 424,
+      "archive_id": "0TH-2026-120",
+      "key": "T2",
+      "status": "ACTIVE",
+      "title": "Constructive Binary Rank-Nullity Budget, Coarea Bound, and Universal Rank-1-Even Spectral Obstruction (C > 2.097)",
+      "statement": "For every m x d binary matrix M, 2^d <= 2^m |ker(M)| (proved with 0 Classical.choice via XOR-involution halving); finite-grid coarea satisfies sum 2^{r(y)} <= (2M)^d; every finite n-state machine obeying (W_L <= 1/2, W_H <= 1/4, k_H >= 1) obeys 4^d (T_eff^d 1)_i <= (19 S)^d with 2*19^2 < 28^2 and 2^33 * 19^60 <= 28^60 (C > 2.097 > 2), paired with carry-rectangle counterexample and all-base carry-guard soundness.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (strictly [propext, Quot.sound] - 0 Classical.choice in Solution.solve_C2, leanchecker --fresh PASS) proves binary_observability_rank_nullity_budget and rank1_even_spectral_obstruction_all_machines.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.FourCMatrix.binary_observability_rank_nullity_budget",
+          "file": "TripleCrown/FourCMatrixObstructionAndBudgets.lean",
+          "line": 246
+        },
+        {
+          "decl": "TripleCrown.FourCMatrix.rank1_even_spectral_obstruction_all_machines",
+          "file": "TripleCrown/FourCMatrixObstructionAndBudgets.lean",
+          "line": 382
+        }
+      ],
+      "limits": [
+        "Rules out all rank-1-even finite-state machines from crossing C < 2; non-rank-1 or non-Markov 4c constructions remain OPEN."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
+    },
+    {
+      "n": 425,
+      "archive_id": "0TH-2026-120",
+      "key": "T3",
+      "status": "ACTIVE",
+      "title": "Constructive Tag-Fibered Cap-Set Product, All-N Multinomial Weight-Entropy Bound, Hyperplane Dichotomy, and Pellegrino 20-Cap",
+      "statement": "Unconditional tag-fibered cap-set product holds over F_3^{m+n} for any tagging function; pure-integer multinomial weight-entropy satisfies trinom(N,a,b) * a^a * b^b * c^c <= N^N; codimension-1 affine hyperplane label extensions split cleanly (Group52: 3^8 = 2187 + 4374); and the 20-point Pellegrino cap in F_3^4 is pure-kernel certified with 2.11474 < 20^{1/4} < 2.11475.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (strictly [propext, Quot.sound] - 0 Classical.choice in Solution.solve_C3, leanchecker --fresh PASS) proves tag_fibered_capset_product_3ap_free, multinomial_weight_entropy_all_N, affine_label_dichotomy_general, and exact_r3_f3_dim1_to_4_and_capset_powering.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.FourACapSet.tag_fibered_capset_product_3ap_free",
+          "file": "TripleCrown/FourACapSetOuterAssemblyAndDichotomy.lean",
+          "line": 88
+        },
+        {
+          "decl": "TripleCrown.FourACapSet.multinomial_weight_entropy_all_N",
+          "file": "TripleCrown/FourACapSetOuterAssemblyAndDichotomy.lean",
+          "line": 255
+        }
+      ],
+      "limits": [
+        "Asymptotic cap-set constant c_3 (4a) remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
+    },
+    {
+      "n": 426,
+      "archive_id": "0TH-2026-120",
+      "key": "T4",
+      "status": "ACTIVE",
+      "title": "Universal All-(B,k,w) Square-Difference Locality Obstruction, CRT/Ruzsa Lift, and Exact r_sq(1..50) Extremals",
+      "statement": "For all B >= 2 and w >= 1, multiples of q = B^w + 1 avoid every shifted width-w difference B^j h (0 < h < B^w) yet contain q(q+1)-q = q^2; coprime CRT square-difference lifts yield Ruzsa powering 65^103 < 7^221 < 65^104; and for all 50 consecutive N in [1, 50], exact r_sq(N) (OEIS A030193, including the 12-length plateau r_sq(23..34)=10) is pure-kernel verified via a non-circular 763-node clique-cover and span-split tree.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (zero native_decide, leanchecker --fresh PASS) proves sarkozy_locality_obstruction_all_B_k_w and exact_sarkozy_extremals_1_to_50 via 53 KB SarkozyCertData.lean; independently verified by zero-float scripts/verify_triple_crown.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.FourBSarkozy.sarkozy_locality_obstruction_all_B_k_w",
+          "file": "TripleCrown/FourBSarkozyLocalityAndExactExtremals.lean",
+          "line": 48
+        },
+        {
+          "decl": "TripleCrown.FourBSarkozy.exact_sarkozy_extremals_1_to_50",
+          "file": "TripleCrown/FourBSarkozyLocalityAndExactExtremals.lean",
+          "line": 874
+        }
+      ],
+      "limits": [
+        "Certifies exact r_sq(N) for 1 <= N <= 50 and finite local window widths; asymptotic Furstenberg-Sarkozy exponent (4b) remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
+    },
+    {
+      "n": 427,
+      "archive_id": "0TH-2026-120",
+      "key": "T5",
+      "status": "ACTIVE",
+      "title": "Pure-Kernel Geometric Proofs of r_4(F_5^2)=11 and r_5(F_7^2)=22, All-Prime 3D Ceilings, and F_5^3/F_7^3 Cubes",
+      "statement": "Pure-kernel geometric proofs establish exact r_4(F_5^2)=11 (even-parity pair bound -> Z>=3 -> origin shift -> Kernighan completion kill + 11-pt witness) and exact r_5(F_7^2)=22 (t_1=0 -> odd-parity bound -> Z>=6 -> cleared Bonferroni + 22-pt witness); universal all-prime 3D parallel-plane deficit-square ceiling proves r_3(F_3^3)<=9 (exact), r_4(F_5^3)<=49, and r_5(F_7^3)<=144, paired with pure-kernel 42-pt F_5^3 (775 lines) and 104-pt F_7^3 (2,793 lines) cube witnesses and all-dimension supersaturation transfer.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (zero Mathlib, zero native_decide, leanchecker --fresh PASS) proves exact_r4_f5_sq_eq_11, exact_r5_f7_sq_eq_22, universal_fp3_plane_deficit_bound, and exact_f5_cube_42_and_f7_cube_104_and_supersat.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.FiniteCubeAndPlaneCrowns.exact_r5_f7_sq_eq_22",
+          "file": "TripleCrown/ExactFiniteCubeAndPlaneCrowns.lean",
+          "line": 855
+        },
+        {
+          "decl": "TripleCrown.FiniteCubeAndPlaneCrowns.exact_r4_f5_sq_eq_11",
+          "file": "TripleCrown/ExactFiniteCubeAndPlaneCrowns.lean",
+          "line": 1966
+        },
+        {
+          "decl": "TripleCrown.FiniteCubeAndPlaneCrowns.universal_fp3_plane_deficit_bound",
+          "file": "TripleCrown/ExactFiniteCubeAndPlaneCrowns.lean",
+          "line": 2217
+        },
+        {
+          "decl": "TripleCrown.FiniteCubeAndPlaneCrowns.exact_f5_cube_42_and_f7_cube_104_and_supersat",
+          "file": "TripleCrown/ExactFiniteCubeAndPlaneCrowns.lean",
+          "line": 2437
+        }
+      ],
+      "limits": [
+        "Exact 2D plane crowns are closed; 3D cube values r_4(F_5^3) in [42,49] and r_5(F_7^3) in [104,144] remain bracketed."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
+    },
+    {
+      "n": 428,
+      "archive_id": "0TH-2026-120",
+      "key": "T6",
+      "status": "ACTIVE",
+      "title": "Exact Erdos #160 Density Transfers, Anti-Substitution Separation chi_4(4..34)=2 < 3=h(4..12), and Negative Controls",
+      "statement": "Every valid Erdos #160 c-coloring of [0,N) (c>=2) obeys 2N <= c r_4(N) via pairwise union double-counting and M <= c r_3(M) for all M<=N with 3M<=2N+1; van der Waerden witness W(4,2)-1=34 certifies chi_4(4..34)=2 while no 2-coloring satisfies Erdos #160 for N>=4 and explicit 3-coloring certifies h(4..12)=3, paired with explicit non-vacuity and negative controls across all 6 modules.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 (leanchecker --fresh PASS) proves chromatic_density_duality_all_k, erdos160_exact_transfers, erdos160_anti_substitution_separation, and nonvacuity_and_adversarial_controls.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "TripleCrown.Erdos160AndControls.erdos160_exact_transfers",
+          "file": "TripleCrown/Erdos160ChromaticInverseAndControls.lean",
+          "line": 127
+        },
+        {
+          "decl": "TripleCrown.Erdos160AndControls.erdos160_anti_substitution_separation",
+          "file": "TripleCrown/Erdos160ChromaticInverseAndControls.lean",
+          "line": 351
+        }
+      ],
+      "limits": [
+        "Asymptotic growth of h(N) (Erdos Problem #160) remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      }
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"
