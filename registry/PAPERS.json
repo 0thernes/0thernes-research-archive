@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-26T18:30:11Z"
+    "updated_utc": "2026-12-26T18:34:15Z"
   },
   "papers": [
     {
@@ -5301,7 +5301,89 @@
       "core_result": "Delivers four zero-Mathlib Lean 4.36.0 and exact zero-float advances on Behrend-Rankin lower bounds for Erdos Problem #142: (1) Vandermonde-Fejer Exponent-5/12 Collapse: pairing multi-root quasipolynomial cyclotomic lifting with the exact determinant identity z^{C(N,3)} prod_{m=1}^{N-1} (z^m - 1)^{N-m} = det(z^{ab}) (||V_N||_1 <= N! by Leibniz expansion alone) and adaptive per-stage N_j = 2^{min(floor(j/2), floor((n-3-j)/4))} breaks not only the leading constant 1 of Rankin (1961) / O'Bryant (2011) but the exponent 1/2 itself, achieving C_k = O((log_2 k)^2 * k^{5/12}) = o(n * 2^{(n-1)/2}) (machine-checked adaptive_vandermonde_exponent_5_12, sumAbs_sumSignedMonomials_le, concrete V_6..V_16 with V_16 < 0.2778 beating Sudler G_33 0.38431, plus pure-algebraic all-m Laurent Hermitian SOS bounds 27^m and 97^m < 2/3 O'Bryant); (2) Multi-Root Quasipolynomial Cyclotomic Lifting & 38-Entry Borwein Ladder (D = 8..256): universal all-D, all-Phi Bezout integrality (M_0 = Phi(1)^{D+1}), open-interval annihilation, real-square dominance, Borwein D = 32 (L = 55,117 at K = 724), and {2,3,4,6} D = 64 (L = 188,295,611,026 at K = 775); (3) Above-2/3 Stage-2 Binary-Ternary Trees up to U = 3/4: proves quadratic carries stay ternary on [0, 3/4) and binary in Case C1 (tau >= 2U - 1) plus sound 4-index/8-index tau-elimination pruning, certifying 8 milestones from 19/30 (K = 104) to 3/4 (K = 338, +40.7% in log_2(1/rho_2) over 8/13); (4) Uniform All-k >= 62 Dominance & 963/963 Clean Sweep (k = 62..1024): strictly improves C_k over ZachL111/period-six-lifts at every integer k >= 62, lowering C_128 < 23.911360, C_256 < 36.736925 (-15.4%), C_512 < 55.753725 (-22.3%), and C_1024 < 85.621210 (-26.6%, -31.055+ units below 116.676845, and -4.65+ below 0TH-2026-112). Ubuntu CI #51988535547 GREEN, 7-page 0-warning AMS-LaTeX PDF.",
       "falsification_command": "cd repos/erdos-142-multiroot-cyclotomic-lifts && sha256sum --strict -c CHECKSUMS.sha256 && lake build MultiRootLifts Challenge Solution VerifyAxioms && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh Solution && lake env leanchecker --fresh VerifyAxioms && python3 scripts/verify_multiroot_lifts.py",
       "verification_boundary": "Explicitly separated scopes (CLAIMS.md, STATEMENT_FIDELITY.md, LIMITATIONS.md): (1) All discrete algebraic, polynomial-operator, universal Bezout integrality, all-m Laurent Hermitian SOS (27^m, 97^m), Leibniz signed-monomial L1, concrete V_6..V_16, universal all-n adaptive exponent-5/12 sum, 38 multi-root ladder, Stage-2 carry/pruning soundness, 54-case base-3 period-6, uniform all-k >= 62 dominance, 963-length sweep, and 24-row flagship interval theorems are machine-checked in standalone zero-Mathlib Lean 4.36.0 + leanchecker --fresh strictly within [propext, Classical.choice, Quot.sound]; (2) Full exhaustive Stage-2 tree verification for all 8 milestones (19/30 to 3/4), Vandermonde determinant polynomial identity (N = 3..7), and 12 adversarial negative controls are verified by the AST-audited zero-float Python 3 oracle; (3) Confluent-Vandermonde inversion, Lagrange no-wrap lift, classical determinant factorization for general N, and Rankin-Lewis composition to r_k(N) are human-readable proofs in paper/main.tex; (4) Erdos Problem #142 ($10,000) remains open worldwide and the exponent 1/n of log_2 N is unchanged; not peer reviewed; AI assistance disclosed."
+    },
+    {
+      "id": "0TH-2026-123",
+      "slug": "erdos-142-sa3-952-alln-lean4",
+      "title": "An Unconditional All-N Pure-Kernel Lean 4 Proof of the Round-3 Sherali-Adams Lower Bound SA_3(H_3(N)) >= (952/2475) N",
+      "domain": "Additive Combinatorics / Linear Programming Hierarchies / Formal Verification",
+      "date_released": "2026-12-26",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-sa3-952-alln-lean4",
+      "submodule_path": "repos/erdos-142-sa3-952-alln-lean4",
+      "pinned_commit": "1ff5871c39422000694899d3fa043ae1ebe9d690",
+      "release_url": "https://github.com/0thernes/erdos-142-sa3-952-alln-lean4/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-123_erdos-142-sa3-952-alln-lean4/Donahue_2026_erdos_142_sa3_952_alln_lean4.pdf",
+      "pdf_sha256": "a680897a2144763fc0c1f67419785c0f7ea0ceee212940bc581a31cc8b894fa9",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-sa3-952-alln-lean4/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "f76247f9b5abc623c556e9a93f3ac34107c0857ec0f671c7a0cf852a746f1c52",
+      "lean_verification": {
+        "framework": "Zero-Mathlib Lean 4.35.0 (strict pure-kernel decide / decide +kernel, zero sorry, zero admit, zero native_decide, 12/12 audited theorems strictly within [propext, Classical.choice, Quot.sound], 5 strictly choice-free)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "SA3AllN/Main.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 12
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-sa3-952-alln-lean4/actions/runs/51989995413",
+      "preservation": {
+        "software_heritage": "swh:1:snp:998a737f192b636612029b606391dc8d96072791",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Constructs an explicit integer-scaled (D=49,500), affine-invariant, 6-ratio pseudo-distribution y952 on subsets of size <= 4 and proves unconditionally for EVERY N : Nat inside pure-kernel zero-Mathlib Lean 4.35.0 (sa3_952_symFeasible_all_N, sa3_952_beats_three_eighths_all_N) that y952 is permutation-invariant and Round-3 Sherali-Adams feasible on the 3-AP hypergraph H_3(N) with exact singleton sum 19,040*N, establishing SA_3(H_3(N))/N >= 19040/49500 = 952/2475 (~0.384646, strictly exceeding 3/8 by 191/19,800 and 1/3 by 127/2475) without finite-N LP truncation. Independent exact-integer Python oracle brute-forces all 27,624 atoms and 149,539 lifts across N=1..12 (min=0).",
+      "verification_boundary": "Machine-checked in zero-Mathlib Lean 4.35.0 (12/12 audited theorems strictly within [propext, Classical.choice, Quot.sound], 5 choice-free, zero sorry, zero native_decide) with independent exact-integer Python oracle (27,624 atoms + 149,539 lifts for N=1..12, 0 hygiene violations across 26 Lean files), AdversarialTests.lean (non-vacuity at N=1000 and negative rejection of nonzero 3-AP moments and overdensity singletons), and permanent Software Heritage snapshot swh:1:snp:998a737f192b636612029b606391dc8d96072791 (doi: null). Scope boundaries: Erdos Problem #142 remains OPEN worldwide (0/2,000 grand Mega-Atlas problems retired); proves a lower bound on the Round-3 LP relaxation SA_3(H_3(N)) and does not determine whether 952/2475 is the exact asymptotic limit or affect higher rounds r >= 4 or Lasserre SDP relaxations. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-sa3-952-alln-lean4 && sha256sum -c CHECKSUMS.sha256 && lake build && lake env lean VerifyAxioms.lean && python3 verify_sa3_allN_oracle.py"
+    },
+    {
+      "id": "0TH-2026-124",
+      "slug": "erdos-142-e35-universal-bridge-lean4",
+      "title": "Unconditional All-n >= 4 Unification of Degree-6 Sum-of-Squares Cap-Set Relaxations via AGL(n, F_3) Reynolds Averaging in Lean 4",
+      "domain": "Additive Combinatorics / Semidefinite Programming / Formal Verification",
+      "date_released": "2026-12-26",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4",
+      "submodule_path": "repos/erdos-142-e35-universal-bridge-lean4",
+      "pinned_commit": "a63e6f03eb29fd30ea8a127bf0e7f618cd6da77c",
+      "release_url": "https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-124_erdos-142-e35-universal-bridge-lean4/Donahue_2026_erdos_142_e35_universal_bridge_lean4.pdf",
+      "pdf_sha256": "f83a8680efbb38f48d92de4275070dd66f3e79ace61d3302e6fa6d9471a3f0ff",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "fc5d5c89f50406b8eff7c4ed52ddb8f5dffaf50547faa7361c774321b0537719",
+      "lean_verification": {
+        "framework": "Lean 4.35.0 + Mathlib v4.35.0 (autoImplicit=false, relaxedAutoImplicit=false, zero sorry, zero admit, zero native_decide, 15/15 audited theorems strictly within [propext, Classical.choice, Quot.sound])",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "E35UniversalBridge.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 15
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4/actions/runs/51989989343",
+      "preservation": {
+        "software_heritage": "swh:1:snp:f0d86f3fd6c4a587940f339da92ec318b51222b4",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Resolves Erratum E35 unconditionally for every dimension n >= 4 by formalizing the exact AGL(n, F_3) Reynolds-averaging map sending any FeasibleL3PlusF3 n D mu pseudo-expectation to a ShearFourierFeasible n (DBar n D) (orbitMoments n mu) 17-orbit moment vector, transferring PSD across all three Shear-Fourier blocks (3x3 BlockS3, 12x12 realified Z[omega] BlockM6 with multiplier 18*q^2, and 4x4 realified Z[omega] BlockM2 with multiplier 54*q^2 via GL(n-2, F_3) recursive tree evaluation). Unites Link 1 and Link 2 on the single predicate FeasibleL3PlusF3 into the all-n >= 4 Degree-6 sandwich 1/6 <= L_3^+(H_3(F_3^n))/3^n <= 47/200 + 99/(200*3^(n-2)) <= 29/100 < 1/3 (strict separation margin >= 13/300 below Order-2 barrier 3^(n-1)).",
+      "verification_boundary": "Machine-checked in Lean 4.35.0 + Mathlib v4.35.0 (15/15 audited theorems strictly within [propext, Classical.choice, Quot.sound], zero sorry, zero native_decide across 29 Lean files), AdversarialTests.lean (non-vacuity at n=5 and strict rejection of density 1/3 for all n>=4 and 26/100 at n=5), independent exact-rational Python oracle (verify_e35_oracle.py ALL_PASSED), and permanent Software Heritage snapshot swh:1:snp:f0d86f3fd6c4a587940f339da92ec318b51222b4 (doi: null). Scope boundaries: Erdos Problem #142 remains OPEN worldwide (0/2,000 grand Mega-Atlas problems retired); characterizes the Degree-6 Lasserre relaxation L_3^+(H_3(F_3^n)) and does not improve r_3(F_3^n) beyond Ellenberg-Gijswijt. Not peer reviewed; AI assistance disclosed.",
+      "falsification_command": "cd repos/erdos-142-e35-universal-bridge-lean4 && sha256sum -c CHECKSUMS.sha256 && lake exe cache get && lake build E35UniversalBridge VerifyAxioms AdversarialTests && python3 verify_e35_oracle.py"
     }
   ],
-  "updated_utc": "2026-12-26T17:26:23Z"
+  "updated_utc": "2026-12-26T18:34:15Z"
 }

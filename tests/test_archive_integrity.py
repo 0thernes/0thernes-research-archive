@@ -128,7 +128,15 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 122
+    assert len(papers) == 124
+    assert papers["0TH-2026-124"]["slug"] == "erdos-142-e35-universal-bridge-lean4"
+    assert papers["0TH-2026-124"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-124"]["lean_verification"]["audited_theorems"] == 15
+    assert papers["0TH-2026-124"]["preservation"]["software_heritage"] == "swh:1:snp:f0d86f3fd6c4a587940f339da92ec318b51222b4"
+    assert papers["0TH-2026-123"]["slug"] == "erdos-142-sa3-952-alln-lean4"
+    assert papers["0TH-2026-123"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-123"]["lean_verification"]["audited_theorems"] == 12
+    assert papers["0TH-2026-123"]["preservation"]["software_heritage"] == "swh:1:snp:998a737f192b636612029b606391dc8d96072791"
     assert papers["0TH-2026-122"]["slug"] == "erdos-142-multiroot-cyclotomic-lifts"
     assert papers["0TH-2026-122"]["version"] == "v1.0.0"
     assert papers["0TH-2026-122"]["lean_verification"]["audited_theorems"] == 23

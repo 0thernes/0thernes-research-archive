@@ -412,3 +412,9 @@
 [submodule "repos/erdos-142-multiroot-cyclotomic-lifts"]
 	path = repos/erdos-142-multiroot-cyclotomic-lifts
 	url = https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts.git
+[submodule "repos/erdos-142-sa3-952-alln-lean4"]
+	path = repos/erdos-142-sa3-952-alln-lean4
+	url = https://github.com/0thernes/erdos-142-sa3-952-alln-lean4.git
+[submodule "repos/erdos-142-e35-universal-bridge-lean4"]
+	path = repos/erdos-142-e35-universal-bridge-lean4
+	url = https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4.git
