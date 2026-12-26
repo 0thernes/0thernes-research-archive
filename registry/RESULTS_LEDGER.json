@@ -20197,7 +20197,211 @@
         "Asymptotic growth of h(N) (Erd\u0151s #160) and higher composite mixed van der Waerden numbers remain OPEN WORLDWIDE."
       ],
       "check": "cd repos/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns && lake build Wave9Crowns.RosaMixedVdWAndRainbowChromatic"
+    },
+    {
+      "n": 388,
+      "archive_id": "0TH-2026-112",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Base-9 Period-Six Exclusion (rho_2 = 211/351 > 139/234) and General 4-Point Quadratic Non-Alternation",
+      "statement": "Proves the general cleared-denominator 3rd divided-difference identity and 4-point quadratic non-alternation theorem for arbitrary t1 < t2 < t3 < t4 (no midpoint equality needed), the exact mod-108 jump recurrence b_{6(r+3)} - b_{6r} == -3s (mod 9) forcing a bijection onto Z/9Z, exhaustive 1,458-case exclusion trimming only 2/9 residues S={0,1}, and exact width rho_2 = 211/351 > 139/234 (+5/702) for 62 <= k <= 67.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946893405 + leanchecker --fresh Solution + AST zero-float oracle + single-residue negative control.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Base9CyclotomicRankin.Base9PeriodSix.quad_third_divided_diff_zero",
+          "file": "Base9CyclotomicRankin/Base9PeriodSix.lean",
+          "line": 42
+        },
+        {
+          "decl": "Base9CyclotomicRankin.Base9PeriodSix.quad_no_four_point_alt_pmpm",
+          "file": "Base9CyclotomicRankin/Base9PeriodSix.lean",
+          "line": 69
+        },
+        {
+          "decl": "Base9CyclotomicRankin.Base9PeriodSix.base9_mod108_jump_recurrence",
+          "file": "Base9CyclotomicRankin/Base9PeriodSix.lean",
+          "line": 146
+        },
+        {
+          "decl": "Base9CyclotomicRankin.Base9PeriodSix.base9_all_729_triples_excluded",
+          "file": "Base9CyclotomicRankin/Base9PeriodSix.lean",
+          "line": 230
+        },
+        {
+          "decl": "Base9CyclotomicRankin.Base9PeriodSix.base9_measure_211_over_351_strictly_beats_lewis",
+          "file": "Base9CyclotomicRankin/Base9PeriodSix.lean",
+          "line": 239
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Analytic passage from surviving rows to a common lifted class (confluent Vandermonde test at length 62 with M = 9 * 840^2) and the 8/13 tree classification are proved in paper/main.tex and cited literature rather than formalized in Lean."
+      ],
+      "check": "cd repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns && lake build Base9CyclotomicRankin.Base9PeriodSix"
+    },
+    {
+      "n": 389,
+      "archive_id": "0TH-2026-112",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Repeated-Root Confluent-Vandermonde Cyclotomic-Delta Lifting & 73 Certified All-Tier Milestones (D=8..256)",
+      "statement": "Establishes unconditional polynomial l1-submultiplicativity ||A*B||_1 <= ||A||_1 ||B||_1, strict zero-sum integer annihilation, and 73 exact Repeated-Root Confluent-Vandermonde Cyclotomic-Delta certificates across D in {8, 16, 32, 64, 128, 256} (reaching 1/16 at D=8, 1/162 at D=16, 1/60706 at D=32, 37.267 bits at D=64, 79.794 bits at D=128, and 202.896 bits at D=256), paired with the monograph proof removing all repeated-root peeling via Bezout denominator M_0 = F(1)^(D+1) and frequency-1 sum-of-squares positivity.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946893405 + leanchecker --fresh Solution + cross-parsed AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.polyL1_mul_le",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 102
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.polyL1_pow_le",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 116
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.milestones_D8_and_D16_certified",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 516
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.milestones_D32_certified",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 521
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.milestones_D64_certified",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 525
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.milestones_D128_certified",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 529
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.milestones_D256_certified",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 533
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The analytic Rankin composition bridge (confluent Vandermonde matrix invertibility over C, Lagrange interpolation over R, and boundary trimming) is proved in paper/main.tex Section 3 rather than formalized in Lean."
+      ],
+      "check": "cd repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns && lake build Base9CyclotomicRankin.CyclotomicDeltaLifts"
+    },
+    {
+      "n": 390,
+      "archive_id": "0TH-2026-112",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Breaking the Asymptotic Rankin-O'Bryant Constant Barrier (<= 0.792482 via Phi_2 AM-GM and < 0.38431 via Sudler G_33)",
+      "statement": "Machine-checks the exact sum-of-squares AM-GM identity 27 - 256 t^3(1-t) = (4t-3)^2(16t^2+8t+3) >= 0 with (log_2 3)/2 < 0.792482 and the Sudler product G_33 = prod_{m=1}^{33} (z^m - 1) certificate (sum = 0, L = 3286, ||G_33||_1 = 6572, log_2(6572)/33 < 0.38431), cutting >61.56% off the 1961 Rankin / 2011 O'Bryant / 2026 Lewis asymptotic constant limit C_k / (n * 2^((n-1)/2)) -> 1.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946893405 + leanchecker --fresh Solution + AST zero-float oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.phi2_cube_sos_identity",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 230
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.phi2_cube_bound_rational",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 235
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.amgm_asymptotic_constant_below_0792482",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 250
+        },
+        {
+          "decl": "Base9CyclotomicRankin.CyclotomicDeltaLifts.sudler_G33_asymptotic_collapse_certificate",
+          "file": "Base9CyclotomicRankin/CyclotomicDeltaLifts.lean",
+          "line": 271
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Improves the leading constant C_k in 2^{-(C_k + o(1))(log_2 N)^{1/n}}, not the exponent 1/n = 1/ceil(log_2 k); Erdos Problem #142 remains open."
+      ],
+      "check": "cd repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns && lake build Base9CyclotomicRankin.CyclotomicDeltaLifts"
+    },
+    {
+      "n": 391,
+      "archive_id": "0TH-2026-112",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Uniform All-k >= 62 Strict Dominance & 963/963 Interval Sweep (k = 62..1024) Over ZachL111/period-six-lifts",
+      "statement": "Proves unconditional stage-by-stage dominance zachStage(k, d) <= ourStage(k, d) with strict improvement for every integer k >= 62, certifies exact 6-decimal log2Hi/log2Lo interval crowns for all 21 flagship lengths (C_62 < 14.757336, C_64 < 14.315650, C_128 < 24.120770, C_256 < 38.459935, C_512 < 59.566447, C_1024 < 90.277853 vs 116.676852, -22.63%), verifies standalone Base-9 dominance even with shared rho_16 = 163/820125, and certifies all 963/963 lengths k = 62..1024 in the zero-float AST oracle.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946893405 + leanchecker --fresh Solution + AST zero-float oracle (963/963 sweep + tightened-ceiling negative controls).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Base9CyclotomicRankin.All963RankinSweep.uniform_stage_dominance_all_k_ge_62",
+          "file": "Base9CyclotomicRankin/All963RankinSweep.lean",
+          "line": 201
+        },
+        {
+          "decl": "Base9CyclotomicRankin.All963RankinSweep.flagship_21_records_certified",
+          "file": "Base9CyclotomicRankin/All963RankinSweep.lean",
+          "line": 327
+        },
+        {
+          "decl": "Base9CyclotomicRankin.All963RankinSweep.standalone_base9_beats_lewis_with_shared_rho16",
+          "file": "Base9CyclotomicRankin/All963RankinSweep.lean",
+          "line": 335
+        },
+        {
+          "decl": "Solution.main_theorem_bundle_proved",
+          "file": "Solution.lean",
+          "line": 18
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "At k = 68..94 the strict margin (+0.000049) relies on Donahue CampaignV67's published CI-GREEN rho_16 = 9781/49207500 > 163/820125; at k = 62..67 Base-9 beats Lewis independently even with shared rho_16 = 163/820125, and from k = 95 onward Repeated-Root Cyclotomic-Delta lifting dominates independently by up to -26.40 (-22.63%)."
+      ],
+      "check": "cd repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns && lake build Solution"
     }
   ],
-  "updated_utc": "2026-12-26T12:06:23Z"
+  "updated_utc": "2026-12-26T17:19:05Z"
 }

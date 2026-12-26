@@ -379,3 +379,6 @@
 [submodule "repos/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns"]
 	path = repos/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns
 	url = https://github.com/0thernes/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns.git
+[submodule "repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns"]
+	path = repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns
+	url = https://github.com/0thernes/erdos-142-base9-cyclotomic-alltier-rankin-crowns.git

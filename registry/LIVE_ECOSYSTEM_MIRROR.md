@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-26T14:24:08Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 165 (`34` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-26T14:24:08Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 166 (`34` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -34,6 +34,7 @@
 | [`erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners`](https://github.com/0thernes/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners) | `0TH-2026-108` | Tier I | `eed99874df` | `eed99874df` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners/actions/runs/51940378599) | `EXACT_PIN_MATCH` |
 | [`erdos-142-arithmetic-tensor-geometry`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry) | `0TH-2026-061` | Tier I | `0ca93203d6` | `adcba23a2c` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry/actions/runs/50724178905) | `AHEAD_OF_PIN` |
 | [`erdos-142-atlas`](https://github.com/0thernes/erdos-142-atlas) | `0TH-2026-042`, `0TH-DISC-014`, `0TH-DISC-015`, `0TH-DISC-017`, `0TH-DISC-018`, `0TH-DISC-019`, `0TH-DISC-046`, `0TH-DISC-058` | Tier I / Tier III | `2011171bf2` | `9b2fd262d4` | `v0.27.1` | [`success`](https://github.com/0thernes/erdos-142-atlas/actions/runs/51938609350) | `AHEAD_OF_PIN` |
+| [`erdos-142-base9-cyclotomic-alltier-rankin-crowns`](https://github.com/0thernes/erdos-142-base9-cyclotomic-alltier-rankin-crowns) | `0TH-2026-112` | Tier I | `bde4db31f6` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-battlespace-campaign-v57`](https://github.com/0thernes/erdos-142-battlespace-campaign-v57) | `0TH-2026-067` | Tier I | `553551f1ac` | `21f5ba619a` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v57/actions/runs/51943605031) | `AHEAD_OF_PIN` |
 | [`erdos-142-battlespace-campaign-v58`](https://github.com/0thernes/erdos-142-battlespace-campaign-v58) | `0TH-2026-068` | Tier I | `0f76ebce62` | `9aadde760b` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v58/actions/runs/51943615842) | `AHEAD_OF_PIN` |
 | [`erdos-142-battlespace-campaign-v59`](https://github.com/0thernes/erdos-142-battlespace-campaign-v59) | `0TH-2026-069` | Tier I | `4b1d8867e3` | `4b1d8867e3` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-battlespace-campaign-v59/actions/runs/51111307637) | `EXACT_PIN_MATCH` |
