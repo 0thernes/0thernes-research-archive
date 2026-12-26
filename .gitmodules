@@ -391,3 +391,6 @@
 [submodule "repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion"]
 	path = repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion
 	url = https://github.com/0thernes/erdos-142-shannon-all-odd-cycles-and-shifted-expansion.git
+[submodule "repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges"]
+	path = repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges
+	url = https://github.com/0thernes/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges

@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 115,
+    "tier1_papers": 116,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 189,
-    "unique_public_repositories": 169,
-    "pinned_submodules": 131,
+    "total_entries": 190,
+    "unique_public_repositories": 170,
+    "pinned_submodules": 132,
     "exact_pin_match": 35,
     "ahead_of_pin": 127,
     "historical_archived": 4,
@@ -1275,6 +1275,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "repository": "https://github.com/0thernes/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "archive_ids": [
+        "0TH-2026-116"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

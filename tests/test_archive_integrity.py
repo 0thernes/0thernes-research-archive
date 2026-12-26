@@ -128,7 +128,11 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 115
+    assert len(papers) == 116
+    assert papers["0TH-2026-116"]["slug"] == "erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges"
+    assert papers["0TH-2026-116"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-116"]["lean_verification"]["audited_theorems"] == 75
+    assert papers["0TH-2026-116"]["preservation"]["software_heritage"] == "swh:1:snp:5ec4a956e6fd3a541d4e90d37e4a10c9aed5386e"
     assert papers["0TH-2026-115"]["slug"] == "erdos-142-shannon-all-odd-cycles-and-shifted-expansion"
     assert papers["0TH-2026-115"]["version"] == "v1.0.2"
     assert papers["0TH-2026-115"]["lean_verification"]["audited_theorems"] == 25

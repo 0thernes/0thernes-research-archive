@@ -21104,6 +21104,255 @@
         "Finite strong-power records through C_139; exact Theta(C_n) (n >= 7) and Erdos Problem #142 remain OPEN WORLDWIDE."
       ],
       "check": "cd repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion && python3 scripts/verify_shannon_all_odd.py"
+    },
+    {
+      "n": 405,
+      "archive_id": "0TH-2026-116",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "D-Flow All-N Transfer, Pure-Kernel Beta_3(1..4) Staircase, All-Prime Orbit Gate, and 3-Uniform Alteration",
+      "statement": "Proves the all-k all-N D-flow sandwich at D_N = floor((N-1)/(k-1)), universal graph potential dual, pure-kernel ([propext, Quot.sound]) exact staircase beta_3(1)=beta_3(2)=2/3 > beta_3(3)=1/2 > beta_3(4)=4/9 across arbitrary periods, all-odd-prime affine-line orbit-direction gate over F_p^m, and deterministic method-of-conditional-expectations 3-uniform hypergraph alteration gate v^3|A| >= u*v^2*n - u^3|E|.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984059453 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Attack.dflow_allN_sandwich_all_k",
+          "file": "Wave9Attack/DFlowAllNAndOrbitGates.lean",
+          "line": 215
+        },
+        {
+          "decl": "Wave9Attack.dflow3_exact_staircase_D1_to_D4",
+          "file": "Wave9Attack/DFlowAllNAndOrbitGates.lean",
+          "line": 602
+        },
+        {
+          "decl": "Wave9Attack.orbit_direction_gate_all_prime",
+          "file": "Wave9Attack/DFlowAllNAndOrbitGates.lean",
+          "line": 797
+        },
+        {
+          "decl": "Wave9Attack.alteration_3unif_exact",
+          "file": "Wave9Attack/DFlowAllNAndOrbitGates.lean",
+          "line": 1052
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Certifies exact beta_3(D) through D=4 and general finite-window D-flow/orbit/alteration transfers; asymptotic r_k(N) remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.DFlowAllNAndOrbitGates"
+    },
+    {
+      "n": 406,
+      "archive_id": "0TH-2026-116",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "C07 Chord Integral, QRat Bernstein Positivity, and Zero-Real Group 32 Matrix Half-Rank Spectral Obstruction",
+      "statement": "Mechanizes the exact C07 chord trapezoid sum and concavity sag, universal QRat Bernstein polynomial nonnegativity, signed memory reserve non-double-counting, signed-defect first-order cancellation, and a zero-Mathlib zero-Real zero-log proof of the Group 32 matrix half-rank spectral obstruction 2*pL^2 < qL^2 (lambda < 1/sqrt(2)) using integer AM-GM, binary entropy, and irrationality of sqrt(2).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984059453 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Attack.c07_chord_trapezoid_exact",
+          "file": "Wave9Attack/C07ChordMemoryAndMatrixRankGate.lean",
+          "line": 62
+        },
+        {
+          "decl": "Wave9Attack.bernstein_nonneg_implies_poly_nonneg",
+          "file": "Wave9Attack/C07ChordMemoryAndMatrixRankGate.lean",
+          "line": 143
+        },
+        {
+          "decl": "Wave9Attack.matrix_half_rank_spectral_obstruction_strict",
+          "file": "Wave9Attack/C07ChordMemoryAndMatrixRankGate.lean",
+          "line": 320
+        },
+        {
+          "decl": "Wave9Attack.signed_defect_balanced_cancellation",
+          "file": "Wave9Attack/C07ChordMemoryAndMatrixRankGate.lean",
+          "line": 356
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Obstructs finite-state rank-one-even transfer architectures satisfying the stated capacity bounds; global Behrend/4c optimality remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.C07ChordMemoryAndMatrixRankGate"
+    },
+    {
+      "n": 407,
+      "archive_id": "0TH-2026-116",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "M03 Weighted Fourth Moment, F5 Quadratic Gauss Decay, and All-m Anisotropic Cubic High-Rank Filter Obstruction",
+      "statement": "Proves arbitrary-fiber weighted fourth-moment Jensen/Holder, unit-consistent M03 relative mixing with proper 4-AP extraction, pure-integer F5 quadratic Gauss-sum rank decay, an all-m anisotropic cubic norm-form hypersurface A_m in F5^{2m+4} with exact 4-AP count 5^{4m+2}+4*5^{3m+2}, and a fixed high-rank-filter spread obstruction (R >= 6r+24, m = 2r+6) blocking >10% relative density increment.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984059453 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Attack.fin_label_fourth_moment_exact",
+          "file": "Wave9Attack/M03RelativeMixingAndRankFilter.lean",
+          "line": 182
+        },
+        {
+          "decl": "Wave9Attack.m03_relative_mixing_half_count_and_proper_4ap",
+          "file": "Wave9Attack/M03RelativeMixingAndRankFilter.lean",
+          "line": 218
+        },
+        {
+          "decl": "Wave9Attack.f5_quadratic_gauss_rank_decay",
+          "file": "Wave9Attack/M03RelativeMixingAndRankFilter.lean",
+          "line": 514
+        },
+        {
+          "decl": "Wave9Attack.m03_norm_cubic_counterexample_all_m",
+          "file": "Wave9Attack/M03RelativeMixingAndRankFilter.lean",
+          "line": 856
+        },
+        {
+          "decl": "Wave9Attack.m03_high_rank_filter_spread_obstruction",
+          "file": "Wave9Attack/M03RelativeMixingAndRankFilter.lean",
+          "line": 982
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Obstructs fixed-rank quadratic filtering over F5^{2m+4}; quasipolynomial r_4(N) over Z remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.M03RelativeMixingAndRankFilter"
+    },
+    {
+      "n": 408,
+      "archive_id": "0TH-2026-116",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Algebraic Zero-SAT Lean 4 Proof of r5(F7^2)=22 and M04 F7 Cubic (77/81)^m Obstruction",
+      "statement": "Delivers a standalone algebraic inv7 zero-SAT zero-native_decide Lean 4 proof of r_5(F_7^2)=22 via AG(2,7) incidence axioms and line double counting (crediting Bouyukliev-Cheon-Maruta-Okazaki 2020 doi:10.3390/math8030320 and noting parallel 0TH-2026-114), paired with the new all-m M04 F7 lower-order cubic (77/81)^m and 1183/2401 spread obstruction (33 allowed cubic tuples, U^3 fraction 13/49) and Rankin k=5 ceiling margin.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984059453 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": {
+        "citation": "Bouyukliev, Cheon, Maruta, Okazaki (Mathematics 2020)",
+        "url": "https://doi.org/10.3390/math8030320",
+        "locator": "(29,5)-arcs in PG(2,7) / (22,4)-arcs in AG(2,7)"
+      },
+      "lean": [
+        {
+          "decl": "Wave9Attack.ag7_incidence_axioms",
+          "file": "Wave9Attack/M04CubicObstructionAndF7Exact22.lean",
+          "line": 435
+        },
+        {
+          "decl": "Wave9Attack.r5_f7_sq_exact_22",
+          "file": "Wave9Attack/M04CubicObstructionAndF7Exact22.lean",
+          "line": 1551
+        },
+        {
+          "decl": "Wave9Attack.m04_f7_cubic_77_81_obstruction",
+          "file": "Wave9Attack/M04CubicObstructionAndF7Exact22.lean",
+          "line": 1593
+        },
+        {
+          "decl": "Wave9Attack.m04_cubic_terminal_margin_and_rankin_k5_ceiling",
+          "file": "Wave9Attack/M04CubicObstructionAndF7Exact22.lean",
+          "line": 1655
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "r_5(F_7^2)=22 formalizes published finite-geometry result doi:10.3390/math8030320 (also independently formalized in 0TH-2026-114); asymptotic r_5(N) over Z remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.M04CubicObstructionAndF7Exact22"
+    },
+    {
+      "n": 409,
+      "archive_id": "0TH-2026-116",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "Triple-Crown 4a/4b Dichotomy, Erdos #3 Abel Bridge, Unconditional All-N Erdos #160 r3-Transfer, and May20/Family159 Lifts",
+      "statement": "Certifies F3^8 ternary dichotomy and 4a/4b finite thresholds, zero-Mathlib QRat Erdos #3 dyadic Abel reciprocal-sum bridge, unconditional all-N Erdos #160 r3-density transfer floor((2N+1)/3) <= h*r_3(floor((2N+1)/3)) with vertex-split evacuation soundness and N=9 h=4 witness, 168-digit exact May20 exponent margin with universal superadditive floor-copy all-N lift, zero-axiom modular tag-orbit reduction, and Family159 m=10 exact reduction ratios.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984059453 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Attack.crown_4a_4b_thresholds_and_dichotomy",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 106
+        },
+        {
+          "decl": "Wave9Attack.erdos3_dyadic_reciprocal_bridge",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 242
+        },
+        {
+          "decl": "Wave9Attack.erdos160_r3_density_transfer_all_N",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 375
+        },
+        {
+          "decl": "Wave9Attack.may20_exact_exponent_margin",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 670
+        },
+        {
+          "decl": "Wave9Attack.may20_floor_copy_allN_lift",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 685
+        },
+        {
+          "decl": "Wave9Attack.family159_m10_exact_reduction_ratios",
+          "file": "Wave9Attack/TripleCrown4a4bAndCompanionBridges.lean",
+          "line": 735
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #3 ($5,000), optimal asymptotics of Erdos Problem #160 h(N), and Erdos Problem #142 ($10,000) remain OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.TripleCrown4a4bAndCompanionBridges"
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"
