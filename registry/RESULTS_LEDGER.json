@@ -19708,7 +19708,211 @@
         "For Z/4Z Lean proves 42 <= c_3(Z/4Z) <= 47 < 48 (strict split from F_2^2; exact MILP upper bound 42 is not claimed kernel-checked in this repo); exact Theta(C_n) (n >= 7) and asymptotic non-Abelian 3D corner densities remain OPEN WORLDWIDE."
       ],
       "check": "cd repos/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners && lake build Wave8Apex.All1Mod4ShannonAnd3DCorners"
+    },
+    {
+      "archive_id": "0TH-2026-109",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Choice-Free Lean 4.35.0 Tier-3 Periodic-Lift Certificates (C_5=C_6<5.017961, C_7<3.8889861, C_8<3.2872548)",
+      "statement": "Verifies strictly under [propext, Quot.sound] all finite algebraic, polyhedral, modular, and atanh-logarithm certificates underlying Lewis's (2026) Tier-3 periodic lifts for k in {5,6,7,8}: all 626 SEVEN polygons (2,144 distinct polygon-vertex pairs), m=4 mod-4 quadratic exclusion (rho_2=23/90, gamma=2/3), k=8 Prop 10 quartic identity S(z)^2 - G(z) = R(z), and sharp rational constant brackets C_5=C_6<5.017961, C_7<3.8889861, C_8<3.2872548 with adversarial refutations at 5.017960, 3.8889860, 3.2872547.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified on Ubuntu CI #50714488186 (fresh leanchecker on PalomarSolution + 36 audited decls strictly under [propext, Quot.sound]) + dual zero-float Python verifiers & crosscheck.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Tier3Periodic.K5K6DistanceWeight.unique_rep_two_thirds",
+          "file": "lean/Tier3Periodic/K5K6DistanceWeight.lean",
+          "line": 20
+        },
+        {
+          "decl": "Tier3Periodic.K7PolygonCert.seven_all_626_polygons_certified",
+          "file": "lean/Tier3Periodic/K7PolygonCert.lean",
+          "line": 177
+        },
+        {
+          "decl": "Tier3Periodic.K7QuadAndThin.k7_mod4_congruence_all64",
+          "file": "lean/Tier3Periodic/K7QuadAndThin.lean",
+          "line": 41
+        },
+        {
+          "decl": "Tier3Periodic.K8PolynomialAndPeriod2.prop10_quartic_degree_reduction",
+          "file": "lean/Tier3Periodic/K8PolynomialAndPeriod2.lean",
+          "line": 53
+        },
+        {
+          "decl": "Tier3Periodic.Tier3LogCerts.tier3_log_conversions_verified",
+          "file": "lean/Tier3Periodic/Tier3LogCerts.lean",
+          "line": 376
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "41d1c9194d3a68a6b521e645dd9264f0184e90d2",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Periodic-lift constructions (SEVEN, m=4 quadratic exclusion, Prop 10 quartic) are credited to Z. J. Lewis (2026); passing from finite digit-block certificates to asymptotic integer sets r_k(N) remains an unformalized continuum paper argument."
+      ],
+      "check": "cd repos/erdos-142-tier3-periodic-lifts-lean4/lean && lake build && lake env leanchecker --fresh PalomarSolution",
+      "n": 379
+    },
+    {
+      "archive_id": "0TH-2026-109",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Tier-3 Structural Obstructions & Corrected Two-Strip Square-Orbit Exclusion (v1.1.0)",
+      "statement": "Proves strictly under [propext, Quot.sound] the (k=6, D=4) squared-quadratic obstruction (i^2-5i+5)^2=(25,1,1,1,1,25) forcing r_{6,4}(H)=1, 3-shift cyclic zero-sum cancellation at k=6, Euler totient wall 2A_3+1=9>8, and the v1.1.0 corrected two-strip geometry: horizontal support alone excludes every translate of the period-4 square orbit, full-height strips attain area 3/8, and exactly 2m+1 grid height pairs yield area 1/16.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 verified on Ubuntu CI #50714488186 (fresh leanchecker on Tier3Periodic.StructuralBarriers, strictly [propext, Quot.sound]) + 97,936-pair Python grid cross-check.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Tier3Periodic.StructuralBarriers.k6_d4_any_two_elements_form_deg4",
+          "file": "lean/Tier3Periodic/StructuralBarriers.lean",
+          "line": 18
+        },
+        {
+          "decl": "Tier3Periodic.StructuralBarriers.translated_orbit_excluded",
+          "file": "lean/Tier3Periodic/StructuralBarriers.lean",
+          "line": 42
+        },
+        {
+          "decl": "Tier3Periodic.StructuralBarriers.equal_area_grid",
+          "file": "lean/Tier3Periodic/StructuralBarriers.lean",
+          "line": 63
+        },
+        {
+          "decl": "Tier3Periodic.StructuralBarriers.full_height_maximum",
+          "file": "lean/Tier3Periodic/StructuralBarriers.lean",
+          "line": 74
+        },
+        {
+          "decl": "Tier3Periodic.StructuralBarriers.period3_cyclic_shift_zero_sum_k6",
+          "file": "lean/Tier3Periodic/StructuralBarriers.lean",
+          "line": 87
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "41d1c9194d3a68a6b521e645dd9264f0184e90d2",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "v1.1.0 explicitly corrects the v1.0.0 two-strip area overstatement: full-height strips on the stated support have area 3/8 and other quadratic patterns can still occur."
+      ],
+      "check": "cd repos/erdos-142-tier3-periodic-lifts-lean4/lean && lake env leanchecker --fresh Tier3Periodic.StructuralBarriers",
+      "n": 380
+    },
+    {
+      "archive_id": "0TH-2026-110",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Sharp 4-Experiment Multi-Cutoff Coupled-Skipping Primal Certificates (A_0 = 1.73504 & 1.73505)",
+      "statement": "Constructively verifies strictly under [propext, Quot.sound] all Proposition 6.13 outer inequalities, 4-experiment mixture weight/floor/Psi jump bounds, adaptive turning-point trapezoid lower envelopes across [B_min, 4] (16 tiles / 72 vertices at A_0 = 1.73504; 11 tiles / 52 vertices at A_0 = 1.73505 with margin > 1.53e-5), linear tail growth, and both Section 7 contact contradictions, sharpening Lewis's (2026) 2-cutoff certificate A_0 = 1.7351 (theta_3 = 1/3.7351) to A_0 = 1.73504 (theta_3 = 1/3.73504).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 audited across 6/6 independent kernels locally (lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, Rust nanoda_bin) + Ubuntu CI #51944581247 SUCCESS + dual zero-float Python verifiers (14/14 negative controls rejected).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CoupledSkipping.PrimalCert.cert_173504_outer_valid",
+          "file": "lean/CoupledSkipping/PrimalCert.lean",
+          "line": 248
+        },
+        {
+          "decl": "CoupledSkipping.PrimalCert.cert_173504_exps_and_psi_valid",
+          "file": "lean/CoupledSkipping/PrimalCert.lean",
+          "line": 252
+        },
+        {
+          "decl": "CoupledSkipping.PrimalCert.cert_173504_G_tiles_and_tail_valid",
+          "file": "lean/CoupledSkipping/PrimalCert.lean",
+          "line": 260
+        },
+        {
+          "decl": "CoupledSkipping.PrimalCert.cert_173504_sec7_valid",
+          "file": "lean/CoupledSkipping/PrimalCert.lean",
+          "line": 264
+        },
+        {
+          "decl": "CoupledSkipping.PrimalCert.cert_173505_G_tiles_and_tail_valid",
+          "file": "lean/CoupledSkipping/PrimalCert.lean",
+          "line": 281
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "OVERLAP_FOUND"
+      },
+      "limits": [
+        "Certifies the finite-dimensional Proposition 6.13 + Section 7 optimization program of Lewis (2026); the underlying unrefereed analytic/Bohr/probabilistic reduction to r_3(N) is NOT formalized in Lean 4, and end-to-end formalized Lean 4 r_3(N) remains Ciracioglu (2026) at theta_3 = 1/4 up to loglog N."
+      ],
+      "check": "cd repos/erdos-142-multicutoff-coupled-skipping-roth/lean && lake build && lake env leanchecker --fresh PalomarSolution",
+      "n": 381
+    },
+    {
+      "archive_id": "0TH-2026-110",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Universal All-s Farkas Dual Bottleneck Ceiling at A_0 = 1.73502 (Trapping A* in (1.73502, 1.73504])",
+      "statement": "Proves strictly under [propext, Quot.sound] universal simplex negativity, general m-experiment Farkas contradiction, and nonpositive quadratic negativity, then checks via exact 3-point Lagrange identities split at s* = 0.53668 (G(B_0,nu), G(B_0,0), d=0, Psi(2)) that all 24 shifted quadratics at A_0 = 1.73502 and 1.73500 satisfy c_2 <= 0, c_1 <= 0, c_0 < 0, ruling out boundary-limit Prop 6.13 certificates for all real s and m >= 1.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 audited across 6/6 independent kernels strictly under [propext, Quot.sound] + Ubuntu CI #51944581247 SUCCESS + dual zero-float Python verifiers.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "CoupledSkipping.AlgebraicCore.simplex_strict_neg_everywhere",
+          "file": "lean/CoupledSkipping/AlgebraicCore.lean",
+          "line": 55
+        },
+        {
+          "decl": "CoupledSkipping.AlgebraicCore.nonpos_quad_neg_for_nonneg_d",
+          "file": "lean/CoupledSkipping/AlgebraicCore.lean",
+          "line": 82
+        },
+        {
+          "decl": "CoupledSkipping.AlgebraicCore.farkas_mixture_contradiction",
+          "file": "lean/CoupledSkipping/AlgebraicCore.lean",
+          "line": 168
+        },
+        {
+          "decl": "CoupledSkipping.DualBottleneck.d02_all12_lagrange_and_signs",
+          "file": "lean/CoupledSkipping/DualBottleneck.lean",
+          "line": 201
+        },
+        {
+          "decl": "CoupledSkipping.DualBottleneck.d02_all12_strictly_negative_for_all_d",
+          "file": "lean/CoupledSkipping/DualBottleneck.lean",
+          "line": 203
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to the sharp boundary limit (nu=1-A_0/2, t=1+nu, c=3-t, B_min=B_0, l1s=2s/B_0, l2=l2_cap) of Lewis's Proposition 6.13 linear program; does not rule out genuinely new analytic inequalities outside Proposition 6.13."
+      ],
+      "check": "cd repos/erdos-142-multicutoff-coupled-skipping-roth/lean && lake build CoupledSkipping.DualBottleneck",
+      "n": 382
     }
   ],
-  "updated_utc": "2026-12-26T11:43:07Z"
+  "updated_utc": "2026-12-26T12:06:23Z"
 }

@@ -5,13 +5,13 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 108,
+    "tier1_papers": 110,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 182,
-    "unique_public_repositories": 162,
-    "pinned_submodules": 124,
-    "exact_pin_match": 50,
+    "total_entries": 184,
+    "unique_public_repositories": 164,
+    "pinned_submodules": 126,
+    "exact_pin_match": 52,
     "ahead_of_pin": 106,
     "historical_archived": 4,
     "api_errors": 0
@@ -1748,6 +1748,32 @@
       "error": null
     },
     {
+      "slug": "erdos-142-multicutoff-coupled-skipping-roth",
+      "repository": "https://github.com/0thernes/erdos-142-multicutoff-coupled-skipping-roth",
+      "archive_ids": [
+        "0TH-2026-110"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-multicutoff-coupled-skipping-roth",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+      "latest_release_tag": "v1.0.0",
+      "pushed_at": "2026-12-26T12:00:12Z",
+      "ci_run_id": 51944581247,
+      "ci_conclusion": "success",
+      "ci_html_url": "https://github.com/0thernes/erdos-142-multicutoff-coupled-skipping-roth/actions/runs/51944581247",
+      "ci_status_reason": null,
+      "pages_url": null,
+      "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
       "slug": "erdos-142-next-100-frontiers-and-sharper-bounds",
       "repository": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds",
       "archive_ids": [
@@ -2166,6 +2192,32 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep/actions/runs/51221684150",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-tier3-periodic-lifts-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-tier3-periodic-lifts-lean4",
+      "archive_ids": [
+        "0TH-2026-109"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "41d1c9194d3a68a6b521e645dd9264f0184e90d2",
+      "archived_version": "v1.1.0",
+      "submodule_path": "repos/erdos-142-tier3-periodic-lifts-lean4",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": "41d1c9194d3a68a6b521e645dd9264f0184e90d2",
+      "latest_release_tag": "v1.1.0",
+      "pushed_at": "2026-12-21T02:31:59Z",
+      "ci_run_id": 50714488186,
+      "ci_conclusion": "success",
+      "ci_html_url": "https://github.com/0thernes/erdos-142-tier3-periodic-lifts-lean4/actions/runs/50714488186",
+      "ci_status_reason": null,
+      "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
       "error": null
     },

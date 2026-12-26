@@ -370,3 +370,9 @@
 [submodule "repos/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners"]
 	path = repos/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners
 	url = https://github.com/0thernes/erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners.git
+[submodule "repos/erdos-142-tier3-periodic-lifts-lean4"]
+	path = repos/erdos-142-tier3-periodic-lifts-lean4
+	url = https://github.com/0thernes/erdos-142-tier3-periodic-lifts-lean4.git
+[submodule "repos/erdos-142-multicutoff-coupled-skipping-roth"]
+	path = repos/erdos-142-multicutoff-coupled-skipping-roth
+	url = https://github.com/0thernes/erdos-142-multicutoff-coupled-skipping-roth.git

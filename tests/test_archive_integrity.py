@@ -128,7 +128,14 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 108
+    assert len(papers) == 110
+    assert papers["0TH-2026-110"]["slug"] == "erdos-142-multicutoff-coupled-skipping-roth"
+    assert papers["0TH-2026-110"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-110"]["lean_verification"]["audited_theorems"] == 23
+    assert papers["0TH-2026-110"]["preservation"]["software_heritage"] == "swh:1:snp:9cf779cf0393ce4cbf6803cc3bc9ed3a5f8ff5bb"
+    assert papers["0TH-2026-109"]["slug"] == "erdos-142-tier3-periodic-lifts-lean4"
+    assert papers["0TH-2026-109"]["version"] == "v1.1.0"
+    assert papers["0TH-2026-109"]["lean_verification"]["audited_theorems"] == 36
     assert papers["0TH-2026-108"]["slug"] == "erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners"
     assert papers["0TH-2026-108"]["version"] == "v1.0.0"
     assert papers["0TH-2026-108"]["lean_verification"]["audited_theorems"] == 62
