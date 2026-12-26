@@ -21353,6 +21353,180 @@
         "Erdos Problem #3 ($5,000), optimal asymptotics of Erdos Problem #160 h(N), and Erdos Problem #142 ($10,000) remain OPEN WORLDWIDE."
       ],
       "check": "cd repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges && lake build Wave9Attack.TripleCrown4a4bAndCompanionBridges"
+    },
+    {
+      "n": 410,
+      "archive_id": "0TH-2026-117",
+      "key": "T1",
+      "status": "ACTIVE",
+      "title": "Odd Composite Residue-Window Automaton Lifting, Perron Moment Induction, and Finite-Depth Crossing",
+      "statement": "Any valid K-state composite residue-window policy for odd distinct primes (p1, p2) lifts inductively to valid depth-(m+1) ordered interval alphabets at every depth m >= 0 and every state s in Fin K, with integer Perron moment lower bound c * a^m * v_s surpassing any base power b^(m+1) whenever b < a at an explicit finite depth.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51984953552 + independent leanchecker PASS + live negative tamper rejection.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SarkozyWindowAutomaton.transitionStep",
+          "file": "lean/SarkozyWindowAutomaton/AbstractAutomaton.lean",
+          "line": 215
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.buildAllDepths",
+          "file": "lean/SarkozyWindowAutomaton/AbstractAutomaton.lean",
+          "line": 299
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.perron_growth_induction",
+          "file": "lean/SarkozyWindowAutomaton/AbstractAutomaton.lean",
+          "line": 347
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.growth_surpasses_base_power",
+          "file": "lean/SarkozyWindowAutomaton/AbstractAutomaton.lean",
+          "line": 452
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Analytic CRT all-N transfer from finite ordered-interval alphabets follows Krachun (2026) and Naslund (2026) as a paper proof in paper/main.tex; Erdos Problem #142 remains OPEN."
+      ],
+      "check": "cd repos/erdos142-sarkozy-4b-window-automaton/lean && lake build SarkozyWindowAutomaton.AbstractAutomaton && lake env leanchecker SarkozyWindowAutomaton.AbstractAutomaton"
+    },
+    {
+      "n": 411,
+      "archive_id": "0TH-2026-117",
+      "key": "T2",
+      "status": "ACTIVE",
+      "title": "Structural Uniqueness of Active same5 Edge (4,5) in S17 and Exact 3-State 5-Window (5,43) Automaton",
+      "statement": "Out of all 21 same-mod-5 directed edges of Naslund's 17-word (5,43) alphabet S17, exactly one edge (4,5) = ((0,24),(0,22)) is not transitively implied by diff5 paths; the resulting 3-state, 51-branch, 5-window automaton (2,089 bytes; 473,285x smaller than S17^6) satisfies all 5,745 exact integer inequalities over 10^10 and lifts to valid alphabets at all depths.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 kernel proofs + leanchecker PASS + AST zero-float 2^160 Perron check and depth-3 modular smoke test (249,696 ordered pairs, 0 violations).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SarkozyWindowAutomaton.Cert215.s17_active_same5_unique",
+          "file": "lean/SarkozyWindowAutomaton/Cert215Automaton.lean",
+          "line": 79
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.Cert215.policy215",
+          "file": "lean/SarkozyWindowAutomaton/Cert215Automaton.lean",
+          "line": 313
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.Cert215.cert215_all_depths",
+          "file": "lean/SarkozyWindowAutomaton/Cert215Automaton.lean",
+          "line": 388
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Perron 2^160 logarithmic moment rows and explicit depth m_215 = 899,702,693,450 are certified in scripts/verify_all.py."
+      ],
+      "check": "cd repos/erdos142-sarkozy-4b-window-automaton/lean && lake build SarkozyWindowAutomaton.Cert215Automaton && lake env leanchecker SarkozyWindowAutomaton.Cert215Automaton"
+    },
+    {
+      "n": 412,
+      "archive_id": "0TH-2026-117",
+      "key": "T3",
+      "status": "ACTIVE",
+      "title": "Exact 2-Pair Pareto Dominance for the 1-State 8-Window (19,23) Automaton (3,645x Compression)",
+      "statement": "All 36 QR-or-equal pairs among the 8 leading mod-19 residue windows of the (19,23) automaton are dominated by the 2-pair exact Pareto frontier [(9484440648, 0), (9999999319, 498691654)] / 10^10 with strict overlap margin H - L <= 9501307665 < 10^10, compressing B437^2 (13,286,025 words) to 3,645 branches.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-axiom Lean 4.36.0 Pareto dominance + AST zero-float Python verification of all 2,702,580 integer edges, 2^160 moment, and depth-2 smoke test (229,920 ordered pairs, 0 violations).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.cert437_pareto_dominates_all_pairs",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 85
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.cert437_strict_overlap_margin",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 92
+        }
+      ],
+      "axioms": "none",
+      "audited_commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Full 2,702,580-edge table of the 3,645-branch (19,23) automaton and explicit depth m_437 = 457,210,401,947 are certified by scripts/verify_all.py."
+      ],
+      "check": "cd repos/erdos142-sarkozy-4b-window-automaton && python3 scripts/verify_all.py && cd lean && lake env leanchecker SarkozyWindowAutomaton.Cert437AndWorldRecord"
+    },
+    {
+      "n": 413,
+      "archive_id": "0TH-2026-117",
+      "key": "T4",
+      "status": "ACTIVE",
+      "title": "All-N Furstenberg-Sarkozy Lower-Bound Exponent Improvement (alpha = 0.758077208511, >10,125x Compression)",
+      "statement": "Combining the (5,43) 3-state automaton, (19,23) 1-state automaton, six odd Paley chains (3,7,11,31,59,103), and the 392-leaf binary first-return dictionary yields an exact 9-component rational budget sum 758077208557361/10^15 > 758077208511/10^12 = 0.758077208511 (strictly exceeding Don2026-4b-allN = 0.758076596813 by +6.11698e-7 and Nas2026b = 0.7580758318008816 by +1.37671e-6) with composite size reduced over 10,125x.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 verifies all 6 Paley chains, primality/distinctness of all 11 prime supports, binary fixed-length crossing at alpha = 0.758077208511, global budget surplus, strict dominance, and >10,000x compression; scripts/verify_all.py certifies all nine 2^160 moments and 5 negative controls.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.all_supports_prime_and_distinct",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 60
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.binaryD28_fixed_length_crossing_new_alpha",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 142
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.budget_sum_strictly_exceeds_alpha",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 166
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.strictly_beats_don2026_4b_allN",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 175
+        },
+        {
+          "decl": "SarkozyWindowAutomaton.WorldRecord.compression_exceeds_10000x",
+          "file": "lean/SarkozyWindowAutomaton/Cert437AndWorldRecord.lean",
+          "line": 197
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "All-N asymptotic transfer D(N) >= N^(0.758077208511 - o(1)) via CRT follows Krachun (2026) and Naslund (2026) in paper/main.tex; Erdos Problem #142 remains OPEN (0 / 2,000 grand problems retired)."
+      ],
+      "check": "cd repos/erdos142-sarkozy-4b-window-automaton && python3 scripts/verify_all.py && cd lean && lake build Solution && lake env leanchecker Solution"
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"

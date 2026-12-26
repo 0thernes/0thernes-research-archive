@@ -394,3 +394,6 @@
 [submodule "repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges"]
 	path = repos/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges
 	url = https://github.com/0thernes/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges
+[submodule "repos/erdos142-sarkozy-4b-window-automaton"]
+	path = repos/erdos142-sarkozy-4b-window-automaton
+	url = https://github.com/0thernes/erdos142-sarkozy-4b-window-automaton.git

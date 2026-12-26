@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T17:25:04Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 170 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 171 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -124,6 +124,7 @@
 | [`erdos142-planar-notch-exp-blowup`](https://github.com/0thernes/erdos142-planar-notch-exp-blowup) | `0TH-DISC-036` | Tier III | `bb31c49668` | `4d98633db9` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-planar-notch-exp-blowup/actions/runs/50674788171) | `AHEAD_OF_PIN` |
 | [`erdos142-post-szekeres-echo`](https://github.com/0thernes/erdos142-post-szekeres-echo) | `0TH-DISC-041` | Tier III | `d72ed34702` | `1d47e2fd1e` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-post-szekeres-echo/actions/runs/50679471453) | `AHEAD_OF_PIN` |
 | [`erdos142-sa3-50-over-131`](https://github.com/0thernes/erdos142-sa3-50-over-131) | `0TH-DISC-031` | Tier III | `f1c2fde153` | `aa183178a2` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-sa3-50-over-131/actions/runs/51939528941) | `AHEAD_OF_PIN` |
+| [`erdos142-sarkozy-4b-window-automaton`](https://github.com/0thernes/erdos142-sarkozy-4b-window-automaton) | `0TH-2026-117` | Tier I | `01181be686` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-sherali-adams-hierarchy`](https://github.com/0thernes/erdos142-sherali-adams-hierarchy) | `0TH-DISC-029` | Tier III | `ca7d34a535` | `71adfcbaaa` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-sherali-adams-hierarchy/actions/runs/50679770870) | `AHEAD_OF_PIN` |
 | [`erdos142-slicerank-behrend-keleti`](https://github.com/0thernes/erdos142-slicerank-behrend-keleti) | `0TH-DISC-050` | Tier III | `7139d8d236` | `9fc38cd468` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-slicerank-behrend-keleti/actions/runs/50674751086) | `AHEAD_OF_PIN` |
 | [`erdos142-step3-baer-impossibility`](https://github.com/0thernes/erdos142-step3-baer-impossibility) | `0TH-DISC-032` | Tier III | `24348b9c3e` | `93cd894fbd` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-step3-baer-impossibility/actions/runs/50679488152) | `AHEAD_OF_PIN` |
