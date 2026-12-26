@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-26T14:24:08Z",
+  "synced_utc": "2026-12-26T17:25:04Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -457,8 +457,8 @@
       "pushed_at": "2026-12-26T12:20:49Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-battlespace-campaign-v57",
@@ -742,7 +742,7 @@
       "description": "Zero-Mathlib Lean 4.36.0 five-pillar suite: all-k D-Flow duality + 10 exact beta_k(D) crowns, sharp Erdos #160 rainbow transfers, signed-carry parity firewalls, complete pure-kernel r_5(F_7^2)=22, and quantitative Erdos #3 bridges",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T12:28:58Z",
+      "pushed_at": "2026-12-26T17:21:04Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -1342,7 +1342,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T12:25:12Z",
+      "pushed_at": "2026-12-26T17:23:10Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1702,7 +1702,7 @@
       "description": "Sherali\u2013Adams bounds for three- and four-term progressions. Six Lean comparator targets cover finite bounds and strict separation. Upper bounds at levels 5 and 4, respectively, use monotonicity from the preceding levels.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T21:04:47Z",
+      "pushed_at": "2026-12-26T17:20:37Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2585,6 +2585,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
