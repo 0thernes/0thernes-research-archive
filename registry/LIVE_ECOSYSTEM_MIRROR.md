@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T11:25:44Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 164 (`52` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 165 (`52` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -55,6 +55,7 @@
 | [`erdos-142-containers-beck-sabatini-supersat-and-entropic-u3`](https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3) | `0TH-2026-102` | Tier I | `151fcee372` | `151fcee372` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3/actions/runs/51446102956) | `EXACT_PIN_MATCH` |
 | [`erdos-142-coset-derangement-z6-and-allk-gvn`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn) | `0TH-2026-090` | Tier I | `c6b1454041` | `fa9e1661b4` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn/actions/runs/51307844881) | `AHEAD_OF_PIN` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `2a0211d623` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/50677852003) | `AHEAD_OF_PIN` |
+| [`erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns`](https://github.com/0thernes/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns) | `0TH-2026-111` | Tier I | `0aced4d47d` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-direct-k4-signed-asymmetric-tower`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) | `0TH-2026-065` | Tier I | `43c44edf30` | `f57c39e2b1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/50674378983) | `AHEAD_OF_PIN` |
 | [`erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals`](https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals) | `0TH-2026-106` | Tier I | `416486b01f` | `416486b01f` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals/actions/runs/51483708506) | `EXACT_PIN_MATCH` |
 | [`erdos-142-eleven-blindspots`](https://github.com/0thernes/erdos-142-eleven-blindspots) | `0TH-2026-076` | Tier I | `eeb17d779e` | `eeb17d779e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-eleven-blindspots/actions/runs/51212470512) | `EXACT_PIN_MATCH` |
