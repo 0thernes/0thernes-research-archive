@@ -5,12 +5,12 @@
   "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 125,
+    "tier1_papers": 126,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 199,
-    "unique_public_repositories": 179,
-    "pinned_submodules": 141,
+    "total_entries": 200,
+    "unique_public_repositories": 180,
+    "pinned_submodules": 142,
     "exact_pin_match": 44,
     "ahead_of_pin": 127,
     "historical_archived": 4,
@@ -1327,6 +1327,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11",
+      "repository": "https://github.com/0thernes/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11",
+      "archive_ids": [
+        "0TH-2026-126"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

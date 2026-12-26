@@ -22761,6 +22761,256 @@
         "Covers finite cyclic 5-AP extremals through n = 24 and scoped rank-1/full-bin barriers; asymptotic r_5(N) and Behrend 4c < 2.50 remain open."
       ],
       "check": "cd repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns && sha256sum --strict -c CHECKSUMS.sha256 && lake build Wave9Crowns Solution VerifyAxioms && lake env leanchecker --fresh Wave9Crowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py --tamper-test"
+    },
+    {
+      "n": 443,
+      "archive_id": "0TH-2026-126",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Universal All-k D-Flow Periodic-to-Interval Sandwich, De Bruijn Duality, All-Prime Plateau beta_p(D)=(p-1)/p, and Pure-Kernel beta_3(3..8) & beta_4(1..3) Closures",
+      "statement": "Establishes sharp D-zero periodic-to-interval equivalence, De Bruijn potential duality, exact all-prime plateau beta_p(D)=(p-1)/p for all prime p >= 3 and 1 <= D < p, pure-kernel closures beta_3(3)=1/2, beta_3(4..8)=4/9, and beta_4(1)=3/4 > 2/3=beta_4(2..3), plus all-k F_p^m orbit-direction and cleared-integer alteration gates.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN; 4 of 12 audited Pillar-1 decls choice-free [propext, Quot.sound]) + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierCrowns.DFlow.dflow_all_k_exact_sandwich",
+          "file": "FrontierCrowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 160
+        },
+        {
+          "decl": "FrontierCrowns.DFlow.dflow_all_prime_plateau_exact",
+          "file": "FrontierCrowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 687
+        },
+        {
+          "decl": "FrontierCrowns.DFlow.dflow_exact_beta3_d4_to_d8",
+          "file": "FrontierCrowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 927
+        },
+        {
+          "decl": "FrontierCrowns.DFlow.dflow_exact_beta4_d1_to_d3",
+          "file": "FrontierCrowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 939
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Closes finite-step periodic D-Flow plateaus and transfer gates; asymptotic D -> infinity Erdos #142 decay remains open."
+      ],
+      "check": "cd repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11 && sha256sum --strict -c CHECKSUMS.sha256 && lake build FrontierCrowns Solution && lake env leanchecker --fresh FrontierCrowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_all.py --tamper-test"
+    },
+    {
+      "n": 444,
+      "archive_id": "0TH-2026-126",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Shifted Baumert All-Odd-Cycle (N >= 17) d=8 Shannon Closure, 14/14 Ahmed Sweep, and C_87..C_135 Records",
+      "statement": "Formalizes shifted interleaved contraction C_(n+2) -> C_n, exact pair-block weight and O(1) gcd-aware modular hit count, proving every odd cycle C_N (N=2m+1 >= 17) strictly surpasses Hales d=8 lower bound, improving all 14 published 3 mod 4 benchmarks C_31..C_83 and certifying 13 new records C_87..C_135 reaching alpha(C_135^(box 8)) >= 424,400,205,554,375.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN) + exact zero-float Python oracle verifying N=17..199 odd.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierCrowns.ShannonAllOdd.shifted_baumert_strong_product_lift_indep",
+          "file": "FrontierCrowns/ShiftedBaumertShannonAllOdd.lean",
+          "line": 437
+        },
+        {
+          "decl": "FrontierCrowns.ShannonAllOdd.gcd_hit_count_exact",
+          "file": "FrontierCrowns/ShiftedBaumertShannonAllOdd.lean",
+          "line": 838
+        },
+        {
+          "decl": "FrontierCrowns.ShannonAllOdd.all_odd_cycles_ge17_d8_shannon_beats_hales",
+          "file": "FrontierCrowns/ShiftedBaumertShannonAllOdd.lean",
+          "line": 2227
+        },
+        {
+          "decl": "FrontierCrowns.ShannonAllOdd.shannon_3mod4_ahmed_sweep_14_of_14",
+          "file": "FrontierCrowns/ShiftedBaumertShannonAllOdd.lean",
+          "line": 2252
+        },
+        {
+          "decl": "FrontierCrowns.ShannonAllOdd.shannon_3mod4_new_records_c87_to_c135",
+          "file": "FrontierCrowns/ShiftedBaumertShannonAllOdd.lean",
+          "line": 2283
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Provides constructive d=8 lower bounds strictly beating Hales for all odd N >= 17; exact Shannon capacity Theta(C_N) for N >= 7 remains open."
+      ],
+      "check": "cd repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11 && sha256sum --strict -c CHECKSUMS.sha256 && lake build FrontierCrowns Solution && lake env leanchecker --fresh FrontierCrowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_all.py --tamper-test"
+    },
+    {
+      "n": 445,
+      "archive_id": "0TH-2026-126",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "4c Linear/Rank-1/Quadratic Barriers, Non-Additive Cap Escapes (Z_5^2 & F_3^4), and Collatz-Wielandt Carry Engine",
+      "statement": "Certifies exact F_2 linear fiber uniformity and half-rank collision, rank-1 coarea and signed quadratic domination barriers, minimal non-additive cap escapes (6 > 4 in Z_5^2 and 20 > 16 in F_3^4 against exhaustive product bounds r_3(Z_5) <= 2 and r_3(F_3^2) <= 4), and pure-integer Collatz-Wielandt sub-eigenvalue transfer certifying carry-coupled rate >= 2.618.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN) + exact zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierCrowns.FourCBarriers.f2_linear_fiber_card_exact",
+          "file": "FrontierCrowns/FourCArchitectureBarriersAndEscape.lean",
+          "line": 175
+        },
+        {
+          "decl": "FrontierCrowns.FourCBarriers.rank1_two_branch_coarea_barrier",
+          "file": "FrontierCrowns/FourCArchitectureBarriersAndEscape.lean",
+          "line": 327
+        },
+        {
+          "decl": "FrontierCrowns.FourCBarriers.nonadditive_cap_escape_z5_sq",
+          "file": "FrontierCrowns/FourCArchitectureBarriersAndEscape.lean",
+          "line": 521
+        },
+        {
+          "decl": "FrontierCrowns.FourCBarriers.nonadditive_cap_escape_f3_4",
+          "file": "FrontierCrowns/FourCArchitectureBarriersAndEscape.lean",
+          "line": 742
+        },
+        {
+          "decl": "FrontierCrowns.FourCBarriers.collatz_wielandt_subeigen_power_lb",
+          "file": "FrontierCrowns/FourCArchitectureBarriersAndEscape.lean",
+          "line": 818
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Covers scoped linear/rank-1/quadratic 4c barriers and finite cap escapes; optimal asymptotic 4c constant remains open."
+      ],
+      "check": "cd repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11 && sha256sum --strict -c CHECKSUMS.sha256 && lake build FrontierCrowns Solution && lake env leanchecker --fresh FrontierCrowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_all.py --tamper-test"
+    },
+    {
+      "n": 446,
+      "archive_id": "0TH-2026-126",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Zero-Mathlib Ellenberg-Gijswijt Cap-Set Bound 3*(2.75510462)^n, Universal All-Odd-Prime F_(p^2) Paley Closure, and 66-Prime Consecutive Paley-Sarkozy Chain (P_733..P_773)",
+      "statement": "Delivers an end-to-end zero-Mathlib Lean 4 proof of Ellenberg-Gijswijt / Tao slice rank proving r_3(F_3^n) <= 3*(2.75510462)^n for all n >= 0 (sharpening 2.756 and 2.755105), universal all-odd-prime square-field closure omega(P_(p^2)) = alpha(P_(p^2)) = p + 4b q215 cleared-integer wall audit, and five new pure-kernel balanced-cut O(1) GMP bit-packed Paley-Sarkozy closures (P_733, P_757, P_761, P_769, P_773, all omega=alpha=11) extending the unbroken certified chain to 66 consecutive p = 1 (mod 4) primes (<= 773).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (0 native_decide; leanchecker --fresh GREEN across all 5 new Paley primes; fourb_q215_cleared_integer_wall_audit uses zero axioms []) + exact Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierCrowns.EllenbergGijswijt.f3_diagonal_slice_rank_ge",
+          "file": "FrontierCrowns/EllenbergGijswijtSliceRank.lean",
+          "line": 594
+        },
+        {
+          "decl": "FrontierCrowns.EllenbergGijswijt.capset_f3_eg_275510462",
+          "file": "FrontierCrowns/EllenbergGijswijtSliceRank.lean",
+          "line": 1327
+        },
+        {
+          "decl": "FrontierCrowns.FourBPrimePower.paley_prime_square_exact_all_odd_primes",
+          "file": "FrontierCrowns/FourBPrimePowerWall.lean",
+          "line": 693
+        },
+        {
+          "decl": "FrontierCrowns.TripleCrown4a4bPaley66.paley_66_consecutive_closure_733_to_773",
+          "file": "FrontierCrowns/TripleCrown4a4bAndPaley66.lean",
+          "line": 70
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Formalizes Ellenberg-Gijswijt (2017) & Blokhuis (1984) from first principles zero-Mathlib and extends exact prime Paley closures to p <= 773; exact asymptotic cap-set constant and prime Paley clique number remain open."
+      ],
+      "check": "cd repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11 && sha256sum --strict -c CHECKSUMS.sha256 && lake build FrontierCrowns Solution && lake env leanchecker --fresh FrontierCrowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_all.py --tamper-test"
+    },
+    {
+      "n": 447,
+      "archive_id": "0TH-2026-126",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "World-First Tier-11 Rankin Sweep (k=3..2048), D=512 Half-Space, Zero-Mathlib Behrend Sphere, and Power-Law Exclusion",
+      "statement": "Certifies exact classical C_Rankin(11)=352 and proves C_k < 234.614 for all k=1025..2047 (-33.35%) and C_2048 < 220.286 < 330.503 (-37.42% vs Rankin, -33.35% vs O Bryant) using purely [propext], extending the unbroken verified chain to 2,046 consecutive lengths k=3..2048; establishes the Tier-11 D=512 separating half-space (3^256), a zero-Mathlib Behrend sphere construction, unconditional exclusion of all sublinear power laws r_k(N) <= C*N^(a/b), and an honest REDUCTION_ONLY dyadic reciprocal-sum bridge.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (tier11_classical_exact_identities uses zero axioms []; tier11_all_1024_lengths_beat_rankin_and_obryant uses strictly [propext]; leanchecker --fresh GREEN) + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "FrontierCrowns.RankinTier11.tier11_classical_exact_identities",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 76
+        },
+        {
+          "decl": "FrontierCrowns.RankinTier11.tier11_all_1024_lengths_beat_rankin_and_obryant",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 109
+        },
+        {
+          "decl": "FrontierCrowns.RankinTier11.tier11_d512_separating_halfspace",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 272
+        },
+        {
+          "decl": "FrontierCrowns.RankinTier11.behrend_sphere_3ap_free",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 720
+        },
+        {
+          "decl": "FrontierCrowns.RankinTier11.erdos142_unconditional_sublinear_power_law_exclusion",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 816
+        },
+        {
+          "decl": "FrontierCrowns.RankinTier11.erdos142_REDUCTION_ONLY_dyadic_reciprocal_convergence",
+          "file": "FrontierCrowns/RankinTier11AndErdos142Exclusion.lean",
+          "line": 993
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 ($10,000) and Rankin asymptotic exponent 1/ceil(log2 k) remain open; dyadic reciprocal-sum bridge is strictly REDUCTION_ONLY."
+      ],
+      "check": "cd repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11 && sha256sum --strict -c CHECKSUMS.sha256 && lake build FrontierCrowns Solution && lake env leanchecker --fresh FrontierCrowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_all.py --tamper-test"
     }
   ],
   "updated_utc": "2026-12-26T18:38:00Z"

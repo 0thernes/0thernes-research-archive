@@ -421,3 +421,6 @@
 [submodule "repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns"]
 	path = repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns
 	url = https://github.com/0thernes/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns.git
+[submodule "repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11"]
+	path = repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11
+	url = https://github.com/0thernes/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11
