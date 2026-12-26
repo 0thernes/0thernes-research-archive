@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T17:25:04Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 171 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 172 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -57,6 +57,7 @@
 | [`erdos-142-coset-derangement-z6-and-allk-gvn`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn) | `0TH-2026-090` | Tier I | `c6b1454041` | `fa9e1661b4` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn/actions/runs/51307844881) | `AHEAD_OF_PIN` |
 | [`erdos-142-cyclotomic-spectral-cascade`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade) | `0TH-2026-057` | Tier I | `bcb9a94e41` | `2a0211d623` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-cyclotomic-spectral-cascade/actions/runs/50677852003) | `AHEAD_OF_PIN` |
 | [`erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges`](https://github.com/0thernes/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges) | `0TH-2026-116` | Tier I | `a8f532ec48` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
+| [`erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns`](https://github.com/0thernes/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns) | `0TH-2026-118` | Tier I | `3821845f1d` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns`](https://github.com/0thernes/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns) | `0TH-2026-111` | Tier I | `0aced4d47d` | `0aced4d47d` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns/actions/runs/51946279421) | `EXACT_PIN_MATCH` |
 | [`erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates`](https://github.com/0thernes/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates) | `0TH-2026-113` | Tier I | `b805735b1d` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-direct-k4-signed-asymmetric-tower`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower) | `0TH-2026-065` | Tier I | `43c44edf30` | `f57c39e2b1` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-direct-k4-signed-asymmetric-tower/actions/runs/50674378983) | `AHEAD_OF_PIN` |

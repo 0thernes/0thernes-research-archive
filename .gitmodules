@@ -397,3 +397,6 @@
 [submodule "repos/erdos142-sarkozy-4b-window-automaton"]
 	path = repos/erdos142-sarkozy-4b-window-automaton
 	url = https://github.com/0thernes/erdos142-sarkozy-4b-window-automaton.git
+[submodule "repos/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns"]
+	path = repos/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns
+	url = https://github.com/0thernes/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns.git
