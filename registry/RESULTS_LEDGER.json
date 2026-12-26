@@ -20691,7 +20691,302 @@
         "Finite structural escapes and spectral transfer gates do not resolve asymptotic C_4a, C_4b, C_4c, or Erdos Problem #142."
       ],
       "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.Behrend4cObstructionsAndEscape"
+    },
+    {
+      "n": 397,
+      "archive_id": "0TH-2026-114",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Universal All-k D-Flow Sandwich (Sharp P=N+D Moat), Exact beta_k(1)=(k-1)/k, and De Bruijn Potential Duals",
+      "statement": "For all k >= 2, N >= 1, D >= 1: proves zero-loss shift-averaged lower transfer, sharpened P = N + D moat upper transfer (factor k-1 tighter than (k-1)D), exact beta_k(1) = (k-1)/k, general cycle-mean potential duality, O(log N) balanced-tree pure-kernel De Bruijn duals beta_3(3)=1/2, beta_4(2)=2/3, beta_5(2)=4/5, and universal integer Young inequality k*a^(k-1)*b <= (k-1)*a^k + b^k.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51947328231 + leanchecker --fresh Wave9Crowns & Solution + C1/C2 strictly choice-free [propext, Quot.sound].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_allk_lower_transfer",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 132
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_allk_upper_transfer_sharp",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 161
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_exact_D1_allk",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 270
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.cycle_mean_potential_duality",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 359
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_k3_D3_exact_half",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 699
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_k4_D2_exact_two_thirds",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 724
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.dflow_k5_D2_exact_four_fifths",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 750
+        },
+        {
+          "decl": "Wave9Crowns.DFlowAllK.nat_young_amgm",
+          "file": "Wave9Crowns/DFlowAllK.lean",
+          "line": 773
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic decay of beta_k(D) as D -> infinity and Erdos Problem #142 remain OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.DFlowAllK"
+    },
+    {
+      "n": 398,
+      "archive_id": "0TH-2026-114",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Universal K-State Collatz-Wielandt Sandwich, Asymmetric Cap-Set Transducers, Fiber-Product Outer Assembly, and Integer Sanov Bound",
+      "statement": "Proves two-sided exact rational and integer-walk Collatz-Wielandt spectral bounds for arbitrary K-state nonnegative matrices; unconditional inductive cap-set closure for general asymmetric K-state forbidden-triple transducers and Edel-Tyrrell-Lu retained-word fiber-product outer assemblies over F_3^(md) (closing GAP-REGISTER T2 #7); zero-float integer Sanov binomial lower bound (a+b)^(a+b) <= (a+b+1)*C(a+b,a)*a^a*b^b; exact cap-set variance inflation identity; and certified 9-cap (F_3^3) and 20-cap (F_3^4) witnesses.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51947328231 + leanchecker --fresh Wave9Crowns & Solution + C5/C6 strictly choice-free [propext, Quot.sound].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.collatz_wielandt_lower",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 73
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.collatz_wielandt_upper",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 99
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.collatz_wielandt_nat_walks",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 136
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.asym_transducer_is_capset",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 280
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.retained_word_fiber_product_is_capset",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 349
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.exact_binomial_sanov_lower_bound",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 621
+        },
+        {
+          "decl": "Wave9Crowns.SpectralCollatzAnd4a.capset_variance_inflation",
+          "file": "Wave9Crowns/SpectralCollatzAnd4a.lean",
+          "line": 630
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic cap-set constant C_4a remains OPEN WORLDWIDE; this pillar formalizes universal transducer/assembly infrastructure rather than claiming a new C_4a numerical record."
+      ],
+      "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.SpectralCollatzAnd4a"
+    },
+    {
+      "n": 399,
+      "archive_id": "0TH-2026-114",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Corrected All-N Squarefree Ruzsa Half-Valuation Lift and Asynchronous Multi-Prime Parity Unlock Theorem for Furstenberg-Sarkozy (4b)",
+      "statement": "From an elementary zero-Mathlib Bezout proof of Euclid lemma, proves all-prime odd-valuation square exclusion and even-valuation leading QR lemmas, establishes the corrected all-N squarefree Ruzsa half-valuation lift |A|=(|S|*m)^k on [0, m^(2k)) (curing a missing +1/2 exponent defect), proves the asynchronous multi-prime Parity Unlock theorem, and certifies Ruzsa mod-65 super-multiplicative CRT synergy ((7*65)^100 > 65^146) and a 2-adic Collatz-Wielandt spectral bound (lambda >= 2414/1000).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51947328231 + leanchecker --fresh Wave9Crowns & Solution + 100% choice-free [propext, Quot.sound] across C7-C9 + negative control adversarial_non_squarefree_counterexample.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.odd_valuation_not_square",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 59
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.even_valuation_leading_digit_qr",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 107
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.ruzsa_half_valuation_squarefree",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 211
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.cardRuzsaLift_exact",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 321
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.async_multiprime_parity_unlock",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 438
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.ruzsa_mod65_cert",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 465
+        },
+        {
+          "decl": "Wave9Crowns.SarkozyAsyncMultiPrime4b.mat2Adic_collatz_cert",
+          "file": "Wave9Crowns/SarkozyAsyncMultiPrime4b.lean",
+          "line": 509
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic Furstenberg-Sarkozy exponent C_4b remains OPEN WORLDWIDE; the mod-65 certificate gives exponent > 0.730 (below the 0.758076* multi-prime frontier)."
+      ],
+      "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.SarkozyAsyncMultiPrime4b"
+    },
+    {
+      "n": 400,
+      "archive_id": "0TH-2026-114",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Weighted Ellipsoid 3-AP Transfer, Discrete Tube Pigeonhole, 24-Term Mercator ln 2 Bracket, and Tight 2.50 Behrend Gate",
+      "statement": "Proves strict convexity of arbitrary positive-weighted quadratic forms Q_w on Z^d and carry-free base-R radix 3-AP exclusion; unconditional finite discrete tube-volume pigeonhole transfer; kernel-verified 24-term Mercator series bracket 693147/10^6 < S_24 < U_24 < 693148/10^6; exact sub-2 digit-loss gate (ab < ln 2); tight six-digit C_4c < 2.50 threshold 2^(-25/32) in (0.581862, 0.581863); and discrete Gibbs/chi^2 KL non-negativity.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51947328231 + leanchecker --fresh Wave9Crowns & Solution + C11/C12 strictly choice-free [propext, Quot.sound].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.BehrendTubeAndDigitLoss4c.behrend_ellipsoid_slice_3ap_free",
+          "file": "Wave9Crowns/BehrendTubeAndDigitLoss4c.lean",
+          "line": 171
+        },
+        {
+          "decl": "Wave9Crowns.BehrendTubeAndDigitLoss4c.behrend_discrete_tube_pigeonhole",
+          "file": "Wave9Crowns/BehrendTubeAndDigitLoss4c.lean",
+          "line": 198
+        },
+        {
+          "decl": "Wave9Crowns.BehrendTubeAndDigitLoss4c.digit_loss_sub2_threshold",
+          "file": "Wave9Crowns/BehrendTubeAndDigitLoss4c.lean",
+          "line": 263
+        },
+        {
+          "decl": "Wave9Crowns.BehrendTubeAndDigitLoss4c.behrend_sub_250_exact_threshold",
+          "file": "Wave9Crowns/BehrendTubeAndDigitLoss4c.lean",
+          "line": 313
+        },
+        {
+          "decl": "Wave9Crowns.BehrendTubeAndDigitLoss4c.discrete_gibbs_and_chi2_nonneg",
+          "file": "Wave9Crowns/BehrendTubeAndDigitLoss4c.lean",
+          "line": 326
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "The real-analytic Mercator series identity ln 2 = sum_{j>=1} 1/(j 2^j) is an external calculus identification; the exact optimal Behrend constant C_4c remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.BehrendTubeAndDigitLoss4c"
+    },
+    {
+      "n": 401,
+      "archive_id": "0TH-2026-114",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "All-Prime Affine Plane Bound r_{p-2}(F_p^2) <= p^2-3p-4, Exact r_3(F_5^2)=6, and Pure-Kernel Proof of r_5(F_7^2)=22",
+      "statement": "For every prime p >= 5, proves (p-2)-AP-freeness in F_p^2 equals intersecting every affine line in <= p-3 points, deduces r_{p-2}(F_p^2) <= p^2 - 3p - 4 via pencil counting and parity, proves r_3(F_5^2) = 6, and gives a complete end-to-end pure-kernel zero-Mathlib Lean 4 affine-geometric proof of r_5(F_7^2) = 22 (22-point witness + 6-empty-line contradiction 27+23=50>49), crediting Hill-Love (2003) and Bouyukliev et al. (2020) for m_4(2,7)=22.",
+      "kind": "KNOWN_RESULT_FORMALIZED",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51947328231 + leanchecker --fresh Wave9Crowns & Solution + live Lean kernel negative tamper rejection of false 23-point claim.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.all_prime_plane_line_cap_equiv",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 310
+        },
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.all_prime_plane_upper_bound",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 802
+        },
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.exact_r3_F5_sq",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 909
+        },
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.r5_F7_sq_lower_22",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 943
+        },
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.r5_F7_sq_upper_22",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 1169
+        },
+        {
+          "decl": "Wave9Crowns.F7Exact22AndAllPrimePlane.exact_r5_F7_sq",
+          "file": "Wave9Crowns/F7Exact22AndAllPrimePlane.lean",
+          "line": 1565
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "KNOWN"
+      },
+      "limits": [
+        "Extremal value r_5(F_7^2) = 22 follows from Hill & Love (Discrete Math. 2003, m_4(2,7)=22) and Bouyukliev et al. (Mathematics 2020); this entry records the first complete end-to-end pure-kernel zero-Mathlib Lean 4 affine-geometric formalization together with the infinite all-prime upper bound r_{p-2}(F_p^2) <= p^2 - 3p - 4."
+      ],
+      "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.F7Exact22AndAllPrimePlane"
     }
   ],
-  "updated_utc": "2026-12-26T17:26:23Z"
+  "updated_utc": "2026-12-26T17:28:50Z"
 }

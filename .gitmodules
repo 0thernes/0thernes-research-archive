@@ -385,3 +385,6 @@
 [submodule "repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates"]
 	path = repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates
 	url = https://github.com/0thernes/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates.git
+[submodule "repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22"]
+	path = repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22
+	url = https://github.com/0thernes/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22.git
