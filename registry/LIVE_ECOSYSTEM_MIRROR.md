@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T11:25:44Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 162 (`50` exact pin match, `107` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 162 (`50` exact pin match, `106` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -95,7 +95,7 @@
 | [`erdos-142-unexplored-frontiers`](https://github.com/0thernes/erdos-142-unexplored-frontiers) | `0TH-2026-088` | Tier I | `35630914cc` | `35630914cc` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-unexplored-frontiers/actions/runs/51276608170) | `EXACT_PIN_MATCH` |
 | [`erdos-142-uniform-doubling-k`](https://github.com/0thernes/erdos-142-uniform-doubling-k) | `0TH-2026-052`, `0TH-DISC-024` | Tier I / Tier III | `bd1b3c7433` | `47f5c52c01` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-uniform-doubling-k/actions/runs/50678348823) | `AHEAD_OF_PIN` |
 | [`erdos-142-uniform-prefix-k3-wall`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall) | `0TH-DISC-044` | Tier III | `21f5a4daa4` | `dbad66cedb` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-uniform-prefix-k3-wall/actions/runs/51938292087) | `AHEAD_OF_PIN` |
-| [`erdos-142-vandermonde-cyclotomic-and-atg-barriers`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers) | `0TH-2026-062` | Tier I | `7fce8965ad` | `30b161590e` | `v1.0.3` | [`in_progress`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/51940639529) | `AHEAD_OF_PIN` |
+| [`erdos-142-vandermonde-cyclotomic-and-atg-barriers`](https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers) | `0TH-2026-062` | Tier I | `0ff9519744` | — | `v1.0.4` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-wave4-spectral-unequal-cascade`](https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade) | `0TH-2026-063` | Tier I | `f585efef5d` | `f585efef5d` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/actions/runs/50723603818) | `EXACT_PIN_MATCH` |
 | [`erdos142-behrend4c-record-torus`](https://github.com/0thernes/erdos142-behrend4c-record-torus) | `0TH-DISC-051` | Tier III | `77c9b3a93b` | `b075f085b7` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-behrend4c-record-torus/actions/runs/50676585653) | `AHEAD_OF_PIN` |
 | [`erdos142-bounded-step-periodicity`](https://github.com/0thernes/erdos142-bounded-step-periodicity) | `0TH-DISC-049` | Tier III | `a7824e4250` | `2174ef01fb` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-bounded-step-periodicity/actions/runs/50678483679) | `AHEAD_OF_PIN` |

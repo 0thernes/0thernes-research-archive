@@ -317,9 +317,9 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-063"]["lean_verification"]["audited_theorems"] == 35
     assert papers["0TH-2026-063"]["preservation"]["software_heritage"] == "swh:1:snp:b77c7d5ddc391c03f7ce6fc47aeac4da2f8cd3a4"
     assert papers["0TH-2026-062"]["slug"] == "erdos-142-vandermonde-cyclotomic-and-atg-barriers"
-    assert papers["0TH-2026-062"]["version"] == "v1.0.1"
-    assert papers["0TH-2026-062"]["lean_verification"]["audited_theorems"] == 39
-    assert papers["0TH-2026-062"]["preservation"]["software_heritage"] == "swh:1:snp:b7143b4038668d12f8ec7805dcb781f1ce712ee4"
+    assert papers["0TH-2026-062"]["version"] == "v1.0.4"
+    assert papers["0TH-2026-062"]["lean_verification"]["audited_theorems"] == 42
+    assert papers["0TH-2026-062"]["preservation"]["software_heritage"] == "swh:1:snp:a2fad3faa771c8b1b54ba1fd6003a9c9d996d416"
     assert papers["0TH-2026-061"]["slug"] == "erdos-142-arithmetic-tensor-geometry"
     assert papers["0TH-2026-061"]["version"] == "v1.0.1"
     assert papers["0TH-2026-061"]["lean_verification"]["audited_theorems"] == 54

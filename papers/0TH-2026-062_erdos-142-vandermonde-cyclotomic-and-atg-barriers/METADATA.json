@@ -3,21 +3,21 @@
   "slug": "erdos-142-vandermonde-cyclotomic-and-atg-barriers",
   "title": "Repeated-Root Vandermonde-Cyclotomic Towers, First Tier-6 Lower Bounds (33 <= k <= 64), and Euclidean Spectral-Width Barriers for Erdos Problem #142",
   "domain": "Additive Combinatorics / Arithmetic Tensor Geometry / Formal Verification",
-  "date_released": "2026-12-16",
-  "version": "v1.0.1",
+  "date_released": "2026-12-26",
+  "version": "v1.0.4",
   "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
   "author": "Alexander Stephen Donahue",
   "orcid": "0009-0006-8168-9648",
   "affiliation": "Independent Researcher, Spokane, WA, USA",
   "repository": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
   "submodule_path": "repos/erdos-142-vandermonde-cyclotomic-and-atg-barriers",
-  "pinned_commit": "7fce8965adde34505108741e610fa04467fd8c5d",
-  "release_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/tag/v1.0.1",
+  "pinned_commit": "0ff9519744fc122c82bb6b5d283d604cc8eafb57",
+  "release_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/tag/v1.0.4",
   "pages_url": null,
   "pdf_archive_path": "papers/0TH-2026-062_erdos-142-vandermonde-cyclotomic-and-atg-barriers/main.pdf",
-  "pdf_sha256": "ec576d028116d799a8024c2046e44d2efebb7283f5e2184c03eeedc212f239b2",
-  "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/download/v1.0.1/arxiv_submission.tar.gz",
-  "arxiv_bundle_sha256": "7af82c565f2960953df384e9eb7cd042c35259550925b0d68cbb7aa2665a20d5",
+  "pdf_sha256": "d5539594ab82d3068f11863246248f37ddee45991b45cfc0a22fb4696e71561b",
+  "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/releases/download/v1.0.4/arxiv_submission.tar.gz",
+  "arxiv_bundle_sha256": "172c1cd031a7c0c1e054a03824c1cad8492a84b58113ba64af5a0f6f01670c58",
   "lean_verification": {
     "framework": "Lean 4.35.0 (zero Mathlib, 6-kernel audited)",
     "axiom_allowlist": [
@@ -27,11 +27,11 @@
     ],
     "entry_point": "lean/PalomarSolution.lean",
     "axiom_audit_file": "lean/VerifyAxioms.lean",
-    "audited_theorems": 39
+    "audited_theorems": 42
   },
-  "ci_run_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/49820059216",
+  "ci_run_url": "https://github.com/0thernes/erdos-142-vandermonde-cyclotomic-and-atg-barriers/actions/runs/51942288386",
   "preservation": {
-    "software_heritage": "swh:1:snp:b7143b4038668d12f8ec7805dcb781f1ce712ee4",
+    "software_heritage": "swh:1:snp:a2fad3faa771c8b1b54ba1fd6003a9c9d996d416",
     "wayback_machine": null,
     "doi": null
   },
