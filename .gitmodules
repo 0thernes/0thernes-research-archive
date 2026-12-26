@@ -424,3 +424,6 @@
 [submodule "repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11"]
 	path = repos/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11
 	url = https://github.com/0thernes/erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11
+[submodule "repos/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse"]
+	path = repos/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse
+	url = https://github.com/0thernes/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse.git
