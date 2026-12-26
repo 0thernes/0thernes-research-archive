@@ -20401,7 +20401,297 @@
         "At k = 68..94 the strict margin (+0.000049) relies on Donahue CampaignV67's published CI-GREEN rho_16 = 9781/49207500 > 163/820125; at k = 62..67 Base-9 beats Lewis independently even with shared rho_16 = 163/820125, and from k = 95 onward Repeated-Root Cyclotomic-Delta lifting dominates independently by up to -26.40 (-22.63%)."
       ],
       "check": "cd repos/erdos-142-base9-cyclotomic-alltier-rankin-crowns && lake build Solution"
+    },
+    {
+      "n": 392,
+      "archive_id": "0TH-2026-113",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Universal All-k D-Flow Phase Transition at D = spf(k), Direction-Sparsity & Sharp k=3 Alteration Cube Bound, and Pure-Kernel Bellman-Ford Duals",
+      "statement": "Proves for all k >= 3 that periodic D-flow density stays pinned at (k-1)/k for D < spf(k) and drops strictly below (k-1)/k by at least 1/(k*((k-1)*spf(k)+1)+1) for all D >= spf(k), alongside single-D buffer interpolation, dyadic Erdos #3/#142 shell bridge, F_p^m direction-sparsity transfer, sharp k=3 alteration cube bound 4*delta^3 <= 27*D*tau*beta^2, and pure-kernel Bellman-Ford dual closures beta_3(3)=1/2, beta_3(4..8)=4/9, beta_4(2..3)=2/3.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946993468 + leanchecker --fresh Wave9Crowns & Solution + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.dflow_exact_plateau_below_spf",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 313
+        },
+        {
+          "decl": "Wave9Crowns.dflow_strict_quantitative_drop_at_spf",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 484
+        },
+        {
+          "decl": "Wave9Crowns.orbit_direction_sparsity_gate_all_k",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 738
+        },
+        {
+          "decl": "Wave9Crowns.alteration_gate_k3_sharp_cube_bound",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 861
+        },
+        {
+          "decl": "Wave9Crowns.bellman_ford_potential_sound",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 1297
+        },
+        {
+          "decl": "Wave9Crowns.beta3_D4_to_D8_exact_four_ninths",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 1494
+        },
+        {
+          "decl": "Wave9Crowns.beta4_D2_and_D3_exact_two_thirds",
+          "file": "Wave9Crowns/DFlowAllKAndDirectionTransfer.lean",
+          "line": 1522
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Asymptotic decay rate of beta_k(D) as D -> infinity and Erdos Problems #142 and #3 remain OPEN WORLDWIDE; erdos142_dflow_summability_reduction is explicitly conditional (REDUCTION_ONLY)."
+      ],
+      "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.DFlowAllKAndDirectionTransfer"
+    },
+    {
+      "n": 393,
+      "archive_id": "0TH-2026-113",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Leng-Milicevic U^{2,r} Combinatorial Fiber Inverse, Integer Holder Monotonicity Tower, Odd-Order 3-AP Control, and Z/12Z U^{2,4} Separation Witness",
+      "statement": "Formalizes the finite-abelian-group U^{2,r} grid-convolution identity, integer Holder and log-convexity tower, odd-order cyclic 3-AP control, Fourier-free physical-space multi-shift dense fiber inverse, and exact pure-kernel Z/12Z separation witness A={0,1,2,3,5} vs B={0,1,2,6,8} matching E_1=25, E_2=73, E_3=253 while strictly separating E_4: 985 < 1009.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946993468 + leanchecker --fresh Wave9Crowns & Solution; u2r_strict_separation_mod12_exact is zero-axiom.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.u2r_grid_eq_conv_power",
+          "file": "Wave9Crowns/LengMilicevicU2rInverse.lean",
+          "line": 127
+        },
+        {
+          "decl": "Wave9Crowns.u2r_monotonicity_holder",
+          "file": "Wave9Crowns/LengMilicevicU2rInverse.lean",
+          "line": 266
+        },
+        {
+          "decl": "Wave9Crowns.u2r_3ap_convolution_control",
+          "file": "Wave9Crowns/LengMilicevicU2rInverse.lean",
+          "line": 386
+        },
+        {
+          "decl": "Wave9Crowns.leng_milicevic_u2r_combinatorial_fiber_inverse",
+          "file": "Wave9Crowns/LengMilicevicU2rInverse.lean",
+          "line": 677
+        },
+        {
+          "decl": "Wave9Crowns.u2r_strict_separation_mod12_exact",
+          "file": "Wave9Crowns/LengMilicevicU2rInverse.lean",
+          "line": 825
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Covers the combinatorial physical-space fiber inverse, integer Holder tower, and Z/12Z witness rather than the full analytic quasipolynomial nilsequence inverse theorem of Leng-Milicevic (arXiv:2612.23392)."
+      ],
+      "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.LengMilicevicU2rInverse"
+    },
+    {
+      "n": 394,
+      "archive_id": "0TH-2026-113",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Log-Free Integer Entropic Core, All-Prime p >= 5 Symmetric 3-Cocycle Cubic Integration, Char-2/3 Obstructions, and Conditional U^4 Reduction",
+      "statement": "Proves pure-Nat log-free nat_log_sum_ineq, Gibbs inequality, Subadditivity, Deterministic Fiber Conditioning, and Conditional Subadditivity without Real/Log; constructively integrates symmetric 3-cocycles into cubics over all primes p >= 5 via Bezout 6^{-1} mod p; certifies zero-axiom char-2 and char-3 classical cubic obstructions; and gives an explicitly tagged REDUCTION_ONLY U^4 polynomial inverse reduction.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946993468 + leanchecker --fresh Wave9Crowns & Solution; char2/char3 obstructions are zero-axiom.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.nat_log_sum_ineq",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 90
+        },
+        {
+          "decl": "Wave9Crowns.negentropy_subadditivity",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 205
+        },
+        {
+          "decl": "Wave9Crowns.green_peluse_deterministic_fiber_conditioning",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 332
+        },
+        {
+          "decl": "Wave9Crowns.green_peluse_cond_indep_entropy_bound",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 498
+        },
+        {
+          "decl": "Wave9Crowns.green_peluse_symmetric_3cocycle_integrates_all_p_ge_5",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 698
+        },
+        {
+          "decl": "Wave9Crowns.char2_classical_cubic_obstruction",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 762
+        },
+        {
+          "decl": "Wave9Crowns.char3_classical_cubic_obstruction",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 775
+        },
+        {
+          "decl": "Wave9Crowns.green_peluse_u4_polynomial_inverse_reduction",
+          "file": "Wave9Crowns/GreenPeluseU4EntropicCore.lean",
+          "line": 806
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "green_peluse_u4_polynomial_inverse_reduction is explicitly tagged REDUCTION_ONLY and does not formalize the full analytic entropic Marton/U^4 proof of Green-Peluse (arXiv:2612.13906)."
+      ],
+      "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.GreenPeluseU4EntropicCore"
+    },
+    {
+      "n": 395,
+      "archive_id": "0TH-2026-113",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Universal All-(B,k,w) Sarkozy 4b Digit-Locality Obstruction, Geometric-Grid 4c Transfer, Exact EHPS Optimum (6959/23520), and Powering Brackets",
+      "statement": "Proves the universal all-(B,k,w) Sarkozy 4b digit-locality obstruction with zero-axiom B=4,k=8,w=2 witnesses (272-16=16^2, 306-17=17^2), geometric-grid 4c scale transfer, exact EHPS two-band algebraic optimum (3q^2+2p^2)^2 - 24p^2q^2 = (3q^2-2p^2)^2 >= 0 attaining 6959/23520 at k=49/40, and zero-axiom rational powering brackets 23520^901 < 2^1583 * 6959^901 (C < 2.65099) and 448^1489 < 2^2708 * 127^1489 (C < 2.697162).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51946993468 + leanchecker --fresh Wave9Crowns & Solution; locality witnesses and powering brackets are zero-axiom.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.sarkozy_locality_obstruction_all_B_k_w",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 78
+        },
+        {
+          "decl": "Wave9Crowns.sarkozy_locality_witness_B4_k8_w2",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 158
+        },
+        {
+          "decl": "Wave9Crowns.behrend_geometric_grid_all_N_transfer",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 175
+        },
+        {
+          "decl": "Wave9Crowns.ehps_two_band_exact_algebraic_optimum",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 234
+        },
+        {
+          "decl": "Wave9Crowns.ehps_rational_witness_6959_23520_lt_265099",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 271
+        },
+        {
+          "decl": "Wave9Crowns.mixed_even_2d_127_448_lt_2697162",
+          "file": "Wave9Crowns/TripleCrownScopeGates.lean",
+          "line": 282
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact asymptotic constants C_4a, C_4b, and C_4c remain OPEN WORLDWIDE; the EHPS and 2D mixed-even powering brackets certify algebraic scope benchmarks rather than beating the global DP1 Behrend frontier."
+      ],
+      "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.TripleCrownScopeGates"
+    },
+    {
+      "n": 396,
+      "archive_id": "0TH-2026-113",
+      "key": "P5",
+      "status": "ACTIVE",
+      "title": "Unified Integer Collatz-Wielandt Spectral Engine Across 4a/4b/4c, Rank-1/Half-Capacity Sub-2 Obstructions, and Carry-Coupled & Paraboloid Cap Escapes",
+      "statement": "Instantiates a unified integer Collatz-Wielandt spectral lower-bound engine simultaneously across 4a cap, 4b carry, and 4c shell transfer matrices; proves exact rank-1 trace and half-capacity row-sum sub-2 obstructions; certifies the even-radix carry-free shell ceiling vs carry-coupled strict 8 > 4 3-AP-free gain on [0,15]; and proves via zero-axiom exhaustive 2^9=512 verification that F_3^2 cap <= 4 while the correlated F_3^3 9-point paraboloid cap achieves 9 > 8.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 strictly within [propext, Quot.sound] (0 Classical.choice) verified on Ubuntu CI #51946993468 + leanchecker --fresh Wave9Crowns & Solution.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.collatz_wielandt_integer_min_ratio_all_t",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 59
+        },
+        {
+          "decl": "Wave9Crowns.triple_crown_collatz_wielandt_unified_instantiation",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 100
+        },
+        {
+          "decl": "Wave9Crowns.matrix_half_rank_sub2_obstruction",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 168
+        },
+        {
+          "decl": "Wave9Crowns.even_radix_carry_free_max_shell",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 235
+        },
+        {
+          "decl": "Wave9Crowns.even_radix_carry_coupled_strict_gain_witness",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 262
+        },
+        {
+          "decl": "Wave9Crowns.correlated_cap_graph_beats_product_ceiling",
+          "file": "Wave9Crowns/Behrend4cObstructionsAndEscape.lean",
+          "line": 313
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite structural escapes and spectral transfer gates do not resolve asymptotic C_4a, C_4b, C_4c, or Erdos Problem #142."
+      ],
+      "check": "cd repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates && lake build Wave9Crowns.Behrend4cObstructionsAndEscape"
     }
   ],
-  "updated_utc": "2026-12-26T17:19:05Z"
+  "updated_utc": "2026-12-26T17:26:23Z"
 }

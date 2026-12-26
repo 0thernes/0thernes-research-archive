@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "synced_utc": "2026-12-26T17:25:04Z",
-  "sync_mode": "live-github-api",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 112,
+    "tier1_papers": 113,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 186,
-    "unique_public_repositories": 166,
-    "pinned_submodules": 128,
+    "total_entries": 187,
+    "unique_public_repositories": 167,
+    "pinned_submodules": 129,
     "exact_pin_match": 35,
     "ahead_of_pin": 127,
     "historical_archived": 4,
@@ -1301,6 +1301,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates",
+      "repository": "https://github.com/0thernes/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates",
+      "archive_ids": [
+        "0TH-2026-113"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {

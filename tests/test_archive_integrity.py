@@ -128,7 +128,11 @@ def test_consolidated_latest_entries_registered() -> None:
         p["id"]: p
         for p in json.loads((ROOT / "registry" / "PAPERS.json").read_text(encoding="utf-8"))["papers"]
     }
-    assert len(papers) == 112
+    assert len(papers) == 113
+    assert papers["0TH-2026-113"]["slug"] == "erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates"
+    assert papers["0TH-2026-113"]["version"] == "v1.0.0"
+    assert papers["0TH-2026-113"]["lean_verification"]["audited_theorems"] == 64
+    assert papers["0TH-2026-113"]["preservation"]["software_heritage"] == "swh:1:snp:51d6180fa63a7e2608b63f8adba7c0922a88da09"
     assert papers["0TH-2026-112"]["slug"] == "erdos-142-base9-cyclotomic-alltier-rankin-crowns"
     assert papers["0TH-2026-112"]["version"] == "v1.0.0"
     assert papers["0TH-2026-112"]["lean_verification"]["audited_theorems"] == 28
