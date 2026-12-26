@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-26T22:24:45Z",
+  "synced_utc": "2026-12-26T22:43:16Z",
   "sync_mode": "live-github-api",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
@@ -11,9 +11,9 @@
     "total_entries": 201,
     "unique_public_repositories": 181,
     "pinned_submodules": 143,
-    "exact_pin_match": 47,
-    "ahead_of_pin": 130,
-    "historical_archived": 4,
+    "exact_pin_match": 43,
+    "ahead_of_pin": 101,
+    "historical_archived": 37,
     "api_errors": 0
   },
   "repositories": [
@@ -746,12 +746,12 @@
       "registered_pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "default_branch": "main",
       "archived": false,
-      "live_head_commit": "6140edf01e760e3a4d2b8382eb90b51175336caa",
+      "live_head_commit": "33edec1aac891bdfef321ba7abc6899e6d5b68c4",
       "latest_release_tag": "v0.28.0",
-      "pushed_at": "2026-12-26T21:31:32Z",
-      "ci_run_id": 52011624799,
+      "pushed_at": "2026-12-26T22:23:19Z",
+      "ci_run_id": 52017615407,
       "ci_conclusion": "success",
-      "ci_html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/52011624799",
+      "ci_html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/52017615407",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos-142-atlas/",
       "sync_status": "AHEAD_OF_PIN",
@@ -797,7 +797,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v57",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v57.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "21f5ba619af84109b5bf2ac84b8d6f312555adab",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-26T11:50:51Z",
@@ -806,7 +806,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57/actions/runs/51943605031",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v57.html",
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v58",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v58.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "9aadde760b366562684433a0b3d71114156e3c13",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-26T11:50:58Z",
@@ -832,7 +832,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58/actions/runs/51943615842",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v58.html",
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -849,7 +849,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v59",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-22T16:35:08Z",
@@ -858,7 +858,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/actions/runs/51111307637",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -901,7 +901,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v61",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "8de3ba5f9e200a4d14cecd888e2f7d0af29c6542",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-22T19:11:32Z",
@@ -910,7 +910,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61/actions/runs/51145604969",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -927,7 +927,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v62",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "796650ff3b4d0215295d1ac655c4f71ba595ca47",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-26T19:47:38Z",
@@ -936,7 +936,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62/actions/runs/51999423669",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -953,7 +953,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v63",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "e717b0c9ce7f1e0270dfe059aad96e52bedf9343",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-22T20:04:50Z",
@@ -962,7 +962,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63/actions/runs/51155851164",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -979,7 +979,7 @@
       "submodule_path": "repos/erdos-142-battlespace-campaign-v64",
       "registered_pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "35bf7c3d007bbf69aa6ac61af8e26297135f3033",
       "latest_release_tag": "v1.0.0",
       "pushed_at": "2026-12-22T22:13:36Z",
@@ -988,7 +988,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64/actions/runs/51183626721",
       "ci_status_reason": null,
       "pages_url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
-      "sync_status": "EXACT_PIN_MATCH",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -1135,7 +1135,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "98925d2e5734b1750935ba59c9a9a82b64029d04",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-21T02:18:02Z",
@@ -1144,7 +1144,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos-142-behrend-4c-signed-asymmetric/actions/runs/50679541501",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -1682,12 +1682,12 @@
       "registered_pages_url": null,
       "default_branch": "main",
       "archived": false,
-      "live_head_commit": "c52cf86d0a4111ec85ed9ca5b0c5f715d764563e",
+      "live_head_commit": "df128eaa5044514cec1ad37e79347b1bcf352af7",
       "latest_release_tag": "v2.7.0",
-      "pushed_at": "2026-12-26T21:09:43Z",
-      "ci_run_id": 52009059541,
+      "pushed_at": "2026-12-26T22:24:32Z",
+      "ci_run_id": 52017753539,
       "ci_conclusion": "success",
-      "ci_html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/52009059541",
+      "ci_html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/52017753539",
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "AHEAD_OF_PIN",
@@ -2835,7 +2835,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "b075f085b7441a6b773d739abe3381ea9c98a90a",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:34:14Z",
@@ -2844,7 +2844,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-behrend4c-record-torus/actions/runs/50676585653",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -2861,7 +2861,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "2dab7f35a14c03dc9e4f23e6e52e33cfc2db02e6",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-26T19:51:27Z",
@@ -2870,7 +2870,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-bounded-step-periodicity/actions/runs/51999867521",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -2887,7 +2887,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "582506ac11b4470d5281772cde6d19b09da6c15b",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:13Z",
@@ -2896,7 +2896,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-composite-sqrt-exchange/actions/runs/50679484978",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -2913,7 +2913,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "1130c9445bbd2656f85fd27b953a68a65e736d4e",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:05Z",
@@ -2922,7 +2922,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-cyclic-rigidity-degree5/actions/runs/50679470583",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -2939,7 +2939,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "868953d2c4e1a7d83f68743b54a1f0facacbc187",
       "latest_release_tag": "v1.1.0",
       "pushed_at": "2026-12-20T20:16:59Z",
@@ -2948,7 +2948,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling/actions/runs/50674398992",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -2991,7 +2991,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "442048463ec1db9f16cf4c9bd9ffab1c6efa05fc",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:14Z",
@@ -3000,7 +3000,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-exact-renyi-entanglement/actions/runs/50679488312",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3017,7 +3017,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "946d93c851fcfd5712151d21e0233b84ab8ed92b",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:05Z",
@@ -3026,7 +3026,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-ising-sign-terwilliger/actions/runs/50679470556",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3043,7 +3043,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "e3a1db4e0e817dace94778e4c4a02495fb37e885",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:15:24Z",
@@ -3052,7 +3052,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/50674593342",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3069,7 +3069,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "d6c5f9636dd82918f47ec25442968615e2b07bb5",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-26T11:12:49Z",
@@ -3078,7 +3078,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-morq71-counting-bridge/actions/runs/51939518606",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3121,7 +3121,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "34790b775edc2d50d6bc964dae2047f432727fb9",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:39:59Z",
@@ -3130,7 +3130,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-multistate-k4-k5-towers/actions/runs/50677168085",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3173,7 +3173,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "690b094b54ac6c455f88738a43be2f79b4291728",
       "latest_release_tag": "v1.1.0",
       "pushed_at": "2026-12-20T20:17:19Z",
@@ -3182,7 +3182,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-nonlinear-split-sa3/actions/runs/50674456411",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3199,7 +3199,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "01c67ce2c7712f47fd6969862b5cfc2bbbc97863",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-20T20:16:31Z",
@@ -3208,7 +3208,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-pentagon198-torus-packing/actions/runs/50674713958",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3225,7 +3225,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "0449bf925d5c177d94d9a420f35db01cdd2ad3bc",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-20T20:16:32Z",
@@ -3234,7 +3234,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-persistent-rank-smoothing-nof/actions/runs/50674714152",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3251,7 +3251,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "4d98633db91b6147fd1a48cb72a80e83ce941fd4",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-20T20:17:12Z",
@@ -3260,7 +3260,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-planar-notch-exp-blowup/actions/runs/50674788171",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3277,7 +3277,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "1d47e2fd1e1ced9bd17768af8203d5fa705ab562",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:05Z",
@@ -3286,7 +3286,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-post-szekeres-echo/actions/runs/50679471453",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3303,7 +3303,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "aa183178a2c87a2bdf0b01c8b605467b78877f68",
       "latest_release_tag": "v1.0.2",
       "pushed_at": "2026-12-26T11:12:55Z",
@@ -3312,7 +3312,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-sa3-50-over-131/actions/runs/51939528941",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3355,7 +3355,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "71adfcbaaa8242a0097d7303ad81b0589a51ba03",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-26T17:39:18Z",
@@ -3364,7 +3364,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-sherali-adams-hierarchy/actions/runs/50679770870",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3381,7 +3381,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "9fc38cd468df65559a5e8f98d54707e6728324b8",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:16:53Z",
@@ -3390,7 +3390,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-slicerank-behrend-keleti/actions/runs/50674751086",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3407,7 +3407,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "93cd894fbdd3e1ee2d9ece326a5ca8f00f3bc53c",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T21:02:14Z",
@@ -3416,7 +3416,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-step3-baer-impossibility/actions/runs/50679488152",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3433,7 +3433,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "ae065bb79dc8db41389038ed579d26e224a5c66d",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:46:23Z",
@@ -3442,7 +3442,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-subquarter-ghost-and-spec/actions/runs/50677846923",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3485,7 +3485,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "901fca2f2677e9ff5d8eea113a0a256dfe43d31b",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:17:10Z",
@@ -3494,7 +3494,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-superconst-sos-ag-blockers/actions/runs/50674785603",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3511,7 +3511,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "0efc75de73766773c7107fe58e00b6c9643b3fed",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:40:36Z",
@@ -3520,7 +3520,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-torus-3fibre-m73-4d/actions/runs/50677235564",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3565,7 +3565,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "b4baaaa6d7a0e984c66b0c6354464a46ff71c42e",
       "latest_release_tag": "v1.4.0",
       "pushed_at": "2026-12-20T20:17:39Z",
@@ -3574,7 +3574,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-universal-cut-split-sa3/actions/runs/50674429740",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3591,7 +3591,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "72fe435106bce4a6fc6ac12329a9cdec36952917",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-20T20:40:15Z",
@@ -3600,7 +3600,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-ut4f3-renyi64-frontier/actions/runs/50677195342",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
@@ -3617,7 +3617,7 @@
       "submodule_path": null,
       "registered_pages_url": null,
       "default_branch": "main",
-      "archived": false,
+      "archived": true,
       "live_head_commit": "2091410f3cba683e977ac575a2ff89a54af671d8",
       "latest_release_tag": "v1.0.1",
       "pushed_at": "2026-12-26T19:51:05Z",
@@ -3626,7 +3626,7 @@
       "ci_html_url": "https://github.com/0thernes/erdos142-z4-4-exact128-hadamard/actions/runs/51999826564",
       "ci_status_reason": null,
       "pages_url": null,
-      "sync_status": "AHEAD_OF_PIN",
+      "sync_status": "HISTORICAL_ARCHIVED",
       "error": null
     },
     {
