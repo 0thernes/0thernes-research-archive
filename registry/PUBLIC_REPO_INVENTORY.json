@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-26T17:25:04Z",
+  "synced_utc": "2026-12-26T18:29:37Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -389,6 +389,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-all-odd-shannon-3mod4-and-rankin-m9-period6-sweep",
+      "repository": "https://github.com/0thernes/erdos-142-all-odd-shannon-3mod4-and-rankin-m9-period6-sweep",
+      "description": "Zero-Mathlib Lean 4.36.0: Unified all-odd-cycle D=8 Shannon capacity closure (n >= 17), C_19..C_135 records beating 14/14 Ahmed leads, and symmetric-cut mod-9 period-six quadratic exclusion (k >= 62)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T17:43:02Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization: all-odd (n>=17) D=8 Shannon capacity via Baumert lift, universal all-k SA_3 & Z/17Z 4-AP closure, all 31 D<=5 D-flow subsets, and exact cyclic 5-AP extremals n=14..24 (0TH-2026-108, R374-R377)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:28:57Z",
+      "homepage": "https://0thernes.art",
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-all-order-gowers-nilpotent-extremals",
       "repository": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
       "description": "Zero-Mathlib Lean 4.36.0 formalization: All-order Gowers separation U^s < U^{s+1}=1, exact UT_{s+1}(Z) nilpotency class = s, zero-complex quadratic equidistribution, all-order Gowers Dual OS, exact c_2(Z/7Z)=22, F_21, Paley 269..317, cubic Sarkozy, 6 D=8 Shannon records & saturation (Erdos #142 remains open).",
@@ -407,6 +431,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T11:14:58Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "repository": "https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "description": "Zero-Mathlib Lean 4.36.0: All-power ranked CRT (alpha4>=109/120, alpha6>=18/19, alpha3>=137/159), k=4 D=5 Karp dual (7*r4(N)<=4N+16), exact c2(Z/7Z)=22, and infinite non-abelian 3-way 3-AP chasm",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:18:12Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -677,6 +713,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-chenye-greenpeluse-u4-linear-codim-vdc-and-lowchar-u5",
+      "repository": "https://github.com/0thernes/erdos-142-chenye-greenpeluse-u4-linear-codim-vdc-and-lowchar-u5",
+      "description": "Wave-9 zero-Mathlib Lean 4.36.0 Erd\u0151s #142 frontier suite: order-4 linear tensor rank, U4/U5(F2^n) torsion ceilings, higher-energy linear codimension, exact van der Corput square plateaus, and Collatz-Wielandt D-flow duality",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T17:36:28Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
       "repository": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
       "description": "Zero-Mathlib Lean 4.36.0 formalization: BMS 3-uniform hypergraph containers & Yang deferred constraints, biased (1:q) Beck Maker-Breaker & k-AP thresholds, Sabatini class-2 non-abelian transfer, supersaturation shockwaves & asymmetric 4-AP U^3 decoupling, and zero-log entropic U^3/U^4 + all-odd-prime Knapp paraboloid identities",
@@ -713,6 +761,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "repository": "https://github.com/0thernes/erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "description": "Zero-Mathlib Lean 4.36.0 five-pillar formalization: D-flow all-N & beta_3(1..4), Group 32 half-rank spectral obstruction, M03 F5 high-rank filter counterexample, geometric r5(F7^2)=22 & M04 (77/81)^m cubic, and Erd\u0151s #3/#160/4a-4b companion bridges",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T17:43:28Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns",
+      "repository": "https://github.com/0thernes/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns",
+      "description": "Zero-Mathlib Lean 4.36.0 five-pillar suite: all-k D-flow duals, Lovasz-Stein & sharp 2/3 Erdos #160 bridge, r=4 cap sets & 2-digit carry rigidity, Sarkozy 4b 3-prime DAGs, and all-k saturation coupling",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:01:43Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns",
       "repository": "https://github.com/0thernes/erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns",
       "description": "Zero-Mathlib Lean 4.36.0 Wave-9 Sovereign Crowns: Exact D-Flow Phase Duals (beta_3(1..9) & beta_4(1..4)), Correlated Spectral Escape, Yao Zhi Fractional Energy, Cholesky Flag-PSD & Non-Abelian Goodman-Schur, Korsky Harmonics, and Rosa W(3)=7/W(4)=12 & Rainbow Erdos #160",
@@ -733,8 +805,8 @@
       "pushed_at": "2026-12-26T12:21:40Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-dflow-rainbow160-carry-caps-ag2-and-erdos3",
@@ -771,6 +843,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-e35-universal-bridge-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4",
+      "description": "Unconditional all-n >= 4 Lean 4 + Mathlib resolution of Erratum E35 unifying Degree-6 Lasserre cap-set bounds via AGL(n, F_3) Reynolds averaging (Point 27)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:29:03Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-eleven-blindspots",
@@ -826,11 +910,23 @@
       "description": "Proofs, manuscripts and verification data for Erd\u0151s #142. Explore the strict quarter theorem for infinite prefixes, adjacent gaps, the 365-site search through 15 deletions, sharp counting, slow variation and exact sizes in moment relaxations. Lean 4, exact arithmetic and SAT certificates. The fixed-length asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T11:01:40Z",
+      "pushed_at": "2026-12-26T18:02:56Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-frontier-moonshots-p28-p37",
+      "repository": "https://github.com/0thernes/erdos-142-frontier-moonshots-p28-p37",
+      "description": "Six Erdos Problem #142 Frontier Moonshots in Lean 4 (Points 28, 31, 32, 34, 35, 37): LasserreMask, Quarter-Power Wall & ATG, r_3(212) Verified LRAT, Zero-Gap 160/137 Doubling, Mathlib Ellenberg-Gijswijt, and MOR Q7.1",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:11:50Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-gameproof-oscillation",
@@ -1001,6 +1097,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-multiroot-cyclotomic-lifts",
+      "repository": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts",
+      "description": "Vandermonde-Fejer exponent-5/12 collapse of the Rankin-O'Bryant constant, multi-root quasipolynomial cyclotomic lifting, and above-2/3 stage-2 trees up to U=3/4 (zero-Mathlib Lean 4.36.0)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:28:19Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos-142-next-100-frontiers-and-sharper-bounds",
       "repository": "https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds",
       "description": "Erd\u0151s #142 research collection M001\u2013M100. Lean 4 modules and two papers on progression-free sets, including lower and upper estimates for lengths 3 through 7.",
@@ -1061,6 +1169,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-142-period6-cyclotomic-rankin-and-m01-apex",
+      "repository": "https://github.com/0thernes/erdos-142-period6-cyclotomic-rankin-and-m01-apex",
+      "description": "Zero-Mathlib Lean 4.36.0 & exact zero-float verification of mod-9 period-6 Lagrange exclusions, all-degree cyclotomic peeling & repeated-root Rankin bounds (963/963 + inf), and sub-1.635 weighted-sampling certificate (>11/40) for Erdos Problem #142",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T17:51:20Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos-142-pfr-bohr-skew-corners-and-paley-chains",
       "repository": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
       "description": "Zero-Mathlib Lean 4 formalization of PFR over F_2^n (Marton's Conjecture), Bourgain Regular Bohr Sets & Kelley-Meka Spectral Positivity + Croot-Sisask on Z/NZ, Krachun (2026) Multi-Prime Paley Chains > 3/4, Skew-Corner Extremals, and 4-AP Sherali-Adams Round-2 Duals (0TH-2026-100)",
@@ -1095,6 +1215,18 @@
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-sa3-952-alln-lean4",
+      "repository": "https://github.com/0thernes/erdos-142-sa3-952-alln-lean4",
+      "description": "Unconditional all-N pure-kernel zero-Mathlib Lean 4.35.0 proof of SA_3(H_3(N)) >= (952/2475) N (Erdos Problem #142, Point 26)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:29:06Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
       "slug": "erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
@@ -1138,11 +1270,11 @@
       "description": "Zero-Mathlib Lean 4 (v4.36.0) proof of universal all-dimension step-2 cycle expansion, complete all-odd-cycle (n >= 17) D=8 Shannon capacity closure beyond Hales (1973), exact shifted pair-block records (C_23, C_27, C_31), zero-loss sweep over C_21..C_83, and consecutive frontier records through C_139 (0TH-2026-111).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T12:28:49Z",
+      "pushed_at": "2026-12-26T17:26:12Z",
       "homepage": null,
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-142-singularities-s1-s5-wave4",
@@ -1211,6 +1343,18 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-21T02:31:59Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
+      "slug": "erdos-142-triple-crown-dflow-cube-and-obstruction-engine",
+      "repository": "https://github.com/0thernes/erdos-142-triple-crown-dflow-cube-and-obstruction-engine",
+      "description": "Zero-Mathlib Lean 4.36.0 formalization: All-k D-flow duals, 4c binary half-rank obstruction, 4a cap-set assembly, 4b exact r_sq(1..50), exact r_4(F_5^2)=11 & r_5(F_7^2)=22, 3D cubes & Erdos #160",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:10:09Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -1309,8 +1453,8 @@
       "pushed_at": "2026-12-26T12:24:44Z",
       "homepage": "https://0thernes.art",
       "latest_release": null,
-      "archive_registered": false,
-      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
     },
     {
       "slug": "erdos-160-three-color-4ap",
@@ -1342,7 +1486,7 @@
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T17:23:10Z",
+      "pushed_at": "2026-12-26T17:46:10Z",
       "homepage": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "latest_release": null,
       "archive_registered": false,
@@ -1685,6 +1829,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-sarkozy-4b-lean-palomar",
+      "repository": "https://github.com/0thernes/erdos142-sarkozy-4b-lean-palomar",
+      "description": "Unconditional Lean 4 + Mathlib proof of Furstenberg-Sarkozy lower bound exponent 189519340211/250000000000 = 0.758077360844 (Tao 4b) via symbolic K-level linear-hull overlap recursion (Apache-2.0, Palomar-ready)",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T18:21:40Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-sarkozy-4b-record",
       "repository": "https://github.com/0thernes/erdos142-sarkozy-4b-record",
       "description": "Furstenberg-Sarkozy constant 4b v2.0.0: zero-Mathlib Lean 4.36.0 + leanchecker --fresh certificate proving alpha >= 0.7580765968129 (+8.58e-9 over Tir2026-4b-v2). Unrefereed candidate; Erdos #142 remains open.",
@@ -1697,12 +1853,24 @@
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
     },
     {
+      "slug": "erdos142-sarkozy-4b-window-automaton",
+      "repository": "https://github.com/0thernes/erdos142-sarkozy-4b-window-automaton",
+      "description": "Odd composite residue-window automata & new Furstenberg-Sarkozy 4b all-N lower-bound record (alpha = 0.758077208511), zero-Mathlib Lean 4.36.0 + zero-float 2^160 verifier",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T17:48:55Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": true,
+      "inventory_status": "REGISTERED"
+    },
+    {
       "slug": "erdos142-sherali-adams-hierarchy",
       "repository": "https://github.com/0thernes/erdos142-sherali-adams-hierarchy",
       "description": "Sherali\u2013Adams bounds for three- and four-term progressions. Six Lean comparator targets cover finite bounds and strict separation. Upper bounds at levels 5 and 4, respectively, use monotonicity from the preceding levels.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T17:20:37Z",
+      "pushed_at": "2026-12-26T17:39:18Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -1762,7 +1930,7 @@
       "description": "Lean 4 formalization of Rankin\u2019s lower bound for k = 17 and a transfer to Erd\u0151s #160. The adjacent-length conclusion for some k from 3 through 16 assumes a Roth bound with exponent greater than 1/5.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T12:24:17Z",
+      "pushed_at": "2026-12-26T17:27:02Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": true,
@@ -2585,6 +2753,6 @@
       "inventory_status": "REGISTERED"
     }
   ],
-  "sync_status": "OFFLINE_PRESERVED_LAST_KNOWN_GOOD",
+  "sync_status": "LIVE_GITHUB_API",
   "error": null
 }
