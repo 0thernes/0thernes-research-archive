@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-23T10:35:12Z"
+    "updated_utc": "2026-12-26T11:09:09Z"
   },
   "papers": [
     {
@@ -2848,7 +2848,7 @@
     {
       "id": "0TH-2026-063",
       "slug": "erdos-142-wave4-spectral-unequal-cascade",
-      "title": "Wave 4 Spectral Unequal-Interval Cascade for Erdos Problem #142: Twelve Certified Global World Records for k = 9 and 22 <= k <= 32",
+      "title": "Universal Quadratic 1/2-Span Linear Collapse, Octic Mod-16 Smith Normal Form Recurrences, and Shifted-Endpoint Period-3 Bounds for Erdos Problem #142",
       "domain": "Additive Combinatorics / Cyclotomic Filtering / Formal Verification",
       "date_released": "2026-12-16",
       "version": "v1.0.0",
@@ -2858,13 +2858,13 @@
       "affiliation": "Independent Researcher, Spokane, Washington, USA",
       "repository": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade",
       "submodule_path": "repos/erdos-142-wave4-spectral-unequal-cascade",
-      "pinned_commit": "1c0d3f958e341e1589c8dab9e5596e41d455d1a4",
+      "pinned_commit": "f585efef5d092ec9e0b96ac715c01312d896ec66",
       "release_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/releases/tag/v1.0.0",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-063_erdos-142-wave4-spectral-unequal-cascade/main.pdf",
-      "pdf_sha256": "9127b1d732b6bcff4dcd64a2cfb33a01b065996bac4674ffa5c0d9d8956ad709",
-      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/releases/download/v1.0.0/arxiv_submission.tar.gz",
-      "arxiv_bundle_sha256": "ce3e905b215953b6e8face518ffcb06876527604b85a8a2cc40c7ff93f9b2393",
+      "pdf_sha256": "2c7b39503f5444cd810b513f518f738e00732dca4dea75766f702e470c3c6084",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/raw/f585efef5d092ec9e0b96ac715c01312d896ec66/dist/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "2abf268ce284bc76be629870340dfe86b4acf54faaf3bdfb5a3d61a61709539a",
       "lean_verification": {
         "framework": "Lean 4.35.0 (zero Mathlib, 6-kernel audited)",
         "axiom_allowlist": [
@@ -2876,15 +2876,15 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 35
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/actions/runs/49821335342",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/actions/runs/50723603818",
       "preservation": {
-        "software_heritage": "swh:1:snp:1ad64df6aae4d49bca929772aeb3540004b2c5da",
+        "software_heritage": "swh:1:snp:b77c7d5ddc391c03f7ce6fc47aeac4da2f8cd3a4",
         "wayback_machine": null,
         "doi": null
       },
-      "core_result": "Establishes four zero-Mathlib Lean 4.35.0 theorems and twelve new world-record Rankin lower-bound constants for Erdos Problem #142: (1) universal D=2 quadratic 1/2-span dichotomy collapsing Lewis's quadratic threshold to linear k >= 2r (7.47x collapse at k=32, M=900 fixed); (2) Stage-1 D=1 unequal-interval all-kill laws (rho_1(9) = 23/30, rho_1(25..32) = 2033/2352..129141/148960); (3) exact octic (D=8) mod-16 SNF congruence breaking 1/256 below K(8,{2}) = 26 across k=22..25 (up to +11.87% at k=25); (4) shifted-endpoint [L_p, U_p) period-3 certificates (+5.99% vs 1/81 at k=32), yielding C_9 < 8.376154 (beating Lewis 8.544244) and C_22..C_32 from 12.136842 down to C_32 < 9.595394 (-52.02% vs O'Bryant 20.0).",
-      "verification_boundary": "All 6 Palomar targets (35 audited declarations) kernel-verified across 6 checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 2,434 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (4,194,304 mod-16 words + 295,245 mod-3 words, 12/12 controls) + Ubuntu CI #49821335342 GREEN. Analytic Rankin digit-transfer composition is proved in paper/main.tex; Erdos Problem #142 remains open worldwide.",
-      "falsification_command": "cd repos/erdos-142-wave4-spectral-unequal-cascade && python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+      "core_result": "Establishes four zero-Mathlib Lean 4.35.0 modules and twelve fixed-comparison Rankin coefficient expressions for Erdos Problem #142: (1) quadratic 1/2-span integer reductions collapsing the r=16 threshold from 5+3(80-1)=242 to 32 positions with M=900; (2) Stage-1 period-4 and period-7 all-kill evaluations (rho_1(9)=23/30, rho_1(25..32)=2033/2352..129141/148960); (3) octic (D=8) mod-16 SNF congruence reductions across k=22..25; (4) shifted-endpoint period-3 certificates (10,935 residue pairs representing 295,245 completions) and all 50 nonzero period-5 phase masks in Python (worst-case ratio 1106273/29866850 > 1/63; 1/25 with 16 placements), yielding C_9 < 8.376154 and C_22..C_32 down to C_32 < 9.595394 (-52.02% vs O'Bryant 20.0), plus rational interval comparison 9.079610771988 < B < 9.079610771989 when substituting the Wave 4 octic input into Lewis's k=32 expression (9.098391753..9.098391754).",
+      "verification_boundary": "All 6 Palomar targets (35 audited declarations) kernel-verified in Lean 4.35.0 (strictly [propext, Classical.choice, Quot.sound]) + supplementary lean/Comparison.lean + dual zero-float Python Fraction verifiers + check_peel.py (all 50 period-5 phase masks) + check_comparison.py + test_evidence.py + Ubuntu CI #50723603818 GREEN + SWHID swh:1:snp:b77c7d5ddc391c03f7ce6fc47aeac4da2f8cd3a4 (original v1.0.0 tag also audited across 6 checkers). Analytic Rankin digit-transfer and real-sequence reductions are proved on paper; pinned Lewis collection reports smaller coefficients at k=9 (8.362285) and k=32 (9.098392); lift-hypothesis compatibility for the 9.079611 expression remains open; Erdos Problem #142 remains open worldwide.",
+      "falsification_command": "cd repos/erdos-142-wave4-spectral-unequal-cascade && python3 verify.py --controls && python3 verify_independent.py --controls && python3 check_peel.py && python3 check_comparison.py && python3 test_evidence.py && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
     },
     {
       "id": "0TH-2026-064",
@@ -2892,20 +2892,20 @@
       "title": "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142",
       "domain": "Additive Combinatorics / Algebraic Number Theory / Formal Verification",
       "date_released": "2026-12-16",
-      "version": "v1.0.1",
+      "version": "v1.0.2",
       "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
       "author": "Alexander Stephen Donahue",
       "orcid": "0009-0006-8168-9648",
       "affiliation": "Independent Researcher, Spokane, Washington, USA",
       "repository": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows",
       "submodule_path": "repos/erdos-142-beal-order3-jet-windows",
-      "pinned_commit": "4b87566bdbed7e1bc5bb0f0b4c5db0b3ce15b166",
-      "release_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.1",
+      "pinned_commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
+      "release_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.2",
       "pages_url": null,
       "pdf_archive_path": "papers/0TH-2026-064_erdos-142-beal-order3-jet-windows/main.pdf",
-      "pdf_sha256": "6ff9b6f2466ae04294ad029559a9c563f5f902928aaf0302668ca1b0f04cc829",
-      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/download/v1.0.1/arxiv_submission.tar.gz",
-      "arxiv_bundle_sha256": "d0e81adcd138f2e445542886612af0448e0579c769edf0a75b7050f11addb396",
+      "pdf_sha256": "0707a0907a6de4e6f1978dbd7af8c404b35cb05d765f08fc1ec78c2f2dae7ad4",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/download/v1.0.2/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "240a84c6e88f3ed011d6162e2538a397a8101792c05fa91ffcdcb1a5d4cc2e19",
       "lean_verification": {
         "framework": "Lean 4.35.0 (zero Mathlib, 6-kernel audited)",
         "axiom_allowlist": [
@@ -2917,14 +2917,14 @@
         "axiom_audit_file": "lean/VerifyAxioms.lean",
         "audited_theorems": 33
       },
-      "ci_run_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/49830207397",
+      "ci_run_url": "https://github.com/0thernes/erdos-142-beal-order3-jet-windows/actions/runs/50680036283",
       "preservation": {
-        "software_heritage": "swh:1:snp:342252ce3040e1dcc5e4ffcbd4c5c672165e5d85",
+        "software_heritage": "swh:1:snp:6046f0a7b451135f49418dbf4a1c800ccd400bb8",
         "wayback_machine": null,
         "doi": null
       },
-      "core_result": "Formalizes four algebraic-combinatorial bridges from OpenAI Dec 2026 [AT] and Beal Order-3 Prime preprints: (1) Beal Fig. 1.1 log circle window W(beta,R) scale invariance, additivity defect, 10^-8 bracket W(2,8) in (0.63629436, 0.63629437), and discrete harmonic sum H(2,8)=233911/352800; (2) order-2 jet ring Z[xi]/(xi^3), binomial lift, Beal Fig. 4.1 1/3-share transfer, universal Witt W_2(F_p) 3-AP carry law c in {-1,0,+1}, and strict carry supermultiplicativity (r_3(Z/9Z)=4=2^2 vs r_3(Z/25Z)=7>4 [+75%], r_3(Z/49Z)>=10>9); (3) constructive Eisenstein ring Z[omega], SoS Cauchy-Schwarz inequality proving H_3(p) is 3-AP-free iff p in {7,13,19} (sharp threshold p=19 vs 20) with H_3(13), H_3(19) extremal (21 primes 7<=p<=199 checked); (4) all-degree Vandermonde MDS cut-rank formula & duality U*_{D+1,k}=U_{k-D-1,k} across 9 regimes (1,024 cuts).",
-      "verification_boundary": "All 4 Palomar targets (33 audited declarations) kernel-verified across 6 checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 3,625 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (explicit Jacobi sums in Z[omega], exhaustive Z/19Z & Z/25Z branch-and-bound, 12/12 controls) + Ubuntu CI #49830207397 GREEN. Gauss cyclotomic eq. for p>199 cited from Berndt-Evans-Williams; Erdos Problem #142 remains open worldwide.",
+      "core_result": "Formalizes four algebraic-combinatorial bridges from OpenAI Dec 2026 [AT] and Beal Order-3 Prime preprints: (1) Beal Fig. 1.1 log circle window W(beta,R) scale invariance, additivity defect, 10^-8 bracket W(2,8) in (0.63629436, 0.63629437), and discrete harmonic sum H(2,8)=233911/352800; (2) order-2 jet ring Z[xi]/(xi^3), binomial lift, Beal Fig. 4.1 1/3-share transfer, universal Witt W_2(F_p) 3-AP carry law c in {-1,0,+1}, and strict carry supermultiplicativity (r_3(Z/9Z)=4=2^2 vs r_3(Z/25Z)=7>4 [+75%], r_3(Z/49Z)>=10>9); (3) constructive Eisenstein ring Z[omega], SoS Cauchy-Schwarz inequality proving H_3(p) is 3-AP-free iff p in {7,13,19} (sharp threshold p=19 vs 20) with H_3(13), H_3(19) extremal (21 primes 7<=p<=199 checked); (4) all-degree Vandermonde MDS cut-rank formula & duality U*_{D+1,k}=U_{k-D-1,k} across 9 regimes (1,024 cuts, 252 maximal minors).",
+      "verification_boundary": "All 4 Palomar targets (33 audited declarations matched against lean/ExpectedAxioms.txt) kernel-verified across 6 checkers (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, Rust nanoda_bin: 3,625 decls) + live sorry-tamper rejection + dual zero-float Python Fraction verifiers (explicit Jacobi sums in Z[omega], exhaustive Z/19Z & Z/25Z branch-and-bound, 12/12 controls) + scripts/check_evidence.py & check_sources.py (CHECKSUMS.sha256, MANIFEST.sha256, SOURCE_MANIFEST.sha256) + Ubuntu CI #50680036283 & #50680036275 GREEN + SWHID swh:1:snp:6046f0a7b451135f49418dbf4a1c800ccd400bb8 (v1.0.2 tag also archived at swh:1:snp:cb6b22d4f3aef96cce38721f4189ca30b0c5f19a). Gauss cyclotomic eq. for p>199 cited from Berndt-Evans-Williams; Erdos Problem #142 remains open worldwide.",
       "falsification_command": "cd repos/erdos-142-beal-order3-jet-windows && python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
     },
     {

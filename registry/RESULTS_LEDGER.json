@@ -8576,11 +8576,11 @@
       "archive_id": "0TH-2026-063",
       "key": "E142-WAVE4-SPECTRAL-UNEQUAL-CASCADE",
       "status": "ACTIVE",
-      "title": "Wave 4 spectral unequal-interval cascade: twelve sharpened Rankin lower-bound constants (k = 9, 22..32)",
-      "statement": "Proves four zero-Mathlib Lean 4.35.0 theorems yielding twelve strictly improved Rankin lower-bound constants: C_9 < 8.376154 (via Stage-1 rho_1(9)=23/30, below Lewis 8.544244) and C_22..C_32 from 12.136842 down to C_32 < 9.595394 (cutting O'Bryant 20.0 by 52.02%), via universal D=2 half-span collapse (k >= 2r, M=900), Stage-1 p=7 all-kill laws, octic mod-16 SNF congruence breaking 1/256 below K(8,{2})=26, and shifted-endpoint period-3 certificates.",
+      "title": "Wave 4 unequal-interval spectral cascade: twelve sharpened Rankin coefficient bounds (k = 9, 22..32)",
+      "statement": "Machine-checks four zero-Mathlib Lean 4.35.0 arithmetic modules and twelve Rankin coefficient expressions: C_9 < 8.376154 (rho_1(9)=23/30) and C_22..C_32 down to C_32 < 9.595394 (-52.02% vs O'Bryant 20.0), via quadratic 1/2-span collapse (242 to 32 positions at r=16, M=900), Stage-1 p=7 all-kill laws, octic mod-16 SNF reductions, shifted-endpoint period-3 checks, and all 50 nonzero period-5 phase masks.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (20/20 jobs, 35 audited decls, 0 warnings, strictly [propext, Classical.choice, Quot.sound]; 6 checkers lean/leanchecker/paranoid/con-leche/con-ron/nanoda_bin 2,434 decls + tamper test) + dual zero-float Python verifiers (4,194,304 mod-16 & 295,245 mod-3 words, 12/12 controls) + CI #49821335342 GREEN + SWHID swh:1:snp:1ad64df6aae4d49bca929772aeb3540004b2c5da.",
+      "evidence_note": "Zero-Mathlib Lean 4.35.0 (35 audited decls, strictly [propext, Classical.choice, Quot.sound] + lean/Comparison.lean) + dual zero-float Python verifiers + check_peel.py (50 period-5 masks) + check_comparison.py + test_evidence.py + Ubuntu CI #50723603818 GREEN + SWHID swh:1:snp:b77c7d5ddc391c03f7ce6fc47aeac4da2f8cd3a4 (v1.0.0 tag 6-kernel audited).",
       "asked_in": null,
       "lean": [
         {
@@ -8615,18 +8615,18 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "1c0d3f958e341e1589c8dab9e5596e41d455d1a4",
+      "audited_commit": "f585efef5d092ec9e0b96ac715c01312d896ec66",
       "audit": {
-        "date": "2026-12-16",
+        "date": "2026-12-26",
         "rebuild": "PASS",
-        "fidelity": "AUDITED_MATCH",
-        "prior_work": "NONE_FOUND"
+        "fidelity": "AUDITED_NARROWER",
+        "prior_work": "OVERLAP_FOUND"
       },
       "limits": [
-        "Analytic Rankin digit-transfer composition Framework is proved in paper/main.tex and cited from Rankin/O'Bryant/Lewis/Wave 3; Erdos Problem #142 remains open worldwide.",
+        "Analytic Rankin digit-transfer and real-sequence reductions are proved in paper/main.tex; pinned Lewis sources report smaller coefficients at k=9 (8.362285) and k=32 (9.098392); lift-hypothesis compatibility for the substituted 9.079611 expression remains open; Erdos Problem #142 remains open worldwide.",
         "Not externally peer reviewed; AI assistance transparently disclosed."
       ],
-      "check": "python3 verify.py --controls && python3 verify_independent.py --controls && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
+      "check": "python3 verify.py --controls && python3 verify_independent.py --controls && python3 check_peel.py && python3 check_comparison.py && python3 test_evidence.py && cd lean && lake build && lake env lean -DwarningAsError=true VerifyAxioms.lean"
     },
     {
       "n": 154,
@@ -8637,7 +8637,7 @@
       "statement": "Formalizes four algebraic-combinatorial bridges from OpenAI [AT] and Beal Order-3 Prime preprints: Beal Fig. 1.1 log window scale invariance, additivity defect, and 10^-8 W(2,8) bracket; order-2 jet ring Z[xi]/(xi^3), Beal Fig. 4.1 1/3-share depth transfer, universal Witt W_2(F_p) 3-AP carry law and strict carry supermultiplicativity (r_3(Z/25Z)=7>4, r_3(Z/49Z)>=10>9); constructive Eisenstein Z[omega] & SoS Cauchy-Schwarz proving H_3(p) is 3-AP-free iff p in {7,13,19}; and all-degree Vandermonde MDS cut-rank duality U*_{D+1,k}=U_{k-D-1,k}.",
       "kind": "NEW_THEOREM",
       "evidence": "kernel-checked",
-      "evidence_note": "Zero-Mathlib Lean 4.35.0 (19/19 jobs, 33 audited decls, 0 warnings, strictly [propext, Classical.choice, Quot.sound]; 6 checkers lean/leanchecker/paranoid/con-leche/con-ron/nanoda_bin 3,625 decls + tamper test) + dual zero-float Python verifiers (explicit Jacobi sums, 12/12 controls) + CI #49830207397 GREEN + SWHID swh:1:snp:342252ce3040e1dcc5e4ffcbd4c5c672165e5d85.",
+      "evidence_note": "v1.0.2 (252 maximal minors / 1,024 cuts) Zero-Mathlib Lean 4.35.0 (19/19 jobs, 33 audited decls matched to ExpectedAxioms.txt, strictly [propext, Classical.choice, Quot.sound]; 6 checkers lean/leanchecker/paranoid/con-leche/con-ron/nanoda_bin 3,625 decls + tamper test) + dual zero-float Python verifiers (12/12 controls) + check_evidence.py & check_sources.py + Ubuntu CI #50680036283 & #50680036275 GREEN + SWHID swh:1:snp:6046f0a7b451135f49418dbf4a1c800ccd400bb8.",
       "asked_in": null,
       "lean": [
         {
@@ -8662,9 +8662,9 @@
         }
       ],
       "axioms": "propext, Classical.choice, Quot.sound",
-      "audited_commit": "4b87566bdbed7e1bc5bb0f0b4c5db0b3ce15b166",
+      "audited_commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
       "audit": {
-        "date": "2026-12-16",
+        "date": "2026-12-26",
         "rebuild": "PASS",
         "fidelity": "AUDITED_MATCH",
         "prior_work": "OVERLAP_FOUND"

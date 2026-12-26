@@ -305,13 +305,13 @@ def test_consolidated_latest_entries_registered() -> None:
     assert papers["0TH-2026-065"]["lean_verification"]["audited_theorems"] == 25
     assert papers["0TH-2026-065"]["preservation"]["software_heritage"] == "swh:1:snp:8f7d2b0d8da68855c82192cbcc6047ee9672dcb7"
     assert papers["0TH-2026-064"]["slug"] == "erdos-142-beal-order3-jet-windows"
-    assert papers["0TH-2026-064"]["version"] == "v1.0.1"
+    assert papers["0TH-2026-064"]["version"] == "v1.0.2"
     assert papers["0TH-2026-064"]["lean_verification"]["audited_theorems"] == 33
-    assert papers["0TH-2026-064"]["preservation"]["software_heritage"] == "swh:1:snp:342252ce3040e1dcc5e4ffcbd4c5c672165e5d85"
+    assert papers["0TH-2026-064"]["preservation"]["software_heritage"] == "swh:1:snp:6046f0a7b451135f49418dbf4a1c800ccd400bb8"
     assert papers["0TH-2026-063"]["slug"] == "erdos-142-wave4-spectral-unequal-cascade"
     assert papers["0TH-2026-063"]["version"] == "v1.0.0"
     assert papers["0TH-2026-063"]["lean_verification"]["audited_theorems"] == 35
-    assert papers["0TH-2026-063"]["preservation"]["software_heritage"] == "swh:1:snp:1ad64df6aae4d49bca929772aeb3540004b2c5da"
+    assert papers["0TH-2026-063"]["preservation"]["software_heritage"] == "swh:1:snp:b77c7d5ddc391c03f7ce6fc47aeac4da2f8cd3a4"
     assert papers["0TH-2026-062"]["slug"] == "erdos-142-vandermonde-cyclotomic-and-atg-barriers"
     assert papers["0TH-2026-062"]["version"] == "v1.0.1"
     assert papers["0TH-2026-062"]["lean_verification"]["audited_theorems"] == 39
