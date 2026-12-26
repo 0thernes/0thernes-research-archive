@@ -15,7 +15,7 @@
       "github": "https://github.com/0thernes",
       "website": "https://0thernes.art"
     },
-    "updated_utc": "2026-12-26T18:04:15Z"
+    "updated_utc": "2026-12-26T18:30:11Z"
   },
   "papers": [
     {
@@ -5260,6 +5260,47 @@
       "core_result": "Delivers four zero-Mathlib Lean 4.36.0 machine-checked pillars adjacent to Erdos Problem #142: (1) All-power (r >= 2) ranked CRT amplification unifying prime-power and semiprime free-digit lifts, a universal Fermat-prime oriented chain theorem, and tiny-vector scaled amplification, proving unconditional all-N density lower bounds alpha_4 >= 109/120 = 0.908333... > 0.9081031 (8 coprime moduli, strictly surpassing the optimal single-prime Ruzsa bound p = 17), alpha_6 >= 18/19 (10 coprime moduli), and alpha_3 >= 137/159 (squarefree composite m = 91 = 7 * 13); (2) Universal all-k rolling-window Karp potential dual engine certifying a 12,903-state k = 4, D = 5 potential across all 32,768 15-bit windows (h(0) = 16) to prove the unconditional all-N linear upper bound 7 * r_4(N) <= 4 * N + 16 (strictly sharpening 29 * r_4(N) <= 17 * N + 29 in both slope and additive constant) alongside exact plateaus beta_4(5..6) = 4/7, beta_3(4..8) = 4/9, and beta_5(1..4) = 4/5; (3) Universal all-dimension coprime CRT supermultiplicativity c_d(Z/(mn)Z) >= c_d(Z/mZ) * c_d(Z/nZ) (yielding c_2(Z/21Z) >= 88, c_2(Z/35Z) >= 220) and pure-kernel exact c_2(Z/7Z) = 22 via a 22-point witness and proved-sound AGL(1,7) 5-orbit branch-and-bound upper bound (798 nodes, zero native_decide); (4) Zero-Mathlib Lagrange power theorem x^|G| = e yielding universal odd-order equivalence SS3APFree <-> EqNe3APFree, the infinite all-m >= 3 dihedral three-way 3-AP chasm on D_{2m} (r_3^SS <= 1 + r_3(Z/mZ), exact r_3^prog = 2 * r_3(Z/mZ), linear r_3^{eq!=} >= m + 1 and >= m + 2 for even m >= 4), and a 13-group classification across orders 6..21 (39 kernel-checked witnesses, odd-order collapse F_21: 7 = 7 = 7). Ubuntu CI #51987691493 GREEN, SWHID swh:1:snp:94c8cabc02543d5b3e88ae818574b2dc650d2d67, 6-page 0-warning AMS-LaTeX PDF.",
       "falsification_command": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && sha256sum -c CHECKSUMS.sha256 && lake build Wave9Sovereign Solution VerifyAxioms && lake env lean -DwarningAsError=false Challenge.lean && lake env leanchecker --fresh Wave9Sovereign && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py",
       "verification_boundary": "Four explicitly separated scopes (CLAIMS.md, STATEMENT_FIDELITY.md, LIMITATIONS.md): (1) All 56 headline declarations in Wave9Sovereign and Solution are unconditionally machine-checked by Lean 4.36.0 and leanchecker --fresh strictly within [propext, Classical.choice, Quot.sound] with zero Mathlib and zero native_decide; (2) Independent AST-audited zero-float zero-ast.Div Python oracle verifies all four pillars, scans all 10 proof files (6,674 lines, 0 forbidden constructs), and verifies live Lean kernel rejection of a false theorem; (3) For non-abelian orders 10..21 where exhaustive Lean upper bounds are not included (e.g., Q_12, Q_16, SD_16, M_16, F_21 upper bounds), Lean certifies the 39 lower-bound witnesses, universal dihedral/odd-order theorems, exact order-6/8 3-way bounds, and exact r_3^prog(D_6..D_18); (4) Erdos Problem #142 ($10,000), optimal alpha_r, asymptotic r_k(N), and asymptotic corner numbers remain strictly OPEN (0 / 2,000 grand problems retired). Not peer reviewed; AI assistance disclosed."
+    },
+    {
+      "id": "0TH-2026-122",
+      "slug": "erdos-142-multiroot-cyclotomic-lifts",
+      "title": "Vandermonde-Fejer Exponent-5/12 Collapse of the Rankin-O'Bryant Constant, Multi-Root Quasipolynomial Cyclotomic Lifting, and Above-2/3 Stage-2 Binary-Ternary Trees up to U = 3/4",
+      "domain": "Additive Combinatorics / Number Theory / Formal Verification",
+      "date_released": "2026-12-26",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts",
+      "submodule_path": "repos/erdos-142-multiroot-cyclotomic-lifts",
+      "pinned_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "release_url": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-122_erdos-142-multiroot-cyclotomic-lifts/Donahue_2026_erdos-142-multiroot-cyclotomic-lifts.pdf",
+      "pdf_sha256": "19c6f97d9a6415a01c9af4c833def03ca959f32ae105aa29765adadae08e0d33",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "bb2c64880b43d2caeacab22440ecb33593b28a5589b9f009f28f8b511342216b",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, 23/23 audited declarations strictly within [propext, Classical.choice, Quot.sound] [4 zero-axiom, 7 choice-free, 12 standard], zero sorry, zero admit, zero native_decide, Ubuntu CI #51988535547 SUCCESS passing lake build + VerifyAxioms strict allowlist + independent leanchecker --fresh Solution & VerifyAxioms + live Lean kernel tamper rejection + AST zero-float zero-ast.Div Python 3 oracle [all 7 suites + 12 negative controls] + 27/27 sha256sum --strict -c CHECKSUMS.sha256)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "MultiRootLifts.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 23
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts/actions/runs/51988535547",
+      "preservation": {
+        "software_heritage": "swh:1:rev:08d909d967156d08211d39782c27f2e7af9019aa",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Delivers four zero-Mathlib Lean 4.36.0 and exact zero-float advances on Behrend-Rankin lower bounds for Erdos Problem #142: (1) Vandermonde-Fejer Exponent-5/12 Collapse: pairing multi-root quasipolynomial cyclotomic lifting with the exact determinant identity z^{C(N,3)} prod_{m=1}^{N-1} (z^m - 1)^{N-m} = det(z^{ab}) (||V_N||_1 <= N! by Leibniz expansion alone) and adaptive per-stage N_j = 2^{min(floor(j/2), floor((n-3-j)/4))} breaks not only the leading constant 1 of Rankin (1961) / O'Bryant (2011) but the exponent 1/2 itself, achieving C_k = O((log_2 k)^2 * k^{5/12}) = o(n * 2^{(n-1)/2}) (machine-checked adaptive_vandermonde_exponent_5_12, sumAbs_sumSignedMonomials_le, concrete V_6..V_16 with V_16 < 0.2778 beating Sudler G_33 0.38431, plus pure-algebraic all-m Laurent Hermitian SOS bounds 27^m and 97^m < 2/3 O'Bryant); (2) Multi-Root Quasipolynomial Cyclotomic Lifting & 38-Entry Borwein Ladder (D = 8..256): universal all-D, all-Phi Bezout integrality (M_0 = Phi(1)^{D+1}), open-interval annihilation, real-square dominance, Borwein D = 32 (L = 55,117 at K = 724), and {2,3,4,6} D = 64 (L = 188,295,611,026 at K = 775); (3) Above-2/3 Stage-2 Binary-Ternary Trees up to U = 3/4: proves quadratic carries stay ternary on [0, 3/4) and binary in Case C1 (tau >= 2U - 1) plus sound 4-index/8-index tau-elimination pruning, certifying 8 milestones from 19/30 (K = 104) to 3/4 (K = 338, +40.7% in log_2(1/rho_2) over 8/13); (4) Uniform All-k >= 62 Dominance & 963/963 Clean Sweep (k = 62..1024): strictly improves C_k over ZachL111/period-six-lifts at every integer k >= 62, lowering C_128 < 23.911360, C_256 < 36.736925 (-15.4%), C_512 < 55.753725 (-22.3%), and C_1024 < 85.621210 (-26.6%, -31.055+ units below 116.676845, and -4.65+ below 0TH-2026-112). Ubuntu CI #51988535547 GREEN, 7-page 0-warning AMS-LaTeX PDF.",
+      "falsification_command": "cd repos/erdos-142-multiroot-cyclotomic-lifts && sha256sum --strict -c CHECKSUMS.sha256 && lake build MultiRootLifts Challenge Solution VerifyAxioms && lake env lean VerifyAxioms.lean && lake env leanchecker --fresh Solution && lake env leanchecker --fresh VerifyAxioms && python3 scripts/verify_multiroot_lifts.py",
+      "verification_boundary": "Explicitly separated scopes (CLAIMS.md, STATEMENT_FIDELITY.md, LIMITATIONS.md): (1) All discrete algebraic, polynomial-operator, universal Bezout integrality, all-m Laurent Hermitian SOS (27^m, 97^m), Leibniz signed-monomial L1, concrete V_6..V_16, universal all-n adaptive exponent-5/12 sum, 38 multi-root ladder, Stage-2 carry/pruning soundness, 54-case base-3 period-6, uniform all-k >= 62 dominance, 963-length sweep, and 24-row flagship interval theorems are machine-checked in standalone zero-Mathlib Lean 4.36.0 + leanchecker --fresh strictly within [propext, Classical.choice, Quot.sound]; (2) Full exhaustive Stage-2 tree verification for all 8 milestones (19/30 to 3/4), Vandermonde determinant polynomial identity (N = 3..7), and 12 adversarial negative controls are verified by the AST-audited zero-float Python 3 oracle; (3) Confluent-Vandermonde inversion, Lagrange no-wrap lift, classical determinant factorization for general N, and Rankin-Lewis composition to r_k(N) are human-readable proofs in paper/main.tex; (4) Erdos Problem #142 ($10,000) remains open worldwide and the exponent 1/n of log_2 N is unchanged; not peer reviewed; AI assistance disclosed."
     }
   ],
   "updated_utc": "2026-12-26T17:26:23Z"

@@ -409,3 +409,6 @@
 [submodule "repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap"]
 	path = repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap
 	url = https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap
+[submodule "repos/erdos-142-multiroot-cyclotomic-lifts"]
+	path = repos/erdos-142-multiroot-cyclotomic-lifts
+	url = https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts.git

@@ -22321,7 +22321,191 @@
         "Upper bounds on non-dihedral groups of orders 12..21 beyond exact order-6/8 and dihedral slices are verified computationally rather than in Lean."
       ],
       "check": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && lake build Wave9Sovereign.NonAbelianThreeWayChasm && python3 scripts/verify_wave9.py"
+    },
+    {
+      "n": 433,
+      "archive_id": "0TH-2026-122",
+      "key": "T1",
+      "status": "ACTIVE",
+      "title": "Vandermonde-Fejer Exponent-5/12 Collapse of the Rankin-O'Bryant Constant & Pure-Algebraic All-m SOS Bounds (27^m, 97^m)",
+      "statement": "Pairs multi-root quasipolynomial lifting with adaptive Vandermonde-Fejer determinant products V_{N_j}(z) (||V_N||_1 <= N! via Leibniz signed-monomial triangle inequality) to prove n^2 <= 12 * sum_{j=0}^{n-2} e(n,j) + 36*n for all n, lowering Rankin (1961) / O'Bryant (2011) from C_k ~ n * 2^{(n-1)/2} to C_k = O((log_2 k)^2 * k^{5/12}), together with zero-axiom V_6..V_16 certificates (V_16 < 0.2778) and pure-algebraic all-m Laurent Hermitian SOS bounds ||Q_3^m||_2^2 <= 27^m and ||Q_5^m||_2^2 <= 97^m (< 2/3 O'Bryant).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51988535547 SUCCESS); analytic lifting bridge & general-N determinant factorization in paper/main.tex.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MultiRootLifts.AsymptoticOBryant.adaptive_vandermonde_exponent_5_12",
+          "file": "MultiRootLifts/AsymptoticOBryantBreakthrough.lean",
+          "line": 496
+        },
+        {
+          "decl": "MultiRootLifts.AsymptoticOBryant.sumAbs_sumSignedMonomials_le",
+          "file": "MultiRootLifts/AsymptoticOBryantBreakthrough.lean",
+          "line": 351
+        },
+        {
+          "decl": "MultiRootLifts.AsymptoticOBryant.vandermonde_fejer_V14_V16_certificates",
+          "file": "MultiRootLifts/AsymptoticOBryantBreakthrough.lean",
+          "line": 387
+        },
+        {
+          "decl": "MultiRootLifts.AsymptoticOBryant.all_m_phi2_phi3_97_L1_bound",
+          "file": "MultiRootLifts/AsymptoticOBryantBreakthrough.lean",
+          "line": 267
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Confluent-Vandermonde inversion, general-N Vandermonde determinant factorization (verified for N=3..7 in zero-float Python), and Rankin-Lewis composition to r_k(N) are proved in paper/main.tex rather than Lean."
+      ],
+      "check": "cd repos/erdos-142-multiroot-cyclotomic-lifts && lake build MultiRootLifts.AsymptoticOBryantBreakthrough && python3 scripts/verify_multiroot_lifts.py"
+    },
+    {
+      "n": 434,
+      "archive_id": "0TH-2026-122",
+      "key": "T2",
+      "status": "ACTIVE",
+      "title": "Universal All-D, All-Phi Bezout Quasipolynomial Integrality & 38-Entry Multi-Root Borwein Cyclotomic Ladder (D = 8..256)",
+      "statement": "Proves open-interval annihilation, universal all-D / all-Phi Bezout integrality (Phi(1)^n * u_i in Z whenever Phi(E)u = 0 and Delta^n u in Z, giving fixed M_0 = Phi(1)^{D+1}), and real-square dominance, certifying 38 multi-prime cyclotomic milestones across D in {8, 16, 32, 64, 128, 256} including Borwein D = 32 (L = 55,117 at K = 724) and {2,3,4,6} D = 64 (L = 188,295,611,026 at K = 775).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51988535547 SUCCESS) + independent zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MultiRootLifts.QuasipolynomialLifting.open_interval_annihilation",
+          "file": "MultiRootLifts/QuasipolynomialLifting.lean",
+          "line": 192
+        },
+        {
+          "decl": "MultiRootLifts.QuasipolynomialLifting.universal_bezout_quasipoly_integrality",
+          "file": "MultiRootLifts/QuasipolynomialLifting.lean",
+          "line": 272
+        },
+        {
+          "decl": "MultiRootLifts.QuasipolynomialLifting.real_square_dominance",
+          "file": "MultiRootLifts/QuasipolynomialLifting.lean",
+          "line": 338
+        },
+        {
+          "decl": "MultiRootLifts.QuasipolynomialLifting.milestones_D8_D16_D32_certified",
+          "file": "MultiRootLifts/QuasipolynomialLifting.lean",
+          "line": 528
+        },
+        {
+          "decl": "MultiRootLifts.QuasipolynomialLifting.milestones_D64_certified",
+          "file": "MultiRootLifts/QuasipolynomialLifting.lean",
+          "line": 534
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Analytic confluent-Vandermonde inversion and Lagrange no-wrap lift live in paper/main.tex."
+      ],
+      "check": "cd repos/erdos-142-multiroot-cyclotomic-lifts && lake build MultiRootLifts.QuasipolynomialLifting && python3 scripts/verify_multiroot_lifts.py"
+    },
+    {
+      "n": 435,
+      "archive_id": "0TH-2026-122",
+      "key": "T3",
+      "status": "ACTIVE",
+      "title": "Above-2/3 Stage-2 Binary-Ternary Carry Theorem & Exact Elimination Trees up to U = 3/4",
+      "statement": "Proves that quadratic carries remain ternary in {-1, 0, 1} for all U <= 3/4 and binary in {0, 1} in Case C1 (tau >= 2U - 1), establishes exact 4-index and 8-index tau-elimination pruning soundness in Lean 4.36.0, and certifies 8 above-2/3 Stage-2 milestones from U = 19/30 (K = 104) through U = 3/4 (K = 338, +40.7% in log_2(1/rho_2) over 8/13).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Carry bounds, 4/8-index pruning soundness, and 54-case base-3 period-6 exclusion machine-checked in Lean 4.36.0; full exhaustive 8-tree generation/verification checked in AST zero-float Python 3 oracle (Ubuntu CI #51988535547 SUCCESS).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MultiRootLifts.Stage2Core.stage2_ternary_up_to_three_quarters",
+          "file": "MultiRootLifts/Stage2Core.lean",
+          "line": 44
+        },
+        {
+          "decl": "MultiRootLifts.Stage2Core.pair4_prune_sound",
+          "file": "MultiRootLifts/Stage2Core.lean",
+          "line": 234
+        },
+        {
+          "decl": "MultiRootLifts.Stage2Core.pair8_prune_sound",
+          "file": "MultiRootLifts/Stage2Core.lean",
+          "line": 317
+        },
+        {
+          "decl": "MultiRootLifts.Stage2Core.period6_all_54_cases_excluded",
+          "file": "MultiRootLifts/Stage2Core.lean",
+          "line": 406
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exhaustive tree search for the 8 milestones (19/30 to 3/4) is verified in the AST zero-float Python 3 oracle rather than kernel-embedded inside Lean."
+      ],
+      "check": "cd repos/erdos-142-multiroot-cyclotomic-lifts && lake build MultiRootLifts.Stage2Core && python3 scripts/verify_multiroot_lifts.py"
+    },
+    {
+      "n": 436,
+      "archive_id": "0TH-2026-122",
+      "key": "T4",
+      "status": "ACTIVE",
+      "title": "Uniform All-k >= 62 Dominance & 963/963 Clean Sweep Lowering C_1024 Below 85.621210",
+      "statement": "Machine-checks uniform stage dominance over ZachL111/period-six-lifts for every integer k >= 62, exhaustive 963/963 strict beats across 62 <= k <= 1024, and 24 certified rational C_k^n flagship interval ceilings lowering C_128 < 23.911360, C_256 < 36.736925 (-15.4%), C_512 < 55.753725 (-22.3%), and C_1024 < 85.621210 (-26.6%, -31.055+ units below 116.676845 and -4.65+ below 0TH-2026-112).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh + zero-float Python oracle (Ubuntu CI #51988535547 SUCCESS).",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "MultiRootLifts.RankinSweep963.uniform_stage_dominance_all_k_ge_62",
+          "file": "MultiRootLifts/RankinSweep963.lean",
+          "line": 244
+        },
+        {
+          "decl": "MultiRootLifts.RankinSweep963.all_963_lengths_strict_beat",
+          "file": "MultiRootLifts/RankinSweep963.lean",
+          "line": 352
+        },
+        {
+          "decl": "MultiRootLifts.RankinSweep963.flagship_24_records_certified",
+          "file": "MultiRootLifts/RankinSweep963.lean",
+          "line": 340
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Erdos Problem #142 remains open and the exponent 1/ceil(log_2 k) of log_2 N is unchanged."
+      ],
+      "check": "cd repos/erdos-142-multiroot-cyclotomic-lifts && lake build MultiRootLifts.RankinSweep963 && python3 scripts/verify_multiroot_lifts.py"
     }
   ],
-  "updated_utc": "2026-12-26T17:28:50Z"
+  "updated_utc": "2026-12-26T18:30:11Z"
 }

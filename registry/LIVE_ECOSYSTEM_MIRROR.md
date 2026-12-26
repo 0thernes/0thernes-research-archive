@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-26T18:29:37Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 175 (`44` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-26T18:29:37Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 176 (`44` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -81,6 +81,7 @@
 | [`erdos-142-mb5-minimax-lean4`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4) | `0TH-DISC-045` | Tier III | `68f6b8f12f` | `709628909b` | `v2.1.0` | [`success`](https://github.com/0thernes/erdos-142-mb5-minimax-lean4/actions/runs/51944342504) | `AHEAD_OF_PIN` |
 | [`erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity`](https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity) | `0TH-2026-099` | Tier I | `56e84e3b6a` | `18fbfc01c8` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity/actions/runs/51943868454) | `AHEAD_OF_PIN` |
 | [`erdos-142-multicutoff-coupled-skipping-roth`](https://github.com/0thernes/erdos-142-multicutoff-coupled-skipping-roth) | `0TH-2026-110` | Tier I | `3d9a2aa038` | `3d9a2aa038` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-multicutoff-coupled-skipping-roth/actions/runs/51944581247) | `EXACT_PIN_MATCH` |
+| [`erdos-142-multiroot-cyclotomic-lifts`](https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts) | `0TH-2026-122` | Tier I | `08d909d967` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-next-100-frontiers-and-sharper-bounds`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds) | `0TH-2026-056` | Tier I | `ae53805bbe` | `8b43ea88d5` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos-142-next-100-frontiers-and-sharper-bounds/actions/runs/50713817866) | `AHEAD_OF_PIN` |
 | [`erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions`](https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions) | `0TH-2026-092` | Tier I | `266ada909e` | `266ada909e` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions/actions/runs/51309362931) | `EXACT_PIN_MATCH` |
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/51938297082) | `AHEAD_OF_PIN` |

@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
   "synced_utc": "2026-12-26T18:29:37Z",
-  "sync_mode": "live-github-api",
+  "sync_mode": "offline",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "counts": {
-    "tier1_papers": 121,
+    "tier1_papers": 122,
     "tier2_builds": 17,
     "tier3_discoveries": 57,
-    "total_entries": 195,
-    "unique_public_repositories": 175,
-    "pinned_submodules": 137,
+    "total_entries": 196,
+    "unique_public_repositories": 176,
+    "pinned_submodules": 138,
     "exact_pin_match": 44,
     "ahead_of_pin": 127,
     "historical_archived": 4,
@@ -1927,6 +1927,32 @@
       "ci_status_reason": null,
       "pages_url": null,
       "sync_status": "EXACT_PIN_MATCH",
+      "error": null
+    },
+    {
+      "slug": "erdos-142-multiroot-cyclotomic-lifts",
+      "repository": "https://github.com/0thernes/erdos-142-multiroot-cyclotomic-lifts",
+      "archive_ids": [
+        "0TH-2026-122"
+      ],
+      "tiers": [
+        "Tier I"
+      ],
+      "pinned_commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "archived_version": "v1.0.0",
+      "submodule_path": "repos/erdos-142-multiroot-cyclotomic-lifts",
+      "registered_pages_url": null,
+      "default_branch": "main",
+      "archived": false,
+      "live_head_commit": null,
+      "latest_release_tag": null,
+      "pushed_at": null,
+      "ci_run_id": null,
+      "ci_conclusion": null,
+      "ci_html_url": null,
+      "ci_status_reason": "NO_SUBSTANTIVE_CI_RUN",
+      "pages_url": null,
+      "sync_status": "OFFLINE_PIN_ONLY",
       "error": null
     },
     {
