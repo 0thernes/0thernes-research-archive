@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-26T22:43:16Z",
+  "synced_utc": "2026-12-26T23:27:07Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -10,7 +10,7 @@
       "description": "Alexander Stephen Donahue (ORCID 0009-0006-8168-9648) \u2014 Independent Researcher | Artificial Life, Quantum Contextuality, Catalytic Computing, Computer Hardware History & Bare-Metal Systems, and Formalized Mathematics (Lean 4).",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T22:35:58Z",
+      "pushed_at": "2026-12-26T22:47:06Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -35,7 +35,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T14:02:06Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/alife-singularity-omega-package/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -203,7 +203,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T13:51:57Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/chiral-group-tiling-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -407,7 +407,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T18:34:00Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-125_erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -478,7 +478,7 @@
       "description": "Erd\u0151s #142 remains open. Lean proofs of strict cyclic Lasserre gaps at 23 and 29, the shortest interval gap at eight sites, the quarter bound for every prefix of one infinite set and a 6,125-point upper bound for line-free sets in affine three-space of order 19. Papers and verification by Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T22:23:19Z",
+      "pushed_at": "2026-12-26T22:43:30Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -695,7 +695,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T19:45:22Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-105_erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -899,7 +899,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T19:30:03Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-043_erdos-142-fifty-omni-frontier-discoveries",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -934,7 +934,7 @@
       "description": "Proofs and reproducible checks for Erd\u0151s #142. Explore cyclic and interval Lasserre gaps, infinite prefixes, exact counting and SAT certificates. The order-19 checker tests 734-point blocking sets against all 137,541 affine lines in three dimensions. The interval asymptotic remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T22:24:32Z",
+      "pushed_at": "2026-12-26T23:05:56Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "latest_release": null,
       "archive_registered": true,
@@ -971,7 +971,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-20T20:47:15Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-054_erdos-142-grand-attack-reductions-barriers",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -1139,7 +1139,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-21T02:22:27Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-056_erdos-142-next-100-frontiers-and-sharper-bounds",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -1475,7 +1475,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T12:24:44Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-114_erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -1567,10 +1567,10 @@
     {
       "slug": "erdos142-capset-4a-lu-v2-record",
       "repository": "https://github.com/0thernes/erdos142-capset-4a-lu-v2-record",
-      "description": "Ternary cap-set constant 4a v2.0.0: zero-Mathlib Lean 4.36.0 + leanchecker --fresh certificate proving z > 2.230432347 (+2.20e-8 over Tir2026-4a-v2). Unrefereed candidate; Erdos #142 remains open.",
+      "description": "Corrected ternary cap-set rate test at 2.230432074522. The v2.0.0 certificate at 2.230432347 is withdrawn. Lean checks the integer margins. The cap-set implication uses external inputs. The later variance study is a separate review candidate. Erd\u0151s #142 remains open.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-24T23:00:15Z",
+      "pushed_at": "2026-12-26T23:18:19Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
@@ -2063,7 +2063,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-07T08:49:24Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-038_fuglede-spectral-tiling-frontier",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2231,7 +2231,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-10T12:14:20Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/neuralese/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2243,7 +2243,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-01T16:43:28Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/neuralese-diffusion/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2351,7 +2351,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-26T11:51:47Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/pauli-contextuality-atlas/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2387,7 +2387,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-11-27T19:11:24Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/planaria/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2447,7 +2447,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-15T16:01:53Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/quandle-orbit-conduit-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2555,7 +2555,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-06T11:27:01Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/self-distributive-equational-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2567,7 +2567,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-15T16:01:47Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/simplex-laver-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2591,7 +2591,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-11-27T17:52:18Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/thingmaker/",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
@@ -2615,7 +2615,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-11-28T04:06:27Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/tsotchke-chaos/",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
@@ -2723,7 +2723,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T14:13:06Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/yang-baxter-equational-frontier/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2735,7 +2735,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-11-27T18:20:19Z",
-      "homepage": null,
+      "homepage": "https://0thernes.github.io/yarvpilled/",
       "latest_release": null,
       "archive_registered": false,
       "inventory_status": "UNREGISTERED_PUBLIC_REPO"
@@ -2747,7 +2747,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-06T11:26:51Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://0thernes.github.io/ybe-perfect-tensor-atlas/",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
@@ -2759,7 +2759,7 @@
       "default_branch": "main",
       "archived": false,
       "pushed_at": "2026-12-23T13:52:00Z",
-      "homepage": "https://0thernes.art",
+      "homepage": "https://github.com/0thernes/0thernes-research-archive/tree/main/papers/0TH-2026-035_ybe-shelf-cycloid-atlas",
       "latest_release": null,
       "archive_registered": true,
       "inventory_status": "REGISTERED"
