@@ -22167,6 +22167,160 @@
         "fidelity": "AUDITED_MATCH",
         "prior_work": "NONE_FOUND"
       }
+    },
+    {
+      "n": 429,
+      "archive_id": "0TH-2026-121",
+      "key": "T1",
+      "status": "ACTIVE",
+      "title": "All-Power Ranked CRT Bounds alpha_4 >= 109/120, alpha_6 >= 18/19, and alpha_3 >= 137/159",
+      "statement": "Unifying prime-power and semiprime free-digit lifts, a universal Fermat-prime oriented chain theorem, and tiny-vector scaled amplification in zero-Mathlib Lean 4.36.0 yields unconditional all-N power-difference-free lower bounds N^109 <= (Q*|T|)^120 for r=4 (strictly surpassing optimal single-prime Ruzsa p=17 via (17^3*6)^120 < (17^4)^109), N^18 <= (Q*|T|)^19 for r=6, and N^137 <= (115934*|T|)^159 for r=3.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51987691493 SUCCESS) plus AST zero-float scripts/verify_wave9.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Sovereign.AllPowerSarkozyCRT.fourth_power_crt_allN_109_120",
+          "file": "Wave9Sovereign/AllPowerSarkozyCRT.lean",
+          "line": 1305
+        },
+        {
+          "decl": "Wave9Sovereign.AllPowerSarkozyCRT.sixth_power_crt_allN_18_19",
+          "file": "Wave9Sovereign/AllPowerSarkozyCRT.lean",
+          "line": 1426
+        },
+        {
+          "decl": "Wave9Sovereign.AllPowerSarkozyCRT.fermat_prime_oriented_chain",
+          "file": "Wave9Sovereign/AllPowerSarkozyCRT.lean",
+          "line": 862
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Optimal power-difference-free exponents alpha_r (r >= 2) remain open; explicit constant Q is large."
+      ],
+      "check": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && lake build Wave9Sovereign.AllPowerSarkozyCRT && python3 scripts/verify_wave9.py"
+    },
+    {
+      "n": 430,
+      "archive_id": "0TH-2026-121",
+      "key": "T2",
+      "status": "ACTIVE",
+      "title": "Unconditional 4-AP Bound 7*r_4(N) <= 4N + 16 and Exact D-Flow Plateaus",
+      "statement": "Every 4-AP-free subset A of [0, N) satisfies 7*|A| <= 4N + 16 for all N >= 0 (strictly sharpening 29*r_4(N) <= 17N + 29 in both slope and remainder), proved via a universal all-k rolling-window Karp potential dual verified over all 32,768 15-bit states in pure Lean kernel with zero native_decide, matching period-7 witness 0111010 for exact beta_4(5)=beta_4(6)=4/7.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51987691493 SUCCESS) plus independent 32,768-state Python check in scripts/verify_wave9.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Sovereign.DFlowK4D5.r4_allN_le_4_div_7_plus_16",
+          "file": "Wave9Sovereign/DFlowK4D5.lean",
+          "line": 348
+        },
+        {
+          "decl": "Wave9Sovereign.DFlowK4D5.beta4_D5_D6_exact_4_div_7",
+          "file": "Wave9Sovereign/DFlowK4D5.lean",
+          "line": 384
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Linear all-N density bound does not imply sublinear o(N) decay or resolve Erdos Problem #142."
+      ],
+      "check": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && lake build Wave9Sovereign.DFlowK4D5 && python3 scripts/verify_wave9.py"
+    },
+    {
+      "n": 431,
+      "archive_id": "0TH-2026-121",
+      "key": "T3",
+      "status": "ACTIVE",
+      "title": "Pure-Kernel Exact 2D Corners c_2(Z/7Z) = 22 and All-Dimension CRT Supermultiplicativity",
+      "statement": "For every dimension d >= 1 and coprime m, n > 1, c_d(Z/(mn)Z) >= c_d(Z/mZ)*c_d(Z/nZ); moreover c_2(Z/7Z) = 22 exactly (22-point witness [23,84,50,97,14,73,41] + proved-sound AGL(1,7) 5-orbit future-row-lookahead B&B visiting 798 nodes in pure Lean kernel with zero native_decide), yielding c_2(Z/21Z) >= 88 and c_2(Z/35Z) >= 220.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51987691493 SUCCESS) plus independent Python B&B verification.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Sovereign.CornersExactZ7AndCRT.exact_corners2d_z7",
+          "file": "Wave9Sovereign/CornersExactZ7AndCRT.lean",
+          "line": 1034
+        },
+        {
+          "decl": "Wave9Sovereign.CornersExactZ7AndCRT.corners_crt_supermultiplicative",
+          "file": "Wave9Sovereign/CornersExactZ7AndCRT.lean",
+          "line": 67
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact c_2(Z/N Z) for general large N and asymptotic corner density bounds remain open."
+      ],
+      "check": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && lake build Wave9Sovereign.CornersExactZ7AndCRT && python3 scripts/verify_wave9.py"
+    },
+    {
+      "n": 432,
+      "archive_id": "0TH-2026-121",
+      "key": "T4",
+      "status": "ACTIVE",
+      "title": "Odd-Order 3-AP Equivalence, Infinite Dihedral Three-Way Chasm, and 13-Group Classification",
+      "statement": "Proving Lagrange's power theorem x^|G|=e from scratch without Mathlib shows squaring is injective in every odd-order finite group, forcing SS3APFree <-> EqNe3APFree. On every dihedral group D_{2m} (m >= 3), r_3^SS <= 1 + r_3(Z/mZ), r_3^prog = 2*r_3(Z/mZ) exactly, and r_3^{eq!=} >= m + 1 (>= m + 2 for even m >= 4), accompanied by 39 kernel-checked witnesses across 13 non-abelian groups of orders 6..21 (with odd-order collapse F_21: 7=7=7).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 + leanchecker --fresh (Ubuntu CI #51987691493 SUCCESS) plus 13-group independent Python audit.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Sovereign.NonAbelianThreeWayChasm.odd_order_ss_iff_eqne",
+          "file": "Wave9Sovereign/NonAbelianThreeWayChasm.lean",
+          "line": 388
+        },
+        {
+          "decl": "Wave9Sovereign.NonAbelianThreeWayChasm.dihedral_prog_iff_two_slices",
+          "file": "Wave9Sovereign/NonAbelianThreeWayChasm.lean",
+          "line": 720
+        },
+        {
+          "decl": "Wave9Sovereign.NonAbelianThreeWayChasm.nonabelian_13_groups_witnesses",
+          "file": "Wave9Sovereign/NonAbelianThreeWayChasm.lean",
+          "line": 1172
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Upper bounds on non-dihedral groups of orders 12..21 beyond exact order-6/8 and dihedral slices are verified computationally rather than in Lean."
+      ],
+      "check": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && lake build Wave9Sovereign.NonAbelianThreeWayChasm && python3 scripts/verify_wave9.py"
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"

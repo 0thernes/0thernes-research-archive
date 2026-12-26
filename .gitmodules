@@ -406,3 +406,6 @@
 [submodule "repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine"]
 	path = repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine
 	url = https://github.com/0thernes/erdos-142-triple-crown-dflow-cube-and-obstruction-engine
+[submodule "repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap"]
+	path = repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap
+	url = https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap

@@ -5219,6 +5219,47 @@
       "core_result": "Delivers six zero-Mathlib Lean 4.36.0 pillars (43 audited standard-axiom declarations, leanchecker --fresh PASS, Ubuntu CI #51987660636 GREEN, SWH swh:1:snp:3340d4220be5bfc9872a4f6afedbbb03b0b8118b, DigiCert TSA bffc8712): (1) universal all-k D-flow zero-padding (k-1)(N+D_N)<=kN, byte-packed O(1) GMP potential duals proving exact beta_3(1..8) and beta_4(1..3) without native_decide, and zero-Mathlib Erdos #3 dyadic reciprocal-sum bridge; (2) constructive 0-choice binary observability rank-nullity budget 2^d <= 2^m |ker(M)|, finite-grid coarea, universal rank-1-even spectral obstruction 4^d(T_eff^d 1)_i <= (19 S)^d locking C > 2.097 > 2 across all n-state machines, carry-rectangle counterexample + all-base carry guards, and correlated cap dominance; (3) constructive 0-choice tag-fibered cap-set product over F_3^{m+n}, all-N pure-integer multinomial weight-entropy bound, codimension-1 affine hyperplane label-extension dichotomy (Group52), and pure-kernel 20-pt Pellegrino cap in F_3^4; (4) universal all-(B,k,w) square-difference locality obstruction via q=B^w+1, CRT/Ruzsa powering (65^103 < 7^221 < 65^104), and pure-kernel exact Furstenberg-Sarkozy extremals r_sq(1..50) (OEIS A030193, 763-node non-circular clique-cover tree); (5) end-to-end pure-kernel geometric proofs of BOTH exact r_4(F_5^2)=11 and exact r_5(F_7^2)=22, universal all-prime 3D parallel-plane deficit-square ceiling (r_3(F_3^3)=9, r_4(F_5^3)<=49, r_5(F_7^3)<=144), and pure-kernel 42-pt F_5^3 (775 lines) & 104-pt F_7^3 (2,793 lines) cube witnesses + supersaturation transfer; (6) exact Erdos #160 transfers 2N<=c r_4(N) and M<=c r_3(M) (3M<=2N+1), exact finite anti-substitution separation chi_4(4..34)=2 < 3 = h(4..12), and non-vacuity/adversarial negative controls.",
       "falsification_command": "cd repos/erdos-142-triple-crown-dflow-cube-and-obstruction-engine && sha256sum -c CHECKSUMS.sha256 && lake build TripleCrown Challenge Solution VerifyAxioms && lake env leanchecker --fresh TripleCrown && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_triple_crown.py",
       "verification_boundary": "Strictly separates machine-checked Lean 4 theorems from open problems: (1) Zero-Mathlib Lean 4.36.0 (43/43 declarations strictly within [propext, Classical.choice, Quot.sound], zero sorry, zero native_decide, leanchecker --fresh PASS, Ubuntu CI #51987660636 SUCCESS) certifies all six pillars and Palomar C1-C6; (2) AST-audited zero-float zero-ast.Div Python oracle (scripts/verify_triple_crown.py) independently verifies every witness, dual, and finite extremal and confirms 3 live Lean tamper rejections; (3) Exact 3D cube values r_4(F_5^3) in [42,49] and r_5(F_7^3) in [104,144] remain bracketed; (4) Erdos #142, Erdos #3, Erdos #160 asymptotics, 4a cap-set constant, 4b Sarkozy exponent, 4c sub-2 Behrend constant, and C07 all-state closure remain strictly OPEN (0 / 2,000 grand problems retired). Not peer reviewed; AI assistance disclosed."
+    },
+    {
+      "id": "0TH-2026-121",
+      "slug": "erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "title": "All-Power Ranked CRT Lower Bounds, Exact k=4, D=5 Karp Potential Duals (7*r4(N) <= 4N + 16), Exact 2D Corners c2(Z/7Z) = 22, and the Infinite Non-Abelian Three-Way 3-AP Chasm in Zero-Mathlib Lean 4",
+      "domain": "Additive Combinatorics / Number Theory / Formal Verification",
+      "date_released": "2026-12-26",
+      "version": "v1.0.0",
+      "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+      "author": "Alexander Stephen Donahue",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "repository": "https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "submodule_path": "repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "pinned_commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "release_url": "https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap/releases/tag/v1.0.0",
+      "pages_url": null,
+      "pdf_archive_path": "papers/0TH-2026-121_erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap/Donahue_2026_erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap.pdf",
+      "pdf_sha256": "3e540e4dddd9b9aa909823f1f56aaed2483537fda6d7867585aea122012ee7ca",
+      "arxiv_bundle_url": "https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap/releases/download/v1.0.0/arxiv_submission.tar.gz",
+      "arxiv_bundle_sha256": "5e2676f0d40744a1a81c70709c6796b635147ba538cc1ce1679fa8329624839f",
+      "lean_verification": {
+        "framework": "Lean 4.36.0 (zero Mathlib, autoImplicit = false, warningAsError = true, 56/56 audited declarations strictly within [propext, Classical.choice, Quot.sound], zero sorry, zero admit, zero native_decide, zero maxHeartbeats/maxRecDepth overrides, Ubuntu CI #51987691493 SUCCESS passing lake build + Challenge typecheck + independent leanchecker --fresh Wave9Sovereign & Solution + live VerifyAxioms.lean README parity + AST zero-float zero-ast.Div Python oracle with live Lean tamper rejection + 35/35 sha256sum -c CHECKSUMS.sha256 + DigiCert RFC 3161 TSA)",
+        "axiom_allowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "entry_point": "Wave9Sovereign.lean",
+        "axiom_audit_file": "VerifyAxioms.lean",
+        "audited_theorems": 56
+      },
+      "ci_run_url": "https://github.com/0thernes/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap/actions/runs/51987691493",
+      "preservation": {
+        "software_heritage": "swh:1:snp:94c8cabc02543d5b3e88ae818574b2dc650d2d67",
+        "wayback_machine": null,
+        "doi": null
+      },
+      "core_result": "Delivers four zero-Mathlib Lean 4.36.0 machine-checked pillars adjacent to Erdos Problem #142: (1) All-power (r >= 2) ranked CRT amplification unifying prime-power and semiprime free-digit lifts, a universal Fermat-prime oriented chain theorem, and tiny-vector scaled amplification, proving unconditional all-N density lower bounds alpha_4 >= 109/120 = 0.908333... > 0.9081031 (8 coprime moduli, strictly surpassing the optimal single-prime Ruzsa bound p = 17), alpha_6 >= 18/19 (10 coprime moduli), and alpha_3 >= 137/159 (squarefree composite m = 91 = 7 * 13); (2) Universal all-k rolling-window Karp potential dual engine certifying a 12,903-state k = 4, D = 5 potential across all 32,768 15-bit windows (h(0) = 16) to prove the unconditional all-N linear upper bound 7 * r_4(N) <= 4 * N + 16 (strictly sharpening 29 * r_4(N) <= 17 * N + 29 in both slope and additive constant) alongside exact plateaus beta_4(5..6) = 4/7, beta_3(4..8) = 4/9, and beta_5(1..4) = 4/5; (3) Universal all-dimension coprime CRT supermultiplicativity c_d(Z/(mn)Z) >= c_d(Z/mZ) * c_d(Z/nZ) (yielding c_2(Z/21Z) >= 88, c_2(Z/35Z) >= 220) and pure-kernel exact c_2(Z/7Z) = 22 via a 22-point witness and proved-sound AGL(1,7) 5-orbit branch-and-bound upper bound (798 nodes, zero native_decide); (4) Zero-Mathlib Lagrange power theorem x^|G| = e yielding universal odd-order equivalence SS3APFree <-> EqNe3APFree, the infinite all-m >= 3 dihedral three-way 3-AP chasm on D_{2m} (r_3^SS <= 1 + r_3(Z/mZ), exact r_3^prog = 2 * r_3(Z/mZ), linear r_3^{eq!=} >= m + 1 and >= m + 2 for even m >= 4), and a 13-group classification across orders 6..21 (39 kernel-checked witnesses, odd-order collapse F_21: 7 = 7 = 7). Ubuntu CI #51987691493 GREEN, SWHID swh:1:snp:94c8cabc02543d5b3e88ae818574b2dc650d2d67, 6-page 0-warning AMS-LaTeX PDF.",
+      "falsification_command": "cd repos/erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap && sha256sum -c CHECKSUMS.sha256 && lake build Wave9Sovereign Solution VerifyAxioms && lake env lean -DwarningAsError=false Challenge.lean && lake env leanchecker --fresh Wave9Sovereign && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py",
+      "verification_boundary": "Four explicitly separated scopes (CLAIMS.md, STATEMENT_FIDELITY.md, LIMITATIONS.md): (1) All 56 headline declarations in Wave9Sovereign and Solution are unconditionally machine-checked by Lean 4.36.0 and leanchecker --fresh strictly within [propext, Classical.choice, Quot.sound] with zero Mathlib and zero native_decide; (2) Independent AST-audited zero-float zero-ast.Div Python oracle verifies all four pillars, scans all 10 proof files (6,674 lines, 0 forbidden constructs), and verifies live Lean kernel rejection of a false theorem; (3) For non-abelian orders 10..21 where exhaustive Lean upper bounds are not included (e.g., Q_12, Q_16, SD_16, M_16, F_21 upper bounds), Lean certifies the 39 lower-bound witnesses, universal dihedral/odd-order theorems, exact order-6/8 3-way bounds, and exact r_3^prog(D_6..D_18); (4) Erdos Problem #142 ($10,000), optimal alpha_r, asymptotic r_k(N), and asymptotic corner numbers remain strictly OPEN (0 / 2,000 grand problems retired). Not peer reviewed; AI assistance disclosed."
     }
   ],
   "updated_utc": "2026-12-26T17:26:23Z"
