@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T17:25:04Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 172 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 173 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -85,6 +85,7 @@
 | [`erdos-142-odd-cycle-infinite-family`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family) | `0TH-DISC-023` | Tier III | `88d41dbb74` | `23820f8ac7` | `v1.1.1` | [`success`](https://github.com/0thernes/erdos-142-odd-cycle-infinite-family/actions/runs/51938297082) | `AHEAD_OF_PIN` |
 | [`erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns`](https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns) | `0TH-2026-101` | Tier I | `6fc024f650` | `8549b7604b` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns/actions/runs/51943888953) | `AHEAD_OF_PIN` |
 | [`erdos-142-ops10-to-21-campaign-v67`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67) | `0TH-2026-081` | Tier I | `deea5e2ec2` | `deea5e2ec2` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67/actions/runs/51218787591) | `EXACT_PIN_MATCH` |
+| [`erdos-142-period6-cyclotomic-rankin-and-m01-apex`](https://github.com/0thernes/erdos-142-period6-cyclotomic-rankin-and-m01-apex) | `0TH-2026-119` | Tier I | `856c39baf0` | — | `v1.0.0` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-pfr-bohr-skew-corners-and-paley-chains`](https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains) | `0TH-2026-100` | Tier I | `ae4dc33c95` | `ae4dc33c95` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains/actions/runs/51419108290) | `EXACT_PIN_MATCH` |
 | [`erdos-142-planar-notch-obstruction`](https://github.com/0thernes/erdos-142-planar-notch-obstruction) | `0TH-2026-053`, `0TH-DISC-025` | Tier I / Tier III | `b783596cd9` | `b080f13d7d` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/runs/51943860360) | `AHEAD_OF_PIN` |
 | [`erdos-142-roth-shidong-heisenberg-tier8`](https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8) | `0TH-2026-093` | Tier I | `f2f52a0e76` | `f2f52a0e76` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8/actions/runs/51312981083) | `EXACT_PIN_MATCH` |

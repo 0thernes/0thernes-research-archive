@@ -21757,6 +21757,195 @@
         "For N=11..15, Lean proves maximal upper witnesses while exact minimality is verified by the exhaustive zero-float Python oracle; Erdos #142 remains OPEN WORLDWIDE."
       ],
       "check": "cd repos/erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns && python3 scripts/verify_frontier_crowns.py --tamper-lean"
+    },
+    {
+      "n": 419,
+      "archive_id": "0TH-2026-119",
+      "key": "T1",
+      "status": "ACTIVE",
+      "title": "Exact Modulo-9 Period-Six Orbit Surjectivity (1,458 States) and Quadratic Lagrange Measure Records (8176/13455 & 14446/23751)",
+      "statement": "Every aligned modulo-9 quadratic residue triple (b_0,b_1,b_2,s) in Z^3 x {+1,-1} hits bucket 8 within steps j in {1..9} (9-periodic closed form verified across all 1,458 states), and 18 exact three-point quadratic Lagrange cuts establish degree-2 period-six measures rho_2(62..64) = 8176/13455 (~0.607655, M=4/115) and rho_2(65..67) = 14446/23751 (~0.608227, M=85/2639), improving ZachL111/period-six-lifts (139/234 ~0.594017) by +0.013638 (>160x Lewis's margin over CampaignV67).",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 kernel proofs in Wave9Apex/PeriodSixMod9.lean (leanchecker --fresh PASS, zero sorry, zero native_decide) + independent verification in scripts/verify_rankin_apex.py.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Apex.PeriodSixMod9.mod9_hits_bucket8_in_1_to_9",
+          "file": "Wave9Apex/PeriodSixMod9.lean",
+          "line": 178
+        },
+        {
+          "decl": "Wave9Apex.PeriodSixMod9.lagrange_all9_L57",
+          "file": "Wave9Apex/PeriodSixMod9.lean",
+          "line": 260
+        },
+        {
+          "decl": "Wave9Apex.PeriodSixMod9.lagrange_all9_L60",
+          "file": "Wave9Apex/PeriodSixMod9.lean",
+          "line": 319
+        },
+        {
+          "decl": "Wave9Apex.PeriodSixMod9.measure_identities_and_strict_order",
+          "file": "Wave9Apex/PeriodSixMod9.lean",
+          "line": 393
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Applies to degree-2 Rankin-Behrend lifts for k in {62..67} (matching optimal Sturmian-13 asymptote 8/13 for k >= 68); Erdos Problem #142 remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex && lake build Wave9Apex Solution && lake env leanchecker --fresh Solution"
+    },
+    {
+      "n": 420,
+      "archive_id": "0TH-2026-119",
+      "key": "T2",
+      "status": "ACTIVE",
+      "title": "Universal Cyclotomic Integrality (H(T)-H(1)=(T-1)Q(T)) and All-Degree Phi_2/Phi_3/Phi_4/Fejer Telescoping Peeling",
+      "statement": "For every integer polynomial H(T) in Z[T], sequence v : N -> Z, and index i, (H(T)v)_i - H(1)v_i = (Q(T) Delta v)_i where Q(T)=(H(T)-H(1))/(T-1) in Z[T], eliminating lcm(S) length barriers in cyclotomic peeling; universal O(1) telescoping cancellation laws hold unconditionally for Phi_2, Phi_3 (adjacent gap >= 2), Phi_4 (step-2), and Fejer (T+1)^2 kernels.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Unconditionally proved in zero-Mathlib Lean 4.36.0 (Wave9Apex/CyclotomicPeeling.lean & Wave9Apex/RankinRecords.lean) strictly within [propext, Quot.sound].",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Apex.CyclotomicPeeling.universal_phi2_telescoping_peel",
+          "file": "Wave9Apex/CyclotomicPeeling.lean",
+          "line": 107
+        },
+        {
+          "decl": "Wave9Apex.CyclotomicPeeling.universal_phi3_telescoping_peel",
+          "file": "Wave9Apex/CyclotomicPeeling.lean",
+          "line": 171
+        },
+        {
+          "decl": "Wave9Apex.CyclotomicPeeling.cyclotomic_integrality_identity",
+          "file": "Wave9Apex/CyclotomicPeeling.lean",
+          "line": 242
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.phi4_step2_telescoping",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 76
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.fejer2_telescoping_double",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 82
+        }
+      ],
+      "axioms": "propext, Quot.sound",
+      "audited_commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Algebraic sequence-operator identities; asymptotic progression-free density bounds require combining these peeling steps with the Rankin-Behrend lifting framework."
+      ],
+      "check": "cd repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex && lake build Wave9Apex.CyclotomicPeeling Wave9Apex.RankinRecords && lake env leanchecker --fresh Wave9Apex"
+    },
+    {
+      "n": 421,
+      "archive_id": "0TH-2026-119",
+      "key": "T3",
+      "status": "ACTIVE",
+      "title": "All-Length (k=62..1024 and k>=1025->inf) Strict Rankin Dominance on Both Squarefree and Repeated-Root Tracks",
+      "statement": "Multi-degree cyclotomic peeling chains across D=4..512 (88 SF chains, 841 steps; 275 RP chains, 3,932 steps) with exact D=4,8,16 obstructions strictly improve ZachL111/period-six-lifts (dfe780e9) on all 963/963 lengths k=62..1024 (up to -11.29 SF at k=786 and -28.89 RP at k=848; at k=1024: 105.648 SF / 89.223 RP vs 116.677) and strictly beat Lewis r->inf suprema at every D=8..512, proving strict dominance for all k>=1025.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 certifies D=4,8,16 obstructions, repeated-root freq-1 nonnegativity, 22 landmark strict wins (k=62..1024), and asymptotic_all_k_ge_1025_dominance; AST zero-float scripts/verify_rankin_apex.py verifies all 963/963 lengths and 8/8 negative controls.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Apex.RankinRecords.obstruction_D4_period4",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 36
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.obstruction_D8_period5",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 40
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.obstruction_D16_period3",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 44
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.landmark_k1024_strict_win",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 266
+        },
+        {
+          "decl": "Wave9Apex.RankinRecords.asymptotic_all_k_ge_1025_dominance",
+          "file": "Wave9Apex/RankinRecords.lean",
+          "line": 277
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "SF relies solely on previously established squarefree simple-root lifting; RP relies on the confluent-Vandermonde repeated-root lift proved in paper/main.tex Section 3. Erdos Problem #142 remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex && python3 -I -B scripts/verify_rankin_apex.py && lake build Wave9Apex.RankinRecords"
+    },
+    {
+      "n": 422,
+      "archive_id": "0TH-2026-119",
+      "key": "T4",
+      "status": "ACTIVE",
+      "title": "Exact Sub-1.635 Weighted-Sampling Certificate Breaching beta = 11/40 = 0.275 (beta < 200/727, 24,446 Triangles) and Lean Slope-Allocation Elimination",
+      "statement": "Preserving every analytic inequality, width set, and GAP=1/8000 of Lewis recorded-products (c0163026, A=1.637) verbatim at A=1.635 yields beta < 200/727 (~0.275103 > 11/40=0.275 > 1000/3637), certified by last_column (n=0.184, t=0.95325, excess 1/1000), all 6 grids, 24,446 exact zero-float terminal triangles (depth 24, 13 controls), and an unconditional Lean 4 proof of multi-term algebraic slope-allocation elimination.",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Lean 4.36.0 certifies m01_exponent_breaches_0275, last_column_admissible_1635, col0..col5_grid_admissible, and unconditional slope_allocation_elimination; AST zero-float scripts/verify_m01_apex.py certifies all 24,446 terminal triangles and 13 controls.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Apex.M01WeightedSampling.m01_exponent_breaches_0275",
+          "file": "Wave9Apex/M01WeightedSampling.lean",
+          "line": 49
+        },
+        {
+          "decl": "Wave9Apex.M01WeightedSampling.last_column_admissible_1635",
+          "file": "Wave9Apex/M01WeightedSampling.lean",
+          "line": 93
+        },
+        {
+          "decl": "Wave9Apex.M01WeightedSampling.slope_allocation_elimination",
+          "file": "Wave9Apex/M01WeightedSampling.lean",
+          "line": 211
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Asymptotic 3-AP upper bound r_3(N) <= N exp(-c_beta (log N)^beta) for beta < 200/727 is CONDITIONAL on the five analytic weighted-sampling inequalities of Lewis (recorded-products, Dec 2026); Erdos Problem #142 remains OPEN."
+      ],
+      "check": "cd repos/erdos-142-period6-cyclotomic-rankin-and-m01-apex && python3 -I -B scripts/verify_m01_apex.py && lake build Wave9Apex.M01WeightedSampling"
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"
