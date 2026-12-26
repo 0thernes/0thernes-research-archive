@@ -1,0 +1,7 @@
+'Solution.proof1' depends on axioms: [propext, Quot.sound]
+'Solution.proof2' depends on axioms: [propext, Quot.sound]
+'Solution.proof3' does not depend on any axioms
+'Beta6Cutoffs.exit_ratio_sharpening_identity' depends on axioms: [propext, Quot.sound]
+'NonVacuity.w90_period_ones' depends on axioms: [propext, Quot.sound]
+'NonVacuity.w28_period_ones' depends on axioms: [propext, Quot.sound]
+'NonVacuity.w25_period_ones' depends on axioms: [propext, Quot.sound]
