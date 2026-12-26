@@ -2,7 +2,7 @@
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
 **Synced (UTC):** `2026-12-26T17:25:04Z` · **Mode:** `offline`  
-**Tracked Public Repositories:** 168 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
+**Tracked Public Repositories:** 169 (`35` exact pin match, `127` active upstream ahead of release pin, `4` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -89,6 +89,7 @@
 | [`erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals`](https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals) | `0TH-2026-096` | Tier I | `9df8ee7a76` | `9df8ee7a76` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals/actions/runs/51365139520) | `EXACT_PIN_MATCH` |
 | [`erdos-142-sarkozy-peluse-hardy-rttv-crowns`](https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns) | `0TH-2026-097` | Tier I | `281269c839` | `1c972d21a7` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns/actions/runs/51943847283) | `AHEAD_OF_PIN` |
 | [`erdos-142-seven-frontier-pillars`](https://github.com/0thernes/erdos-142-seven-frontier-pillars) | `0TH-2026-086` | Tier I | `81ae74bbec` | `8535fa6fad` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-seven-frontier-pillars/actions/runs/51943795697) | `AHEAD_OF_PIN` |
+| [`erdos-142-shannon-all-odd-cycles-and-shifted-expansion`](https://github.com/0thernes/erdos-142-shannon-all-odd-cycles-and-shifted-expansion) | `0TH-2026-115` | Tier I | `2fb28eabe9` | — | `v1.0.2` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos-142-singularities-s1-s5-wave4`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4) | `0TH-2026-087` | Tier I | `b31016cef5` | `b31016cef5` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4/actions/runs/51274858771) | `EXACT_PIN_MATCH` |
 | [`erdos-142-state-of-the-frontier`](https://github.com/0thernes/erdos-142-state-of-the-frontier) | `0TH-2026-051`, `0TH-DISC-020` | Tier I / Tier III | `7e1a5e4763` | `dcb9bec882` | `v1.4.0` | [`success`](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/51944247893) | `AHEAD_OF_PIN` |
 | [`erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift`](https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift) | `0TH-2026-104` | Tier I | `de16d47ae0` | `de16d47ae0` | `v1.0.0` | [`success`](https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift/actions/runs/51456147383) | `EXACT_PIN_MATCH` |

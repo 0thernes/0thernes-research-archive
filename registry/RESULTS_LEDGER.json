@@ -20986,6 +20986,124 @@
         "Extremal value r_5(F_7^2) = 22 follows from Hill & Love (Discrete Math. 2003, m_4(2,7)=22) and Bouyukliev et al. (Mathematics 2020); this entry records the first complete end-to-end pure-kernel zero-Mathlib Lean 4 affine-geometric formalization together with the infinite all-prime upper bound r_{p-2}(F_p^2) <= p^2 - 3p - 4."
       ],
       "check": "cd repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22 && lake build Wave9Crowns.F7Exact22AndAllPrimePlane"
+    },
+    {
+      "n": 402,
+      "archive_id": "0TH-2026-115",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Universal All-Dimension Step-2 Cycle Expansion and Even-Step Shannon Capacity Monotonicity",
+      "statement": "Proves for every integer n >= 5, every dimension D >= 0, and every independent set of size K in C_n^{box D} that alpha(C_{n+2}^{box D}) >= ceil(K*(n+2)^D / n^D) and inductively alpha(C_{n+2k}^{box D}) >= ceil(K*(n+2k)^D / n^D) for all k >= 0, via an adjacency-reflecting contraction homomorphism and exact coordinatewise shift double counting.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51982368984 + leanchecker --fresh + non-vacuity control C_5^2=5 -> C_7^2=10.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "ShannonAllOdd.shannon_cycle_step2_lift_all_D",
+          "file": "lean/ShannonAllOdd/Core.lean",
+          "line": 831
+        },
+        {
+          "decl": "ShannonAllOdd.shannon_cycle_even_step_lift",
+          "file": "lean/ShannonAllOdd/Core.lean",
+          "line": 890
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Exact Shannon capacity Theta(C_n) for every odd n >= 7 remains OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion/lean && lake build ShannonAllOdd.Core"
+    },
+    {
+      "n": 403,
+      "archive_id": "0TH-2026-115",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Complete All-Odd-Cycle (n >= 17) D=8 Shannon Capacity Closure Strictly Exceeding Hales (1973)",
+      "statement": "Lifts the unified n = 1 (mod 4) (n >= 17) six-piece constant-quotient family from 0TH-2026-107 via step-2 expansion to close all n = 3 (mod 4) (n >= 19) using a single positive-coefficient degree-7 polynomial in k = q - 4, proving every odd cycle C_{2m+1} (m >= 8, all 8 odd mod-16 classes) strictly beats Hales's (m^2 + floor(m/2))^4 baseline at D = 8.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51982368984 + leanchecker --fresh + C_15 boundary negative control.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "ShannonAllOdd.all_3mod4_d8_shannon_beats_hales",
+          "file": "lean/ShannonAllOdd/AllOddCyclesClosure.lean",
+          "line": 80
+        },
+        {
+          "decl": "ShannonAllOdd.all_odd_cycles_d8_shannon_beats_hales",
+          "file": "lean/ShannonAllOdd/AllOddCyclesClosure.lean",
+          "line": 168
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Operates at fixed strong power D = 8 for n >= 17; small odd cycles C_7..C_15 are outside this uniform family."
+      ],
+      "check": "cd repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion/lean && lake build ShannonAllOdd.AllOddCyclesClosure"
+    },
+    {
+      "n": 404,
+      "archive_id": "0TH-2026-115",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Exact Pair-Block Weights, Shifted D=8 Lifts, Zero-Loss C_21..C_83 Sweep, and Frontier Through C_139",
+      "statement": "Proves the exact pair-block weight law W_n(z) in {n+5, n+4} for all odd n >= 5 and constructive shifted D=8 lifts closing C_23 = 274,626,751, C_27 = 1,002,840,214 (shift (0,0,4,0)), and C_31 = 3,059,459,305 (shift (0,2,0,0)), yielding 28 strict wins / 4 ties / 0 losses against Mustafa Ahmed v1.0.0 across C_21..C_83 and extending consecutive certified records through C_139 = 536,202,218,595,580 (Theta >= 69.369102532914).",
+      "kind": "BOUNDED_CASE",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 verified on Ubuntu CI #51982368984 + leanchecker --fresh + AST zero-float Python oracle.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "ShannonAllOdd.pair_block_weight_exact",
+          "file": "lean/ShannonAllOdd/Core.lean",
+          "line": 922
+        },
+        {
+          "decl": "ShannonAllOdd.shifted_pair_block_d8_lift",
+          "file": "lean/ShannonAllOdd/Core.lean",
+          "line": 1233
+        },
+        {
+          "decl": "ShannonAllOdd.shannon_zero_loss_ahmed_sweep_3mod4_c23_to_c83",
+          "file": "lean/ShannonAllOdd/AllOddCyclesClosure.lean",
+          "line": 242
+        },
+        {
+          "decl": "ShannonAllOdd.shannon_frontier_records_c107_to_c139",
+          "file": "lean/ShannonAllOdd/AllOddCyclesClosure.lean",
+          "line": 311
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Finite strong-power records through C_139; exact Theta(C_n) (n >= 7) and Erdos Problem #142 remain OPEN WORLDWIDE."
+      ],
+      "check": "cd repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion && python3 scripts/verify_shannon_all_odd.py"
     }
   ],
   "updated_utc": "2026-12-26T17:28:50Z"

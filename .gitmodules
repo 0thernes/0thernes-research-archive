@@ -388,3 +388,6 @@
 [submodule "repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22"]
 	path = repos/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22
 	url = https://github.com/0thernes/erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22.git
+[submodule "repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion"]
+	path = repos/erdos-142-shannon-all-odd-cycles-and-shifted-expansion
+	url = https://github.com/0thernes/erdos-142-shannon-all-odd-cycles-and-shifted-expansion.git
