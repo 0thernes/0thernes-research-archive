@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_hub": "https://github.com/0thernes/0thernes-research-archive",
-  "synced_utc": "2026-12-26T01:25:12Z",
+  "synced_utc": "2026-12-26T02:26:57Z",
   "privacy_firewall": "PUBLIC_NON_FORK_0THERNES_ONLY",
   "repositories": [
     {
@@ -430,7 +430,7 @@
       "description": "Erd\u0151s #142 research atlas. Includes a Lean proof that one infinite 3-AP-free set beats the quarter bound at every prefix, a counting bound for triples of maximum point degree two, adjacent-gap estimates, finite certificates and construction bounds. The fixed-length asymptotic remains open. Alexander Stephen Donahue and collaborators.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-26T01:06:57Z",
+      "pushed_at": "2026-12-26T01:54:41Z",
       "homepage": "https://0thernes.github.io/erdos-142-atlas/",
       "latest_release": null,
       "archive_registered": true,
@@ -1217,6 +1217,30 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos-160-three-color-4ap",
+      "repository": "https://github.com/0thernes/erdos-160-three-color-4ap",
+      "description": "Erdos #160: full source-bound proof reconstruction of three-color 4AP avoidance and a 4c bridge",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T02:10:57Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "erdos-3-reciprocal-sums",
+      "repository": "https://github.com/0thernes/erdos-3-reciprocal-sums",
+      "description": "Erdos #3: independent reciprocal-summability bridge, finite exact controls, Lean evidence and D-flow reformulation",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T02:10:53Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-battlespace-dashboard",
       "repository": "https://github.com/0thernes/erdos142-battlespace-dashboard",
       "description": "Interactive research index for Erd\u0151s #142. Browse questions M01\u2013M41, progression-free bounds, related optimization problems and links to primary proofs and calculations.",
@@ -1990,7 +2014,19 @@
       "description": "Compare the Family 159 quantitative progression bounds with the selected Lean statements. Reproduce nine source excerpts, a 4,774-file static scan and four cycle calculations. No independent Lean kernel build is claimed.",
       "default_branch": "main",
       "archived": false,
-      "pushed_at": "2026-12-20T20:39:51Z",
+      "pushed_at": "2026-12-26T02:14:20Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
+      "slug": "openai-unit-distance-numberfield-reconstruction",
+      "repository": "https://github.com/0thernes/openai-unit-distance-numberfield-reconstruction",
+      "description": "May 20 unit-distance disproof: mathematical reconstruction, exact Sawin certificates and scoped AP-free norm-shell transfer",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-26T02:24:23Z",
       "homepage": null,
       "latest_release": null,
       "archive_registered": false,
