@@ -418,3 +418,6 @@
 [submodule "repos/erdos-142-e35-universal-bridge-lean4"]
 	path = repos/erdos-142-e35-universal-bridge-lean4
 	url = https://github.com/0thernes/erdos-142-e35-universal-bridge-lean4.git
+[submodule "repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns"]
+	path = repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns
+	url = https://github.com/0thernes/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns.git

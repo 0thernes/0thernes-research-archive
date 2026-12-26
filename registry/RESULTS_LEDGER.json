@@ -22587,7 +22587,181 @@
         "Characterizes the Degree-6 Lasserre SDP relaxation L_3^+(H_3(F_3^n)) for all n >= 4; does not improve the asymptotic cap-set upper bound r_3(F_3^n) beyond Ellenberg-Gijswijt."
       ],
       "check": "cd repos/erdos-142-e35-universal-bridge-lean4 && sha256sum -c CHECKSUMS.sha256 && lake exe cache get && lake build E35UniversalBridge VerifyAxioms AdversarialTests && python3 verify_e35_oracle.py"
+    },
+    {
+      "n": 439,
+      "archive_id": "0TH-2026-125",
+      "key": "P1",
+      "status": "ACTIVE",
+      "title": "Unified All-Odd-Cycle (2m+1 >= 17) D=8 Shannon Capacity Closure via Constructive Baumert Expansion & O(1) Hit Counter",
+      "statement": "Constructive general Baumert interval expansion C_n^(box D) -> C_(n+2)^(box D) (n >= 5), exact odd-cycle pair-weight identity W(n,z) = n + 4 + 1_{z in {0,1,2,n-1}}, and O(1) modular hit counter close EVERY odd cycle C_(2m+1) with 2m+1 >= 17 above Hales's eighth-power bound (m^2 + floor(m/2))^4, constructively graduate all 19/19 same-power D=8 improvements over Ahmed (v1.0.0) across C_31..C_103, and establish C_107..C_135 reaching alpha(C_135^(box 8)) >= 424,400,205,554,375.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (autoImplicit=false, warningAsError=true, leanchecker --fresh GREEN, 15 Pillar-1 theorems strictly within [propext, Classical.choice, Quot.sound]) + 244 exact Python oracle checks.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.baumert_strong_pow_lift",
+          "file": "Wave9Crowns/AllOddShannonBaumert.lean",
+          "line": 812
+        },
+        {
+          "decl": "Wave9Crowns.baumert_pair_weight_exact",
+          "file": "Wave9Crowns/AllOddShannonBaumert.lean",
+          "line": 977
+        },
+        {
+          "decl": "Wave9Crowns.all_odd_ge_17_d8_shannon_beats_hales",
+          "file": "Wave9Crowns/AllOddShannonBaumert.lean",
+          "line": 2293
+        },
+        {
+          "decl": "Wave9Crowns.shannon_3mod4_19_ahmed_flips_and_c107_to_c135",
+          "file": "Wave9Crowns/AllOddShannonBaumert.lean",
+          "line": 2355
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Establishes eighth-power lower bounds for every odd cycle 2m+1 >= 17; exact Shannon capacity Theta(C_n) for all odd n >= 7 remains open."
+      ],
+      "check": "cd repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns && sha256sum --strict -c CHECKSUMS.sha256 && lake build Wave9Crowns Solution VerifyAxioms && lake env leanchecker --fresh Wave9Crowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py --tamper-test"
+    },
+    {
+      "n": 440,
+      "archive_id": "0TH-2026-125",
+      "key": "P2",
+      "status": "ACTIVE",
+      "title": "Universal All-k Round-3 Sherali-Adams Exact Formula, Strict 4-Level Hierarchy Separation, and Unrestricted SA_3(Z/17Z, 4-AP) = 21/2",
+      "statement": "For every k >= 3 and every 3-(N,k,lambda_3) design H, SA_3(H) = ((k-1)(k^2-3k+3)/(k^3-3k^2+5k-2))*N via an explicit falling-factorial primal and 3-term positive-polynomial dual, yielding strict separation SA_3 < Lasserre_1 < SA_2 < SA_1 for all N > k^2-k+1 with universal floor SA_3/N >= 6/13. On the non-3-design cyclic 4-AP hypergraph over Z/17Z, a 5-template AGL(1,F_17) integer dual (11,15,28,8,14) certifies exact unrestricted SA_3 = 21/2 < 35/3 < 153/13 < 51/4.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN, 10 Pillar-2 theorems strictly within [propext, Classical.choice, Quot.sound]; dual17_exact_orbit_cancellation uses zero axioms) + 39 exact Python oracle checks.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.UniversalSA3.four_level_hierarchy_strict_separation",
+          "file": "Wave9Crowns/UniversalSA3Hierarchy.lean",
+          "line": 147
+        },
+        {
+          "decl": "Wave9Crowns.UniversalSA3.sa3_design3_exact_value",
+          "file": "Wave9Crowns/UniversalSA3Hierarchy.lean",
+          "line": 910
+        },
+        {
+          "decl": "Wave9Crowns.UniversalSA3.sa3_z17_4ap_exact_21_over_2",
+          "file": "Wave9Crowns/UniversalSA3Hierarchy.lean",
+          "line": 1308
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Characterizes Round-3 Sherali-Adams on 3-designs and cyclic 4-APs over Z/17Z; higher-round SA_r/SOS_r asymptotics on integer progressions remain open."
+      ],
+      "check": "cd repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns && sha256sum --strict -c CHECKSUMS.sha256 && lake build Wave9Crowns Solution VerifyAxioms && lake env leanchecker --fresh Wave9Crowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py --tamper-test"
+    },
+    {
+      "n": 441,
+      "archive_id": "0TH-2026-125",
+      "key": "P3",
+      "status": "ACTIVE",
+      "title": "Universal All-k D-Flow Sandwich, Structural Gates, Mod-3-Free Invariant, and Complete Classification of All 31 Step Subsets S subseteq {1..5}",
+      "statement": "Formalizes the all-k finite-step D-flow sandwich r_k(N)/(N+D) <= beta_k(D) <= r_k(N)/N, orbit-direction-avoidance and cleared-integer alteration gates, the universal mod-3-free invariant beta_3(S) = 2/3, and pure-kernel Karp-potential + cycle-witness exact values for all 31 nonempty step subsets S subseteq {1,2,3,4,5}, including beta_3({3,5})=5/8, beta_3({1,3,5})=6/11, and period-26 beta_3({1,3,4,5})=6/13.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN; all_16_nontrivial_d5_certs_pass uses strictly [propext], all_k_dflow_sandwich and beta3_mod3_free_eq_two_thirds use [propext, Quot.sound]) + 34 exact Python oracle checks.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.DFlow.all_k_dflow_sandwich",
+          "file": "Wave9Crowns/DFlowGatesAndAll31StepSubsets.lean",
+          "line": 208
+        },
+        {
+          "decl": "Wave9Crowns.DFlow.beta3_mod3_free_eq_two_thirds",
+          "file": "Wave9Crowns/DFlowGatesAndAll31StepSubsets.lean",
+          "line": 556
+        },
+        {
+          "decl": "Wave9Crowns.DFlow.all_31_step_subsets_d5_exact",
+          "file": "Wave9Crowns/DFlowGatesAndAll31StepSubsets.lean",
+          "line": 988
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Completely classifies bounded-step 3-AP densities for all subsets of {1..5}; unbounded-step asymptotic Roth/Szemeredi densities (Erdos #142) remain open."
+      ],
+      "check": "cd repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns && sha256sum --strict -c CHECKSUMS.sha256 && lake build Wave9Crowns Solution VerifyAxioms && lake env leanchecker --fresh Wave9Crowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py --tamper-test"
+    },
+    {
+      "n": 442,
+      "archive_id": "0TH-2026-125",
+      "key": "P4",
+      "status": "ACTIVE",
+      "title": "Universal Subgroup-Coset Cyclic k-AP Ceiling, Pure-Kernel Exact Cyclic 5-AP Table n=14..24, and Scoped 4c Coarea/Subfibre Barriers",
+      "statement": "Proves r_k^cyc(Z/((k+1)t)Z) <= (k-1)t for all k >= 3, t >= 1 (zero-search r_5^cyc(Z/24Z) = 16), certifies exact cyclic 5-AP maxima r_5^cyc(Z/nZ) for n = 14..24 via O(1)-per-node 5-bit-packed preorder refutation streams (certifying the non-monotonic dip 12 > 10 > 9 at n=15,16,17 and r_5^cyc(Z/23Z) = 13), and formalizes scoped 4c rank-1 coarea (2*lam^2 <= 1/2) and full-bin vs. proper-subfibre energy barriers.",
+      "kind": "NEW_THEOREM",
+      "evidence": "kernel-checked",
+      "evidence_note": "Zero-Mathlib Lean 4.36.0 (leanchecker --fresh GREEN; cyclic_r5_certs_14_to_23_pass uses strictly [propext]) + 14 exact Python oracle checks and 6/6 adversarial tamper rejections.",
+      "asked_in": null,
+      "lean": [
+        {
+          "decl": "Wave9Crowns.Cyclic5APAndCoarea.cyclic_r_k_mul_kp1_le",
+          "file": "Wave9Crowns/Cyclic5APExtremalsAndCoareaBarriers.lean",
+          "line": 112
+        },
+        {
+          "decl": "Wave9Crowns.Cyclic5APAndCoarea.cyclic_r5_certs_14_to_23_pass",
+          "file": "Wave9Crowns/Cyclic5APExtremalsAndCoareaBarriers.lean",
+          "line": 621
+        },
+        {
+          "decl": "Wave9Crowns.Cyclic5APAndCoarea.cyclic_r5_24_exact_16",
+          "file": "Wave9Crowns/Cyclic5APExtremalsAndCoareaBarriers.lean",
+          "line": 641
+        },
+        {
+          "decl": "Wave9Crowns.Cyclic5APAndCoarea.rank1_high_transition_coarea_budget",
+          "file": "Wave9Crowns/Cyclic5APExtremalsAndCoareaBarriers.lean",
+          "line": 655
+        }
+      ],
+      "axioms": "propext, Classical.choice, Quot.sound",
+      "audited_commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+      "audit": {
+        "date": "2026-12-26",
+        "rebuild": "PASS",
+        "fidelity": "AUDITED_MATCH",
+        "prior_work": "NONE_FOUND"
+      },
+      "limits": [
+        "Covers finite cyclic 5-AP extremals through n = 24 and scoped rank-1/full-bin barriers; asymptotic r_5(N) and Behrend 4c < 2.50 remain open."
+      ],
+      "check": "cd repos/erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns && sha256sum --strict -c CHECKSUMS.sha256 && lake build Wave9Crowns Solution VerifyAxioms && lake env leanchecker --fresh Wave9Crowns && lake env leanchecker --fresh Solution && python3 scripts/check_readme_axioms.py && python3 scripts/verify_wave9.py --tamper-test"
     }
   ],
-  "updated_utc": "2026-12-26T18:34:15Z"
+  "updated_utc": "2026-12-26T18:38:00Z"
 }
