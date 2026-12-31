@@ -23357,7 +23357,7 @@
       "statement": "An unrefereed, computer-assisted construction gives, for every sufficiently large integer N, a subset of [1, N] of size at least N * 2^(-2.5049 * sqrt(log_2 N)) with no nonconstant three-term arithmetic progression. The limiting coefficient is sqrt(8 log_2(6250/3629)), strictly between 2.50484990840 and 2.50484990842. Upper bound on C_4c only.",
       "kind": "NEW_THEOREM",
       "evidence": "certificate-checked",
-      "evidence_note": "Exact Python Fraction checks (verify.py, one.py, compare.py, controls.py; 6/6 negative controls rejected); scoped Lean 4.35.0 kernel checks of 121 named targets (leanchecker + nanoda_bin); FoldEnvelope.everyLength and FoldBinary.eventual assume FoldEnvelope.Family J.",
+      "evidence_note": "Exact Python Fraction checks (verify.py, one.py, compare.py, controls.py; 6/6 negative controls rejected); scoped Lean 4.35.0 kernel checks of 121 named targets (leanchecker + nanoda_bin); FoldEnvelope.everyLength and FoldBinary.eventual assume FoldEnvelope.Family J. Zenodo archive of the identical source tree, v1.0.2: DOI 10.5281/zenodo.25839668 (concept DOI 10.5281/zenodo.25839667).",
       "asked_in": {
         "citation": "Tao optimization constant 4c",
         "url": "https://github.com/teorth/optimizationproblems/blob/main/constants/4c.md"

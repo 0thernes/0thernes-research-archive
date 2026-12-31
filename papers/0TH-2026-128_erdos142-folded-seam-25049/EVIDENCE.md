@@ -19,7 +19,7 @@
 | CI Verification Run | Local verification (see repository) |
 | Software Heritage SWHID | `Pending manual Save Code Now` |
 | Wayback Machine Snapshot | Not yet captured |
-| External DOI | None claimed |
+| External DOI | 10.5281/zenodo.25839668 |
 
 ## Core Result
 

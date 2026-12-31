@@ -32,7 +32,10 @@
   "preservation": {
     "software_heritage": null,
     "wayback_machine": null,
-    "doi": null
+    "doi": "10.5281/zenodo.25839668",
+    "concept_doi": "10.5281/zenodo.25839667",
+    "zenodo_record": "https://zenodo.org/records/25839668",
+    "zenodo_release": "v1.0.2"
   },
   "core_result": "Unrefereed, computer-assisted folded-seam construction at exact rational rate 3629/6250 giving C_4c <= 2.5049, with limiting coefficient 2.50484990840 < sqrt(8 log_2(6250/3629)) < 2.50484990842. Exact dual-path Python Fraction verification (3,525 ordinary cells + 26 folded pieces, zero rational difference, 6/6 negative controls rejected) and scoped conditional Lean 4.35.0 kernel checks (121 audited targets).",
   "verification_boundary": "Exact rational arithmetic verified by dual Python Fraction paths reading the shared table.json; Lean 4.35.0 checks cover 121 named declarations and are conditional on FoldEnvelope.Family J (not discharged in Lean). Fixed-chart geometry, discrepancy, and transfer are argued in the preprint. Upper bound on C_4c only; Erdos #142 remains open; unrefereed; AI assistance disclosed.",
