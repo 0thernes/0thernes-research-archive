@@ -1661,6 +1661,18 @@
       "inventory_status": "REGISTERED"
     },
     {
+      "slug": "erdos142-folded-seam-25049",
+      "repository": "https://github.com/0thernes/erdos142-folded-seam-25049",
+      "description": "Exact folded-seam certificate and scoped Lean 4.35 checks for a proposed 2.5049 bound on the Behrend constant (4c).",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-31T13:07:44Z",
+      "homepage": null,
+      "latest_release": null,
+      "archive_registered": false,
+      "inventory_status": "UNREGISTERED_PUBLIC_REPO"
+    },
+    {
       "slug": "erdos142-formal-spec-oscillation-lean4",
       "repository": "https://github.com/0thernes/erdos142-formal-spec-oscillation-lean4",
       "description": "[ARCHIVED -> 0thernes/erdos-142-gameproof-oscillation] Lean 4 formalization of specifications for growth estimates and an oscillation dichotomy for Erd\u0151s #142. Includes the admissible expression class and its hypotheses.",
