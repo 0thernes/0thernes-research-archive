@@ -1,0 +1,40 @@
+{
+  "id": "0TH-2026-128",
+  "slug": "erdos142-folded-seam-25049",
+  "title": "A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks",
+  "domain": "Additive Combinatorics / Formal Verification",
+  "date_released": "2026-12-31",
+  "version": "v1.0.1",
+  "peer_review_status": "Research preprint (not peer reviewed; AI-assisted under human direction)",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "affiliation": "Independent Researcher, Spokane, WA, USA",
+  "repository": "https://github.com/0thernes/erdos142-folded-seam-25049",
+  "submodule_path": "repos/erdos142-folded-seam-25049",
+  "pinned_commit": "2027fdad976c122a6b9c0d832f27c240c2dcd72f",
+  "release_url": "https://github.com/0thernes/erdos142-folded-seam-25049/releases/tag/v1.0.1",
+  "pages_url": null,
+  "pdf_archive_path": "papers/0TH-2026-128_erdos142-folded-seam-25049/Folded-Seam.pdf",
+  "pdf_sha256": "41796c875a98bec2a34aed5cd3f5cf5989499f98c87fa896e7a3c454a745e881",
+  "arxiv_bundle_url": "https://github.com/0thernes/erdos142-folded-seam-25049/releases/download/v1.0.1/Folded-Seam-Preprint-v1.0.0.zip",
+  "arxiv_bundle_sha256": "28cadcdd68ed39fc13409fbd24024401320893bdbe5283652bcee421b368ceb5",
+  "lean_verification": {
+    "framework": "Lean 4.35.0 (zero Mathlib, 22 Lean files, 121 audited targets [116 main + 5 binary], leanchecker + nanoda_bin PASS, 2/2 negative controls rejected; partial and conditional on FoldEnvelope.Family J)",
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "entry_point": "lean/Envelope.lean",
+    "axiom_audit_file": "checks/axioms.txt"
+  },
+  "ci_run_url": null,
+  "preservation": {
+    "software_heritage": null,
+    "wayback_machine": null,
+    "doi": null
+  },
+  "core_result": "Unrefereed, computer-assisted folded-seam construction at exact rational rate 3629/6250 giving C_4c <= 2.5049, with limiting coefficient 2.50484990840 < sqrt(8 log_2(6250/3629)) < 2.50484990842. Exact dual-path Python Fraction verification (3,525 ordinary cells + 26 folded pieces, zero rational difference, 6/6 negative controls rejected) and scoped conditional Lean 4.35.0 kernel checks (121 audited targets).",
+  "verification_boundary": "Exact rational arithmetic verified by dual Python Fraction paths reading the shared table.json; Lean 4.35.0 checks cover 121 named declarations and are conditional on FoldEnvelope.Family J (not discharged in Lean). Fixed-chart geometry, discrepancy, and transfer are argued in the preprint. Upper bound on C_4c only; Erdos #142 remains open; unrefereed; AI assistance disclosed.",
+  "falsification_command": "cd repos/erdos142-folded-seam-25049 && sha256sum -c SHA256SUMS && bash replay-exact.sh"
+}

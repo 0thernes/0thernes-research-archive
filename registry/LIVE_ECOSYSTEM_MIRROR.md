@@ -1,8 +1,8 @@
 # Live Upstream Ecosystem Mirror (`registry/LIVE_ECOSYSTEM_MIRROR.md`)
 
 **Canonical Hub:** [0thernes/0thernes-research-archive](https://github.com/0thernes/0thernes-research-archive)  
-**Synced (UTC):** `2026-12-31T08:28:46Z` · **Mode:** `live-github-api`  
-**Tracked Public Repositories:** 181 (`43` exact pin match, `101` active upstream ahead of release pin, `37` historical archived snapshots, `0` API errors)
+**Synced (UTC):** `2026-12-31T08:28:46Z` · **Mode:** `offline`  
+**Tracked Public Repositories:** 182 (`43` exact pin match, `101` active upstream ahead of release pin, `37` historical archived snapshots, `0` API errors)
 
 > **Privacy Firewall:** Strictly tracks **PUBLIC, non-fork `0thernes/*` repositories** registered in `PAPERS.json`, `BUILD_PAPERS.json`, and `LAWS_AND_DISCOVERIES.json`. Private repositories are never queried, mirrored, or referenced here.
 
@@ -122,6 +122,7 @@
 | [`erdos142-dyadic-split-slope-decoupling`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling) | `0TH-DISC-033` | Tier III | `16fbd0c6ad` | `868953d2c4` | `v1.1.0` | [`success`](https://github.com/0thernes/erdos142-dyadic-split-slope-decoupling/actions/runs/50674398992) | `HISTORICAL_ARCHIVED` |
 | [`erdos142-erdos160-upper-direct4ap`](https://github.com/0thernes/erdos142-erdos160-upper-direct4ap) | `0TH-2026-049` | Tier I | `1330c4c795` | `1f04550f03` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/actions/runs/50676267380) | `AHEAD_OF_PIN` |
 | [`erdos142-exact-renyi-entanglement`](https://github.com/0thernes/erdos142-exact-renyi-entanglement) | `0TH-DISC-039` | Tier III | `079836a271` | `442048463e` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-exact-renyi-entanglement/actions/runs/50679488312) | `HISTORICAL_ARCHIVED` |
+| [`erdos142-folded-seam-25049`](https://github.com/0thernes/erdos142-folded-seam-25049) | `0TH-2026-128` | Tier I | `2027fdad97` | — | `v1.0.1` | — | `OFFLINE_PIN_ONLY` |
 | [`erdos142-ising-sign-terwilliger`](https://github.com/0thernes/erdos142-ising-sign-terwilliger) | `0TH-DISC-040` | Tier III | `02864008d5` | `946d93c851` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-ising-sign-terwilliger/actions/runs/50679470556) | `HISTORICAL_ARCHIVED` |
 | [`erdos142-logconcavity-leeyang-sector`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector) | `0TH-DISC-048` | Tier III | `f4caf60c7c` | `e3a1db4e0e` | `v1.0.1` | [`success`](https://github.com/0thernes/erdos142-logconcavity-leeyang-sector/actions/runs/50674593342) | `HISTORICAL_ARCHIVED` |
 | [`erdos142-morq71-counting-bridge`](https://github.com/0thernes/erdos142-morq71-counting-bridge) | `0TH-DISC-030` | Tier III | `0aee227995` | `d6c5f9636d` | `v1.0.2` | [`success`](https://github.com/0thernes/erdos142-morq71-counting-bridge/actions/runs/51939518606) | `HISTORICAL_ARCHIVED` |

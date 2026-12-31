@@ -427,3 +427,6 @@
 [submodule "repos/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse"]
 	path = repos/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse
 	url = https://github.com/0thernes/erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse.git
+[submodule "repos/erdos142-folded-seam-25049"]
+	path = repos/erdos142-folded-seam-25049
+	url = https://github.com/0thernes/erdos142-folded-seam-25049.git
